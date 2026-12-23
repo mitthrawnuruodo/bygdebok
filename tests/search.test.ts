@@ -1,6 +1,8 @@
 import { expect, test } from 'vitest';
 import aliases from '../data/aliases.json';
-import { matchesName, matchFarm, matchLabels, searchFarms } from '../shared/search.ts';
+import {
+  aliasSpellings, matchesName, matchLabels, searchFarms, splitMatches,
+} from '../shared/search.ts';
 
 const { groups } = aliases;
 
@@ -20,11 +22,15 @@ test.each([
 
 test('a farm is labelled by the first name that matched', () => {
   const farm = { name: 'Tveit', otherNames: ['Tved'], ryghForms: [{ form: 'Þveit' }, { form: 'Tved' }] };
-  expect(matchFarm('Tveit', farm, groups)).toBe('name');
-  expect(matchFarm('Tvedt', farm, groups)).toBe('other');
-  expect(matchFarm('Tved', farm, groups)).toBe('other');
-  expect(matchFarm('Þveit', farm, groups)).toBe('rygh');
-  expect(matchFarm('Berg', farm, groups)).toBeNull();
+  const match = (query: string) => {
+    const [first] = searchFarms(query, [farm], groups);
+    return first && [first.kind, first.form];
+  };
+  expect(match('Tveit')).toEqual(['name', 'Tveit']);
+  expect(match('Tvedt')).toEqual(['other', 'Tveit']);
+  expect(match('Tved')).toEqual(['other', 'Tved']);
+  expect(match('Þveit')).toEqual(['rygh', 'Þveit']);
+  expect(match('Berg')).toBeUndefined();
 });
 
 test('label texts', () => {
@@ -43,4 +49,18 @@ test('exact matches come first, then Norwegian order', () => {
 
 test('farms sharing a name are kept apart', () => {
   expect(searchFarms('Hauge', [{ name: 'Hauge' }, { name: 'Hauge' }], groups)).toHaveLength(2);
+});
+
+test('highlights whole words and keeps the original spelling', () => {
+  const marked = (query: string, name: string) =>
+    splitMatches(query, name, groups).map(({ text, hit }) => (hit ? `[${text}]` : text)).join('');
+  expect(marked('hau', 'Nedre Haugland')).toBe('Nedre [Haugland]');
+  expect(marked('hauge', 'Øvre-Haug')).toBe('Øvre-[Haug]');
+  expect(marked('hå', 'Haaland')).toBe('[Haaland]');
+  expect(marked('', 'Haaland')).toBe('Haaland');
+});
+
+test('lists the spellings included through aliases', () => {
+  expect(aliasSpellings('nedre hauge', groups)).toEqual(['Haug', 'Hauga']);
+  expect(aliasSpellings('Berg', groups)).toEqual([]);
 });

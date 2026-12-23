@@ -1,0 +1,71 @@
+import { useEffect, useRef } from 'react';
+import {
+  Link, NavLink, Outlet, ScrollRestoration, useLocation, useNavigationType,
+} from 'react-router';
+import { letterOf, letters } from '../../shared/letters.ts';
+import type { SiteIndex } from '../../shared/types.ts';
+import { useStore } from '../store.ts';
+import { ExternalLink } from './ExternalLink.tsx';
+import { LoadError, Loading } from './Status.tsx';
+
+/** "Bla gjennom" opens the first letter that has any farms. */
+function firstLetter(index?: SiteIndex): string {
+  const used = new Set(index?.farms.map((farm) => letterOf(farm.name)));
+  return letters.find((letter) => used.has(letter)) ?? 'A';
+}
+
+/** After following a link, continue from the new page's content. */
+function useFocusOnNavigation() {
+  const main = useRef<HTMLElement>(null);
+  const { pathname } = useLocation();
+  const navigationType = useNavigationType();
+  const previous = useRef(pathname);
+  useEffect(() => {
+    if (previous.current === pathname) return;
+    previous.current = pathname;
+    if (navigationType === 'PUSH') main.current?.focus({ preventScroll: true });
+  }, [pathname, navigationType]);
+  return main;
+}
+
+export function Layout() {
+  const index = useStore((state) => state.index);
+  const loadIndex = useStore((state) => state.loadIndex);
+  const { pathname } = useLocation();
+  const main = useFocusOnNavigation();
+  useEffect(() => void loadIndex(), [loadIndex]);
+
+  const data = index?.status === 'ready' ? index.data : undefined;
+  const browsing = pathname.startsWith('/bokstav/');
+  return (
+    <>
+      <a className="skip-link" href="#innhold">Hopp til innholdet</a>
+      <header className="site-header">
+        <div className="column">
+          <Link className="site-name" to="/">{data?.site.siteName ?? 'Forside'}</Link>
+          <nav aria-label="Hovedmeny">
+            <Link
+              to={`/bokstav/${firstLetter(data)}`}
+              aria-current={browsing ? 'true' : undefined}
+            >
+              Bla gjennom
+            </Link>
+            <NavLink to="/boker">Alle bøker</NavLink>
+          </nav>
+        </div>
+      </header>
+      <main id="innhold" className="column" ref={main} tabIndex={-1}>
+        {data && <Outlet />}
+        {index?.status === 'loading' && <Loading />}
+        {index?.status === 'error' && <LoadError onRetry={loadIndex} />}
+      </main>
+      <footer className="site-footer">
+        <div className="column">
+          <p>Lenker går til skannede sider hos Nasjonalbiblioteket.</p>
+          {data?.site.treeUrl && <ExternalLink href={data.site.treeUrl}>Slektstre</ExternalLink>}
+        </div>
+      </footer>
+      <ScrollRestoration />
+    </>
+  );
+}

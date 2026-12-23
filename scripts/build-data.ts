@@ -78,11 +78,12 @@ export function buildData(dataDir: string, outDir: string): SiteIndex {
   return index;
 }
 
-// Runs only when started as a script, not when imported by a test.
+// Runs only when started as a script, not when imported by a test. Other folders
+// can be given, to try the site with fixtures: build-data.ts <data> <output>
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
-  process.chdir(fileURLToPath(new URL('..', import.meta.url)));
+  const [dataDir = 'data', outDir = 'public/generated'] = process.argv.slice(2);
   try {
-    const { books, farms } = buildData('data', 'public/generated');
+    const { books, farms } = buildData(dataDir, outDir);
     console.log(`build-data: ${books.length} book(s), ${farms.length} farm(s)`);
   } catch (error) {
     console.error(`build-data failed:\n${(error as Error).message}`);
