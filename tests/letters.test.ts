@@ -18,8 +18,8 @@ test('each name appears once, with spellings and number of books', () => {
     { bookId: 'c', name: 'Berg' },
   ];
   expect(namesUnder('H', farms, [['Hauge', 'Haug']])).toEqual([
-    { name: 'Hauge', query: 'Hauge', spellings: ['Haug'], bookCount: 2 },
-    { name: 'Haaland', query: 'Haaland', spellings: ['Håland'], bookCount: 2 },
+    { name: 'Hauge', query: 'Hauge', spellings: ['Haug'], mainNames: [], bookCount: 2 },
+    { name: 'Haaland', query: 'Haaland', spellings: ['Håland'], mainNames: [], bookCount: 2 },
   ]);
 });
 
@@ -34,8 +34,35 @@ test.each([
 
 test('a name with a qualifier is found under both letters', () => {
   const farms = [{ bookId: 'a', name: 'Øvre Rød' }];
-  const entry = { query: 'Øvre Rød', spellings: [], bookCount: 1 };
-  expect([...lettersInUse(farms)]).toEqual(['Ø', 'R']);
+  const entry = { query: 'Øvre Rød', spellings: [], mainNames: [], bookCount: 1 };
+  expect([...lettersInUse(farms, [])]).toEqual(['Ø', 'R']);
   expect(namesUnder('Ø', farms, [])).toEqual([{ name: 'Øvre Rød', ...entry }]);
   expect(namesUnder('R', farms, [])).toEqual([{ name: 'Rød, Øvre', ...entry }]);
+});
+
+test('another name is listed under its own letter and points to the main name', () => {
+  const farms = [
+    { bookId: 'a', name: 'Heggeland', otherNames: ['Spansteigen'] },
+    { bookId: 'b', name: 'Haaland', otherNames: ['Håland'] },
+  ];
+  expect([...lettersInUse(farms, [])]).toEqual(['H', 'S']);
+  expect(namesUnder('S', farms, [])).toEqual([
+    { name: 'Spansteigen', query: 'Spansteigen', spellings: [], mainNames: ['Heggeland'], bookCount: 1 },
+  ]);
+  expect(namesUnder('H', farms, []).map(({ name, mainNames }) => [name, mainNames])).toEqual([
+    ['Heggeland', []],
+    ['Haaland', []],
+  ]);
+});
+
+test('another name that is only a spelling variant gets no line of its own', () => {
+  const groups = [['Tvedt', 'Tveit'], ['Gjemdal', 'Hjemdal']];
+  const farms = [
+    { bookId: 'a', name: 'Tvedt', otherNames: ['Tveit', 'Lien'] },
+    { bookId: 'a', name: 'Indre Gjemdal', otherNames: ['Indre Hjemdal'] },
+  ];
+  expect([...lettersInUse(farms, groups)]).toEqual(['T', 'L', 'I', 'G']);
+  expect(namesUnder('T', farms, groups).map(({ name }) => name)).toEqual(['Tvedt']);
+  expect(namesUnder('L', farms, groups).map(({ mainNames }) => mainNames)).toEqual([['Tvedt']]);
+  expect(namesUnder('H', farms, groups)).toEqual([]);
 });

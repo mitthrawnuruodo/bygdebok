@@ -10,7 +10,7 @@ import { LoadError, Loading } from './Status.tsx';
 
 /** "Bla gjennom" opens the first letter that has any farms. */
 function firstLetter(index?: SiteIndex): string {
-  const used = lettersInUse(index?.farms ?? []);
+  const used = lettersInUse(index?.farms ?? [], index?.aliasGroups ?? []);
   return letters.find((letter) => used.has(letter)) ?? 'A';
 }
 

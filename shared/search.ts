@@ -6,7 +6,7 @@ export const fold = (s: string): string =>
   s.normalize('NFC').trim().toLocaleLowerCase('nb').replaceAll('aa', 'å');
 
 // The comma lets "Haugland, Indre" find Indre Haugland
-const words = (s: string): string[] => fold(s).split(/[\s,-]+/).filter(Boolean);
+export const words = (s: string): string[] => fold(s).split(/[\s,-]+/).filter(Boolean);
 
 const findGroup = (word: string, groups: AliasGroups): string[] =>
   groups.find((group) => group.some((alias) => fold(alias) === word)) ?? [];

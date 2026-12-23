@@ -1,4 +1,4 @@
-import { fold } from './search.ts';
+import { fold, words } from './search.ts';
 import { compareNames } from './sorting.ts';
 import type { AliasGroups, IndexFarm } from './types.ts';
 
@@ -28,17 +28,39 @@ export function listedNames(name: string): string[] {
   return [name, `${rest}, ${first}`];
 }
 
+type NamedFarm = Pick<IndexFarm, 'name' | 'otherNames'>;
+
+/** Whether two names differ only in spelling, such as Tvedt and Tveit in the alias groups. */
+function isSpellingVariant(a: string, b: string, groups: AliasGroups): boolean {
+  const other = words(b);
+  const sameWord = (x: string, y?: string) =>
+    x === y || groups.some((g) => [x, y].every((w) => g.some((alias) => fold(alias) === w)));
+  return words(a).length === other.length && words(a).every((w, i) => sameWord(w, other[i]));
+}
+
+/**
+ * A farm's own name and its distinct other names, so that a former name can be browsed too.
+ * Plain spelling variants are left out, since they would only repeat the farm.
+ */
+const browsableNames = ({ name, otherNames = [] }: NamedFarm, groups: AliasGroups): string[] => [
+  name,
+  ...otherNames.filter((other) => !isSpellingVariant(name, other, groups)),
+];
+
 /** The letters that have at least one farm. */
-export function lettersInUse(farms: Pick<IndexFarm, 'name'>[]): Set<string | undefined> {
-  return new Set(farms.flatMap(({ name }) => listedNames(name).map(letterOf)));
+export function lettersInUse(farms: NamedFarm[], groups: AliasGroups): Set<string | undefined> {
+  const names = farms.flatMap((farm) => browsableNames(farm, groups));
+  return new Set(names.flatMap(listedNames).map(letterOf));
 }
 
 export interface LetterEntry {
   name: string;
-  /** What to search for: the name as written in the book. */
+  /** What to search for: the name without the main name moved first. */
   query: string;
   /** Other ways to write the same name: "Håland" for "Haaland", and aliases. */
   spellings: string[];
+  /** Main names of the farms that have this as another name: Heggeland for Spansteigen. */
+  mainNames: string[];
   bookCount: number;
 }
 
@@ -48,15 +70,26 @@ export function namesUnder(
   farms: IndexFarm[],
   groups: AliasGroups,
 ): LetterEntry[] {
-  const byName = new Map<string, { query: string; spellings: Set<string>; books: Set<string> }>();
-  for (const { name, bookId } of farms) {
-    for (const listed of listedNames(name)) {
-      if (letterOf(listed) !== letter) continue;
-      const key = fold(listed);
-      const entry = byName.get(key) ?? { query: name, spellings: new Set(), books: new Set() };
-      entry.spellings.add(listed);
-      entry.books.add(bookId);
-      byName.set(key, entry);
+  const byName = new Map<
+    string,
+    { query: string; spellings: Set<string>; mainNames: Set<string>; books: Set<string> }
+  >();
+  for (const farm of farms) {
+    for (const name of browsableNames(farm, groups)) {
+      for (const listed of listedNames(name)) {
+        if (letterOf(listed) !== letter) continue;
+        const key = fold(listed);
+        const entry = byName.get(key) ?? {
+          query: name,
+          spellings: new Set(),
+          mainNames: new Set(),
+          books: new Set(),
+        };
+        entry.spellings.add(listed);
+        if (name !== farm.name) entry.mainNames.add(farm.name);
+        entry.books.add(farm.bookId);
+        byName.set(key, entry);
+      }
     }
   }
   return [...byName]
@@ -68,6 +101,7 @@ export function namesUnder(
         name,
         query: entry.query,
         spellings: [...variants, ...aliases],
+        mainNames: [...entry.mainNames].sort(compareNames),
         bookCount: entry.books.size,
       };
     })

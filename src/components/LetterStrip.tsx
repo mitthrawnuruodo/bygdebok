@@ -4,8 +4,8 @@ import { letters, lettersInUse } from '../../shared/letters.ts';
 import { useIndex } from '../store.ts';
 
 export function LetterStrip() {
-  const { farms } = useIndex();
-  const used = useMemo(() => lettersInUse(farms), [farms]);
+  const { farms, aliasGroups } = useIndex();
+  const used = useMemo(() => lettersInUse(farms, aliasGroups), [farms, aliasGroups]);
   return (
     <nav className="letters" aria-label="Gårdsnavn etter forbokstav">
       <ul>
