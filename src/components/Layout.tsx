@@ -2,7 +2,7 @@ import { useEffect, useRef } from 'react';
 import {
   Link, NavLink, Outlet, ScrollRestoration, useLocation, useNavigationType,
 } from 'react-router';
-import { letterOf, letters } from '../../shared/letters.ts';
+import { letters, lettersInUse } from '../../shared/letters.ts';
 import type { SiteIndex } from '../../shared/types.ts';
 import { useStore } from '../store.ts';
 import { ExternalLink } from './ExternalLink.tsx';
@@ -10,7 +10,7 @@ import { LoadError, Loading } from './Status.tsx';
 
 /** "Bla gjennom" opens the first letter that has any farms. */
 function firstLetter(index?: SiteIndex): string {
-  const used = new Set(index?.farms.map((farm) => letterOf(farm.name)));
+  const used = lettersInUse(index?.farms ?? []);
   return letters.find((letter) => used.has(letter)) ?? 'A';
 }
 

@@ -27,10 +27,10 @@ function LetterNames({ letter }: { letter: string }) {
         <p className="status">Ingen gårdsnavn på {letter}.</p>
       ) : (
         <ul className="card name-list">
-          {names.map(({ name, spellings, bookCount }) => (
+          {names.map(({ name, query, spellings, bookCount }) => (
             <li key={name}>
               <div>
-                <Link className="farm-name" to={searchPath(name)}>{name}</Link>
+                <Link className="farm-name" to={searchPath(query)}>{name}</Link>
                 {spellings.length > 0 && <i className="spellings">{spellings.join(', ')}</i>}
               </div>
               <span className="meta">{countBooks(bookCount)}</span>

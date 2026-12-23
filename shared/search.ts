@@ -5,7 +5,8 @@ import type { AliasGroups, IndexFarm } from './types.ts';
 export const fold = (s: string): string =>
   s.normalize('NFC').trim().toLocaleLowerCase('nb').replaceAll('aa', 'å');
 
-const words = (s: string): string[] => fold(s).split(/[\s-]+/).filter(Boolean);
+// The comma lets "Haugland, Indre" find Indre Haugland
+const words = (s: string): string[] => fold(s).split(/[\s,-]+/).filter(Boolean);
 
 const findGroup = (word: string, groups: AliasGroups): string[] =>
   groups.find((group) => group.some((alias) => fold(alias) === word)) ?? [];
@@ -43,7 +44,7 @@ export interface NamePart {
 export function splitMatches(query: string, name: string, groups: AliasGroups): NamePart[] {
   const tests = wordTests(query, groups);
   return name
-    .split(/([\s-]+)/)
+    .split(/([\s,-]+)/)
     .filter(Boolean)
     .map((text) => ({ text, hit: tests.some((matches) => matches(fold(text))) }));
 }

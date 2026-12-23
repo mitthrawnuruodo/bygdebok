@@ -1,11 +1,11 @@
 import { useMemo } from 'react';
 import { NavLink } from 'react-router';
-import { letterOf, letters } from '../../shared/letters.ts';
+import { letters, lettersInUse } from '../../shared/letters.ts';
 import { useIndex } from '../store.ts';
 
 export function LetterStrip() {
   const { farms } = useIndex();
-  const used = useMemo(() => new Set(farms.map((farm) => letterOf(farm.name))), [farms]);
+  const used = useMemo(() => lettersInUse(farms), [farms]);
   return (
     <nav className="letters" aria-label="Gårdsnavn etter forbokstav">
       <ul>

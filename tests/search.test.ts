@@ -64,3 +64,8 @@ test('lists the spellings included through aliases', () => {
   expect(aliasSpellings('nedre hauge', groups)).toEqual(['Haug', 'Hauga']);
   expect(aliasSpellings('Berg', groups)).toEqual([]);
 });
+
+test('a comma does not get in the way', () => {
+  expect(matchesName('Haugland, Indre', 'Indre Haugland', groups)).toBe(true);
+  expect(matchesName('Hauge', 'Haug, Øvre', groups)).toBe(true);
+});
