@@ -64,45 +64,68 @@ export interface LetterEntry {
   bookCount: number;
 }
 
-/** Each farm name under a letter once, in Norwegian order. */
+interface NameGroup {
+  /** Each way the name is listed, with what to search for. */
+  listed: Map<string, string>;
+  mainNames: Set<string>;
+  books: Set<string>;
+}
+
+const aliasGroupOf = (word: string, groups: AliasGroups) =>
+  groups.find((group) => group.some((alias) => fold(alias) === word));
+
+/** The same for all spellings of a name, so that Klyva and Klyve share one line. */
+const keyOf = (name: string, groups: AliasGroups): string =>
+  words(name).map((word) => fold(aliasGroupOf(word, groups)?.[0] ?? word)).join(' ');
+
+/** Lowest for the spelling that comes first in its alias group. */
+const rankOf = (name: string, groups: AliasGroups): number =>
+  words(name)
+    .map((word) => aliasGroupOf(word, groups)?.findIndex((alias) => fold(alias) === word) ?? 0)
+    .reduce((sum, rank) => sum + rank, 0);
+
+function groupNames(farms: IndexFarm[], groups: AliasGroups): NameGroup[] {
+  const byKey = new Map<string, NameGroup>();
+  for (const farm of farms) {
+    for (const name of browsableNames(farm, groups)) {
+      for (const listed of listedNames(name)) {
+        const key = keyOf(listed, groups);
+        const group = byKey.get(key) ?? { listed: new Map(), mainNames: new Set(), books: new Set() };
+        group.listed.set(listed, name);
+        if (name !== farm.name) group.mainNames.add(farm.name);
+        group.books.add(farm.bookId);
+        byKey.set(key, group);
+      }
+    }
+  }
+  return [...byKey.values()];
+}
+
+/**
+ * Each farm name under a letter once, in Norwegian order. Spellings of the same name share a
+ * line, led by the one that comes first in data/aliases.json.
+ */
 export function namesUnder(
   letter: string,
   farms: IndexFarm[],
   groups: AliasGroups,
 ): LetterEntry[] {
-  const byName = new Map<
-    string,
-    { query: string; spellings: Set<string>; mainNames: Set<string>; books: Set<string> }
-  >();
-  for (const farm of farms) {
-    for (const name of browsableNames(farm, groups)) {
-      for (const listed of listedNames(name)) {
-        if (letterOf(listed) !== letter) continue;
-        const key = fold(listed);
-        const entry = byName.get(key) ?? {
-          query: name,
-          spellings: new Set(),
-          mainNames: new Set(),
-          books: new Set(),
-        };
-        entry.spellings.add(listed);
-        if (name !== farm.name) entry.mainNames.add(farm.name);
-        entry.books.add(farm.bookId);
-        byName.set(key, entry);
-      }
-    }
-  }
-  return [...byName]
-    .map(([key, entry]) => {
-      const [name = '', ...variants] = entry.spellings;
-      const group = groups.find((g) => g.some((alias) => fold(alias) === key)) ?? [];
-      const aliases = group.filter((alias) => fold(alias) !== key);
+  return groupNames(farms, groups)
+    .flatMap(({ listed, mainNames, books }) => {
+      const byRank = [...listed.keys()].sort((a, b) => rankOf(a, groups) - rankOf(b, groups));
+      const name = byRank.find((spelling) => letterOf(spelling) === letter);
+      if (!name) return [];
+      const known = new Set(byRank.map(fold));
+      const aliases = aliasGroupOf(fold(name), groups) ?? [];
       return {
         name,
-        query: entry.query,
-        spellings: [...variants, ...aliases],
-        mainNames: [...entry.mainNames].sort(compareNames),
-        bookCount: entry.books.size,
+        query: listed.get(name) ?? name,
+        spellings: [
+          ...byRank.filter((spelling) => spelling !== name),
+          ...aliases.filter((alias) => !known.has(fold(alias))),
+        ],
+        mainNames: [...mainNames].sort(compareNames),
+        bookCount: books.size,
       };
     })
     .sort((a, b) => compareNames(a.name, b.name));

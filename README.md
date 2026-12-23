@@ -60,7 +60,8 @@ undone with git.
 All fields are described in [schemas/book.schema.json](schemas/book.schema.json).
 
 Spellings that should always find each other, such as Tvedt and Tveit, go in
-`data/aliases.json`. The site name and the family tree link are in `data/site.json`.
+`data/aliases.json`. Put the spelling to show first in its group, normally the oldest: the letter
+pages lead with it. The site name and the family tree link are in `data/site.json`.
 
 ## Publish
 

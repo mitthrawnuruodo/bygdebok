@@ -66,3 +66,23 @@ test('another name that is only a spelling variant gets no line of its own', () 
   expect(namesUnder('L', farms, groups).map(({ mainNames }) => mainNames)).toEqual([['Tvedt']]);
   expect(namesUnder('H', farms, groups)).toEqual([]);
 });
+
+test('paired spellings share a line, led by the first in the alias group', () => {
+  const groups = [['Klyva', 'Klyve'], ['Gjemdal', 'Hjemdal']];
+  const farms = [
+    { bookId: 'new', name: 'Klyve' },
+    { bookId: 'old', name: 'Klyva' },
+    { bookId: 'old', name: 'Gjemdal' },
+    { bookId: 'new', name: 'Hjemdal' },
+    { bookId: 'new', name: 'Indre Klyve' },
+    { bookId: 'old', name: 'Indre Klyva' },
+  ];
+  const lines = (letter: string) =>
+    namesUnder(letter, farms, groups).map((e) => [e.name, e.spellings, e.query, e.bookCount]);
+  expect(lines('K')).toEqual([
+    ['Klyva', ['Klyve'], 'Klyva', 2],
+    ['Klyva, Indre', ['Klyve, Indre'], 'Indre Klyva', 2],
+  ]);
+  expect(lines('G')).toEqual([['Gjemdal', ['Hjemdal'], 'Gjemdal', 2]]);
+  expect(lines('H')).toEqual([['Hjemdal', ['Gjemdal'], 'Hjemdal', 2]]);
+});
