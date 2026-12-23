@@ -97,7 +97,30 @@
           "description": "Only where the book's offset does not apply",
           "type": "integer"
         },
+        "parts": {
+          "description": "Places inside a long chapter, such as each bruksnummer. Shown on the book page only",
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/definitions/part" }
+        },
         "rygh": { "$ref": "#/definitions/rygh" }
+      }
+    },
+    "part": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["label", "pageNumber"],
+      "properties": {
+        "label": { "description": "For example \"Bnr. 1\"", "$ref": "#/definitions/text" },
+        "pageNumber": {
+          "description": "Printed page number, not the web page number",
+          "type": "integer",
+          "minimum": 1
+        },
+        "pageOffsetOverride": {
+          "description": "Only where the book's offset does not apply",
+          "type": "integer"
+        }
       }
     },
     "rygh": {

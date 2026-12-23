@@ -60,6 +60,7 @@ const bookA = 'books/test-a.json';
 
 test.each([
   ['wrong type', bookA, { farms: [{ name: 'Hauge', pageNumber: '10' }] }, 'farms[0].pageNumber: must be integer'],
+  ['part without a page', bookA, { farms: [{ name: 'Hauge', parts: [{ label: 'Bnr. 1' }] }] }, 'farms[0].parts[0].pageNumber: is required'],
   ['missing field', bookA, { pageOffset: undefined }, 'pageOffset: is required'],
   ['unknown field', bookA, { titel: 'x' }, 'titel: unknown field'],
   ['query string in nbUrl', bookA, { nbUrl: 'https://www.nb.no/items/A?page=1' }, 'nbUrl: '],
@@ -99,4 +100,12 @@ test('a restricted book is marked in the index', () => {
   change('books/test-a.json', { restricted: true });
   buildData(data, out);
   expect(readJson(join(out, 'index.json')).books[0].restricted).toBe(true);
+});
+
+test('parts of a farm are in the book, but not in the index', () => {
+  const parts = [{ label: 'Bnr. 1', pageNumber: 12 }];
+  change(bookA, { farms: [{ name: 'Hauge', pageNumber: 10, parts }] });
+  buildData(data, out);
+  expect(readJson(join(out, bookA)).farms[0].parts).toEqual(parts);
+  expect(readJson(join(out, 'index.json')).farms[0]).not.toHaveProperty('parts');
 });

@@ -1,0 +1,126 @@
+{
+  "id": "vaksdal-1",
+  "title": "Vaksdal bygdebok 1: Gards- og ættesoge. Bruvik sokn",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2014011708091",
+  "area": "Vaksdal",
+  "author": "Brita Skre",
+  "about": "Et alfabetisk register på s. XV viser hvilken bygdebok hver gård i Vaksdal kommune står i. Rettelser til bind 2 og 3 står på s. 757 og 760.",
+  "yearReleased": 1981,
+  "coverageFrom": 1600,
+  "coverageTo": 1950,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 19,
+  "indexPage": 5,
+  "indexPageOffsetOverride": 3,
+  "farms": [
+    {
+      "name": "Stokke",
+      "about": "på Osterøy",
+      "pageNumber": 1
+    },
+    {
+      "name": "Vik",
+      "about": "på Osterøy",
+      "pageNumber": 29
+    },
+    {
+      "name": "Skaftå",
+      "about": "på Osterøy",
+      "pageNumber": 57
+    },
+    {
+      "name": "Hekland",
+      "about": "på Osterøy",
+      "pageNumber": 83
+    },
+    {
+      "name": "Ytre-Bruvik",
+      "about": "på Osterøy",
+      "pageNumber": 96
+    },
+    {
+      "name": "Kyrkje-Bruvik og Seilæ",
+      "about": "på Osterøy",
+      "pageNumber": 155
+    },
+    {
+      "name": "Indre-Bruvik",
+      "about": "på Osterøy",
+      "pageNumber": 192
+    },
+    {
+      "name": "Olsnes",
+      "about": "på Osterøy",
+      "pageNumber": 236
+    },
+    {
+      "name": "Kyrkjeteigen",
+      "about": "på Osterøy",
+      "pageNumber": 269
+    },
+    {
+      "name": "Løtveit",
+      "about": "på Osterøy",
+      "pageNumber": 271
+    },
+    {
+      "name": "Vassdal",
+      "about": "på Osterøy",
+      "pageNumber": 297
+    },
+    {
+      "name": "Rødberg",
+      "pageNumber": 323
+    },
+    {
+      "name": "Hana",
+      "pageNumber": 332
+    },
+    {
+      "name": "Stavenes",
+      "pageNumber": 344
+    },
+    {
+      "name": "Sandvik",
+      "pageNumber": 369
+    },
+    {
+      "name": "Langhelle",
+      "pageNumber": 387
+    },
+    {
+      "name": "Ytre-Boge",
+      "pageNumber": 414
+    },
+    {
+      "name": "Indre-Boge",
+      "pageNumber": 436
+    },
+    {
+      "name": "Vaksdal",
+      "pageNumber": 467
+    },
+    {
+      "name": "Herfindalen",
+      "pageNumber": 625
+    },
+    {
+      "name": "Sedalen",
+      "otherNames": [
+        "Sæterdal"
+      ],
+      "pageNumber": 657
+    },
+    {
+      "name": "Jamne",
+      "pageNumber": 697
+    },
+    {
+      "name": "Skreiæ",
+      "otherNames": [
+        "Refskre"
+      ],
+      "pageNumber": 737
+    }
+  ]
+}

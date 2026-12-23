@@ -1,0 +1,155 @@
+{
+  "id": "vaksdal-2",
+  "title": "Vaksdal bygdebok 2: Gards- og ættesoge. Dale sokn",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2014011708090",
+  "area": "Vaksdal",
+  "author": "Brita Skre",
+  "about": "Rettelser og tillegg står i bind 1, s. 757.",
+  "yearReleased": 1974,
+  "coverageFrom": 1600,
+  "coverageTo": 1950,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 3,
+  "indexPage": 5,
+  "farms": [
+    {
+      "name": "Børsli",
+      "pageNumber": 21
+    },
+    {
+      "name": "Blødal",
+      "pageNumber": 23
+    },
+    {
+      "name": "Blomdal",
+      "pageNumber": 27
+    },
+    {
+      "name": "Hesjedal",
+      "about": "på Osterøy",
+      "pageNumber": 39
+    },
+    {
+      "name": "Grøtå",
+      "pageNumber": 57
+    },
+    {
+      "name": "Fokstad",
+      "pageNumber": 67
+    },
+    {
+      "name": "Fossmark",
+      "pageNumber": 81
+    },
+    {
+      "name": "Stanghelle",
+      "pageNumber": 107
+    },
+    {
+      "name": "Helle",
+      "pageNumber": 145
+    },
+    {
+      "name": "Dale",
+      "pageNumber": 173,
+      "parts": [
+        {
+          "label": "Eiere",
+          "pageNumber": 222
+        },
+        {
+          "label": "Brukere før 1700",
+          "pageNumber": 226
+        },
+        {
+          "label": "Bnr. 1",
+          "pageNumber": 229
+        },
+        {
+          "label": "Bnr. 2",
+          "pageNumber": 232
+        },
+        {
+          "label": "Bnr. 3, 4 og 41",
+          "pageNumber": 233
+        },
+        {
+          "label": "Bnr. 5",
+          "pageNumber": 233
+        },
+        {
+          "label": "Bnr. 6",
+          "pageNumber": 234
+        },
+        {
+          "label": "Bnr. 7",
+          "pageNumber": 238
+        },
+        {
+          "label": "Bnr. 8",
+          "pageNumber": 238
+        },
+        {
+          "label": "Bnr. 9",
+          "pageNumber": 241
+        },
+        {
+          "label": "Bnr. 10",
+          "pageNumber": 242
+        },
+        {
+          "label": "Bnr. 11",
+          "pageNumber": 243
+        },
+        {
+          "label": "Bnr. 12",
+          "pageNumber": 245
+        },
+        {
+          "label": "Bnr. 13",
+          "pageNumber": 246
+        },
+        {
+          "label": "Bnr. 14",
+          "pageNumber": 246
+        },
+        {
+          "label": "Bnr. 15",
+          "pageNumber": 248
+        },
+        {
+          "label": "Bnr. 16",
+          "pageNumber": 249
+        },
+        {
+          "label": "Bnr. 17",
+          "pageNumber": 249
+        },
+        {
+          "label": "Bnr. 18",
+          "pageNumber": 249
+        },
+        {
+          "label": "Bnr. 19",
+          "pageNumber": 251
+        },
+        {
+          "label": "Bnr. 20",
+          "pageNumber": 254
+        },
+        {
+          "label": "Bnr. 21",
+          "pageNumber": 254
+        },
+        {
+          "label": "Bnr. 22-462, eierliste",
+          "pageNumber": 257
+        },
+        {
+          "label": "Bnr. 22-462, ættesoge",
+          "pageNumber": 288
+        }
+      ]
+    }
+  ]
+}

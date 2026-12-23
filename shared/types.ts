@@ -9,12 +9,21 @@ export interface Rygh {
   forms?: RyghForm[];
 }
 
+/** A place inside a farm's chapter, such as one holding. */
+export interface FarmPart {
+  label: string;
+  pageNumber: number;
+  pageOffsetOverride?: number;
+}
+
 export interface Farm {
   name: string;
   otherNames?: string[];
   about?: string;
   pageNumber?: number;
   pageOffsetOverride?: number;
+  /** Shown on the book page only. */
+  parts?: FarmPart[];
   rygh?: Rygh;
 }
 

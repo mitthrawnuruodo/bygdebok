@@ -1,0 +1,142 @@
+{
+  "id": "vaksdal-3",
+  "title": "Vaksdal bygdebok 3: Gards- og ættesoge. Stamnes sokn",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2013082905052",
+  "area": "Vaksdal",
+  "author": "Brita og Ivar Skre",
+  "about": "Bilder fra gårdene står samlet foran i boka, på s. I-XLVIII. Rettelser og tillegg står i bind 1, s. 760.",
+  "yearReleased": 1965,
+  "coverageFrom": 1600,
+  "coverageTo": 1950,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 49,
+  "indexPage": 5,
+  "indexPageOffsetOverride": 1,
+  "farms": [
+    {
+      "name": "Veo",
+      "pageNumber": 17
+    },
+    {
+      "name": "Bukkstein",
+      "pageNumber": 36
+    },
+    {
+      "name": "Kallvik",
+      "pageNumber": 50
+    },
+    {
+      "name": "Kallestad",
+      "pageNumber": 57
+    },
+    {
+      "name": "Mo",
+      "pageNumber": 68
+    },
+    {
+      "name": "Toskedal",
+      "pageNumber": 76
+    },
+    {
+      "name": "Grøsvik",
+      "pageNumber": 92
+    },
+    {
+      "name": "Gammersvik",
+      "pageNumber": 105
+    },
+    {
+      "name": "Elvik",
+      "pageNumber": 118
+    },
+    {
+      "name": "Mellesdal",
+      "pageNumber": 128
+    },
+    {
+      "name": "Simenes",
+      "pageNumber": 138
+    },
+    {
+      "name": "Brørvik",
+      "pageNumber": 145
+    },
+    {
+      "name": "Eide",
+      "pageNumber": 153
+    },
+    {
+      "name": "Eikefet",
+      "pageNumber": 176
+    },
+    {
+      "name": "Eikemo",
+      "pageNumber": 185
+    },
+    {
+      "name": "Leiro",
+      "pageNumber": 193
+    },
+    {
+      "name": "Myster",
+      "pageNumber": 203
+    },
+    {
+      "name": "Hesjedal",
+      "about": "i Stamnes",
+      "pageNumber": 228
+    },
+    {
+      "name": "Kalland",
+      "pageNumber": 243
+    },
+    {
+      "name": "Kvamme",
+      "pageNumber": 259
+    },
+    {
+      "name": "Kvåstad",
+      "pageNumber": 270
+    },
+    {
+      "name": "Fylingslid",
+      "pageNumber": 281
+    },
+    {
+      "name": "Stamnes",
+      "pageNumber": 290
+    },
+    {
+      "name": "Stamnesleiro",
+      "pageNumber": 342
+    },
+    {
+      "name": "Vik",
+      "pageNumber": 348
+    },
+    {
+      "name": "Øyo",
+      "pageNumber": 371
+    },
+    {
+      "name": "Straume",
+      "pageNumber": 383
+    },
+    {
+      "name": "Dyvik",
+      "pageNumber": 414
+    },
+    {
+      "name": "Dalseid",
+      "pageNumber": 428
+    },
+    {
+      "name": "Verpelstad",
+      "pageNumber": 448
+    },
+    {
+      "name": "Furnes",
+      "pageNumber": 460
+    }
+  ]
+}

@@ -84,6 +84,7 @@ Farm. Only `name` is required.
 | `about` | string | Our own text |
 | `pageNumber` | integer | Printed page number, not the web page number |
 | `pageOffsetOverride` | integer | Only where the book's offset does not apply |
+| `parts` | array | Optional: `[{ "label": "Bnr. 1", "pageNumber": 229 }]`, places inside a long chapter. May have `pageOffsetOverride`. Shown folded on the book page only, never in search |
 | `rygh` | object | Optional: `ref`, `url`, `forms: [{ "form": string, "year"?: integer }]` |
 
 First real book (these are the only confirmed facts):

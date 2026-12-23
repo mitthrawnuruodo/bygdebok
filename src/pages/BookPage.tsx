@@ -8,6 +8,7 @@ import { compareNames, comparePages } from '../../shared/sorting.ts';
 import type { Farm, IndexBook } from '../../shared/types.ts';
 import { AccessNote } from '../components/AccessNote.tsx';
 import { ExternalLink } from '../components/ExternalLink.tsx';
+import { FarmParts } from '../components/FarmParts.tsx';
 import { FarmRow } from '../components/FarmRow.tsx';
 import { type Option, OptionLinks } from '../components/OptionLinks.tsx';
 import { LoadError, Loading } from '../components/Status.tsx';
@@ -111,6 +112,7 @@ function Farms({ book, farms }: { book: IndexBook; farms: Farm[] }) {
               {farm.otherNames && farm.otherNames.length > 0 && (
                 <p className="other-names">Også skrevet <i>{farm.otherNames.join(', ')}</i></p>
               )}
+              <FarmParts book={book} farm={farm} />
             </FarmRow>
           ))}
         </ul>
