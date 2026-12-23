@@ -18,14 +18,14 @@ export function letterOf(name: string): string | undefined {
  */
 const QUALIFIERS = [
   'Indre', 'Inste', 'Ytre', 'Ytste', 'Øvre', 'Øvste', 'Nedre', 'Nedste', 'Midtre', 'Midt',
-  'Nord', 'Nordre', 'Nore', 'Nora', 'Sør', 'Søre', 'Søra', 'Søndre', 'Aust', 'Austre', 'Øst', 'Østre', 'Vest', 'Vestre',
-  'Stor', 'Store', 'Vetle', 'Vesle', 'Litle', 'Lille',
+  'Nord', 'Nordre', 'Nore', 'Nora', 'Norda', 'Sør', 'Søre', 'Søra', 'Søndre', 'Aust', 'Austre', 'Øst', 'Østre', 'Vest', 'Vestre',
+  'Stor', 'Store', 'Vetle', 'Vesle', 'Litle', 'Lille', 'Flat', 'Bratt',
 ].map(fold);
 
 /** Dialect forms of the same first words, as in "Nera-Helland" for Nedre Helland. */
 const DIALECT_QUALIFIERS: AliasGroups = [
   ['Øvre', 'Øvra'], ['Nedre', 'Nera'], ['Midtre', 'Midt'], ['Ytre', 'Ytra'], ['Indre', 'Indra'],
-  ['Nordre', 'Nore', 'Nora'], ['Søndre', 'Søre', 'Søra'],
+  ['Nordre', 'Nore', 'Nora', 'Norda'], ['Søndre', 'Søre', 'Søra'],
   ['Store', 'Stora'], ['Lille', 'Litle', 'Vetle', 'Vesle'],
 ];
 

@@ -1,0 +1,626 @@
+{
+  "id": "hjelmeland-3",
+  "title": "Hjelmeland 3: Gardar og folk. Fister og sørsida av Randøy",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2007092504038",
+  "area": "Hjelmeland",
+  "author": "Trygve Brandal",
+  "about": "Den detaljerte lista over gårder og husmannsplasser står på s. 305, og personregisteret for bind 3 på s. 307.",
+  "yearReleased": 1990,
+  "coverageFrom": 1600,
+  "coverageTo": 1980,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 3,
+  "indexPage": 305,
+  "indexPageOffsetOverride": 19,
+  "farms": [
+    {
+      "name": "Døvik",
+      "about": "i Fister",
+      "pageNumber": 11,
+      "parts": [
+        {
+          "label": "Døvikneset",
+          "pageNumber": 18
+        },
+        {
+          "label": "Døvikvågen",
+          "pageNumber": 17
+        },
+        {
+          "label": "Espholmen",
+          "pageNumber": 16
+        },
+        {
+          "label": "Vassvik",
+          "pageNumber": 16
+        }
+      ]
+    },
+    {
+      "name": "Lid",
+      "about": "i Fister",
+      "pageNumber": 19,
+      "parts": [
+        {
+          "label": "Barnevik",
+          "pageNumber": 27
+        },
+        {
+          "label": "Einebakken",
+          "pageNumber": 31
+        },
+        {
+          "label": "Krogane",
+          "pageNumber": 29
+        },
+        {
+          "label": "Liarhalsen",
+          "pageNumber": 29
+        },
+        {
+          "label": "Liarlid",
+          "pageNumber": 27
+        },
+        {
+          "label": "Neset",
+          "pageNumber": 29
+        },
+        {
+          "label": "Runnane",
+          "pageNumber": 29
+        },
+        {
+          "label": "Stølen",
+          "pageNumber": 31
+        }
+      ]
+    },
+    {
+      "name": "Fister",
+      "pageNumber": 33
+    },
+    {
+      "name": "Midt-Fister",
+      "pageNumber": 36,
+      "parts": [
+        {
+          "label": "Eikebøen",
+          "pageNumber": 53,
+          "pageOffsetOverride": 5
+        },
+        {
+          "label": "Fistervågen",
+          "pageNumber": 52,
+          "pageOffsetOverride": 5
+        },
+        {
+          "label": "Gjerdet",
+          "pageNumber": 53,
+          "pageOffsetOverride": 5
+        },
+        {
+          "label": "Holmen",
+          "pageNumber": 49,
+          "pageOffsetOverride": 5
+        },
+        {
+          "label": "Kalhagen",
+          "pageNumber": 54,
+          "pageOffsetOverride": 5
+        },
+        {
+          "label": "Kleivå",
+          "pageNumber": 52,
+          "pageOffsetOverride": 5
+        },
+        {
+          "label": "Linekrå",
+          "pageNumber": 53,
+          "pageOffsetOverride": 5
+        }
+      ]
+    },
+    {
+      "name": "Nedre Fister",
+      "pageNumber": 56,
+      "pageOffsetOverride": 5,
+      "parts": [
+        {
+          "label": "Fistervågen",
+          "pageNumber": 69,
+          "pageOffsetOverride": 7
+        },
+        {
+          "label": "Følsvik",
+          "pageNumber": 67,
+          "pageOffsetOverride": 7
+        },
+        {
+          "label": "Hammaren",
+          "pageNumber": 71,
+          "pageOffsetOverride": 7
+        },
+        {
+          "label": "Holmen",
+          "pageNumber": 68,
+          "pageOffsetOverride": 7
+        },
+        {
+          "label": "Kalhagbakkane",
+          "pageNumber": 71,
+          "pageOffsetOverride": 7
+        },
+        {
+          "label": "Kleivå",
+          "pageNumber": 70,
+          "pageOffsetOverride": 7
+        },
+        {
+          "label": "Sandvik",
+          "pageNumber": 68,
+          "pageOffsetOverride": 7
+        },
+        {
+          "label": "Svindalen",
+          "pageNumber": 70,
+          "pageOffsetOverride": 7
+        }
+      ]
+    },
+    {
+      "name": "Øvre Fister",
+      "otherNames": [
+        "Øvrehus"
+      ],
+      "pageNumber": 73,
+      "pageOffsetOverride": 7,
+      "parts": [
+        {
+          "label": "Flådå",
+          "pageNumber": 85,
+          "pageOffsetOverride": 7
+        },
+        {
+          "label": "Tønnevik",
+          "pageNumber": 84,
+          "pageOffsetOverride": 7
+        }
+      ]
+    },
+    {
+      "name": "Solbjør",
+      "about": "i Fister",
+      "pageNumber": 87,
+      "pageOffsetOverride": 7,
+      "parts": [
+        {
+          "label": "Lånane",
+          "pageNumber": 95,
+          "pageOffsetOverride": 7
+        }
+      ]
+    },
+    {
+      "name": "Bjelland",
+      "otherNames": [
+        "Store Bjelland",
+        "Bjødland"
+      ],
+      "about": "i Fister",
+      "pageNumber": 97,
+      "pageOffsetOverride": 9
+    },
+    {
+      "name": "Flat-Hetland",
+      "about": "i Fister",
+      "pageNumber": 107,
+      "pageOffsetOverride": 9,
+      "parts": [
+        {
+          "label": "Hetlandsvågen",
+          "pageNumber": 121,
+          "pageOffsetOverride": 11
+        },
+        {
+          "label": "Liå",
+          "pageNumber": 122,
+          "pageOffsetOverride": 11
+        }
+      ]
+    },
+    {
+      "name": "Staurland",
+      "about": "i Fister",
+      "pageNumber": 124,
+      "pageOffsetOverride": 11,
+      "parts": [
+        {
+          "label": "Haugane",
+          "pageNumber": 136,
+          "pageOffsetOverride": 11
+        },
+        {
+          "label": "Åsen",
+          "pageNumber": 137,
+          "pageOffsetOverride": 11
+        }
+      ]
+    },
+    {
+      "name": "Bratt-Hetland",
+      "about": "i Fister",
+      "pageNumber": 138,
+      "pageOffsetOverride": 11,
+      "parts": [
+        {
+          "label": "Haugen",
+          "pageNumber": 151,
+          "pageOffsetOverride": 11
+        }
+      ]
+    },
+    {
+      "name": "Nord-Skår",
+      "about": "i Fister",
+      "pageNumber": 153,
+      "pageOffsetOverride": 11,
+      "parts": [
+        {
+          "label": "Apalvik",
+          "pageNumber": 159,
+          "pageOffsetOverride": 11
+        },
+        {
+          "label": "Skåraflådå",
+          "pageNumber": 158,
+          "pageOffsetOverride": 11
+        }
+      ]
+    },
+    {
+      "name": "Øvrabø",
+      "about": "i Fister",
+      "pageNumber": 160,
+      "pageOffsetOverride": 11,
+      "parts": [
+        {
+          "label": "Bøen",
+          "pageNumber": 168,
+          "pageOffsetOverride": 11
+        },
+        {
+          "label": "Skjelsvik",
+          "pageNumber": 168,
+          "pageOffsetOverride": 11
+        },
+        {
+          "label": "Tonå",
+          "pageNumber": 169,
+          "pageOffsetOverride": 11
+        }
+      ]
+    },
+    {
+      "name": "Helgøy",
+      "about": "i Fister",
+      "pageNumber": 172,
+      "pageOffsetOverride": 11,
+      "parts": [
+        {
+          "label": "Bakkane",
+          "pageNumber": 179,
+          "pageOffsetOverride": 13
+        },
+        {
+          "label": "Helgøysjøen",
+          "pageNumber": 178,
+          "pageOffsetOverride": 13
+        }
+      ]
+    },
+    {
+      "name": "Mosnes",
+      "about": "i Fister",
+      "pageNumber": 180,
+      "pageOffsetOverride": 13,
+      "parts": [
+        {
+          "label": "Eikelid",
+          "pageNumber": 193,
+          "pageOffsetOverride": 15
+        },
+        {
+          "label": "Grønnevik",
+          "pageNumber": 189,
+          "pageOffsetOverride": 13
+        },
+        {
+          "label": "Hestvika",
+          "pageNumber": 193,
+          "pageOffsetOverride": 15
+        },
+        {
+          "label": "Holå",
+          "pageNumber": 191,
+          "pageOffsetOverride": 13
+        },
+        {
+          "label": "Jensaberget",
+          "pageNumber": 190,
+          "pageOffsetOverride": 13
+        },
+        {
+          "label": "Mosnesvågen",
+          "pageNumber": 191,
+          "pageOffsetOverride": 13
+        },
+        {
+          "label": "Skjelsvik",
+          "pageNumber": 190,
+          "pageOffsetOverride": 13
+        },
+        {
+          "label": "Trælsholmen",
+          "pageNumber": 191,
+          "pageOffsetOverride": 13
+        }
+      ]
+    },
+    {
+      "name": "Sigmundstad",
+      "about": "i Fister",
+      "pageNumber": 195,
+      "pageOffsetOverride": 15,
+      "parts": [
+        {
+          "label": "Brådå",
+          "pageNumber": 206,
+          "pageOffsetOverride": 15
+        },
+        {
+          "label": "Engjavik",
+          "pageNumber": 206,
+          "pageOffsetOverride": 15
+        },
+        {
+          "label": "Neset",
+          "pageNumber": 207,
+          "pageOffsetOverride": 15
+        },
+        {
+          "label": "Svortungstølen",
+          "pageNumber": 207,
+          "pageOffsetOverride": 15
+        },
+        {
+          "label": "Tønna",
+          "pageNumber": 206,
+          "pageOffsetOverride": 15
+        },
+        {
+          "label": "Tønnevik",
+          "pageNumber": 205,
+          "pageOffsetOverride": 15
+        }
+      ]
+    },
+    {
+      "name": "Randa",
+      "about": "på Randøy",
+      "pageNumber": 209,
+      "pageOffsetOverride": 15,
+      "parts": [
+        {
+          "label": "Breiavik",
+          "pageNumber": 224,
+          "pageOffsetOverride": 15
+        },
+        {
+          "label": "Djupadal",
+          "pageNumber": 224,
+          "pageOffsetOverride": 15
+        },
+        {
+          "label": "Govik",
+          "pageNumber": 222,
+          "pageOffsetOverride": 15
+        },
+        {
+          "label": "Løypevika",
+          "pageNumber": 224,
+          "pageOffsetOverride": 15
+        },
+        {
+          "label": "Randaberget",
+          "pageNumber": 222,
+          "pageOffsetOverride": 15
+        },
+        {
+          "label": "Randadalen",
+          "pageNumber": 223,
+          "pageOffsetOverride": 15
+        },
+        {
+          "label": "Randahamn",
+          "pageNumber": 223,
+          "pageOffsetOverride": 15
+        },
+        {
+          "label": "Randasjøen",
+          "pageNumber": 223,
+          "pageOffsetOverride": 15
+        }
+      ]
+    },
+    {
+      "name": "Kåda",
+      "about": "på Randøy",
+      "pageNumber": 226,
+      "pageOffsetOverride": 15,
+      "parts": [
+        {
+          "label": "Kådaberget",
+          "pageNumber": 235,
+          "pageOffsetOverride": 15
+        },
+        {
+          "label": "Surdal",
+          "pageNumber": 236,
+          "pageOffsetOverride": 15
+        }
+      ]
+    },
+    {
+      "name": "Børøy",
+      "about": "på Randøy",
+      "pageNumber": 238,
+      "pageOffsetOverride": 15
+    },
+    {
+      "name": "Hovda",
+      "about": "på Randøy",
+      "pageNumber": 243,
+      "pageOffsetOverride": 17,
+      "parts": [
+        {
+          "label": "Hovdaeidet",
+          "pageNumber": 252,
+          "pageOffsetOverride": 17
+        },
+        {
+          "label": "Hovdaneset",
+          "pageNumber": 253,
+          "pageOffsetOverride": 17
+        },
+        {
+          "label": "Knarravågen",
+          "pageNumber": 251,
+          "pageOffsetOverride": 17
+        },
+        {
+          "label": "Krossdal",
+          "pageNumber": 253,
+          "pageOffsetOverride": 17
+        },
+        {
+          "label": "Løypet",
+          "pageNumber": 253,
+          "pageOffsetOverride": 17
+        }
+      ]
+    },
+    {
+      "name": "Sandanger",
+      "about": "på Randøy",
+      "pageNumber": 255,
+      "pageOffsetOverride": 17
+    },
+    {
+      "name": "Ytre Sandanger",
+      "about": "på Randøy",
+      "pageNumber": 257,
+      "pageOffsetOverride": 19,
+      "parts": [
+        {
+          "label": "Gjerdet",
+          "pageNumber": 265,
+          "pageOffsetOverride": 19
+        },
+        {
+          "label": "Grønnevik",
+          "pageNumber": 264,
+          "pageOffsetOverride": 19
+        },
+        {
+          "label": "Sandangervågen",
+          "pageNumber": 263,
+          "pageOffsetOverride": 19
+        }
+      ]
+    },
+    {
+      "name": "Indre Sandanger",
+      "about": "på Randøy",
+      "pageNumber": 267,
+      "pageOffsetOverride": 19,
+      "parts": [
+        {
+          "label": "Bøen",
+          "pageNumber": 284,
+          "pageOffsetOverride": 19
+        },
+        {
+          "label": "Hammaren",
+          "pageNumber": 283,
+          "pageOffsetOverride": 19
+        },
+        {
+          "label": "Hammarsneset",
+          "pageNumber": 282,
+          "pageOffsetOverride": 19
+        },
+        {
+          "label": "Haugen",
+          "pageNumber": 283,
+          "pageOffsetOverride": 19
+        },
+        {
+          "label": "Kvaløy",
+          "pageNumber": 278,
+          "pageOffsetOverride": 19
+        },
+        {
+          "label": "Skjervik",
+          "pageNumber": 284,
+          "pageOffsetOverride": 19
+        },
+        {
+          "label": "Skrapet",
+          "pageNumber": 284,
+          "pageOffsetOverride": 19
+        },
+        {
+          "label": "Stølshammaren",
+          "pageNumber": 283,
+          "pageOffsetOverride": 19
+        },
+        {
+          "label": "Vodalen",
+          "pageNumber": 281,
+          "pageOffsetOverride": 19
+        }
+      ]
+    },
+    {
+      "name": "Dale",
+      "otherNames": [
+        "Ytre Dale"
+      ],
+      "about": "på Randøy",
+      "pageNumber": 287,
+      "pageOffsetOverride": 19,
+      "parts": [
+        {
+          "label": "Dalegjerdet",
+          "pageNumber": 293,
+          "pageOffsetOverride": 19
+        },
+        {
+          "label": "Kvaløysundet",
+          "pageNumber": 293,
+          "pageOffsetOverride": 19
+        },
+        {
+          "label": "Stolen",
+          "pageNumber": 292,
+          "pageOffsetOverride": 19
+        },
+        {
+          "label": "Tonå",
+          "pageNumber": 293,
+          "pageOffsetOverride": 19
+        }
+      ]
+    }
+  ]
+}

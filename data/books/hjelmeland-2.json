@@ -1,0 +1,952 @@
+{
+  "id": "hjelmeland-2",
+  "title": "Hjelmeland 2: Gardar og folk. Gardane i Vormedalen, Hjelmeland og Askvik",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2007112300033",
+  "area": "Hjelmeland",
+  "author": "Trygve Brandal",
+  "about": "Den detaljerte lista over gårder og husmannsplasser står på s. 517, rettelser til bind 1 på s. 520 og personregisteret for bind 1 og 2 på s. 521.",
+  "yearReleased": 1990,
+  "coverageFrom": 1600,
+  "coverageTo": 1980,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 3,
+  "indexPage": 517,
+  "indexPageOffsetOverride": 19,
+  "farms": [
+    {
+      "name": "Vormelandsvik",
+      "otherNames": [
+        "Tøtlandsvik"
+      ],
+      "about": "i Vormedalen",
+      "pageNumber": 11,
+      "parts": [
+        {
+          "label": "Gjørimoen",
+          "pageNumber": 19
+        },
+        {
+          "label": "Vikemoen",
+          "pageNumber": 17
+        },
+        {
+          "label": "Vikestøl",
+          "pageNumber": 17
+        }
+      ]
+    },
+    {
+      "name": "Vormeland",
+      "about": "i Vormedalen",
+      "pageNumber": 21,
+      "parts": [
+        {
+          "label": "Leiteplasset",
+          "pageNumber": 27
+        },
+        {
+          "label": "Moffeliå",
+          "pageNumber": 27
+        },
+        {
+          "label": "Oksebåsliå",
+          "pageNumber": 27
+        },
+        {
+          "label": "Slåttå",
+          "pageNumber": 27
+        }
+      ]
+    },
+    {
+      "name": "Fundingsland",
+      "about": "i Vormedalen",
+      "pageNumber": 30,
+      "parts": [
+        {
+          "label": "Kalhagen",
+          "pageNumber": 39
+        },
+        {
+          "label": "Tøsseneset",
+          "pageNumber": 39
+        }
+      ]
+    },
+    {
+      "name": "Rødlende",
+      "about": "i Vormedalen",
+      "pageNumber": 42
+    },
+    {
+      "name": "Tøtland",
+      "about": "i Vormedalen",
+      "pageNumber": 46,
+      "parts": [
+        {
+          "label": "Bakken",
+          "pageNumber": 71
+        },
+        {
+          "label": "Bulegene",
+          "pageNumber": 74
+        },
+        {
+          "label": "Dalastykket",
+          "pageNumber": 74
+        },
+        {
+          "label": "Fossane",
+          "pageNumber": 68
+        },
+        {
+          "label": "Hageflådå",
+          "pageNumber": 74
+        },
+        {
+          "label": "Hammaren",
+          "pageNumber": 74
+        },
+        {
+          "label": "Hogget",
+          "pageNumber": 73
+        },
+        {
+          "label": "Holmen",
+          "pageNumber": 73
+        },
+        {
+          "label": "Jonehagen",
+          "pageNumber": 71
+        },
+        {
+          "label": "Kyrkjemoen",
+          "pageNumber": 72
+        },
+        {
+          "label": "Moen",
+          "pageNumber": 72
+        },
+        {
+          "label": "Persenhaugen",
+          "pageNumber": 72
+        },
+        {
+          "label": "Rødlende",
+          "pageNumber": 66
+        },
+        {
+          "label": "Rødlendshagen",
+          "pageNumber": 68
+        },
+        {
+          "label": "Sandvik",
+          "pageNumber": 73
+        },
+        {
+          "label": "Tveitå",
+          "pageNumber": 70
+        },
+        {
+          "label": "Ytre Hagen",
+          "pageNumber": 71
+        }
+      ]
+    },
+    {
+      "name": "Tveita",
+      "about": "i Vormedalen",
+      "pageNumber": 76
+    },
+    {
+      "name": "Meland",
+      "about": "i Vormedalen",
+      "pageNumber": 79,
+      "parts": [
+        {
+          "label": "Bakken",
+          "pageNumber": 99,
+          "pageOffsetOverride": 5
+        },
+        {
+          "label": "Gautemoen",
+          "pageNumber": 98,
+          "pageOffsetOverride": 5
+        },
+        {
+          "label": "Moarhaug",
+          "pageNumber": 98,
+          "pageOffsetOverride": 5
+        },
+        {
+          "label": "Moen",
+          "pageNumber": 97,
+          "pageOffsetOverride": 5
+        },
+        {
+          "label": "Myrå",
+          "pageNumber": 98,
+          "pageOffsetOverride": 5
+        },
+        {
+          "label": "Nedre Hagen",
+          "pageNumber": 98,
+          "pageOffsetOverride": 5
+        },
+        {
+          "label": "Revshaug",
+          "pageNumber": 98,
+          "pageOffsetOverride": 5
+        },
+        {
+          "label": "Treå",
+          "pageNumber": 96
+        },
+        {
+          "label": "Vollen",
+          "pageNumber": 99,
+          "pageOffsetOverride": 5
+        }
+      ]
+    },
+    {
+      "name": "Kleivaland",
+      "about": "i Vormedalen",
+      "pageNumber": 101,
+      "pageOffsetOverride": 5,
+      "parts": [
+        {
+          "label": "Dalastykket",
+          "pageNumber": 111,
+          "pageOffsetOverride": 5
+        },
+        {
+          "label": "Hamrevad",
+          "pageNumber": 111,
+          "pageOffsetOverride": 5
+        },
+        {
+          "label": "Moen",
+          "pageNumber": 110,
+          "pageOffsetOverride": 5
+        },
+        {
+          "label": "Reinane",
+          "pageNumber": 112,
+          "pageOffsetOverride": 5
+        },
+        {
+          "label": "Tremoen",
+          "pageNumber": 110,
+          "pageOffsetOverride": 5
+        }
+      ]
+    },
+    {
+      "name": "Ritland",
+      "about": "i Vormedalen",
+      "pageNumber": 113,
+      "pageOffsetOverride": 7,
+      "parts": [
+        {
+          "label": "Kløv",
+          "pageNumber": 119,
+          "pageOffsetOverride": 7
+        }
+      ]
+    },
+    {
+      "name": "Helgaland",
+      "about": "i Vormedalen",
+      "pageNumber": 121,
+      "pageOffsetOverride": 7,
+      "parts": [
+        {
+          "label": "Haugen",
+          "pageNumber": 130,
+          "pageOffsetOverride": 7
+        }
+      ]
+    },
+    {
+      "name": "Laugaland",
+      "about": "i Vormedalen",
+      "pageNumber": 131,
+      "pageOffsetOverride": 7,
+      "parts": [
+        {
+          "label": "Bakkane",
+          "pageNumber": 148,
+          "pageOffsetOverride": 7
+        },
+        {
+          "label": "Myrane",
+          "pageNumber": 149,
+          "pageOffsetOverride": 7
+        },
+        {
+          "label": "Ritland",
+          "pageNumber": 148,
+          "pageOffsetOverride": 7
+        },
+        {
+          "label": "Tveitå",
+          "pageNumber": 147,
+          "pageOffsetOverride": 7
+        }
+      ]
+    },
+    {
+      "name": "Breiland",
+      "about": "på Hjelmelandsfjellet",
+      "pageNumber": 151,
+      "pageOffsetOverride": 7,
+      "parts": [
+        {
+          "label": "Haugen",
+          "pageNumber": 160,
+          "pageOffsetOverride": 7
+        },
+        {
+          "label": "Jehanshaugen",
+          "pageNumber": 161,
+          "pageOffsetOverride": 7
+        },
+        {
+          "label": "Perahaugen",
+          "pageNumber": 160,
+          "pageOffsetOverride": 7
+        }
+      ]
+    },
+    {
+      "name": "Bjelland",
+      "otherNames": [
+        "Indre Bjelland"
+      ],
+      "about": "på Hjelmelandsfjellet",
+      "pageNumber": 163,
+      "pageOffsetOverride": 7,
+      "parts": [
+        {
+          "label": "Fjosvik",
+          "pageNumber": 174,
+          "pageOffsetOverride": 7
+        },
+        {
+          "label": "Skogen",
+          "pageNumber": 173,
+          "pageOffsetOverride": 7
+        },
+        {
+          "label": "Stølsbøhaugen",
+          "pageNumber": 174,
+          "pageOffsetOverride": 7
+        },
+        {
+          "label": "Vigane",
+          "pageNumber": 173,
+          "pageOffsetOverride": 7
+        }
+      ]
+    },
+    {
+      "name": "Heggland",
+      "about": "på Hjelmelandsfjellet",
+      "pageNumber": 176,
+      "pageOffsetOverride": 7,
+      "parts": [
+        {
+          "label": "Hetlandstreå",
+          "pageNumber": 185,
+          "pageOffsetOverride": 7
+        },
+        {
+          "label": "Smalaneset",
+          "pageNumber": 185,
+          "pageOffsetOverride": 7
+        },
+        {
+          "label": "Straumen",
+          "pageNumber": 185,
+          "pageOffsetOverride": 7
+        },
+        {
+          "label": "Tormodstykket",
+          "pageNumber": 185,
+          "pageOffsetOverride": 7
+        }
+      ]
+    },
+    {
+      "name": "Hetland",
+      "otherNames": [
+        "Indre Hetland"
+      ],
+      "about": "på Hjelmelandsfjellet",
+      "pageNumber": 187,
+      "pageOffsetOverride": 7,
+      "parts": [
+        {
+          "label": "Ortastykket",
+          "pageNumber": 193,
+          "pageOffsetOverride": 9
+        },
+        {
+          "label": "Stykket",
+          "pageNumber": 192,
+          "pageOffsetOverride": 7
+        }
+      ]
+    },
+    {
+      "name": "Jørmeland",
+      "about": "på Hjelmelandsfjellet",
+      "pageNumber": 194,
+      "pageOffsetOverride": 9
+    },
+    {
+      "name": "Husstøl",
+      "pageNumber": 201,
+      "pageOffsetOverride": 9,
+      "parts": [
+        {
+          "label": "Myrå",
+          "pageNumber": 206,
+          "pageOffsetOverride": 9
+        }
+      ]
+    },
+    {
+      "name": "Einervoll",
+      "pageNumber": 208,
+      "pageOffsetOverride": 9,
+      "parts": [
+        {
+          "label": "Bakkane",
+          "pageNumber": 217,
+          "pageOffsetOverride": 11
+        },
+        {
+          "label": "Bakken",
+          "pageNumber": 217,
+          "pageOffsetOverride": 11
+        },
+        {
+          "label": "Gjerdet",
+          "pageNumber": 217,
+          "pageOffsetOverride": 11
+        }
+      ]
+    },
+    {
+      "name": "Fevoll",
+      "pageNumber": 219,
+      "pageOffsetOverride": 11
+    },
+    {
+      "name": "Øvre Fevoll",
+      "pageNumber": 221,
+      "pageOffsetOverride": 11,
+      "parts": [
+        {
+          "label": "Gåsdalen",
+          "pageNumber": 226,
+          "pageOffsetOverride": 11
+        }
+      ]
+    },
+    {
+      "name": "Nedre Fevoll",
+      "pageNumber": 228,
+      "pageOffsetOverride": 11,
+      "parts": [
+        {
+          "label": "Tveitane",
+          "pageNumber": 236,
+          "pageOffsetOverride": 11
+        }
+      ]
+    },
+    {
+      "name": "Steinsland",
+      "pageNumber": 238,
+      "pageOffsetOverride": 11,
+      "parts": [
+        {
+          "label": "Stykket",
+          "pageNumber": 252,
+          "pageOffsetOverride": 11
+        },
+        {
+          "label": "Stølen",
+          "pageNumber": 251,
+          "pageOffsetOverride": 11
+        }
+      ]
+    },
+    {
+      "name": "Kvame",
+      "pageNumber": 254,
+      "pageOffsetOverride": 11,
+      "parts": [
+        {
+          "label": "Bøen",
+          "pageNumber": 268,
+          "pageOffsetOverride": 11
+        },
+        {
+          "label": "Ekrå",
+          "pageNumber": 268,
+          "pageOffsetOverride": 11
+        },
+        {
+          "label": "Fjellet",
+          "pageNumber": 268,
+          "pageOffsetOverride": 11
+        },
+        {
+          "label": "Kloppå",
+          "pageNumber": 268,
+          "pageOffsetOverride": 11
+        },
+        {
+          "label": "Kodlaflåda",
+          "pageNumber": 268,
+          "pageOffsetOverride": 11
+        }
+      ]
+    },
+    {
+      "name": "Hagalid",
+      "pageNumber": 270,
+      "pageOffsetOverride": 11,
+      "parts": [
+        {
+          "label": "Låtveit",
+          "pageNumber": 275,
+          "pageOffsetOverride": 11
+        }
+      ]
+    },
+    {
+      "name": "Sæbø",
+      "pageNumber": 277,
+      "pageOffsetOverride": 11,
+      "parts": [
+        {
+          "label": "Bakken",
+          "pageNumber": 305,
+          "pageOffsetOverride": 13
+        },
+        {
+          "label": "Hauamyrå",
+          "pageNumber": 303,
+          "pageOffsetOverride": 11
+        },
+        {
+          "label": "Haugen",
+          "pageNumber": 303,
+          "pageOffsetOverride": 11
+        },
+        {
+          "label": "Kalhagen",
+          "pageNumber": 305,
+          "pageOffsetOverride": 13
+        },
+        {
+          "label": "Rennå",
+          "pageNumber": 303,
+          "pageOffsetOverride": 11
+        },
+        {
+          "label": "Stranda",
+          "pageNumber": 304,
+          "pageOffsetOverride": 11
+        },
+        {
+          "label": "Vodl",
+          "pageNumber": 305,
+          "pageOffsetOverride": 13
+        }
+      ]
+    },
+    {
+      "name": "Hjelmelandsvågen",
+      "pageNumber": 307,
+      "pageOffsetOverride": 13,
+      "parts": [
+        {
+          "label": "Solensteen gjestgjeveri",
+          "pageNumber": 307,
+          "pageOffsetOverride": 13
+        },
+        {
+          "label": "Tilsette ved «Enigheds Kobberværk»",
+          "pageNumber": 310,
+          "pageOffsetOverride": 13
+        },
+        {
+          "label": "Oppsitjarar på 1600- og 1700-talet",
+          "pageNumber": 311,
+          "pageOffsetOverride": 13
+        },
+        {
+          "label": "Oppsitjarar på 1800-talet",
+          "pageNumber": 314,
+          "pageOffsetOverride": 13
+        },
+        {
+          "label": "Oppsitjarar på 1900-talet",
+          "pageNumber": 327,
+          "pageOffsetOverride": 15
+        }
+      ]
+    },
+    {
+      "name": "Prestegarden",
+      "pageNumber": 334,
+      "pageOffsetOverride": 15,
+      "parts": [
+        {
+          "label": "Sokneprestar i Hjelmeland",
+          "pageNumber": 338,
+          "pageOffsetOverride": 15
+        },
+        {
+          "label": "Personlege kapellanar",
+          "pageNumber": 344,
+          "pageOffsetOverride": 15
+        },
+        {
+          "label": "Forpaktarar",
+          "pageNumber": 345,
+          "pageOffsetOverride": 15
+        },
+        {
+          "label": "Husmannsplassar",
+          "pageNumber": 347,
+          "pageOffsetOverride": 15
+        },
+        {
+          "label": "Hagen",
+          "pageNumber": 347,
+          "pageOffsetOverride": 15
+        },
+        {
+          "label": "Indre Hagen",
+          "pageNumber": 348,
+          "pageOffsetOverride": 15
+        },
+        {
+          "label": "Ytre Hagen",
+          "pageNumber": 348,
+          "pageOffsetOverride": 15
+        },
+        {
+          "label": "Haugen",
+          "pageNumber": 349,
+          "pageOffsetOverride": 15
+        },
+        {
+          "label": "Kalhagen",
+          "pageNumber": 349,
+          "pageOffsetOverride": 15
+        },
+        {
+          "label": "Kyrkjebakken",
+          "pageNumber": 351,
+          "pageOffsetOverride": 15
+        },
+        {
+          "label": "Neset",
+          "pageNumber": 349,
+          "pageOffsetOverride": 15
+        },
+        {
+          "label": "Prestøyra",
+          "pageNumber": 351,
+          "pageOffsetOverride": 15
+        },
+        {
+          "label": "Skulestykket",
+          "pageNumber": 350,
+          "pageOffsetOverride": 15
+        },
+        {
+          "label": "Festetomter",
+          "pageNumber": 351,
+          "pageOffsetOverride": 15
+        }
+      ]
+    },
+    {
+      "name": "Tuntland",
+      "pageNumber": 357,
+      "pageOffsetOverride": 15,
+      "parts": [
+        {
+          "label": "Grovå",
+          "pageNumber": 369,
+          "pageOffsetOverride": 15
+        },
+        {
+          "label": "Hammaren",
+          "pageNumber": 369,
+          "pageOffsetOverride": 15
+        },
+        {
+          "label": "Myrå",
+          "pageNumber": 369,
+          "pageOffsetOverride": 15
+        },
+        {
+          "label": "Sanden",
+          "pageNumber": 370,
+          "pageOffsetOverride": 15
+        },
+        {
+          "label": "Vigane",
+          "pageNumber": 367,
+          "pageOffsetOverride": 15
+        }
+      ]
+    },
+    {
+      "name": "Røgelstad",
+      "pageNumber": 371,
+      "pageOffsetOverride": 15,
+      "parts": [
+        {
+          "label": "Bøen",
+          "pageNumber": 377,
+          "pageOffsetOverride": 15
+        },
+        {
+          "label": "Myrå",
+          "pageNumber": 377,
+          "pageOffsetOverride": 15
+        }
+      ]
+    },
+    {
+      "name": "Sande",
+      "pageNumber": 378,
+      "pageOffsetOverride": 15,
+      "parts": [
+        {
+          "label": "Gjesthedlå",
+          "pageNumber": 388,
+          "pageOffsetOverride": 15
+        },
+        {
+          "label": "Hedlebøen",
+          "pageNumber": 389,
+          "pageOffsetOverride": 15
+        },
+        {
+          "label": "Hedlå",
+          "pageNumber": 387,
+          "pageOffsetOverride": 15
+        },
+        {
+          "label": "Kalhagen",
+          "pageNumber": 388,
+          "pageOffsetOverride": 15
+        },
+        {
+          "label": "Sandsberg",
+          "pageNumber": 387,
+          "pageOffsetOverride": 15
+        }
+      ]
+    },
+    {
+      "name": "Pundsnes",
+      "pageNumber": 391,
+      "pageOffsetOverride": 15,
+      "parts": [
+        {
+          "label": "Giljedalen",
+          "pageNumber": 403,
+          "pageOffsetOverride": 15
+        },
+        {
+          "label": "Haugane",
+          "pageNumber": 402,
+          "pageOffsetOverride": 15
+        },
+        {
+          "label": "Holet",
+          "pageNumber": 402,
+          "pageOffsetOverride": 15
+        },
+        {
+          "label": "Ladberget",
+          "pageNumber": 402,
+          "pageOffsetOverride": 15
+        },
+        {
+          "label": "Nybøen",
+          "pageNumber": 403,
+          "pageOffsetOverride": 15
+        },
+        {
+          "label": "Pundsnessjøen",
+          "pageNumber": 402,
+          "pageOffsetOverride": 15
+        },
+        {
+          "label": "Seget",
+          "pageNumber": 403,
+          "pageOffsetOverride": 15
+        },
+        {
+          "label": "Vika",
+          "pageNumber": 402,
+          "pageOffsetOverride": 15
+        }
+      ]
+    },
+    {
+      "name": "Kleppa",
+      "pageNumber": 405,
+      "pageOffsetOverride": 15,
+      "parts": [
+        {
+          "label": "Bøen",
+          "pageNumber": 419,
+          "pageOffsetOverride": 15
+        },
+        {
+          "label": "Kleppastranda",
+          "pageNumber": 416,
+          "pageOffsetOverride": 15
+        },
+        {
+          "label": "Kleppholmen",
+          "pageNumber": 418,
+          "pageOffsetOverride": 15
+        },
+        {
+          "label": "Klubben",
+          "pageNumber": 418,
+          "pageOffsetOverride": 15
+        }
+      ]
+    },
+    {
+      "name": "Askvik",
+      "pageNumber": 421,
+      "pageOffsetOverride": 15,
+      "parts": [
+        {
+          "label": "Askvikgrunnen",
+          "pageNumber": 437,
+          "pageOffsetOverride": 17
+        },
+        {
+          "label": "Askvikstranda",
+          "pageNumber": 436,
+          "pageOffsetOverride": 17
+        },
+        {
+          "label": "Hundsnes",
+          "pageNumber": 433,
+          "pageOffsetOverride": 17
+        },
+        {
+          "label": "Skotland",
+          "pageNumber": 437,
+          "pageOffsetOverride": 17
+        },
+        {
+          "label": "Tonå",
+          "pageNumber": 436,
+          "pageOffsetOverride": 17
+        },
+        {
+          "label": "Åtteskillingsstykket",
+          "pageNumber": 436,
+          "pageOffsetOverride": 17
+        }
+      ]
+    },
+    {
+      "name": "Kro",
+      "pageNumber": 439,
+      "pageOffsetOverride": 17
+    },
+    {
+      "name": "Lerstøl",
+      "pageNumber": 443,
+      "pageOffsetOverride": 17
+    },
+    {
+      "name": "Espeland",
+      "pageNumber": 450,
+      "pageOffsetOverride": 19
+    },
+    {
+      "name": "Hauske",
+      "pageNumber": 458,
+      "pageOffsetOverride": 19,
+      "parts": [
+        {
+          "label": "Blie",
+          "pageNumber": 471,
+          "pageOffsetOverride": 19
+        },
+        {
+          "label": "Hauskevågen",
+          "pageNumber": 468,
+          "pageOffsetOverride": 19
+        }
+      ]
+    },
+    {
+      "name": "Mjølhus",
+      "pageNumber": 472,
+      "pageOffsetOverride": 19,
+      "parts": [
+        {
+          "label": "Heia",
+          "pageNumber": 489,
+          "pageOffsetOverride": 19
+        },
+        {
+          "label": "Moldfallet",
+          "pageNumber": 489,
+          "pageOffsetOverride": 19
+        },
+        {
+          "label": "Sjøbuberget",
+          "pageNumber": 489,
+          "pageOffsetOverride": 19
+        }
+      ]
+    },
+    {
+      "name": "Viga",
+      "pageNumber": 491,
+      "pageOffsetOverride": 19,
+      "parts": [
+        {
+          "label": "Hageflådå",
+          "pageNumber": 504,
+          "pageOffsetOverride": 19
+        },
+        {
+          "label": "Viganeset",
+          "pageNumber": 504,
+          "pageOffsetOverride": 19
+        },
+        {
+          "label": "Vigavågen",
+          "pageNumber": 504,
+          "pageOffsetOverride": 19
+        }
+      ]
+    }
+  ]
+}
