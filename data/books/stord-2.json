@@ -1,0 +1,286 @@
+{
+  "id": "stord-2",
+  "title": "Stord bygdebok 2: Gards- og ættesoga",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2014032438001",
+  "area": "Stord",
+  "author": "Ola Høyland",
+  "about": "Gnr. 1-67.",
+  "yearReleased": 1966,
+  "coverageFrom": 1600,
+  "coverageTo": 1960,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 3,
+  "indexPage": 5,
+  "farms": [
+    {
+      "name": "Haukanes",
+      "about": "på Huglo",
+      "pageNumber": 11
+    },
+    {
+      "name": "Store Brandvik",
+      "about": "på Huglo",
+      "pageNumber": 18
+    },
+    {
+      "name": "Nordhuglo",
+      "pageNumber": 30
+    },
+    {
+      "name": "Medhamar",
+      "pageNumber": 54
+    },
+    {
+      "name": "Bortveit",
+      "pageNumber": 62
+    },
+    {
+      "name": "Agdestein",
+      "pageNumber": 70
+    },
+    {
+      "name": "Hetlesæter",
+      "pageNumber": 85
+    },
+    {
+      "name": "Borevik",
+      "pageNumber": 93
+    },
+    {
+      "name": "Grov",
+      "pageNumber": 97
+    },
+    {
+      "name": "Førland",
+      "pageNumber": 113
+    },
+    {
+      "name": "Øvre Eskeland",
+      "pageNumber": 120
+    },
+    {
+      "name": "Nedre Eskeland",
+      "pageNumber": 126
+    },
+    {
+      "name": "Solhaug",
+      "pageNumber": 133
+    },
+    {
+      "name": "Presthaug",
+      "pageNumber": 140
+    },
+    {
+      "name": "Haugland",
+      "pageNumber": 147
+    },
+    {
+      "name": "Nordre Tveita",
+      "pageNumber": 159
+    },
+    {
+      "name": "Lundemannsverk",
+      "pageNumber": 168
+    },
+    {
+      "name": "Lunde",
+      "pageNumber": 177
+    },
+    {
+      "name": "Kyvik",
+      "pageNumber": 187
+    },
+    {
+      "name": "Nedre Rommetveit",
+      "pageNumber": 207
+    },
+    {
+      "name": "Øvre Rommetveit",
+      "pageNumber": 218
+    },
+    {
+      "name": "Tyse",
+      "pageNumber": 225
+    },
+    {
+      "name": "Nedre Økland",
+      "pageNumber": 244
+    },
+    {
+      "name": "Haga",
+      "pageNumber": 260
+    },
+    {
+      "name": "Sævarhagen",
+      "pageNumber": 271
+    },
+    {
+      "name": "Hystad",
+      "pageNumber": 277
+    },
+    {
+      "name": "Orninggard",
+      "pageNumber": 301
+    },
+    {
+      "name": "Ådland",
+      "pageNumber": 355
+    },
+    {
+      "name": "Vatna",
+      "pageNumber": 377
+    },
+    {
+      "name": "Øvre Økland",
+      "pageNumber": 395
+    },
+    {
+      "name": "Isdal",
+      "pageNumber": 403
+    },
+    {
+      "name": "Dale",
+      "pageNumber": 411
+    },
+    {
+      "name": "Øvre Litlabø",
+      "pageNumber": 424
+    },
+    {
+      "name": "Nedre Litlabø",
+      "pageNumber": 438
+    },
+    {
+      "name": "Kannelønning",
+      "pageNumber": 447
+    },
+    {
+      "name": "Stuva",
+      "pageNumber": 455
+    },
+    {
+      "name": "Lønning",
+      "pageNumber": 466
+    },
+    {
+      "name": "Leirvik",
+      "pageNumber": 475
+    },
+    {
+      "name": "Nordre Bjelland",
+      "pageNumber": 490
+    },
+    {
+      "name": "Søre Bjelland",
+      "pageNumber": 514
+    },
+    {
+      "name": "Høyland",
+      "pageNumber": 528
+    },
+    {
+      "name": "Søre Tveita",
+      "pageNumber": 546
+    },
+    {
+      "name": "Langeland",
+      "pageNumber": 558
+    },
+    {
+      "name": "Eldøy",
+      "pageNumber": 568
+    },
+    {
+      "name": "Kårevik",
+      "pageNumber": 597
+    },
+    {
+      "name": "Horneland",
+      "pageNumber": 606
+    },
+    {
+      "name": "Hatland",
+      "pageNumber": 622
+    },
+    {
+      "name": "Byrkjeland",
+      "pageNumber": 625
+    },
+    {
+      "name": "Hornelandsvåg",
+      "pageNumber": 631
+    },
+    {
+      "name": "Grindevik",
+      "pageNumber": 634
+    },
+    {
+      "name": "Føyen",
+      "pageNumber": 638
+    },
+    {
+      "name": "Digernes",
+      "pageNumber": 647
+    },
+    {
+      "name": "Sætrevik",
+      "pageNumber": 658
+    },
+    {
+      "name": "Nes",
+      "pageNumber": 665
+    },
+    {
+      "name": "Valvatna",
+      "pageNumber": 670
+    },
+    {
+      "name": "Almås",
+      "pageNumber": 690
+    },
+    {
+      "name": "Nysæter",
+      "pageNumber": 706
+    },
+    {
+      "name": "Vikanes",
+      "pageNumber": 729
+    },
+    {
+      "name": "Dybvik",
+      "pageNumber": 749
+    },
+    {
+      "name": "Mjelkevik",
+      "pageNumber": 759
+    },
+    {
+      "name": "Stokken",
+      "pageNumber": 763
+    },
+    {
+      "name": "Petarteig",
+      "pageNumber": 768
+    },
+    {
+      "name": "Morkjo",
+      "pageNumber": 774
+    },
+    {
+      "name": "Litle Brandvik",
+      "pageNumber": 777
+    },
+    {
+      "name": "Tveit",
+      "pageNumber": 784
+    },
+    {
+      "name": "Sørhuglo",
+      "pageNumber": 792
+    },
+    {
+      "name": "Røssbø",
+      "pageNumber": 810
+    }
+  ]
+}
