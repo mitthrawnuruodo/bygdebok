@@ -9,6 +9,11 @@ const { groups } = aliases;
 test.each([
   ['Hauge', ['Hauge', 'Nedre Hauge', 'Øvre Haug', 'Haugen'], ['Haugland']],
   ['Tvedt', ['Tvedt', 'Tveit'], ['Tveitane']],
+  ['Tved', ['Tvedt', 'Tveit'], ['Tveitane']],
+  ['skje', ['Skjeie', 'Skeie'], ['Skeiene']],
+  ['øvree', ['Øvreeide', 'Øvreide'], ['Øvredal']],
+  ['hj', ['Hjemdal', 'Gjemdal'], ['Gjeilane']],
+  ['h', ['Hjemdal'], ['Gjemdal']],
   ['Haaland', ['Haaland', 'Håland'], []],
   ['Å', ['Å', 'Aa', 'Åse'], ['Arvik']],
   ['A\u030A', ['Å', 'Aa', 'Åse'], ['Arvik']],
@@ -63,6 +68,8 @@ test('highlights whole words and keeps the original spelling', () => {
 test('lists the spellings included through aliases', () => {
   expect(aliasSpellings('nedre hauge', groups)).toEqual(['Haug', 'Hauga']);
   expect(aliasSpellings('Berg', groups)).toEqual([]);
+  expect(aliasSpellings('skje', groups)).toEqual(['Skeie']);
+  expect(aliasSpellings('hau', groups)).toEqual([]);
 });
 
 test('a comma does not get in the way', () => {

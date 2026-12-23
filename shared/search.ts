@@ -8,8 +8,15 @@ export const fold = (s: string): string =>
 // The comma lets "Haugland, Indre" find Indre Haugland
 export const words = (s: string): string[] => fold(s).split(/[\s,-]+/).filter(Boolean);
 
-const findGroup = (word: string, groups: AliasGroups): string[] =>
-  groups.find((group) => group.some((alias) => fold(alias) === word)) ?? [];
+/**
+ * Aliases for a typed word: every group with a spelling that starts with it, so that "skje"
+ * finds Skeie while typing. A single letter must be the whole spelling.
+ */
+const findAliases = (typed: string, groups: AliasGroups): string[] =>
+  groups
+    .filter((group) => group.map(fold).some((alias) =>
+      alias === typed || (typed.length > 1 && alias.startsWith(typed))))
+    .flat();
 
 /**
  * One test per word in the query, working on folded words. Typed text matches
@@ -17,7 +24,7 @@ const findGroup = (word: string, groups: AliasGroups): string[] =>
  */
 function wordTests(query: string, groups: AliasGroups): ((word: string) => boolean)[] {
   return words(query).map((typed) => {
-    const aliases = findGroup(typed, groups).map(fold);
+    const aliases = findAliases(typed, groups).map(fold);
     return (word) => word.startsWith(typed) || aliases.includes(word);
   });
 }
@@ -49,11 +56,12 @@ export function splitMatches(query: string, name: string, groups: AliasGroups): 
     .map((text) => ({ text, hit: tests.some((matches) => matches(fold(text))) }));
 }
 
-/** Spellings a query also finds through aliases, without those typed. */
+/** Spellings a query finds only through aliases, not by what was typed. */
 export function aliasSpellings(query: string, groups: AliasGroups): string[] {
   const typed = words(query);
-  const spellings = typed.flatMap((word) => findGroup(word, groups));
-  return [...new Set(spellings)].filter((spelling) => !typed.includes(fold(spelling)));
+  const spellings = typed.flatMap((word) => findAliases(word, groups));
+  return [...new Set(spellings)].filter((spelling) =>
+    !typed.some((word) => fold(spelling).startsWith(word)));
 }
 
 export type MatchKind = 'name' | 'other' | 'rygh';
@@ -73,14 +81,18 @@ export interface FarmMatch<T> {
   form: string;
 }
 
-/** Tests the name, then other names, then Rygh forms. The first match counts. */
+/**
+ * Tests the name, then other names, then Rygh forms. The first match counts, but a name that
+ * holds what was typed goes before one found through an alias.
+ */
 function matchFarm<T extends SearchableFarm>(
   farm: T,
   matchesDirectly: (name: string) => boolean,
   matches: (name: string) => boolean,
 ): FarmMatch<T> | null {
   if (matchesDirectly(farm.name)) return { farm, kind: 'name', form: farm.name };
-  const other = [farm.name, ...(farm.otherNames ?? [])].find(matches);
+  const others = farm.otherNames ?? [];
+  const other = others.find(matchesDirectly) ?? [farm.name, ...others].find(matches);
   if (other !== undefined) return { farm, kind: 'other', form: other };
   const rygh = farm.ryghForms?.find(({ form }) => matches(form));
   return rygh ? { farm, kind: 'rygh', form: rygh.form } : null;

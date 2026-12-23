@@ -150,19 +150,23 @@ function matchesName(query: string, name: string, groups: string[][]): boolean {
   const q = words(query);
   const n = words(name);
   return q.length > 0 && q.every((t) => {
-    const aliases = groups.find((g) => g.some((a) => fold(a) === t))?.map(fold) ?? [];
+    const starts = (a: string) => a === t || (t.length > 1 && a.startsWith(t));
+    const aliases = groups.map((g) => g.map(fold)).filter((g) => g.some(starts)).flat();
     return n.some((w) => w.startsWith(t) || aliases.includes(w));
   });
 }
 ```
 
-What was typed matches the start of a word; aliases match whole words only. Otherwise a
-search for Hauge would also return every Haugland.
+What was typed matches the start of a word, and also the start of an alias, so that "skje"
+finds Skeie while typing. The other spellings in that alias group match whole words only.
+Otherwise a search for Hauge would also return every Haugland. A single letter does not match
+the start of an alias.
 
 | Query | Finds | Does not find |
 |---|---|---|
 | Hauge | Hauge, Nedre Hauge, Øvre Haug, Haugen | Haugland |
 | Tvedt | Tvedt, Tveit | Tveitane |
+| Tved | Tvedt, Tveit | Tveitane |
 | Haaland | Haaland, Håland | |
 | Å | Å, Aa, Åse | |
 | empty or spaces | nothing | |
