@@ -1,0 +1,199 @@
+{
+  "id": "kvinnherad-5",
+  "title": "Kvinnherad 5: Allmennsoga, gards- og ættesoga. Eid og Fjelberg sokner",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2015042708052",
+  "area": "Kvinnherad",
+  "author": "Anders Havnelid",
+  "about": "Boka har to deler med hver sin sidetelling: først allmennhistorie, så gårdene. Sidetallene her gjelder gårdsdelen.",
+  "yearReleased": 1992,
+  "coverageFrom": 1600,
+  "coverageTo": 1965,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 219,
+  "farms": [
+    {
+      "name": "Handeland",
+      "pageNumber": 3
+    },
+    {
+      "name": "Gangstø",
+      "pageNumber": 24
+    },
+    {
+      "name": "Valo",
+      "pageNumber": 26
+    },
+    {
+      "name": "Eikeland",
+      "pageNumber": 51
+    },
+    {
+      "name": "Sundsteigen",
+      "pageNumber": 64
+    },
+    {
+      "name": "Munkateigen",
+      "pageNumber": 68
+    },
+    {
+      "name": "Halsnøy kloster",
+      "pageNumber": 70
+    },
+    {
+      "name": "Sætre",
+      "pageNumber": 90
+    },
+    {
+      "name": "Eide",
+      "pageNumber": 108
+    },
+    {
+      "name": "Sjo",
+      "pageNumber": 140
+    },
+    {
+      "name": "Nedre Sæbø",
+      "pageNumber": 165
+    },
+    {
+      "name": "Øvre Sæbø",
+      "pageNumber": 175
+    },
+    {
+      "name": "Øvre Tofte",
+      "pageNumber": 183
+    },
+    {
+      "name": "Nedre Tofte",
+      "pageNumber": 192
+    },
+    {
+      "name": "Lauvøy",
+      "pageNumber": 205
+    },
+    {
+      "name": "Kvitavoll",
+      "pageNumber": 211
+    },
+    {
+      "name": "Landa",
+      "pageNumber": 218
+    },
+    {
+      "name": "Fjelland",
+      "pageNumber": 238
+    },
+    {
+      "name": "Gravdal",
+      "pageNumber": 251
+    },
+    {
+      "name": "Hillestad",
+      "pageNumber": 258
+    },
+    {
+      "name": "Sjovangen",
+      "pageNumber": 272
+    },
+    {
+      "name": "Svanevik",
+      "pageNumber": 279
+    },
+    {
+      "name": "Arnevik",
+      "pageNumber": 283
+    },
+    {
+      "name": "Fatland",
+      "pageNumber": 297
+    },
+    {
+      "name": "Kjeka",
+      "pageNumber": 307
+    },
+    {
+      "name": "Sydnes",
+      "pageNumber": 321
+    },
+    {
+      "name": "Nordhus",
+      "pageNumber": 331
+    },
+    {
+      "name": "Fjelberg prestegard",
+      "pageNumber": 345
+    },
+    {
+      "name": "Karteid",
+      "pageNumber": 357
+    },
+    {
+      "name": "Blokhus",
+      "pageNumber": 363
+    },
+    {
+      "name": "Sjøstovo",
+      "pageNumber": 367
+    },
+    {
+      "name": "Dale",
+      "pageNumber": 370
+    },
+    {
+      "name": "Brekke",
+      "pageNumber": 375
+    },
+    {
+      "name": "Vik",
+      "pageNumber": 378
+    },
+    {
+      "name": "Østhus",
+      "pageNumber": 391
+    },
+    {
+      "name": "Aske",
+      "pageNumber": 395
+    },
+    {
+      "name": "Øvre Aksdal",
+      "pageNumber": 399
+    },
+    {
+      "name": "Nedre Aksdal",
+      "pageNumber": 404
+    },
+    {
+      "name": "Sæbø",
+      "pageNumber": 413
+    },
+    {
+      "name": "Søre Øvrebø",
+      "pageNumber": 426
+    },
+    {
+      "name": "Berget",
+      "pageNumber": 437
+    },
+    {
+      "name": "Nordre Øvrebø",
+      "pageNumber": 442
+    },
+    {
+      "name": "Hammersland",
+      "pageNumber": 451
+    },
+    {
+      "name": "Gjerde",
+      "pageNumber": 459
+    },
+    {
+      "name": "Bjellebø",
+      "pageNumber": 466
+    },
+    {
+      "name": "Dyrnes",
+      "pageNumber": 474
+    }
+  ]
+}

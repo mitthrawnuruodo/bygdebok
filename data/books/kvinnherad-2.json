@@ -1,0 +1,278 @@
+{
+  "id": "kvinnherad-2",
+  "title": "Kvinnherad 2: Gards- og ættesoga. Soknene Ølve, Hatlestrand, Ænes",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2013090408001",
+  "area": "Kvinnherad",
+  "author": "Erling Vaage",
+  "yearReleased": 1987,
+  "coverageFrom": 1600,
+  "coverageTo": 1965,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 1,
+  "indexPage": 13,
+  "farms": [
+    {
+      "name": "Ask",
+      "pageNumber": 225
+    },
+    {
+      "name": "Atramadal",
+      "pageNumber": 210
+    },
+    {
+      "name": "Bakka",
+      "pageNumber": 378
+    },
+    {
+      "name": "Berge",
+      "pageNumber": 92
+    },
+    {
+      "name": "Bergstø",
+      "pageNumber": 384
+    },
+    {
+      "name": "Boland",
+      "pageNumber": 285
+    },
+    {
+      "name": "Bondhus",
+      "pageNumber": 445
+    },
+    {
+      "name": "Bråtun",
+      "pageNumber": 370
+    },
+    {
+      "name": "Eikeland",
+      "pageNumber": 260
+    },
+    {
+      "name": "Eikenes",
+      "pageNumber": 360
+    },
+    {
+      "name": "Flatebø",
+      "pageNumber": 392
+    },
+    {
+      "name": "Fugleberg",
+      "pageNumber": 167
+    },
+    {
+      "name": "Fureberg",
+      "pageNumber": 465
+    },
+    {
+      "name": "Gausvik",
+      "pageNumber": 330
+    },
+    {
+      "name": "Gjerde",
+      "about": "I Hatlestrand.",
+      "pageNumber": 257
+    },
+    {
+      "name": "Gjerde",
+      "about": "I Mauranger.",
+      "pageNumber": 426
+    },
+    {
+      "name": "Gjermundshamn",
+      "pageNumber": 298
+    },
+    {
+      "name": "Gåte",
+      "pageNumber": 270
+    },
+    {
+      "name": "Hamarhaug",
+      "pageNumber": 24
+    },
+    {
+      "name": "Hamnarås",
+      "pageNumber": 314
+    },
+    {
+      "name": "Hauge",
+      "pageNumber": 304
+    },
+    {
+      "name": "Hesvik",
+      "pageNumber": 349
+    },
+    {
+      "name": "Hjortland",
+      "pageNumber": 245
+    },
+    {
+      "name": "Hjortås",
+      "pageNumber": 251
+    },
+    {
+      "name": "Husa",
+      "pageNumber": 134
+    },
+    {
+      "name": "Håvik",
+      "pageNumber": 31
+    },
+    {
+      "name": "Kirkhus",
+      "pageNumber": 279
+    },
+    {
+      "name": "Kyrkjevågen",
+      "pageNumber": 157
+    },
+    {
+      "name": "Kroka",
+      "pageNumber": 455
+    },
+    {
+      "name": "Kviteberg",
+      "pageNumber": 205
+    },
+    {
+      "name": "Li",
+      "pageNumber": 292
+    },
+    {
+      "name": "Ljostveit",
+      "pageNumber": 62
+    },
+    {
+      "name": "Lønning",
+      "pageNumber": 51
+    },
+    {
+      "name": "Maurangsnes",
+      "pageNumber": 354
+    },
+    {
+      "name": "Mehus",
+      "pageNumber": 374
+    },
+    {
+      "name": "Nerhus",
+      "about": "I Ølve.",
+      "pageNumber": 82
+    },
+    {
+      "name": "Nerhus",
+      "about": "I Mauranger.",
+      "pageNumber": 411
+    },
+    {
+      "name": "Netland",
+      "pageNumber": 230
+    },
+    {
+      "name": "Nordask",
+      "pageNumber": 229
+    },
+    {
+      "name": "Presthus",
+      "pageNumber": 73
+    },
+    {
+      "name": "Roaldstveit",
+      "pageNumber": 121
+    },
+    {
+      "name": "Røyrane",
+      "pageNumber": 198
+    },
+    {
+      "name": "Sild",
+      "pageNumber": 486
+    },
+    {
+      "name": "Skaga",
+      "pageNumber": 275
+    },
+    {
+      "name": "Skarvatun",
+      "pageNumber": 182
+    },
+    {
+      "name": "Storedale",
+      "pageNumber": 124
+    },
+    {
+      "name": "Støo",
+      "otherNames": [
+        "Støa"
+      ],
+      "pageNumber": 190
+    },
+    {
+      "name": "Stussvik",
+      "pageNumber": 19
+    },
+    {
+      "name": "Sundal",
+      "pageNumber": 436
+    },
+    {
+      "name": "Teigen",
+      "pageNumber": 220
+    },
+    {
+      "name": "Terøy",
+      "pageNumber": 45
+    },
+    {
+      "name": "Tråvik",
+      "pageNumber": 100
+    },
+    {
+      "name": "Tufta",
+      "pageNumber": 159
+    },
+    {
+      "name": "Tveitane",
+      "pageNumber": 216
+    },
+    {
+      "name": "Tveitnes",
+      "pageNumber": 460
+    },
+    {
+      "name": "Ulvenes",
+      "pageNumber": 192
+    },
+    {
+      "name": "Vetledale",
+      "pageNumber": 115
+    },
+    {
+      "name": "Ænes",
+      "pageNumber": 471
+    },
+    {
+      "name": "Øvrehus",
+      "pageNumber": 415
+    },
+    {
+      "name": "Øyjord",
+      "pageNumber": 364
+    },
+    {
+      "name": "Øyre",
+      "pageNumber": 402
+    },
+    {
+      "name": "Årsand",
+      "pageNumber": 342
+    },
+    {
+      "name": "Årvik",
+      "pageNumber": 337
+    },
+    {
+      "name": "Åsen",
+      "pageNumber": 153
+    }
+  ]
+}

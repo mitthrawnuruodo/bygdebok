@@ -1,0 +1,331 @@
+{
+  "id": "kvinnherad-3",
+  "title": "Kvinnherad 3: Gards- og ættesoga. Hovudsokna",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2021011548509",
+  "area": "Kvinnherad",
+  "author": "Anders Havnelid",
+  "yearReleased": 1988,
+  "coverageFrom": 1600,
+  "coverageTo": 1965,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 3,
+  "indexPage": 8,
+  "farms": [
+    {
+      "name": "Svoldal",
+      "pageNumber": 12
+    },
+    {
+      "name": "Vetle Svoldal",
+      "pageNumber": 25
+    },
+    {
+      "name": "Nesodden",
+      "pageNumber": 27
+    },
+    {
+      "name": "Varaneset",
+      "pageNumber": 29
+    },
+    {
+      "name": "Vetlavikjo",
+      "pageNumber": 32
+    },
+    {
+      "name": "Varavik",
+      "pageNumber": 33
+    },
+    {
+      "name": "Skortveit",
+      "pageNumber": 35
+    },
+    {
+      "name": "Ramsgrø",
+      "pageNumber": 36
+    },
+    {
+      "name": "Skogen",
+      "pageNumber": 38
+    },
+    {
+      "name": "Inngjerde",
+      "pageNumber": 40
+    },
+    {
+      "name": "Pileteigen",
+      "pageNumber": 41
+    },
+    {
+      "name": "Geitebu",
+      "pageNumber": 45
+    },
+    {
+      "name": "Sætre",
+      "pageNumber": 47
+    },
+    {
+      "name": "Ruglebarmen",
+      "pageNumber": 53
+    },
+    {
+      "name": "Helle",
+      "pageNumber": 58
+    },
+    {
+      "name": "Indre Gjerde",
+      "pageNumber": 65
+    },
+    {
+      "name": "Ytre Gjerde",
+      "pageNumber": 70
+    },
+    {
+      "name": "Storekre",
+      "pageNumber": 75
+    },
+    {
+      "name": "Vetlekre",
+      "pageNumber": 81
+    },
+    {
+      "name": "Løfal",
+      "pageNumber": 86
+    },
+    {
+      "name": "Pile",
+      "pageNumber": 92
+    },
+    {
+      "name": "Myre",
+      "pageNumber": 99
+    },
+    {
+      "name": "Vedvik",
+      "pageNumber": 105
+    },
+    {
+      "name": "Nes",
+      "pageNumber": 109
+    },
+    {
+      "name": "Skåla",
+      "pageNumber": 137
+    },
+    {
+      "name": "Vang",
+      "pageNumber": 201
+    },
+    {
+      "name": "Kletta",
+      "pageNumber": 217
+    },
+    {
+      "name": "Mel",
+      "pageNumber": 225
+    },
+    {
+      "name": "Myrdal",
+      "pageNumber": 229
+    },
+    {
+      "name": "Indre Eik",
+      "pageNumber": 244
+    },
+    {
+      "name": "Hatteberg",
+      "pageNumber": 251
+    },
+    {
+      "name": "Om",
+      "pageNumber": 276
+    },
+    {
+      "name": "Malmanger",
+      "pageNumber": 280
+    },
+    {
+      "name": "Skeie",
+      "pageNumber": 299
+    },
+    {
+      "name": "Seim",
+      "pageNumber": 321
+    },
+    {
+      "name": "Seglem",
+      "pageNumber": 337
+    },
+    {
+      "name": "Guddal",
+      "pageNumber": 350
+    },
+    {
+      "name": "Naterstad",
+      "pageNumber": 369
+    },
+    {
+      "name": "Lund",
+      "pageNumber": 384
+    },
+    {
+      "name": "Sæberg",
+      "pageNumber": 397
+    },
+    {
+      "name": "Vetlomvik",
+      "pageNumber": 405
+    },
+    {
+      "name": "Omvik",
+      "pageNumber": 409
+    },
+    {
+      "name": "Tveito",
+      "pageNumber": 426
+    },
+    {
+      "name": "Hjelmeland",
+      "pageNumber": 433
+    },
+    {
+      "name": "Bakka",
+      "pageNumber": 453
+    },
+    {
+      "name": "Stuland",
+      "pageNumber": 458
+    },
+    {
+      "name": "Landa",
+      "pageNumber": 465
+    },
+    {
+      "name": "Bjørnebøle",
+      "pageNumber": 473
+    },
+    {
+      "name": "Jamtaland",
+      "pageNumber": 481
+    },
+    {
+      "name": "Indre Myklebust",
+      "pageNumber": 482
+    },
+    {
+      "name": "Røysland",
+      "pageNumber": 491
+    },
+    {
+      "name": "Øyjord",
+      "pageNumber": 496
+    },
+    {
+      "name": "Fausk",
+      "pageNumber": 499
+    },
+    {
+      "name": "Rabben",
+      "pageNumber": 508
+    },
+    {
+      "name": "Ripel",
+      "pageNumber": 513
+    },
+    {
+      "name": "Øvre Sandvik",
+      "pageNumber": 517
+    },
+    {
+      "name": "Indre Fet",
+      "pageNumber": 553
+    },
+    {
+      "name": "Nedre Sandvik",
+      "pageNumber": 553
+    },
+    {
+      "name": "Kalven",
+      "pageNumber": 567
+    },
+    {
+      "name": "Øye",
+      "pageNumber": 578
+    },
+    {
+      "name": "Snilstveit",
+      "pageNumber": 595
+    },
+    {
+      "name": "Barmen",
+      "pageNumber": 604
+    },
+    {
+      "name": "Eidsvik",
+      "pageNumber": 606
+    },
+    {
+      "name": "Josnes",
+      "pageNumber": 609
+    },
+    {
+      "name": "Vollen",
+      "pageNumber": 617
+    },
+    {
+      "name": "Rød",
+      "pageNumber": 619
+    },
+    {
+      "name": "Dønhaug",
+      "pageNumber": 631
+    },
+    {
+      "name": "Myklebust",
+      "pageNumber": 645
+    },
+    {
+      "name": "Kjerland",
+      "pageNumber": 684
+    },
+    {
+      "name": "Haugland",
+      "pageNumber": 697
+    },
+    {
+      "name": "Nedre Musland",
+      "pageNumber": 722
+    },
+    {
+      "name": "Øvre Musland",
+      "pageNumber": 728
+    },
+    {
+      "name": "Øvre Døssland",
+      "pageNumber": 737
+    },
+    {
+      "name": "Nedre Døssland",
+      "pageNumber": 745
+    },
+    {
+      "name": "Øvre Fet",
+      "pageNumber": 752
+    },
+    {
+      "name": "Nedre Fet",
+      "pageNumber": 761
+    },
+    {
+      "name": "Skorpo",
+      "pageNumber": 769
+    },
+    {
+      "name": "Ytre Eik",
+      "pageNumber": 781
+    },
+    {
+      "name": "Steinsletto",
+      "pageNumber": 794
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "id": "kvinnherad-4",
+  "title": "Kvinnherad 4: Gards- og ættesoga. Husnes sokn",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018030648516",
+  "area": "Kvinnherad",
+  "author": "Erling Vaage",
+  "yearReleased": 1991,
+  "coverageFrom": 1600,
+  "coverageTo": 1965,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 3,
+  "indexPage": 9,
+  "farms": [
+    {
+      "name": "Bringedalsbygda",
+      "pageNumber": 11
+    },
+    {
+      "name": "Berge",
+      "pageNumber": 17
+    },
+    {
+      "name": "Bringedal",
+      "pageNumber": 30
+    },
+    {
+      "name": "Berget",
+      "pageNumber": 45
+    },
+    {
+      "name": "Tveit",
+      "pageNumber": 49
+    },
+    {
+      "name": "Helvik",
+      "pageNumber": 63
+    },
+    {
+      "name": "Raudstein",
+      "pageNumber": 89
+    },
+    {
+      "name": "Longgoto",
+      "pageNumber": 100
+    },
+    {
+      "name": "Helland",
+      "pageNumber": 105
+    },
+    {
+      "name": "Undarheim",
+      "pageNumber": 115
+    },
+    {
+      "name": "Bogsnes",
+      "pageNumber": 149
+    },
+    {
+      "name": "Røssland",
+      "pageNumber": 163
+    },
+    {
+      "name": "Kaldestad",
+      "pageNumber": 191
+    },
+    {
+      "name": "Øvre Kaldestad",
+      "pageNumber": 199
+    },
+    {
+      "name": "Nedre Kaldestad",
+      "pageNumber": 213
+    },
+    {
+      "name": "Nedre Røyrvik",
+      "pageNumber": 241
+    },
+    {
+      "name": "Grøstøl",
+      "pageNumber": 229
+    },
+    {
+      "name": "Øvre Røyrvik",
+      "pageNumber": 257
+    },
+    {
+      "name": "Våge",
+      "pageNumber": 263
+    },
+    {
+      "name": "Bjelland",
+      "pageNumber": 283
+    },
+    {
+      "name": "Sunde",
+      "pageNumber": 310
+    },
+    {
+      "name": "Opsanger",
+      "pageNumber": 371
+    }
+  ]
+}
