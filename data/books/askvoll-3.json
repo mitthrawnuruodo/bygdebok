@@ -78,39 +78,48 @@
     },
     {
       "name": "Mandelid",
-      "pageNumber": 161
+      "pageNumber": 161,
+      "pageOffsetOverride": 11
     },
     {
       "name": "Skjærlid",
-      "pageNumber": 165
+      "pageNumber": 165,
+      "pageOffsetOverride": 11
     },
     {
       "name": "Flokenes",
-      "pageNumber": 170
+      "pageNumber": 170,
+      "pageOffsetOverride": 11
     },
     {
       "name": "Merkesvik",
-      "pageNumber": 183
+      "pageNumber": 183,
+      "pageOffsetOverride": 11
     },
     {
       "name": "Nervik",
-      "pageNumber": 190
+      "pageNumber": 190,
+      "pageOffsetOverride": 11
     },
     {
       "name": "Vågane",
-      "pageNumber": 198
+      "pageNumber": 198,
+      "pageOffsetOverride": 11
     },
     {
       "name": "Osland",
-      "pageNumber": 217
+      "pageNumber": 217,
+      "pageOffsetOverride": 11
     },
     {
       "name": "Oslandsbotten",
-      "pageNumber": 226
+      "pageNumber": 226,
+      "pageOffsetOverride": 11
     },
     {
       "name": "Stavøystrand",
-      "pageNumber": 232
+      "pageNumber": 232,
+      "pageOffsetOverride": 11
     }
   ]
 }
