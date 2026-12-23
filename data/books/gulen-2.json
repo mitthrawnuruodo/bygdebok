@@ -1,0 +1,193 @@
+{
+  "id": "gulen-2",
+  "title": "Gulen i gammal og ny tid 2: Gards- og ættesoga",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2010082403065",
+  "area": "Gulen",
+  "author": "Ivar Kleiva",
+  "about": "Gnr. 42-82. Dette er 2. utgave; den første kom i 1973.",
+  "yearReleased": 1996,
+  "coverageFrom": 1600,
+  "coverageTo": 1990,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 3,
+  "indexPage": 5,
+  "farms": [
+    {
+      "name": "Lund",
+      "pageNumber": 7
+    },
+    {
+      "name": "Berge",
+      "pageNumber": 20
+    },
+    {
+      "name": "Myre",
+      "pageNumber": 38
+    },
+    {
+      "name": "Kjellevoll",
+      "pageNumber": 52
+    },
+    {
+      "name": "Nerdal",
+      "pageNumber": 98
+    },
+    {
+      "name": "Halland",
+      "pageNumber": 109
+    },
+    {
+      "name": "Store Norddal",
+      "pageNumber": 121
+    },
+    {
+      "name": "Litle Norddal",
+      "otherNames": [
+        "Stegane"
+      ],
+      "pageNumber": 140
+    },
+    {
+      "name": "Slengsol",
+      "pageNumber": 148
+    },
+    {
+      "name": "Dale",
+      "pageNumber": 161
+    },
+    {
+      "name": "Vyrkjesdal",
+      "pageNumber": 182
+    },
+    {
+      "name": "Molde",
+      "pageNumber": 197
+    },
+    {
+      "name": "Galten",
+      "otherNames": [
+        "Heggelund"
+      ],
+      "pageNumber": 213
+    },
+    {
+      "name": "Nedre Grinde",
+      "pageNumber": 224
+    },
+    {
+      "name": "Øvre Grinde",
+      "pageNumber": 239
+    },
+    {
+      "name": "Knarvik",
+      "pageNumber": 249
+    },
+    {
+      "name": "Orknes",
+      "pageNumber": 258
+    },
+    {
+      "name": "Nordre Høyvik",
+      "pageNumber": 264
+    },
+    {
+      "name": "Søre Høyvik",
+      "pageNumber": 274
+    },
+    {
+      "name": "Eide",
+      "pageNumber": 284
+    },
+    {
+      "name": "Steine",
+      "pageNumber": 306
+    },
+    {
+      "name": "Halsvik",
+      "pageNumber": 330
+    },
+    {
+      "name": "Glenja",
+      "pageNumber": 343
+    },
+    {
+      "name": "Merkesdal",
+      "pageNumber": 355
+    },
+    {
+      "name": "Svardal",
+      "pageNumber": 365
+    },
+    {
+      "name": "Brandsdal",
+      "pageNumber": 379
+    },
+    {
+      "name": "Vestervik",
+      "pageNumber": 395
+    },
+    {
+      "name": "Vedvik",
+      "otherNames": [
+        "Vikane"
+      ],
+      "pageNumber": 403
+    },
+    {
+      "name": "Klokkeide",
+      "pageNumber": 414
+    },
+    {
+      "name": "Neverdal",
+      "pageNumber": 427
+    },
+    {
+      "name": "Vesetvik",
+      "otherNames": [
+        "Hausevika"
+      ],
+      "pageNumber": 440
+    },
+    {
+      "name": "Kjeøy",
+      "pageNumber": 448
+    },
+    {
+      "name": "Sætenes",
+      "pageNumber": 452
+    },
+    {
+      "name": "Brandanger",
+      "pageNumber": 468
+    },
+    {
+      "name": "Selevåg",
+      "pageNumber": 486
+    },
+    {
+      "name": "Furenes",
+      "pageNumber": 493
+    },
+    {
+      "name": "Fivelsdal",
+      "pageNumber": 510
+    },
+    {
+      "name": "Sande",
+      "pageNumber": 530
+    },
+    {
+      "name": "Storenes",
+      "pageNumber": 564
+    },
+    {
+      "name": "Røyrtveit",
+      "pageNumber": 574
+    },
+    {
+      "name": "Li",
+      "about": "på Sandøya",
+      "pageNumber": 584
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "id": "gulen-3",
+  "title": "Gulen i gammal og ny tid 3: Gards- og ættesoga",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2010082603027",
+  "area": "Gulen",
+  "author": "Ivar Kleiva",
+  "about": "Gnr. 83-116. Dette er 2. utgave; den første kom i 1973. Bumerker fra Gulen står på s. 491.",
+  "yearReleased": 1996,
+  "coverageFrom": 1600,
+  "coverageTo": 1990,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 3,
+  "indexPage": 5,
+  "farms": [
+    {
+      "name": "Vatsvik",
+      "about": "på Sandøya",
+      "pageNumber": 7
+    },
+    {
+      "name": "Bjorøy",
+      "pageNumber": 20
+    },
+    {
+      "name": "Skjerjehamn",
+      "otherNames": [
+        "Blidensol"
+      ],
+      "about": "på Sandøya",
+      "pageNumber": 23
+    },
+    {
+      "name": "Randal",
+      "pageNumber": 37
+    },
+    {
+      "name": "Midtbø",
+      "pageNumber": 49
+    },
+    {
+      "name": "Tunsberg",
+      "pageNumber": 56
+    },
+    {
+      "name": "Ånneland",
+      "otherNames": [
+        "Unneland"
+      ],
+      "pageNumber": 63
+    },
+    {
+      "name": "Kitilsvik",
+      "pageNumber": 96
+    },
+    {
+      "name": "Mjømna med Svinøy",
+      "pageNumber": 102
+    },
+    {
+      "name": "Nappen med Napsholmen og Tyløy",
+      "pageNumber": 132
+    },
+    {
+      "name": "Vikingvåg",
+      "pageNumber": 145
+    },
+    {
+      "name": "Bremnes",
+      "pageNumber": 151
+    },
+    {
+      "name": "Byrknes",
+      "otherNames": [
+        "Bjørknes",
+        "Børtnes"
+      ],
+      "pageNumber": 171
+    },
+    {
+      "name": "Børholm",
+      "pageNumber": 296
+    },
+    {
+      "name": "Kversøy med Stuholm",
+      "pageNumber": 305
+    },
+    {
+      "name": "Blomholm",
+      "pageNumber": 320
+    },
+    {
+      "name": "Grima med Einebærholm",
+      "pageNumber": 325
+    },
+    {
+      "name": "Koksøy",
+      "pageNumber": 340
+    },
+    {
+      "name": "Bårøy",
+      "pageNumber": 347
+    },
+    {
+      "name": "Risøy",
+      "pageNumber": 352
+    },
+    {
+      "name": "Store Kvernøy",
+      "pageNumber": 357
+    },
+    {
+      "name": "Litle Kvernøy",
+      "pageNumber": 366
+    },
+    {
+      "name": "Hille",
+      "pageNumber": 373
+    },
+    {
+      "name": "Nordre Glavær",
+      "pageNumber": 382
+    },
+    {
+      "name": "Søre Glavær",
+      "pageNumber": 386
+    },
+    {
+      "name": "Vatnøy",
+      "otherNames": [
+        "Litle Vatsøy"
+      ],
+      "pageNumber": 392
+    },
+    {
+      "name": "Vatsøy",
+      "otherNames": [
+        "Store Vatsøy"
+      ],
+      "pageNumber": 400
+    },
+    {
+      "name": "Rød",
+      "pageNumber": 412
+    },
+    {
+      "name": "Vilsvik",
+      "pageNumber": 423
+    },
+    {
+      "name": "Grimstad",
+      "pageNumber": 433
+    },
+    {
+      "name": "Stemnebø",
+      "pageNumber": 442
+    },
+    {
+      "name": "Nyhamar",
+      "pageNumber": 452
+    },
+    {
+      "name": "Hjartås",
+      "pageNumber": 469
+    },
+    {
+      "name": "Straume",
+      "about": "på Hisarøya",
+      "pageNumber": 478
+    }
+  ]
+}

@@ -920,7 +920,9 @@
     ],
     [
       "Korsvold",
-      "Korsvoll"
+      "Korsvoll",
+      "Krossvoll",
+      "Krossvold"
     ],
     [
       "Kvitavold",
@@ -1062,6 +1064,120 @@
     [
       "Wergeland",
       "Vergeland"
+    ],
+    [
+      "Kirkøy",
+      "Kyrkjeøy"
+    ],
+    [
+      "Sygnefest",
+      "Sognefest"
+    ],
+    [
+      "Rise",
+      "Risen"
+    ],
+    [
+      "Dingja",
+      "Dingen"
+    ],
+    [
+      "Gryta",
+      "Gryten"
+    ],
+    [
+      "Floli",
+      "Flolid"
+    ],
+    [
+      "Nese",
+      "Nesse"
+    ],
+    [
+      "Kjellby",
+      "Kjelbu",
+      "Kjelby"
+    ],
+    [
+      "Netteland",
+      "Neteland"
+    ],
+    [
+      "Opdal",
+      "Oppdal"
+    ],
+    [
+      "Midttun",
+      "Midtun"
+    ],
+    [
+      "Eivindvik",
+      "Evindvik"
+    ],
+    [
+      "Kjeøy",
+      "Kidøy"
+    ],
+    [
+      "Røyrtveit",
+      "Rørtveit"
+    ],
+    [
+      "Kjellevoll",
+      "Kjellevold"
+    ],
+    [
+      "Sætenes",
+      "Setenes"
+    ],
+    [
+      "Molde",
+      "Molda"
+    ],
+    [
+      "Norddal",
+      "Nordal"
+    ],
+    [
+      "Kitilsvik",
+      "Kittelsvik"
+    ],
+    [
+      "Mjømna",
+      "Mjømen"
+    ],
+    [
+      "Vikingvåg",
+      "Vikingevåg"
+    ],
+    [
+      "Byrknes",
+      "Birknes"
+    ],
+    [
+      "Grima",
+      "Grimen"
+    ],
+    [
+      "Vilsvik",
+      "Villesvik"
+    ],
+    [
+      "Stemnebø",
+      "Stevnebø"
+    ],
+    [
+      "Nyhamar",
+      "Nyhammar",
+      "Nyhammer"
+    ],
+    [
+      "Hjartås",
+      "Hjertås"
+    ],
+    [
+      "Straume",
+      "Strømme"
     ]
   ]
 }

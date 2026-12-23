@@ -1,0 +1,190 @@
+{
+  "id": "gulen-1",
+  "title": "Gulen i gammal og ny tid 1: Gards- og ættesoga",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2010120908106",
+  "area": "Gulen",
+  "author": "Ivar Kleiva",
+  "about": "Gnr. 1-41. Dette er 2. utgave; den første kom i 1973. Øya Losna ble overført fra Gulen til Solund i 1964.",
+  "yearReleased": 1996,
+  "coverageFrom": 1600,
+  "coverageTo": 1990,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 3,
+  "indexPage": 13,
+  "farms": [
+    {
+      "name": "Strengklauv",
+      "about": "på Losna",
+      "pageNumber": 19
+    },
+    {
+      "name": "Losnedal",
+      "about": "på Losna",
+      "pageNumber": 25
+    },
+    {
+      "name": "Netteland",
+      "about": "på Losna",
+      "pageNumber": 31
+    },
+    {
+      "name": "Losnegard",
+      "about": "på Losna",
+      "pageNumber": 39
+    },
+    {
+      "name": "Rutledal",
+      "pageNumber": 55
+    },
+    {
+      "name": "Kirkøy",
+      "pageNumber": 78
+    },
+    {
+      "name": "Rutle",
+      "pageNumber": 85
+    },
+    {
+      "name": "Brosvik",
+      "pageNumber": 95
+    },
+    {
+      "name": "Sygnefestberget",
+      "pageNumber": 115
+    },
+    {
+      "name": "Sygnefest",
+      "pageNumber": 125
+    },
+    {
+      "name": "Vatne",
+      "pageNumber": 130
+    },
+    {
+      "name": "Rise",
+      "pageNumber": 142
+    },
+    {
+      "name": "Fallebø",
+      "pageNumber": 163
+    },
+    {
+      "name": "Dingja",
+      "pageNumber": 172
+    },
+    {
+      "name": "Eivindvik",
+      "pageNumber": 194
+    },
+    {
+      "name": "Fonnevik",
+      "pageNumber": 282
+    },
+    {
+      "name": "Fonna",
+      "pageNumber": 294
+    },
+    {
+      "name": "Gryta",
+      "pageNumber": 302
+    },
+    {
+      "name": "Ytre Midttun",
+      "pageNumber": 313
+    },
+    {
+      "name": "Indre Midttun",
+      "pageNumber": 323
+    },
+    {
+      "name": "Henriksbø",
+      "pageNumber": 335
+    },
+    {
+      "name": "Undertun",
+      "pageNumber": 356
+    },
+    {
+      "name": "Floli",
+      "pageNumber": 371
+    },
+    {
+      "name": "Svaberg",
+      "pageNumber": 383
+    },
+    {
+      "name": "Nordgulen",
+      "pageNumber": 388
+    },
+    {
+      "name": "Tveit",
+      "pageNumber": 415
+    },
+    {
+      "name": "Haveland",
+      "pageNumber": 441
+    },
+    {
+      "name": "Nese",
+      "pageNumber": 466
+    },
+    {
+      "name": "Hantveit",
+      "pageNumber": 485
+    },
+    {
+      "name": "Hauge",
+      "pageNumber": 498
+    },
+    {
+      "name": "Øvre Austgulen",
+      "pageNumber": 512
+    },
+    {
+      "name": "Nedre Austgulen",
+      "pageNumber": 529
+    },
+    {
+      "name": "Kløvtveit",
+      "pageNumber": 547
+    },
+    {
+      "name": "Øvre Opdal",
+      "pageNumber": 560
+    },
+    {
+      "name": "Kjellby",
+      "pageNumber": 578
+    },
+    {
+      "name": "Krossvoll",
+      "pageNumber": 609
+    },
+    {
+      "name": "Nedre Opdal",
+      "pageNumber": 616
+    },
+    {
+      "name": "Dyregrov",
+      "pageNumber": 629
+    },
+    {
+      "name": "Glosvik",
+      "pageNumber": 636
+    },
+    {
+      "name": "Åmdalsvik",
+      "otherNames": [
+        "Undalsvik"
+      ],
+      "pageNumber": 649
+    },
+    {
+      "name": "Åmdal",
+      "otherNames": [
+        "Undal"
+      ],
+      "pageNumber": 655
+    }
+  ]
+}
