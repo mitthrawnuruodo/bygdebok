@@ -192,7 +192,7 @@ the start of an alias.
 | `/om` | About the project, and access to books at nb.no |
 | anything else | "Fant ikke siden", with a link home |
 
-- **All pages:** header with site name, "Bla gjennom", "Alle bøker" and "Om". Footer: "Lenker går
+- **All pages:** header with site name, "Om", "Bla gjennom" and "Alle bøker". Footer: "Lenker går
   til skannede sider hos Nasjonalbiblioteket.", the tree link, if set, a link for reporting
   errors as GitHub issues, and a choice of colours (Auto, Lys, Mørk). Search, filter and
   sort live in the URL, so results can be shared and the back button works.

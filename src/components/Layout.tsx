@@ -46,6 +46,7 @@ export function Layout() {
         <div className="column">
           <Link className="site-name" to="/">{data?.site.siteName ?? 'Forside'}</Link>
           <nav aria-label="Hovedmeny">
+            <NavLink to="/om">Om</NavLink>
             <Link
               to={`/bokstav/${firstLetter(data)}`}
               aria-current={browsing ? 'true' : undefined}
@@ -53,7 +54,6 @@ export function Layout() {
               Bla gjennom
             </Link>
             <NavLink to="/boker">Alle bøker</NavLink>
-            <NavLink to="/om">Om</NavLink>
           </nav>
         </div>
       </header>
