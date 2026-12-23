@@ -1,0 +1,315 @@
+{
+  "id": "jolster-1985",
+  "title": "Bygdebok for Jølster: Ættesoge 1801-1974",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018030748125",
+  "area": "Sunnfjord",
+  "author": "Anders O. Klakegg",
+  "about": "Fortsetter \"Soga um Jølst\" av Albert Joleik (1967), som går fram til 1801.",
+  "yearReleased": 1985,
+  "coverageFrom": 1801,
+  "coverageTo": 1974,
+  "pageOffset": 5,
+  "indexPage": 5,
+  "farms": [
+    {
+      "name": "Juklestad",
+      "pageNumber": 11
+    },
+    {
+      "name": "Sandnes",
+      "pageNumber": 16
+    },
+    {
+      "name": "Ytre Årdal",
+      "pageNumber": 21
+    },
+    {
+      "name": "Indre Årdal",
+      "pageNumber": 52
+    },
+    {
+      "name": "Erikstad",
+      "pageNumber": 80
+    },
+    {
+      "name": "Helgheim",
+      "pageNumber": 95
+    },
+    {
+      "name": "Hus",
+      "pageNumber": 118
+    },
+    {
+      "name": "Fuglestrand",
+      "pageNumber": 141
+    },
+    {
+      "name": "Haugen",
+      "pageNumber": 150
+    },
+    {
+      "name": "Fugle",
+      "pageNumber": 153
+    },
+    {
+      "name": "Skrede",
+      "pageNumber": 166
+    },
+    {
+      "name": "Håheim",
+      "pageNumber": 186
+    },
+    {
+      "name": "Paulen",
+      "pageNumber": 199
+    },
+    {
+      "name": "Klakegg",
+      "pageNumber": 209
+    },
+    {
+      "name": "Heggheim",
+      "pageNumber": 248
+    },
+    {
+      "name": "Flatjord",
+      "pageNumber": 272
+    },
+    {
+      "name": "Veitebergsbakke",
+      "pageNumber": 284
+    },
+    {
+      "name": "Veiteberg",
+      "pageNumber": 290
+    },
+    {
+      "name": "Nordre Navnløs",
+      "pageNumber": 307
+    },
+    {
+      "name": "Åmot",
+      "pageNumber": 329
+    },
+    {
+      "name": "Fonn",
+      "pageNumber": 335
+    },
+    {
+      "name": "Navnløs Søndre Øygard",
+      "pageNumber": 353
+    },
+    {
+      "name": "Befring",
+      "pageNumber": 363
+    },
+    {
+      "name": "Lyngstad",
+      "pageNumber": 384
+    },
+    {
+      "name": "Grepstad",
+      "pageNumber": 391
+    },
+    {
+      "name": "Bolset",
+      "pageNumber": 403
+    },
+    {
+      "name": "Fossheim",
+      "pageNumber": 420
+    },
+    {
+      "name": "Skei",
+      "pageNumber": 433
+    },
+    {
+      "name": "Viken",
+      "pageNumber": 447
+    },
+    {
+      "name": "Kjøsnes",
+      "pageNumber": 469
+    },
+    {
+      "name": "Ripe",
+      "pageNumber": 483
+    },
+    {
+      "name": "Lunde",
+      "pageNumber": 488
+    },
+    {
+      "name": "Søgnesand",
+      "pageNumber": 494
+    },
+    {
+      "name": "Sægrov",
+      "pageNumber": 505
+    },
+    {
+      "name": "Sunde",
+      "pageNumber": 518
+    },
+    {
+      "name": "Dvergsdal",
+      "pageNumber": 540
+    },
+    {
+      "name": "Myklebust",
+      "pageNumber": 578
+    },
+    {
+      "name": "Åsen",
+      "pageNumber": 621
+    },
+    {
+      "name": "Sandal",
+      "pageNumber": 635
+    },
+    {
+      "name": "Brenden",
+      "pageNumber": 687
+    },
+    {
+      "name": "Tåhaug",
+      "pageNumber": 690
+    },
+    {
+      "name": "Strand",
+      "pageNumber": 693
+    },
+    {
+      "name": "Hammar",
+      "pageNumber": 706
+    },
+    {
+      "name": "Kjelsnes",
+      "pageNumber": 715
+    },
+    {
+      "name": "Gjesdal",
+      "pageNumber": 720
+    },
+    {
+      "name": "Espehaug",
+      "pageNumber": 755
+    },
+    {
+      "name": "Lergrovbakke",
+      "pageNumber": 759
+    },
+    {
+      "name": "Birkeli",
+      "pageNumber": 764
+    },
+    {
+      "name": "Kvammen",
+      "pageNumber": 767
+    },
+    {
+      "name": "Slåtten",
+      "pageNumber": 777
+    },
+    {
+      "name": "Grimsbø",
+      "pageNumber": 786
+    },
+    {
+      "name": "Insteinstad",
+      "pageNumber": 793
+    },
+    {
+      "name": "Ytre Eikås",
+      "pageNumber": 807
+    },
+    {
+      "name": "Indre Eikås",
+      "pageNumber": 823
+    },
+    {
+      "name": "Støfring",
+      "pageNumber": 832
+    },
+    {
+      "name": "Hjelmbrekke",
+      "pageNumber": 855
+    },
+    {
+      "name": "Flugekvam",
+      "pageNumber": 864
+    },
+    {
+      "name": "Storetræet",
+      "pageNumber": 869
+    },
+    {
+      "name": "Fluge",
+      "pageNumber": 874
+    },
+    {
+      "name": "Årset",
+      "pageNumber": 892
+    },
+    {
+      "name": "Nedre Vassenden",
+      "pageNumber": 912
+    },
+    {
+      "name": "Løset",
+      "pageNumber": 923
+    },
+    {
+      "name": "Svidal",
+      "pageNumber": 929
+    },
+    {
+      "name": "Stølen",
+      "pageNumber": 950
+    },
+    {
+      "name": "Ytre Berg",
+      "pageNumber": 955
+    },
+    {
+      "name": "Indre Berg",
+      "pageNumber": 960
+    },
+    {
+      "name": "Solheim",
+      "pageNumber": 971
+    },
+    {
+      "name": "Sårheim",
+      "pageNumber": 981
+    },
+    {
+      "name": "Ålhus Prestegard",
+      "pageNumber": 995
+    },
+    {
+      "name": "Ålhus",
+      "pageNumber": 1015
+    },
+    {
+      "name": "Nedre Bø",
+      "pageNumber": 1025
+    },
+    {
+      "name": "Øvre Bø",
+      "pageNumber": 1043
+    },
+    {
+      "name": "Hegrenes",
+      "pageNumber": 1074
+    },
+    {
+      "name": "Bjørset",
+      "pageNumber": 1109
+    },
+    {
+      "name": "Førde",
+      "pageNumber": 1117
+    }
+  ]
+}
