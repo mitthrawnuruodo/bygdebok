@@ -1,0 +1,256 @@
+{
+  "id": "tysnes-1",
+  "title": "Tysnes 1: Gards- og ættesoge",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018030648545",
+  "area": "Tysnes",
+  "author": "Ernst Berge Drange",
+  "about": "Sidetallene viser til delen om folka på hver gård. Omtalen av selve gården står like foran.",
+  "yearReleased": 1986,
+  "pageOffset": 3,
+  "indexPage": 4,
+  "farms": [
+    {
+      "name": "Søndre Skår",
+      "pageNumber": 27
+    },
+    {
+      "name": "Tornes",
+      "pageNumber": 38
+    },
+    {
+      "name": "Vestre Økland",
+      "pageNumber": 51
+    },
+    {
+      "name": "Flatråker",
+      "pageNumber": 75
+    },
+    {
+      "name": "Søndre Tveit",
+      "pageNumber": 103
+    },
+    {
+      "name": "Epland",
+      "pageNumber": 115
+    },
+    {
+      "name": "Kaastad",
+      "otherNames": [
+        "Kåste"
+      ],
+      "pageNumber": 133
+    },
+    {
+      "name": "Øvre Helland",
+      "otherNames": [
+        "Øvra-Helland"
+      ],
+      "pageNumber": 146
+    },
+    {
+      "name": "Nedre Helland",
+      "otherNames": [
+        "Nera-Helland"
+      ],
+      "pageNumber": 148
+    },
+    {
+      "name": "Mjøvatne",
+      "pageNumber": 162
+    },
+    {
+      "name": "Nordbostad",
+      "pageNumber": 179
+    },
+    {
+      "name": "Botnen",
+      "pageNumber": 189
+    },
+    {
+      "name": "Søndre Holme",
+      "otherNames": [
+        "Søre-Holma"
+      ],
+      "pageNumber": 203
+    },
+    {
+      "name": "Nordre Holme",
+      "otherNames": [
+        "Nore-Holma"
+      ],
+      "pageNumber": 207
+    },
+    {
+      "name": "Holsetre",
+      "pageNumber": 212
+    },
+    {
+      "name": "Nedre Støle",
+      "otherNames": [
+        "Nera-Støle"
+      ],
+      "pageNumber": 220
+    },
+    {
+      "name": "Øvre Støle",
+      "otherNames": [
+        "Øvra-Støle"
+      ],
+      "pageNumber": 223
+    },
+    {
+      "name": "Sæ",
+      "otherNames": [
+        "Se"
+      ],
+      "pageNumber": 235
+    },
+    {
+      "name": "Søreid",
+      "pageNumber": 260
+    },
+    {
+      "name": "Håviskeland",
+      "pageNumber": 287
+    },
+    {
+      "name": "Øvre Drange",
+      "otherNames": [
+        "Øvra-Drongje"
+      ],
+      "pageNumber": 316
+    },
+    {
+      "name": "Nedre Drange",
+      "otherNames": [
+        "Nera-Drongje"
+      ],
+      "pageNumber": 325
+    },
+    {
+      "name": "Leite",
+      "pageNumber": 335
+    },
+    {
+      "name": "Nedre Kleppe",
+      "otherNames": [
+        "Nera-Kleppa"
+      ],
+      "pageNumber": 348
+    },
+    {
+      "name": "Øvre Kleppe",
+      "otherNames": [
+        "Øvra-Kleppa"
+      ],
+      "pageNumber": 360
+    },
+    {
+      "name": "Lille Kongsvik",
+      "otherNames": [
+        "Litle-Kongsvik"
+      ],
+      "pageNumber": 374
+    },
+    {
+      "name": "Store Kongsvik",
+      "pageNumber": 380
+    },
+    {
+      "name": "Nese",
+      "about": "Med Neshamn.",
+      "pageNumber": 401
+    },
+    {
+      "name": "Neshamn",
+      "about": "Se Nese.",
+      "pageNumber": 401
+    },
+    {
+      "name": "Klubben",
+      "pageNumber": 422
+    },
+    {
+      "name": "Hillesvik",
+      "pageNumber": 434
+    },
+    {
+      "name": "Vestre Store Sætre",
+      "pageNumber": 446
+    },
+    {
+      "name": "Raunebakken",
+      "pageNumber": 454
+    },
+    {
+      "name": "Vestre Li",
+      "pageNumber": 463
+    },
+    {
+      "name": "Lille Amland",
+      "otherNames": [
+        "Litle-Amland"
+      ],
+      "pageNumber": 477
+    },
+    {
+      "name": "Store Amland",
+      "pageNumber": 484
+    },
+    {
+      "name": "Nordre Tveit",
+      "pageNumber": 495
+    },
+    {
+      "name": "Håland",
+      "pageNumber": 508
+    },
+    {
+      "name": "Landrøien",
+      "pageNumber": 527
+    },
+    {
+      "name": "Kubbervik",
+      "otherNames": [
+        "Vikjo"
+      ],
+      "about": "Med Klinkholmen.",
+      "pageNumber": 541
+    },
+    {
+      "name": "Klinkholmen",
+      "about": "Se Kubbervik.",
+      "pageNumber": 541
+    },
+    {
+      "name": "Eversvik",
+      "pageNumber": 553
+    },
+    {
+      "name": "Færevåg",
+      "pageNumber": 568
+    },
+    {
+      "name": "Hånes",
+      "pageNumber": 585
+    },
+    {
+      "name": "Hovdenes",
+      "pageNumber": 594
+    },
+    {
+      "name": "Nedre Beltestad",
+      "otherNames": [
+        "Nera-Beltestad"
+      ],
+      "pageNumber": 613
+    },
+    {
+      "name": "Øvre Beltestad",
+      "otherNames": [
+        "Øvra-Beltestad"
+      ],
+      "pageNumber": 618
+    }
+  ]
+}

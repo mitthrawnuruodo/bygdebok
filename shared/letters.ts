@@ -19,8 +19,15 @@ export function letterOf(name: string): string | undefined {
 const QUALIFIERS = [
   'Indre', 'Inste', 'Ytre', 'Ytste', 'Øvre', 'Øvste', 'Nedre', 'Nedste', 'Midtre',
   'Nord', 'Nordre', 'Nore', 'Sør', 'Søre', 'Søndre', 'Aust', 'Austre', 'Øst', 'Østre', 'Vest', 'Vestre',
-  'Stor', 'Store', 'Vetle', 'Litle',
+  'Stor', 'Store', 'Vetle', 'Litle', 'Lille',
 ].map(fold);
+
+/** Dialect forms of the same first words, as in "Nera-Helland" for Nedre Helland. */
+const DIALECT_QUALIFIERS: AliasGroups = [
+  ['Øvre', 'Øvra'], ['Nedre', 'Nera'], ['Midtre', 'Midt'], ['Ytre', 'Ytra'], ['Indre', 'Indra'],
+  ['Nordre', 'Nore', 'Nora'], ['Søndre', 'Søre', 'Søra'],
+  ['Store', 'Stora'], ['Lille', 'Litle', 'Vetle'],
+];
 
 /** The ways a name is listed: as written, and with the main name first. */
 export function listedNames(name: string): string[] {
@@ -45,7 +52,7 @@ function isSpellingVariant(a: string, b: string, groups: AliasGroups): boolean {
  */
 const browsableNames = ({ name, otherNames = [] }: NamedFarm, groups: AliasGroups): string[] => [
   name,
-  ...otherNames.filter((other) => !isSpellingVariant(name, other, groups)),
+  ...otherNames.filter((other) => !isSpellingVariant(name, other, [...groups, ...DIALECT_QUALIFIERS])),
 ];
 
 /** The letters that have at least one farm. */

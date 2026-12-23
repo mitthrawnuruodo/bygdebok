@@ -68,6 +68,16 @@ test('another name that is only a spelling variant gets no line of its own', () 
   expect(namesUnder('H', farms, groups)).toEqual([]);
 });
 
+test('a dialect form of the first word gets no line of its own', () => {
+  const farms = [
+    { bookId: 'a', name: 'Nedre Drange', otherNames: ['Nera-Drongje'] },
+    { bookId: 'a', name: 'Lille Godøy', otherNames: ['Vetle-Gøyo'] },
+  ];
+  const groups = [['Drange', 'Drongje']];
+  expect(namesUnder('N', farms, groups).map(({ name }) => name)).toEqual(['Nedre Drange']);
+  expect(namesUnder('V', farms, groups).map(({ name }) => name)).toEqual(['Vetle-Gøyo']);
+});
+
 test('paired spellings share a line, led by the first in the alias group', () => {
   const groups = [['Klyva', 'Klyve'], ['Gjemdal', 'Hjemdal']];
   const farms = [

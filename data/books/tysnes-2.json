@@ -1,0 +1,238 @@
+{
+  "id": "tysnes-2",
+  "title": "Tysnes 2: Gards- og ættesoge",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2007080604014",
+  "area": "Tysnes",
+  "author": "Ernst Berge Drange",
+  "about": "Uendret opptrykk. Boka kom først ut i 1987. Sidetallene viser til delen om folka på hver gård. Omtalen av selve gården står like foran.",
+  "yearReleased": 2000,
+  "pageOffset": 3,
+  "indexPage": 4,
+  "farms": [
+    {
+      "name": "Siglevik",
+      "pageNumber": 21
+    },
+    {
+      "name": "Økland",
+      "about": "I Heiabygdo.",
+      "pageNumber": 35
+    },
+    {
+      "name": "Heie",
+      "otherNames": [
+        "Store Heie",
+        "Lille Heie"
+      ],
+      "pageNumber": 58
+    },
+    {
+      "name": "Hollekim",
+      "otherNames": [
+        "Hodlekje"
+      ],
+      "pageNumber": 91
+    },
+    {
+      "name": "Andersland",
+      "pageNumber": 111
+    },
+    {
+      "name": "Borgen",
+      "otherNames": [
+        "Borgjo"
+      ],
+      "pageNumber": 130
+    },
+    {
+      "name": "Håheim",
+      "pageNumber": 137
+    },
+    {
+      "name": "Dalen",
+      "pageNumber": 148
+    },
+    {
+      "name": "Reiso",
+      "pageNumber": 166
+    },
+    {
+      "name": "Myklestad",
+      "pageNumber": 197
+    },
+    {
+      "name": "To",
+      "pageNumber": 228
+    },
+    {
+      "name": "Rolse",
+      "pageNumber": 262
+    },
+    {
+      "name": "Uggdal",
+      "otherNames": [
+        "Opdal"
+      ],
+      "pageNumber": 288
+    },
+    {
+      "name": "Gjellefall",
+      "otherNames": [
+        "Øyjor'o"
+      ],
+      "pageNumber": 329
+    },
+    {
+      "name": "Vermedal",
+      "pageNumber": 347
+    },
+    {
+      "name": "Vestre Sunde",
+      "pageNumber": 368
+    },
+    {
+      "name": "Flygansvær",
+      "otherNames": [
+        "Øvre Flygansvær",
+        "Nedre Flygansvær"
+      ],
+      "pageNumber": 388
+    },
+    {
+      "name": "Frøkedal",
+      "pageNumber": 417
+    },
+    {
+      "name": "Smievoll",
+      "pageNumber": 429
+    },
+    {
+      "name": "Nedre Haukefær",
+      "otherNames": [
+        "Nera-Haukefær"
+      ],
+      "pageNumber": 449
+    },
+    {
+      "name": "Åse",
+      "pageNumber": 453
+    },
+    {
+      "name": "Øvre Haukefær",
+      "otherNames": [
+        "Øvra-Haukefær"
+      ],
+      "pageNumber": 462
+    },
+    {
+      "name": "Dalsgård",
+      "otherNames": [
+        "Dalen"
+      ],
+      "pageNumber": 483
+    },
+    {
+      "name": "Lille Brattetveit",
+      "otherNames": [
+        "Litle Brottetveit"
+      ],
+      "pageNumber": 497
+    },
+    {
+      "name": "Store Brattetveit",
+      "pageNumber": 503
+    },
+    {
+      "name": "Ersvær",
+      "pageNumber": 521
+    },
+    {
+      "name": "Øvre Gjelland",
+      "otherNames": [
+        "Øvra-Gjelland"
+      ],
+      "pageNumber": 557
+    },
+    {
+      "name": "Nedre Gjelland",
+      "otherNames": [
+        "Nera-Gjelland"
+      ],
+      "pageNumber": 564
+    },
+    {
+      "name": "Øvre Bruntveit",
+      "otherNames": [
+        "Øvra-Bruntveit"
+      ],
+      "pageNumber": 587
+    },
+    {
+      "name": "Nedre Bruntveit",
+      "otherNames": [
+        "Nera-Bruntveit"
+      ],
+      "pageNumber": 596
+    },
+    {
+      "name": "Skår",
+      "about": "På Nord-Reksteren.",
+      "pageNumber": 616
+    },
+    {
+      "name": "Hope",
+      "about": "Eldre tid, før Øvre og Nedre Hope er omtalt hver for seg.",
+      "pageNumber": 645
+    },
+    {
+      "name": "Øvre Hope",
+      "otherNames": [
+        "Øvra-Hope"
+      ],
+      "about": "Etter 1785. Se også Hope.",
+      "pageNumber": 649
+    },
+    {
+      "name": "Nedre Hope",
+      "otherNames": [
+        "Nera-Hope"
+      ],
+      "about": "Etter 1764. Se også Hope.",
+      "pageNumber": 657
+    },
+    {
+      "name": "Vernøy",
+      "pageNumber": 682
+    },
+    {
+      "name": "Eldholm",
+      "pageNumber": 712
+    },
+    {
+      "name": "Kaldefoss",
+      "pageNumber": 729
+    },
+    {
+      "name": "Øvre Gjøvåg",
+      "otherNames": [
+        "Øvra-Gjøvåg"
+      ],
+      "pageNumber": 758
+    },
+    {
+      "name": "Midtre Gjøvåg",
+      "otherNames": [
+        "Nigar",
+        "Midt-Gjøvåg"
+      ],
+      "pageNumber": 768
+    },
+    {
+      "name": "Søndre Gjøvåg",
+      "otherNames": [
+        "Søra-Gjøvåg"
+      ],
+      "pageNumber": 779
+    }
+  ]
+}

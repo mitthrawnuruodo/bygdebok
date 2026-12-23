@@ -1,0 +1,232 @@
+{
+  "id": "tysnes-4",
+  "title": "Tysnes 4: Gards- og ættesoge",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018030748120",
+  "area": "Tysnes",
+  "author": "Ernst Berge Drange",
+  "about": "Sidetallene viser til delen om folka på hver gård. Omtalen av selve gården står like foran.",
+  "yearReleased": 1991,
+  "pageOffset": 5,
+  "indexPage": 4,
+  "farms": [
+    {
+      "name": "Hovland",
+      "about": "Med Sande. Tida fra 1800 står fra s. 68.",
+      "pageNumber": 55
+    },
+    {
+      "name": "Sande",
+      "about": "Se Hovland.",
+      "pageNumber": 55
+    },
+    {
+      "name": "Nymark",
+      "pageNumber": 96
+    },
+    {
+      "name": "Tveit",
+      "about": "På Hovlandsstrando.",
+      "pageNumber": 123
+    },
+    {
+      "name": "Myklebust",
+      "pageNumber": 150
+    },
+    {
+      "name": "Li",
+      "pageNumber": 173
+    },
+    {
+      "name": "Årbakka",
+      "pageNumber": 196
+    },
+    {
+      "name": "Meland",
+      "pageNumber": 217
+    },
+    {
+      "name": "Øvre Våge",
+      "otherNames": [
+        "Øvravåge"
+      ],
+      "pageNumber": 268
+    },
+    {
+      "name": "Midtre Våge",
+      "otherNames": [
+        "Midtvåge"
+      ],
+      "pageNumber": 277
+    },
+    {
+      "name": "Nedre Våge",
+      "otherNames": [
+        "Neravåge"
+      ],
+      "pageNumber": 288
+    },
+    {
+      "name": "Berge",
+      "pageNumber": 309
+    },
+    {
+      "name": "Vattedal",
+      "pageNumber": 338
+    },
+    {
+      "name": "Vatterøyo",
+      "pageNumber": 350
+    },
+    {
+      "name": "Nesthus",
+      "pageNumber": 353
+    },
+    {
+      "name": "Medalen",
+      "pageNumber": 358
+    },
+    {
+      "name": "Skjolda",
+      "pageNumber": 372
+    },
+    {
+      "name": "Solheim",
+      "pageNumber": 385
+    },
+    {
+      "name": "Kletta",
+      "pageNumber": 402
+    },
+    {
+      "name": "Brekke",
+      "pageNumber": 412
+    },
+    {
+      "name": "Singelseter",
+      "pageNumber": 426
+    },
+    {
+      "name": "Singelstad",
+      "pageNumber": 430
+    },
+    {
+      "name": "Skartveit",
+      "pageNumber": 442
+    },
+    {
+      "name": "Onarheim",
+      "pageNumber": 486
+    },
+    {
+      "name": "Kvitavollsneset",
+      "pageNumber": 525
+    },
+    {
+      "name": "Storesetre",
+      "pageNumber": 533
+    },
+    {
+      "name": "Elsåker",
+      "otherNames": [
+        "Alsaker"
+      ],
+      "pageNumber": 554
+    },
+    {
+      "name": "Sørtveit",
+      "about": "Ødegård under Langeland.",
+      "pageNumber": 573
+    },
+    {
+      "name": "Langeland",
+      "pageNumber": 584
+    },
+    {
+      "name": "Flakka",
+      "pageNumber": 610
+    },
+    {
+      "name": "Skaten",
+      "pageNumber": 623
+    },
+    {
+      "name": "Sletteskogen",
+      "pageNumber": 638
+    },
+    {
+      "name": "Skorpetveit",
+      "pageNumber": 652
+    },
+    {
+      "name": "Hetleli",
+      "pageNumber": 666
+    },
+    {
+      "name": "Skjellevik",
+      "pageNumber": 681
+    },
+    {
+      "name": "Hornenes",
+      "otherNames": [
+        "Hodnaneset"
+      ],
+      "pageNumber": 699
+    },
+    {
+      "name": "Øvre Laukhamar",
+      "otherNames": [
+        "Øvra-Laukhamar"
+      ],
+      "pageNumber": 719
+    },
+    {
+      "name": "Nedre Laukhamar",
+      "otherNames": [
+        "Nera-Laukhamar"
+      ],
+      "pageNumber": 723
+    },
+    {
+      "name": "Skorpo",
+      "pageNumber": 737
+    },
+    {
+      "name": "Flornes",
+      "pageNumber": 756
+    },
+    {
+      "name": "Barmen",
+      "pageNumber": 771
+    },
+    {
+      "name": "Espevik",
+      "pageNumber": 783
+    },
+    {
+      "name": "Seløyo",
+      "pageNumber": 798
+    },
+    {
+      "name": "Ånuglo",
+      "pageNumber": 816
+    },
+    {
+      "name": "Nedre Hamarhaug",
+      "otherNames": [
+        "Nera-Hamarhaug"
+      ],
+      "pageNumber": 827
+    },
+    {
+      "name": "Øvre Hamarhaug",
+      "otherNames": [
+        "Øvra-Hamarhaug"
+      ],
+      "pageNumber": 830
+    },
+    {
+      "name": "Stussvikjo",
+      "pageNumber": 837
+    }
+  ]
+}

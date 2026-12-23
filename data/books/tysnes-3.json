@@ -1,0 +1,240 @@
+{
+  "id": "tysnes-3",
+  "title": "Tysnes 3: Gards- og ættesoge",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018030748113",
+  "area": "Tysnes",
+  "author": "Ernst Berge Drange",
+  "about": "Sidetallene viser til delen om folka på hver gård. Omtalen av selve gården står like foran.",
+  "yearReleased": 1989,
+  "pageOffset": 3,
+  "indexPage": 4,
+  "farms": [
+    {
+      "name": "Søndre Grøteid",
+      "otherNames": [
+        "Søra-Grøtei"
+      ],
+      "pageNumber": 28
+    },
+    {
+      "name": "Nordre Grøteid",
+      "otherNames": [
+        "Nora-Grøtei"
+      ],
+      "pageNumber": 32
+    },
+    {
+      "name": "Tegland",
+      "pageNumber": 51
+    },
+    {
+      "name": "Ytre Ve",
+      "otherNames": [
+        "Ytra-Ve"
+      ],
+      "pageNumber": 85
+    },
+    {
+      "name": "Indre Ve",
+      "otherNames": [
+        "Indra-Ve"
+      ],
+      "pageNumber": 103
+    },
+    {
+      "name": "Lande",
+      "pageNumber": 122
+    },
+    {
+      "name": "Nedre Dalland",
+      "otherNames": [
+        "Nera-Dalland"
+      ],
+      "pageNumber": 152
+    },
+    {
+      "name": "Øvre Dalland",
+      "otherNames": [
+        "Øvra-Dalland"
+      ],
+      "pageNumber": 163
+    },
+    {
+      "name": "Våge",
+      "pageNumber": 191
+    },
+    {
+      "name": "Nedre Gjerstad",
+      "otherNames": [
+        "Nera-Gjerstad"
+      ],
+      "pageNumber": 252
+    },
+    {
+      "name": "Øvre Gjerstad",
+      "otherNames": [
+        "Øvra-Gjerstad"
+      ],
+      "pageNumber": 265
+    },
+    {
+      "name": "Store Gjersvik",
+      "otherNames": [
+        "Stora-Gjersvik"
+      ],
+      "pageNumber": 299
+    },
+    {
+      "name": "Lille Gjersvik",
+      "otherNames": [
+        "Vetle-Gjersvik"
+      ],
+      "pageNumber": 320
+    },
+    {
+      "name": "Vadla",
+      "pageNumber": 334
+    },
+    {
+      "name": "Tysnes",
+      "pageNumber": 354
+    },
+    {
+      "name": "Store Godøy",
+      "otherNames": [
+        "Gøyo",
+        "Stora-Gøyo"
+      ],
+      "pageNumber": 404
+    },
+    {
+      "name": "Godøysund",
+      "otherNames": [
+        "Gøysundet"
+      ],
+      "pageNumber": 419
+    },
+    {
+      "name": "Lille Godøy",
+      "otherNames": [
+        "Gøyo",
+        "Vetle-Gøyo"
+      ],
+      "pageNumber": 424
+    },
+    {
+      "name": "Skjepavikjo",
+      "pageNumber": 439
+    },
+    {
+      "name": "Kjerafjorden",
+      "pageNumber": 443
+    },
+    {
+      "name": "Heggland",
+      "pageNumber": 462
+    },
+    {
+      "name": "Myrdal",
+      "pageNumber": 494
+    },
+    {
+      "name": "Øvre Humlevik",
+      "otherNames": [
+        "Øvra-Humlevik"
+      ],
+      "pageNumber": 515
+    },
+    {
+      "name": "Hagen",
+      "about": "Under Øvre Humlevik.",
+      "pageNumber": 527
+    },
+    {
+      "name": "Nes",
+      "about": "Under Øvre Humlevik.",
+      "pageNumber": 527
+    },
+    {
+      "name": "Nedre Humlevik",
+      "otherNames": [
+        "Nera-Humlevik"
+      ],
+      "pageNumber": 554
+    },
+    {
+      "name": "Belt",
+      "pageNumber": 565
+    },
+    {
+      "name": "Flatøyo",
+      "pageNumber": 571
+    },
+    {
+      "name": "Grimsland",
+      "pageNumber": 581
+    },
+    {
+      "name": "Nedre Lunde",
+      "otherNames": [
+        "Nera-Lunde"
+      ],
+      "pageNumber": 609
+    },
+    {
+      "name": "Øvre Lunde",
+      "otherNames": [
+        "Øvra-Lunde"
+      ],
+      "pageNumber": 624
+    },
+    {
+      "name": "Bakka",
+      "pageNumber": 646
+    },
+    {
+      "name": "Kattaland",
+      "pageNumber": 655
+    },
+    {
+      "name": "Økland",
+      "about": "I Lundabygdo.",
+      "pageNumber": 666
+    },
+    {
+      "name": "Vevatne",
+      "pageNumber": 684
+    },
+    {
+      "name": "Gripne",
+      "pageNumber": 702
+    },
+    {
+      "name": "Kattanes",
+      "about": "Med Koløyhamn.",
+      "pageNumber": 721
+    },
+    {
+      "name": "Koløyhamn",
+      "about": "Se Kattanes.",
+      "pageNumber": 721
+    },
+    {
+      "name": "Malkenes",
+      "pageNumber": 746
+    },
+    {
+      "name": "Korsneset",
+      "pageNumber": 773
+    },
+    {
+      "name": "Sunda",
+      "about": "I Lundabygdo.",
+      "pageNumber": 786
+    },
+    {
+      "name": "Røen",
+      "pageNumber": 800
+    }
+  ]
+}
