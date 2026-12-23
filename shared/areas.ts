@@ -36,10 +36,10 @@ export const regionAnchor = (name: string) =>
 
 export const FAMILY_BOOKS = 'Slektsbøker';
 
-/** Regions and areas outside any region, together in Norwegian order. Then family books without
+/** Regions, also those without books, and areas outside any region, together in Norwegian order. Then family books without
  * an area, and unknown areas last. */
 export function groupByRegion(books: IndexBook[], regions: Region[] = []): RegionGroup[] {
-  const byRegion = new Map<string, IndexBook[]>();
+  const byRegion = new Map<string, IndexBook[]>(regions.map(({ name }) => [name, []]));
   const others: IndexBook[] = [];
   const families: IndexBook[] = [];
   for (const book of books) {

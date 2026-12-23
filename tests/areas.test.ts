@@ -72,3 +72,11 @@ test('regionAnchor makes a plain id that is safe in an address', () => {
   expect(regionAnchor('Indre Sogn')).toBe('indre-sogn');
   expect(regionAnchor('Slektsbøker')).toBe('slektsboker');
 });
+
+test('a region without books is listed, but not its empty areas', () => {
+  const groups = groupByRegion([book('os', 'Os')], [
+    { name: 'Midhordland', areas: ['Os', 'Sund'] }, { name: 'Nordfjord', areas: ['Stryn'] },
+  ]);
+  expect(groups.map(({ name, areas }) => [name, areas.map(({ area }) => area)]))
+    .toEqual([['Midhordland', ['Os']], ['Nordfjord', []]]);
+});

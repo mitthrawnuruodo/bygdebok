@@ -107,7 +107,7 @@ placeholder. While `treeUrl` is null, the footer shows no tree link. It will lat
 `http://` address; do not rewrite it to https.
 
 `data/site.json` may also have `regions`: `[{ "name": "Sunnfjord", "areas": ["Askvoll", "Fjaler"] }]`.
-A region is a main heading above the areas in the list of all books. Areas are spelled as in the
+A region is a main heading above the areas in the list of all books, shown with "0 bøker" until it has any. Areas are spelled as in the
 books' `area`, and may be listed before they have a book. An area in no region stands on its own.
 The build fails if an area is in two regions. Where an area is split, as Haus is, the books that
 belong elsewhere name their own `region`.
