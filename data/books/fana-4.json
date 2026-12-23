@@ -1,0 +1,499 @@
+{
+  "id": "fana-4",
+  "title": "Fana bygdebok 4: Gards- og ættesoge",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2016061748113",
+  "area": "Fana",
+  "author": "Jacob T. Larsen",
+  "about": "Nytt opplag med rettelser og tilføyelser. Boka kom først ut i 1984.",
+  "yearReleased": 2001,
+  "coverageFrom": 1600,
+  "coverageTo": 1980,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 11,
+  "farms": [
+    {
+      "name": "Øvre Brattland",
+      "pageNumber": 1
+    },
+    {
+      "name": "Nedre Brattland",
+      "pageNumber": 9
+    },
+    {
+      "name": "Søylen",
+      "pageNumber": 17
+    },
+    {
+      "name": "Erdal",
+      "pageNumber": 24
+    },
+    {
+      "name": "Grimen",
+      "pageNumber": 29
+    },
+    {
+      "name": "Helldal",
+      "pageNumber": 34
+    },
+    {
+      "name": "Sædal",
+      "pageNumber": 41
+    },
+    {
+      "name": "Sandal",
+      "pageNumber": 49
+    },
+    {
+      "name": "Tveitarås",
+      "pageNumber": 56
+    },
+    {
+      "name": "Nedre Nattland",
+      "pageNumber": 60
+    },
+    {
+      "name": "Øvre Nattland",
+      "pageNumber": 68
+    },
+    {
+      "name": "Fantoft",
+      "pageNumber": 76
+    },
+    {
+      "name": "Storetveit",
+      "pageNumber": 82
+    },
+    {
+      "name": "Gamlehaugen",
+      "pageNumber": 92
+    },
+    {
+      "name": "Nyhaugen",
+      "pageNumber": 96
+    },
+    {
+      "name": "Fjøsanger",
+      "pageNumber": 101
+    },
+    {
+      "name": "Nygård",
+      "pageNumber": 106
+    },
+    {
+      "name": "Grønnestølen",
+      "pageNumber": 110
+    },
+    {
+      "name": "Kråkenes",
+      "pageNumber": 114
+    },
+    {
+      "name": "Bønes",
+      "pageNumber": 118
+    },
+    {
+      "name": "Straume",
+      "pageNumber": 127
+    },
+    {
+      "name": "Sælen",
+      "pageNumber": 135
+    },
+    {
+      "name": "Nedre Fyllingen",
+      "pageNumber": 148
+    },
+    {
+      "name": "Lynghaugen",
+      "pageNumber": 155
+    },
+    {
+      "name": "Øvre Fyllingen",
+      "pageNumber": 158
+    },
+    {
+      "name": "Helgeplassen",
+      "pageNumber": 165
+    },
+    {
+      "name": "Tjønnen",
+      "pageNumber": 171
+    },
+    {
+      "name": "Knappen",
+      "pageNumber": 175
+    },
+    {
+      "name": "Bjørge",
+      "pageNumber": 180
+    },
+    {
+      "name": "Grimstad",
+      "pageNumber": 186
+    },
+    {
+      "name": "Festerviken",
+      "pageNumber": 195
+    },
+    {
+      "name": "Hope",
+      "pageNumber": 198
+    },
+    {
+      "name": "Hammarsland",
+      "pageNumber": 205
+    },
+    {
+      "name": "Dolvik",
+      "pageNumber": 213
+    },
+    {
+      "name": "Søreide",
+      "pageNumber": 220
+    },
+    {
+      "name": "Nordeide",
+      "pageNumber": 230
+    },
+    {
+      "name": "Haukeland",
+      "pageNumber": 237
+    },
+    {
+      "name": "Søvik",
+      "pageNumber": 245
+    },
+    {
+      "name": "Steinsvik",
+      "pageNumber": 253
+    },
+    {
+      "name": "Skjold",
+      "pageNumber": 260
+    },
+    {
+      "name": "Hop",
+      "pageNumber": 271
+    },
+    {
+      "name": "Nesttun",
+      "pageNumber": 284
+    },
+    {
+      "name": "Midttun",
+      "pageNumber": 290
+    },
+    {
+      "name": "Øvsttun",
+      "pageNumber": 300
+    },
+    {
+      "name": "Nordrevoll",
+      "pageNumber": 309
+    },
+    {
+      "name": "Ulsmåg",
+      "pageNumber": 311
+    },
+    {
+      "name": "Lilletveit",
+      "pageNumber": 316
+    },
+    {
+      "name": "Smørås",
+      "pageNumber": 324
+    },
+    {
+      "name": "Valle",
+      "pageNumber": 331
+    },
+    {
+      "name": "Kirkebirkeland",
+      "pageNumber": 337
+    },
+    {
+      "name": "Milleshaug",
+      "pageNumber": 345
+    },
+    {
+      "name": "Øvre Dyngeland",
+      "pageNumber": 348
+    },
+    {
+      "name": "Nedre Dyngeland",
+      "pageNumber": 354
+    },
+    {
+      "name": "Myrdal",
+      "pageNumber": 360
+    },
+    {
+      "name": "Ljosvoll",
+      "pageNumber": 365
+    },
+    {
+      "name": "Fjellbirkeland",
+      "pageNumber": 369
+    },
+    {
+      "name": "Nedre Totland",
+      "pageNumber": 375
+    },
+    {
+      "name": "Øvre Totland",
+      "pageNumber": 382
+    },
+    {
+      "name": "Riple",
+      "pageNumber": 387
+    },
+    {
+      "name": "Henne",
+      "pageNumber": 393
+    },
+    {
+      "name": "Gimmeland",
+      "pageNumber": 400
+    },
+    {
+      "name": "Frotveit",
+      "pageNumber": 406
+    },
+    {
+      "name": "Bontveit",
+      "pageNumber": 411
+    },
+    {
+      "name": "Øvstebø",
+      "pageNumber": 416
+    },
+    {
+      "name": "Lund",
+      "pageNumber": 421
+    },
+    {
+      "name": "Haugsdal",
+      "pageNumber": 427
+    },
+    {
+      "name": "Samdal",
+      "pageNumber": 432
+    },
+    {
+      "name": "Håland",
+      "pageNumber": 441
+    },
+    {
+      "name": "Fjelltveit",
+      "pageNumber": 446
+    },
+    {
+      "name": "Haugland",
+      "pageNumber": 453
+    },
+    {
+      "name": "Engevik",
+      "pageNumber": 460
+    },
+    {
+      "name": "Lyngbø",
+      "pageNumber": 463
+    },
+    {
+      "name": "Bahus",
+      "pageNumber": 467
+    },
+    {
+      "name": "Fortunet",
+      "pageNumber": 472
+    },
+    {
+      "name": "Austevoll",
+      "pageNumber": 477
+    },
+    {
+      "name": "Almeland",
+      "pageNumber": 482
+    },
+    {
+      "name": "Kaland",
+      "pageNumber": 488
+    },
+    {
+      "name": "Smådalen",
+      "pageNumber": 494
+    },
+    {
+      "name": "Nedre Sandven",
+      "pageNumber": 497
+    },
+    {
+      "name": "Stige",
+      "pageNumber": 502
+    },
+    {
+      "name": "Øvre Sandven",
+      "pageNumber": 506
+    },
+    {
+      "name": "Hatlestad",
+      "pageNumber": 511
+    },
+    {
+      "name": "Indre Hamre",
+      "pageNumber": 520
+    },
+    {
+      "name": "Ytre Hamre",
+      "pageNumber": 527
+    },
+    {
+      "name": "Kismul",
+      "pageNumber": 534
+    },
+    {
+      "name": "Sæle",
+      "pageNumber": 540
+    },
+    {
+      "name": "Apeltun",
+      "pageNumber": 545
+    },
+    {
+      "name": "Nøttveit",
+      "pageNumber": 549
+    },
+    {
+      "name": "Øvre Titlestad",
+      "pageNumber": 554
+    },
+    {
+      "name": "Nedre Titlestad",
+      "pageNumber": 560
+    },
+    {
+      "name": "Sagstad",
+      "pageNumber": 567
+    },
+    {
+      "name": "Nordvik",
+      "pageNumber": 571
+    },
+    {
+      "name": "Krokeide",
+      "pageNumber": 581
+    },
+    {
+      "name": "Rød",
+      "pageNumber": 599
+    },
+    {
+      "name": "Salbu",
+      "pageNumber": 607
+    },
+    {
+      "name": "Fana",
+      "pageNumber": 613
+    },
+    {
+      "name": "Stend",
+      "pageNumber": 625
+    },
+    {
+      "name": "Hordnes",
+      "pageNumber": 637
+    },
+    {
+      "name": "Grimseid",
+      "pageNumber": 648
+    },
+    {
+      "name": "Mildestveit",
+      "pageNumber": 653
+    },
+    {
+      "name": "Vågsbø",
+      "pageNumber": 658
+    },
+    {
+      "name": "Store Milde",
+      "pageNumber": 662
+    },
+    {
+      "name": "Litle Milde",
+      "pageNumber": 672
+    },
+    {
+      "name": "Skipeneset",
+      "pageNumber": 678
+    },
+    {
+      "name": "Søre Hjellestad",
+      "pageNumber": 683
+    },
+    {
+      "name": "Nore Hjellestad",
+      "pageNumber": 694
+    },
+    {
+      "name": "Espeland",
+      "pageNumber": 705
+    },
+    {
+      "name": "Sletten",
+      "pageNumber": 718
+    },
+    {
+      "name": "Flesland",
+      "pageNumber": 724
+    },
+    {
+      "name": "Lønningen",
+      "pageNumber": 734
+    },
+    {
+      "name": "Liland",
+      "pageNumber": 742
+    },
+    {
+      "name": "Ådland",
+      "pageNumber": 751
+    },
+    {
+      "name": "Nedre Birkeland",
+      "pageNumber": 759
+    },
+    {
+      "name": "Øvre Birkeland",
+      "pageNumber": 768
+    },
+    {
+      "name": "Skage",
+      "pageNumber": 777
+    },
+    {
+      "name": "Håvardstun",
+      "pageNumber": 787
+    },
+    {
+      "name": "Ytre Midttun",
+      "pageNumber": 793
+    },
+    {
+      "name": "Skeie",
+      "pageNumber": 801
+    },
+    {
+      "name": "Rå",
+      "pageNumber": 807
+    },
+    {
+      "name": "Sørås",
+      "pageNumber": 818
+    },
+    {
+      "name": "Nordås",
+      "pageNumber": 824
+    }
+  ]
+}
