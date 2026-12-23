@@ -1,0 +1,307 @@
+{
+  "id": "os-2",
+  "title": "Os: eit utsyn over Osbygdi frå gamall tid til no. 2: Gards- og ættesoga",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2008041500042",
+  "pageOffset": 1,
+  "indexPage": 5,
+  "farms": [
+    {
+      "name": "Åsen",
+      "pageNumber": 258
+    },
+    {
+      "name": "Askvik",
+      "pageNumber": 313
+    },
+    {
+      "name": "Balland",
+      "pageNumber": 305
+    },
+    {
+      "name": "Bjoarvik",
+      "pageNumber": 273
+    },
+    {
+      "name": "Bøsæter",
+      "pageNumber": 99
+    },
+    {
+      "name": "Indre Drange",
+      "pageNumber": 277
+    },
+    {
+      "name": "Ytre Drange",
+      "pageNumber": 287
+    },
+    {
+      "name": "Forstrønen",
+      "pageNumber": 334
+    },
+    {
+      "name": "Gåssand",
+      "pageNumber": 103
+    },
+    {
+      "name": "Haukeland",
+      "pageNumber": 122
+    },
+    {
+      "name": "Holen",
+      "pageNumber": 197
+    },
+    {
+      "name": "Kalvetræ",
+      "pageNumber": 201
+    },
+    {
+      "name": "Kvalesund",
+      "pageNumber": 481
+    },
+    {
+      "name": "Lepsøy",
+      "pageNumber": 453
+    },
+    {
+      "name": "Lysekloster",
+      "pageNumber": 179
+    },
+    {
+      "name": "Lysøy",
+      "pageNumber": 231
+    },
+    {
+      "name": "Nordstraumen",
+      "pageNumber": 216
+    },
+    {
+      "name": "Nordstrønen",
+      "pageNumber": 347
+    },
+    {
+      "name": "Røttingen",
+      "pageNumber": 397
+    },
+    {
+      "name": "Røykenes",
+      "pageNumber": 115
+    },
+    {
+      "name": "Salbuvik",
+      "pageNumber": 266
+    },
+    {
+      "name": "Sanden",
+      "pageNumber": 130
+    },
+    {
+      "name": "Sjøbøen",
+      "pageNumber": 205
+    },
+    {
+      "name": "Sperrevik",
+      "pageNumber": 222
+    },
+    {
+      "name": "Sundøy",
+      "pageNumber": 433
+    },
+    {
+      "name": "Sælen",
+      "pageNumber": 136
+    },
+    {
+      "name": "Søfteland",
+      "pageNumber": 146
+    },
+    {
+      "name": "Sørstraumen",
+      "pageNumber": 210
+    },
+    {
+      "name": "Sørstrønen",
+      "pageNumber": 375
+    },
+    {
+      "name": "Søvik",
+      "pageNumber": 237
+    },
+    {
+      "name": "Tømmernes",
+      "pageNumber": 110
+    },
+    {
+      "name": "Økland",
+      "pageNumber": 342
+    },
+    {
+      "name": "Bergstø",
+      "about": "Se Søfteland.",
+      "pageNumber": 146
+    },
+    {
+      "name": "Bjørnarøy",
+      "about": "Se Lepsøy.",
+      "pageNumber": 453
+    },
+    {
+      "name": "Bratholmen",
+      "about": "Se Lepsøy.",
+      "pageNumber": 453
+    },
+    {
+      "name": "Bratholmen",
+      "about": "Se Røttingen.",
+      "pageNumber": 397
+    },
+    {
+      "name": "Bremsholmen",
+      "about": "Se Lepsøy.",
+      "pageNumber": 453
+    },
+    {
+      "name": "Bruarøy",
+      "about": "Se Røttingen.",
+      "pageNumber": 397
+    },
+    {
+      "name": "Buena",
+      "about": "Se Søvik.",
+      "pageNumber": 237
+    },
+    {
+      "name": "Eidsvik",
+      "about": "Se Ytre Drange.",
+      "pageNumber": 287
+    },
+    {
+      "name": "Eikhaug",
+      "about": "Se Søfteland.",
+      "pageNumber": 146
+    },
+    {
+      "name": "Flatøy",
+      "about": "Se Forstrønen.",
+      "pageNumber": 334
+    },
+    {
+      "name": "Garvik",
+      "about": "Se Balland.",
+      "pageNumber": 305
+    },
+    {
+      "name": "Gjeitarøy",
+      "about": "Se Lepsøy.",
+      "pageNumber": 453
+    },
+    {
+      "name": "Hatlelid",
+      "about": "Se Bøsæter.",
+      "pageNumber": 99
+    },
+    {
+      "name": "Hildershamn",
+      "about": "Se Askvik.",
+      "pageNumber": 313
+    },
+    {
+      "name": "Holelien",
+      "about": "Se Holen.",
+      "pageNumber": 197
+    },
+    {
+      "name": "Høyspolen",
+      "about": "Se Lysekloster.",
+      "pageNumber": 179
+    },
+    {
+      "name": "Jonsholmen",
+      "about": "Se Lysøy.",
+      "pageNumber": 231
+    },
+    {
+      "name": "Kampen",
+      "about": "Se Røykenes.",
+      "pageNumber": 115
+    },
+    {
+      "name": "Kollen",
+      "about": "Se Indre Drange.",
+      "pageNumber": 277
+    },
+    {
+      "name": "Leirvåg",
+      "about": "Se Sperrevik.",
+      "pageNumber": 222
+    },
+    {
+      "name": "Litlestraumen",
+      "about": "Se Søfteland. Også omtalt under Hjelle i band III.",
+      "pageNumber": 146
+    },
+    {
+      "name": "Raudlidi",
+      "about": "Se Bøsæter.",
+      "pageNumber": 99
+    },
+    {
+      "name": "Rindedalen",
+      "about": "Se Lysekloster.",
+      "pageNumber": 179
+    },
+    {
+      "name": "Skorpen",
+      "about": "Se Nordstrønen.",
+      "pageNumber": 347
+    },
+    {
+      "name": "Skotøy",
+      "about": "Se Balland.",
+      "pageNumber": 305
+    },
+    {
+      "name": "Strøneneset",
+      "about": "Se Sørstrønen.",
+      "pageNumber": 375
+    },
+    {
+      "name": "Strønesjøen",
+      "about": "Se Nordstrønen.",
+      "pageNumber": 347
+    },
+    {
+      "name": "Stølshaugen",
+      "about": "Se Røttingen.",
+      "pageNumber": 397
+    },
+    {
+      "name": "Tveitane",
+      "about": "Se Lysekloster.",
+      "pageNumber": 179
+    },
+    {
+      "name": "Utgjerdet",
+      "about": "Se Lysekloster.",
+      "pageNumber": 179
+    },
+    {
+      "name": "Varen",
+      "about": "Se Sørstrønen.",
+      "pageNumber": 375
+    },
+    {
+      "name": "Vasberget",
+      "about": "Se Lysekloster.",
+      "pageNumber": 179
+    },
+    {
+      "name": "Vedholmen",
+      "about": "Se Røttingen.",
+      "pageNumber": 397
+    },
+    {
+      "name": "Vollen",
+      "about": "Se Søfteland.",
+      "pageNumber": 146
+    }
+  ]
+}
