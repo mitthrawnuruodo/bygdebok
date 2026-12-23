@@ -1,0 +1,167 @@
+{
+  "id": "ullensvang-1936",
+  "title": "Ættar-bok for Udlesvang",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2016092948076",
+  "area": "Ullensvang",
+  "author": "Aam. K. Bu",
+  "about": "Slektstavler for hver gård, i alfabetisk rekkefølge. Olav Kolltveit brukte Bus ættarbøker som kilde, og de har med barn som døde unge og er utelatt hos ham. Aga og Bleiæ går tilbake til 1200-tallet. Boka er skannet sammen med Ættar-bok for Ulvik, som begynner omtrent midt i skanningen.",
+  "yearReleased": 1936,
+  "coverageFrom": 1600,
+  "coverageTo": 1920,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 5,
+  "farms": [
+    {
+      "name": "Aakre",
+      "pageNumber": 1
+    },
+    {
+      "name": "Aarhus",
+      "pageNumber": 9
+    },
+    {
+      "name": "Aga",
+      "pageNumber": 12
+    },
+    {
+      "name": "Bleiæ",
+      "pageNumber": 32
+    },
+    {
+      "name": "Brannstveit",
+      "pageNumber": 51
+    },
+    {
+      "name": "Brattespæ",
+      "pageNumber": 55
+    },
+    {
+      "name": "Nedre Børvæ",
+      "pageNumber": 59
+    },
+    {
+      "name": "Øvre Børvæ",
+      "pageNumber": 68
+    },
+    {
+      "name": "Eidnes",
+      "pageNumber": 83
+    },
+    {
+      "name": "Ernes",
+      "pageNumber": 88
+    },
+    {
+      "name": "Espæ",
+      "pageNumber": 91
+    },
+    {
+      "name": "Fresvik",
+      "pageNumber": 102
+    },
+    {
+      "name": "Frøynes",
+      "pageNumber": 108
+    },
+    {
+      "name": "Gjertveit",
+      "pageNumber": 112
+    },
+    {
+      "name": "Haustveit",
+      "pageNumber": 114
+    },
+    {
+      "name": "Hedlland",
+      "pageNumber": 121
+    },
+    {
+      "name": "Hovland",
+      "pageNumber": 134
+    },
+    {
+      "name": "Jaastad",
+      "pageNumber": 142
+    },
+    {
+      "name": "Kambastad",
+      "pageNumber": 159
+    },
+    {
+      "name": "Kraakevik",
+      "pageNumber": 164
+    },
+    {
+      "name": "Kvalnes",
+      "pageNumber": 169
+    },
+    {
+      "name": "Kvæstad",
+      "pageNumber": 172
+    },
+    {
+      "name": "Lindvik",
+      "pageNumber": 180
+    },
+    {
+      "name": "Lofthus",
+      "pageNumber": 182
+    },
+    {
+      "name": "Moge",
+      "pageNumber": 191
+    },
+    {
+      "name": "Mokastad",
+      "pageNumber": 204
+    },
+    {
+      "name": "Mæland",
+      "pageNumber": 217
+    },
+    {
+      "name": "Naa",
+      "pageNumber": 227
+    },
+    {
+      "name": "Opedal",
+      "pageNumber": 235
+    },
+    {
+      "name": "Reiseter",
+      "pageNumber": 261
+    },
+    {
+      "name": "Rogdaberg",
+      "pageNumber": 270
+    },
+    {
+      "name": "Rogdo",
+      "pageNumber": 273
+    },
+    {
+      "name": "Sandstaa",
+      "pageNumber": 285
+    },
+    {
+      "name": "Seksæ",
+      "pageNumber": 289
+    },
+    {
+      "name": "Skaaltveit",
+      "pageNumber": 313
+    },
+    {
+      "name": "Skjeldaas",
+      "pageNumber": 316
+    },
+    {
+      "name": "Udlesvang",
+      "pageNumber": 318
+    },
+    {
+      "name": "Veluro",
+      "pageNumber": 328
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "id": "kinsarvik-1931",
+  "title": "Ættar-bok for Kinsarvik",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2012032124020",
+  "area": "Ullensvang",
+  "author": "Aam. K. Bu",
+  "about": "Slektstavler for hver gård, i alfabetisk rekkefølge. Olav Kolltveit brukte Bus ættarbøker som kilde, og de har med barn som døde unge og er utelatt hos ham.",
+  "yearReleased": 1931,
+  "coverageFrom": 1600,
+  "coverageTo": 1920,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Årekol",
+      "pageNumber": 9
+    },
+    {
+      "name": "Alvsåker",
+      "pageNumber": 15
+    },
+    {
+      "name": "Auganes",
+      "pageNumber": 30
+    },
+    {
+      "name": "Beggevik",
+      "pageNumber": 32
+    },
+    {
+      "name": "Berget",
+      "pageNumber": 34
+    },
+    {
+      "name": "Bjotveit",
+      "pageNumber": 35
+    },
+    {
+      "name": "Bråvoll",
+      "pageNumber": 43
+    },
+    {
+      "name": "Bu",
+      "pageNumber": 45
+    },
+    {
+      "name": "Djønne",
+      "pageNumber": 53
+    },
+    {
+      "name": "Gjelæ",
+      "pageNumber": 72
+    },
+    {
+      "name": "Håstabba",
+      "pageNumber": 74
+    },
+    {
+      "name": "Hauso",
+      "pageNumber": 75
+    },
+    {
+      "name": "Hesthamar",
+      "pageNumber": 84
+    },
+    {
+      "name": "Hus",
+      "pageNumber": 90
+    },
+    {
+      "name": "Instanes",
+      "pageNumber": 100
+    },
+    {
+      "name": "Kinsarvik",
+      "pageNumber": 109
+    },
+    {
+      "name": "Kjepso",
+      "pageNumber": 113
+    },
+    {
+      "name": "Kvalvik",
+      "pageNumber": 116
+    },
+    {
+      "name": "Kvandal",
+      "pageNumber": 123
+    },
+    {
+      "name": "Langaseter",
+      "pageNumber": 129
+    },
+    {
+      "name": "Lote",
+      "pageNumber": 138
+    },
+    {
+      "name": "Lussand",
+      "pageNumber": 155
+    },
+    {
+      "name": "Lutro",
+      "pageNumber": 159
+    },
+    {
+      "name": "Midnes",
+      "pageNumber": 170
+    },
+    {
+      "name": "Mæland",
+      "pageNumber": 173
+    },
+    {
+      "name": "Naustflåt",
+      "pageNumber": 176
+    },
+    {
+      "name": "Naustvik",
+      "pageNumber": 178
+    },
+    {
+      "name": "Nes",
+      "pageNumber": 180
+    },
+    {
+      "name": "Indre Råæ",
+      "pageNumber": 182
+    },
+    {
+      "name": "Ytre Råæ",
+      "pageNumber": 183
+    },
+    {
+      "name": "Rateig",
+      "pageNumber": 185
+    },
+    {
+      "name": "Reiseter",
+      "pageNumber": 187
+    },
+    {
+      "name": "Ringøye",
+      "pageNumber": 191
+    },
+    {
+      "name": "Røte",
+      "pageNumber": 199
+    },
+    {
+      "name": "Sandvik",
+      "pageNumber": 203
+    },
+    {
+      "name": "Svarttveit",
+      "pageNumber": 206
+    },
+    {
+      "name": "Tjoflåt",
+      "pageNumber": 211
+    },
+    {
+      "name": "Trones",
+      "pageNumber": 217
+    },
+    {
+      "name": "Tveisme",
+      "pageNumber": 220
+    },
+    {
+      "name": "Tveit",
+      "pageNumber": 226
+    },
+    {
+      "name": "Ulgenes",
+      "pageNumber": 229
+    },
+    {
+      "name": "Ulsnes",
+      "pageNumber": 231
+    },
+    {
+      "name": "Urheim",
+      "pageNumber": 233
+    },
+    {
+      "name": "Utne",
+      "pageNumber": 240
+    },
+    {
+      "name": "Vikane",
+      "pageNumber": 254
+    },
+    {
+      "name": "Vines",
+      "pageNumber": 257
+    },
+    {
+      "name": "Ystanes",
+      "pageNumber": 261
+    }
+  ]
+}

@@ -104,7 +104,8 @@
     ],
     [
       "Prestegård",
-      "Prestegard"
+      "Prestegard",
+      "Prestgaren"
     ],
     [
       "Mjøvatne",
@@ -221,16 +222,136 @@
     [
       "Sandvin",
       "Sandven",
-      "Sandve"
+      "Sandve",
+      "Sandvæ"
     ],
     [
       "Alsaker",
-      "Alsåker"
+      "Alsåker",
+      "Alvsåker"
     ],
     [
       "Råen",
       "Råe",
-      "Råè"
+      "Råè",
+      "Råæ"
+    ],
+    [
+      "Hjøllo",
+      "Hjødlo"
+    ],
+    [
+      "Jøsendal",
+      "Jysendal"
+    ],
+    [
+      "Skjeggedal",
+      "Skjeggadal"
+    ],
+    [
+      "Opheim",
+      "Uppheim"
+    ],
+    [
+      "Vasstun",
+      "Vastun"
+    ],
+    [
+      "Vassvik",
+      "Vasvikjæ"
+    ],
+    [
+      "Vikje",
+      "Vikjæ"
+    ],
+    [
+      "Edna",
+      "Ædna"
+    ],
+    [
+      "Bleie",
+      "Bleiæ"
+    ],
+    [
+      "Brandstveit",
+      "Brannstveit"
+    ],
+    [
+      "Brattespe",
+      "Brattespæ"
+    ],
+    [
+      "Børve",
+      "Børvæ"
+    ],
+    [
+      "Espe",
+      "Espæ"
+    ],
+    [
+      "Helleland",
+      "Hedlland"
+    ],
+    [
+      "Kambestad",
+      "Kambastad"
+    ],
+    [
+      "Kvestad",
+      "Kvæstad"
+    ],
+    [
+      "Måge",
+      "Moge"
+    ],
+    [
+      "Måkestad",
+      "Mokastad"
+    ],
+    [
+      "Sekse",
+      "Seksæ"
+    ],
+    [
+      "Ullensvang",
+      "Udlesvang"
+    ],
+    [
+      "Velure",
+      "Veluro"
+    ],
+    [
+      "Djønno",
+      "Djønne",
+      "Jødno"
+    ],
+    [
+      "Gjelet",
+      "Gjelæ"
+    ],
+    [
+      "Kvanndal",
+      "Kvandal"
+    ],
+    [
+      "Langeseter",
+      "Langaseter"
+    ],
+    [
+      "Naustflot",
+      "Naustflåt"
+    ],
+    [
+      "Ringøy",
+      "Ringøye"
+    ],
+    [
+      "Svartveit",
+      "Svarttveit"
+    ],
+    [
+      "Tjoflot",
+      "Tjoflåt"
     ]
   ]
 }

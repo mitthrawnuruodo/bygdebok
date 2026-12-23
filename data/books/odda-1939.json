@@ -1,0 +1,211 @@
+{
+  "id": "odda-1939",
+  "title": "Ættar-bok for Odda",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2011070805038",
+  "area": "Ullensvang",
+  "author": "Aam. K. Bu",
+  "about": "Slektstavler for hver gård, i alfabetisk rekkefølge. Olav Kolltveit brukte Bus ættarbøker som kilde, og de har med barn som døde unge og er utelatt hos ham.",
+  "yearReleased": 1939,
+  "coverageFrom": 1600,
+  "coverageTo": 1920,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 7,
+  "farms": [
+    {
+      "name": "Aase",
+      "pageNumber": 1
+    },
+    {
+      "name": "Almerket",
+      "pageNumber": 4
+    },
+    {
+      "name": "Berge",
+      "pageNumber": 7
+    },
+    {
+      "name": "Bokko",
+      "pageNumber": 11
+    },
+    {
+      "name": "Brekke",
+      "pageNumber": 16
+    },
+    {
+      "name": "Bru",
+      "pageNumber": 17
+    },
+    {
+      "name": "Buer",
+      "pageNumber": 18
+    },
+    {
+      "name": "Bustetun",
+      "pageNumber": 21
+    },
+    {
+      "name": "Digranes",
+      "pageNumber": 30
+    },
+    {
+      "name": "Eide",
+      "pageNumber": 35
+    },
+    {
+      "name": "Eitrheim",
+      "pageNumber": 41
+    },
+    {
+      "name": "Espeland",
+      "pageNumber": 52
+    },
+    {
+      "name": "Freim",
+      "pageNumber": 54
+    },
+    {
+      "name": "Grønsdal",
+      "pageNumber": 59
+    },
+    {
+      "name": "Heng",
+      "pageNumber": 62
+    },
+    {
+      "name": "Hildal",
+      "pageNumber": 66
+    },
+    {
+      "name": "Hjødlo",
+      "pageNumber": 75
+    },
+    {
+      "name": "Isberg",
+      "pageNumber": 80
+    },
+    {
+      "name": "Jordal",
+      "pageNumber": 83
+    },
+    {
+      "name": "Juve",
+      "pageNumber": 94
+    },
+    {
+      "name": "Jysendal",
+      "pageNumber": 95
+    },
+    {
+      "name": "Kvitno",
+      "pageNumber": 103
+    },
+    {
+      "name": "Låte",
+      "pageNumber": 106
+    },
+    {
+      "name": "Løyning",
+      "pageNumber": 109
+    },
+    {
+      "name": "Mannsåker",
+      "pageNumber": 113
+    },
+    {
+      "name": "Odda",
+      "pageNumber": 119
+    },
+    {
+      "name": "Opoldo",
+      "pageNumber": 124
+    },
+    {
+      "name": "Prestgaren",
+      "pageNumber": 128
+    },
+    {
+      "name": "Ragde",
+      "pageNumber": 132
+    },
+    {
+      "name": "Reinsnos",
+      "pageNumber": 134
+    },
+    {
+      "name": "Sandvæ",
+      "pageNumber": 138
+    },
+    {
+      "name": "Seljestad",
+      "pageNumber": 148
+    },
+    {
+      "name": "Skare",
+      "pageNumber": 155
+    },
+    {
+      "name": "Skjeggadal",
+      "pageNumber": 161
+    },
+    {
+      "name": "Skjelvik",
+      "pageNumber": 164
+    },
+    {
+      "name": "Stana",
+      "pageNumber": 167
+    },
+    {
+      "name": "Strand",
+      "pageNumber": 169
+    },
+    {
+      "name": "Teigen",
+      "pageNumber": 173
+    },
+    {
+      "name": "Tokheim",
+      "pageNumber": 174
+    },
+    {
+      "name": "Torekoven",
+      "pageNumber": 179
+    },
+    {
+      "name": "Tveit",
+      "pageNumber": 181
+    },
+    {
+      "name": "Tyssedal",
+      "pageNumber": 186
+    },
+    {
+      "name": "Uppheim",
+      "pageNumber": 188
+    },
+    {
+      "name": "Vastun",
+      "pageNumber": 193
+    },
+    {
+      "name": "Vasvikjæ",
+      "pageNumber": 195
+    },
+    {
+      "name": "Vetrhus",
+      "pageNumber": 198
+    },
+    {
+      "name": "Vikjæ",
+      "pageNumber": 201
+    },
+    {
+      "name": "Vintertun",
+      "pageNumber": 202
+    },
+    {
+      "name": "Ædna",
+      "pageNumber": 206
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "ulvik-1944",
+  "title": "Ættar-bok for Ulvik",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2016092948076",
+  "area": "Ulvik",
+  "author": "Aam. K. Bu",
+  "about": "Slektstavler for hver gård, i alfabetisk rekkefølge. Bare de to første gårdene er registrert her foreløpig. Boka er skannet sammen med Ættar-bok for Udlesvang og begynner omtrent midt i skanningen, så bruk lenken til Aosheim for å komme rett dit.",
+  "yearReleased": 1944,
+  "pageOffset": 355,
+  "farms": [
+    {
+      "name": "Aosheim",
+      "pageNumber": 1
+    },
+    {
+      "name": "Augnalond",
+      "pageNumber": 3
+    }
+  ]
+}
