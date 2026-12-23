@@ -1,4 +1,4 @@
-import { formatPeriod } from '../shared/periods.ts';
+import { formatShortPeriod } from '../shared/periods.ts';
 import type { IndexBook } from '../shared/types.ts';
 
 export const ISSUES_URL = 'https://github.com/mitthrawnuruodo/bygdebok/issues/new';
@@ -12,4 +12,4 @@ export const searchPath = (query: string) => `/sok?${new URLSearchParams({ q: qu
 
 /** "Os, 1700-1900", leaving out an unknown area. */
 export const areaAndPeriod = (book: IndexBook) =>
-  [book.area, formatPeriod(book)].filter(Boolean).join(', ');
+  [book.area, formatShortPeriod(book)].filter(Boolean).join(', ');

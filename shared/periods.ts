@@ -26,3 +26,8 @@ export function formatPeriod({ coverageFrom, coverageTo, coverageNote }: Coverag
   if (years && coverageNote) return `${years} (${coverageNote})`;
   return years || coverageNote || 'Periode ikke registrert';
 }
+
+/** For lists: the years alone. The note shows only when there are no years. */
+export function formatShortPeriod(coverage: Coverage): string {
+  return formatYears(coverage.coverageFrom, coverage.coverageTo) || formatPeriod(coverage);
+}

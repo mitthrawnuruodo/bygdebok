@@ -1,5 +1,5 @@
 import { expect, test } from 'vitest';
-import { coversAfter1800, coversBefore1800, formatPeriod } from '../shared/periods.ts';
+import { coversAfter1800, coversBefore1800, formatPeriod, formatShortPeriod } from '../shared/periods.ts';
 
 test.each([
   ['spanning 1800', { coverageFrom: 1700, coverageTo: 1900 }, true, true],
@@ -24,4 +24,13 @@ test.each([
   [{ coverageFrom: 1700, coverageNote: 'mest 1800-1900' }, 'fra 1700 (mest 1800-1900)'],
 ])('text: %o is "%s"', (coverage, text) => {
   expect(formatPeriod(coverage)).toBe(text);
+});
+
+test.each([
+  [{ coverageFrom: 1600, coverageTo: 1900, coverageNote: 'omtrentlig' }, '1600-1900'],
+  [{ coverageTo: 1800, coverageNote: 'omtrentlig' }, 'til 1800'],
+  [{ coverageNote: 'mest 1800-1900' }, 'mest 1800-1900'],
+  [{}, 'Periode ikke registrert'],
+])('lists show %o as "%s"', (coverage, text) => {
+  expect(formatShortPeriod(coverage)).toBe(text);
 });

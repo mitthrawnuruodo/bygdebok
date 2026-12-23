@@ -1,6 +1,6 @@
 import { useMemo } from 'react';
 import { Link } from 'react-router';
-import { formatPeriod } from '../../shared/periods.ts';
+import { formatShortPeriod } from '../../shared/periods.ts';
 import type { IndexBook } from '../../shared/types.ts';
 import { useIndex } from '../store.ts';
 import { areaAndPeriod, countFarms } from '../text.ts';
@@ -27,7 +27,7 @@ export function BookList({ books, hideArea = false }: Props) {
         <li key={book.id}>
           <Link className="book-title" to={`/bok/${book.id}`}>{book.title}</Link>
           <p className="meta">
-            {hideArea ? formatPeriod(book) : areaAndPeriod(book)} - {countFarms(farmCounts.get(book.id) ?? 0)}
+            {hideArea ? formatShortPeriod(book) : areaAndPeriod(book)} - {countFarms(farmCounts.get(book.id) ?? 0)}
           </p>
           <AccessNote book={book} />
         </li>
