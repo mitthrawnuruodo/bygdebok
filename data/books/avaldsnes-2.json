@@ -1,0 +1,228 @@
+{
+  "id": "avaldsnes-2",
+  "title": "Bygdebok for Karmøy: Avaldsnes II",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018030748050",
+  "area": "Karmøy",
+  "author": "Arnvid Lillehammer",
+  "about": "Gårdene på fastlandet i gamle Avaldsnes. De østligste ligger i Tysvær. Navneregisteret for begge bind står på s. 481.",
+  "yearReleased": 1993,
+  "coverageFrom": 1600,
+  "coverageTo": 1950,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 3,
+  "indexPage": 5,
+  "farms": [
+    {
+      "name": "Tjoland",
+      "pageNumber": 10
+    },
+    {
+      "name": "Bratthelgeland",
+      "pageNumber": 17
+    },
+    {
+      "name": "Leiravåg",
+      "pageNumber": 28
+    },
+    {
+      "name": "Fosnaneset",
+      "pageNumber": 32
+    },
+    {
+      "name": "Lindøy",
+      "pageNumber": 41
+    },
+    {
+      "name": "Hellevik",
+      "pageNumber": 47
+    },
+    {
+      "name": "Fosen",
+      "pageNumber": 51
+    },
+    {
+      "name": "Våga",
+      "pageNumber": 71
+    },
+    {
+      "name": "Høvring",
+      "pageNumber": 91
+    },
+    {
+      "name": "Gismarvik",
+      "about": "i Tysvær",
+      "pageNumber": 98
+    },
+    {
+      "name": "Håstø",
+      "about": "i Tysvær",
+      "pageNumber": 118
+    },
+    {
+      "name": "Hålå",
+      "about": "i Tysvær",
+      "pageNumber": 124
+    },
+    {
+      "name": "Høye",
+      "about": "i Tysvær",
+      "pageNumber": 130
+    },
+    {
+      "name": "Nordtveit",
+      "about": "i Tysvær",
+      "pageNumber": 152
+    },
+    {
+      "name": "Kallevik",
+      "about": "i Tysvær",
+      "pageNumber": 158
+    },
+    {
+      "name": "Våga",
+      "otherNames": [
+        "Vågabøen"
+      ],
+      "about": "i Tysvær",
+      "pageNumber": 181
+    },
+    {
+      "name": "Stegaberg",
+      "about": "i Tysvær",
+      "pageNumber": 184
+    },
+    {
+      "name": "Sørvåg",
+      "about": "i Tysvær",
+      "pageNumber": 189
+    },
+    {
+      "name": "Stava",
+      "about": "i Tysvær",
+      "pageNumber": 206
+    },
+    {
+      "name": "Skeiseid",
+      "about": "i Tysvær",
+      "pageNumber": 213
+    },
+    {
+      "name": "Frakkagjerd",
+      "about": "i Tysvær",
+      "pageNumber": 223
+    },
+    {
+      "name": "Aksdal",
+      "about": "i Tysvær",
+      "pageNumber": 231
+    },
+    {
+      "name": "Helgeland",
+      "about": "i Tysvær",
+      "pageNumber": 244
+    },
+    {
+      "name": "Fjellet",
+      "about": "i Tysvær",
+      "pageNumber": 251
+    },
+    {
+      "name": "Stakkestad",
+      "about": "i Tysvær",
+      "pageNumber": 256
+    },
+    {
+      "name": "Nesheim",
+      "about": "i Tysvær",
+      "pageNumber": 273
+    },
+    {
+      "name": "Nodland",
+      "otherNames": [
+        "Nådland"
+      ],
+      "about": "i Tysvær",
+      "pageNumber": 281
+    },
+    {
+      "name": "Veim",
+      "about": "i Tysvær",
+      "pageNumber": 294
+    },
+    {
+      "name": "Førre",
+      "otherNames": [
+        "Førde"
+      ],
+      "about": "i Tysvær",
+      "pageNumber": 302
+    },
+    {
+      "name": "Bratthammar",
+      "about": "i Tysvær",
+      "pageNumber": 326
+    },
+    {
+      "name": "Skre",
+      "pageNumber": 329
+    },
+    {
+      "name": "Døle",
+      "pageNumber": 335
+    },
+    {
+      "name": "Eike Nordre",
+      "otherNames": [
+        "Nord-Eikje"
+      ],
+      "pageNumber": 344
+    },
+    {
+      "name": "Eike Søndre",
+      "otherNames": [
+        "Sør-Eikje"
+      ],
+      "pageNumber": 352
+    },
+    {
+      "name": "Kolnes",
+      "pageNumber": 360
+    },
+    {
+      "name": "Aksnes",
+      "pageNumber": 366
+    },
+    {
+      "name": "Myklebust",
+      "pageNumber": 377
+    },
+    {
+      "name": "Mykje",
+      "pageNumber": 397
+    },
+    {
+      "name": "Tuastad",
+      "pageNumber": 421
+    },
+    {
+      "name": "Østhus",
+      "pageNumber": 436
+    },
+    {
+      "name": "Røyksund",
+      "pageNumber": 445
+    },
+    {
+      "name": "Snik",
+      "pageNumber": 454
+    },
+    {
+      "name": "Vormedal",
+      "pageNumber": 463
+    },
+    {
+      "name": "Spannhelgeland",
+      "pageNumber": 468
+    }
+  ]
+}

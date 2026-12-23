@@ -18,7 +18,7 @@ export function letterOf(name: string): string | undefined {
  */
 const QUALIFIERS = [
   'Indre', 'Inste', 'Ytre', 'Ytste', 'Øvre', 'Øvste', 'Nedre', 'Nedste', 'Midtre',
-  'Nord', 'Nordre', 'Nore', 'Sør', 'Søre', 'Søndre', 'Aust', 'Austre', 'Øst', 'Østre', 'Vest', 'Vestre',
+  'Nord', 'Nordre', 'Nore', 'Nora', 'Sør', 'Søre', 'Søra', 'Søndre', 'Aust', 'Austre', 'Øst', 'Østre', 'Vest', 'Vestre',
   'Stor', 'Store', 'Vetle', 'Vesle', 'Litle', 'Lille',
 ].map(fold);
 

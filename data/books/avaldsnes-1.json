@@ -1,0 +1,147 @@
+{
+  "id": "avaldsnes-1",
+  "title": "Bygdebok for Karmøy: Avaldsnes I",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2021011448516",
+  "area": "Karmøy",
+  "author": "Arnvid Lillehammer",
+  "about": "Gårdene på Karmøy-siden av Karmsundet, gnr. 75-102. Navneregisteret for begge bind står i bind II.",
+  "yearReleased": 1991,
+  "coverageFrom": 1600,
+  "coverageTo": 1950,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 3,
+  "indexPage": 5,
+  "farms": [
+    {
+      "name": "Kvalavåg",
+      "pageNumber": 12
+    },
+    {
+      "name": "Vikene",
+      "pageNumber": 36
+    },
+    {
+      "name": "Kalstø",
+      "pageNumber": 42
+    },
+    {
+      "name": "Stoggdal",
+      "pageNumber": 54
+    },
+    {
+      "name": "Visnes",
+      "pageNumber": 58
+    },
+    {
+      "name": "Landanes",
+      "pageNumber": 140
+    },
+    {
+      "name": "Landa",
+      "pageNumber": 151
+    },
+    {
+      "name": "Hinderåker",
+      "pageNumber": 165
+    },
+    {
+      "name": "Skeie",
+      "pageNumber": 195
+    },
+    {
+      "name": "Våge",
+      "pageNumber": 222
+    },
+    {
+      "name": "Uvik",
+      "otherNames": [
+        "Utvik"
+      ],
+      "pageNumber": 240
+    },
+    {
+      "name": "Avaldsnes",
+      "otherNames": [
+        "Prestegarden"
+      ],
+      "pageNumber": 275
+    },
+    {
+      "name": "Nora Velde",
+      "otherNames": [
+        "Nora Velle",
+        "Nora Vedle"
+      ],
+      "pageNumber": 293
+    },
+    {
+      "name": "Søra Velde",
+      "pageNumber": 306
+    },
+    {
+      "name": "Våge Søndre",
+      "otherNames": [
+        "Øygarden"
+      ],
+      "pageNumber": 317
+    },
+    {
+      "name": "Fiskå",
+      "pageNumber": 327
+    },
+    {
+      "name": "Matland",
+      "pageNumber": 337
+    },
+    {
+      "name": "Rygge",
+      "pageNumber": 350
+    },
+    {
+      "name": "Kolstø",
+      "pageNumber": 355
+    },
+    {
+      "name": "Meland",
+      "pageNumber": 383
+    },
+    {
+      "name": "Klafthus",
+      "otherNames": [
+        "Draland"
+      ],
+      "pageNumber": 397
+    },
+    {
+      "name": "Håvik",
+      "pageNumber": 400
+    },
+    {
+      "name": "Ringen",
+      "otherNames": [
+        "Høyevarde"
+      ],
+      "pageNumber": 418
+    },
+    {
+      "name": "Austevik",
+      "pageNumber": 424
+    },
+    {
+      "name": "Vårå",
+      "pageNumber": 440
+    },
+    {
+      "name": "Håland",
+      "pageNumber": 463
+    },
+    {
+      "name": "Helgaberg",
+      "pageNumber": 476
+    },
+    {
+      "name": "Bygnes",
+      "pageNumber": 482
+    }
+  ]
+}
