@@ -1,0 +1,146 @@
+{
+  "id": "kvam-1",
+  "title": "Ættarbok for Kvam 1: Vikøy sokn",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2021091548011",
+  "area": "Kvam",
+  "author": "L. H. Torpe",
+  "about": "Andre utgave, med en del rettelser. Boka kom først ut i 1958. Bind 3 fortsetter fra omkring 1900.",
+  "yearReleased": 1980,
+  "coverageFrom": 1600,
+  "coverageTo": 1900,
+  "coverageNote": "omtrentlig, noe fram til 1950",
+  "pageOffset": 3,
+  "indexPage": 5,
+  "farms": [
+    {
+      "name": "Nedre Aksnes",
+      "pageNumber": 11
+    },
+    {
+      "name": "Øvre Aksnes",
+      "pageNumber": 44
+    },
+    {
+      "name": "Byrkjeland",
+      "about": "i Steinsdalen",
+      "pageNumber": 54
+    },
+    {
+      "name": "Træbakken",
+      "pageNumber": 56
+    },
+    {
+      "name": "Ytre Byrkjeland",
+      "about": "i Prestbygdi",
+      "pageNumber": 86
+    },
+    {
+      "name": "Fonneland",
+      "pageNumber": 94
+    },
+    {
+      "name": "Fosso",
+      "pageNumber": 104
+    },
+    {
+      "name": "Heradstveit",
+      "pageNumber": 114
+    },
+    {
+      "name": "Kaldestad",
+      "pageNumber": 127
+    },
+    {
+      "name": "Lid",
+      "pageNumber": 146
+    },
+    {
+      "name": "Midthus",
+      "pageNumber": 157
+    },
+    {
+      "name": "Mo",
+      "pageNumber": 164
+    },
+    {
+      "name": "Nes",
+      "pageNumber": 196
+    },
+    {
+      "name": "Nesthus",
+      "pageNumber": 201
+    },
+    {
+      "name": "Neteland",
+      "pageNumber": 215
+    },
+    {
+      "name": "Norheim",
+      "pageNumber": 235
+    },
+    {
+      "name": "Reistveit",
+      "pageNumber": 271
+    },
+    {
+      "name": "Rosseland",
+      "pageNumber": 280
+    },
+    {
+      "name": "Sandven",
+      "pageNumber": 300
+    },
+    {
+      "name": "Skeie",
+      "pageNumber": 346
+    },
+    {
+      "name": "Skutlaberg",
+      "pageNumber": 380
+    },
+    {
+      "name": "Skålheim",
+      "pageNumber": 388
+    },
+    {
+      "name": "Steine",
+      "pageNumber": 397
+    },
+    {
+      "name": "Sæleset",
+      "pageNumber": 465
+    },
+    {
+      "name": "Teigen",
+      "pageNumber": 472
+    },
+    {
+      "name": "Tolo",
+      "pageNumber": 475
+    },
+    {
+      "name": "Tveit",
+      "pageNumber": 505
+    },
+    {
+      "name": "Valland",
+      "pageNumber": 520
+    },
+    {
+      "name": "Vangdal",
+      "pageNumber": 547
+    },
+    {
+      "name": "Vikøy",
+      "pageNumber": 564
+    },
+    {
+      "name": "Øvsthus",
+      "pageNumber": 595
+    },
+    {
+      "name": "Århus",
+      "pageNumber": 603
+    }
+  ]
+}

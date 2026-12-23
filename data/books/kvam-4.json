@@ -1,0 +1,196 @@
+{
+  "id": "kvam-4",
+  "title": "Ættarbok for Kvam 4: Øystese sokn",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018112948004",
+  "area": "Kvam",
+  "author": "Ætteboknemnda",
+  "about": "Fortsetter bind 2. Andre utgave. Boka kom først ut i 1973. Rettelser og tillegg til bind 2 står på s. 403.",
+  "yearReleased": 1987,
+  "coverageFrom": 1900,
+  "coverageTo": 1965,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 3,
+  "indexPage": 5,
+  "farms": [
+    {
+      "name": "Børve",
+      "pageNumber": 7
+    },
+    {
+      "name": "Råen",
+      "pageNumber": 31
+    },
+    {
+      "name": "Djønne",
+      "pageNumber": 41
+    },
+    {
+      "name": "Kjosås",
+      "pageNumber": 43
+    },
+    {
+      "name": "Stuve",
+      "pageNumber": 48
+    },
+    {
+      "name": "Mo",
+      "pageNumber": 50
+    },
+    {
+      "name": "Øvre Vik",
+      "pageNumber": 56
+    },
+    {
+      "name": "Nedre Vik",
+      "pageNumber": 77
+    },
+    {
+      "name": "Øystese",
+      "pageNumber": 106
+    },
+    {
+      "name": "Eikelid",
+      "pageNumber": 167
+    },
+    {
+      "name": "Teigland",
+      "pageNumber": 168
+    },
+    {
+      "name": "Soldal",
+      "pageNumber": 170
+    },
+    {
+      "name": "Hovland",
+      "pageNumber": 177
+    },
+    {
+      "name": "Hellestveit",
+      "pageNumber": 181
+    },
+    {
+      "name": "Torpe",
+      "pageNumber": 183
+    },
+    {
+      "name": "Laupsa",
+      "pageNumber": 191
+    },
+    {
+      "name": "Melstveit",
+      "pageNumber": 202
+    },
+    {
+      "name": "Berge",
+      "pageNumber": 204
+    },
+    {
+      "name": "Bergstø",
+      "pageNumber": 211
+    },
+    {
+      "name": "Kvamsøy",
+      "pageNumber": 215
+    },
+    {
+      "name": "Flotve",
+      "pageNumber": 218
+    },
+    {
+      "name": "Rykkje",
+      "pageNumber": 219
+    },
+    {
+      "name": "Stranden",
+      "pageNumber": 231
+    },
+    {
+      "name": "Nygård",
+      "pageNumber": 232
+    },
+    {
+      "name": "Froestad",
+      "pageNumber": 233
+    },
+    {
+      "name": "Skåre",
+      "pageNumber": 238
+    },
+    {
+      "name": "Botnen",
+      "pageNumber": 242
+    },
+    {
+      "name": "Kannikeberg",
+      "pageNumber": 245
+    },
+    {
+      "name": "Flatabø",
+      "pageNumber": 246
+    },
+    {
+      "name": "Skaar",
+      "pageNumber": 248
+    },
+    {
+      "name": "Klyve",
+      "pageNumber": 249
+    },
+    {
+      "name": "Telstø",
+      "pageNumber": 252
+    },
+    {
+      "name": "Fykse",
+      "pageNumber": 254
+    },
+    {
+      "name": "Bjørke",
+      "pageNumber": 262
+    },
+    {
+      "name": "Steinstø",
+      "pageNumber": 266
+    },
+    {
+      "name": "Hjøllo",
+      "pageNumber": 271
+    },
+    {
+      "name": "Fosse",
+      "pageNumber": 272
+    },
+    {
+      "name": "Ytre Ålvik",
+      "pageNumber": 273
+    },
+    {
+      "name": "Tveit",
+      "pageNumber": 282
+    },
+    {
+      "name": "Ålvik",
+      "pageNumber": 288
+    },
+    {
+      "name": "Litletveit",
+      "pageNumber": 387
+    },
+    {
+      "name": "Kjepso",
+      "pageNumber": 391
+    },
+    {
+      "name": "Bjotveit",
+      "pageNumber": 394
+    },
+    {
+      "name": "Storås",
+      "pageNumber": 397
+    },
+    {
+      "name": "Litlås",
+      "pageNumber": 399
+    }
+  ]
+}

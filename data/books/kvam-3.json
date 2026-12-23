@@ -1,0 +1,152 @@
+{
+  "id": "kvam-3",
+  "title": "Ættarbok for Kvam 3: Vikøy sokn",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2017100948124",
+  "area": "Kvam",
+  "author": "Ætteboknemnda",
+  "about": "Fortsetter bind 1. Andre utgave. Boka kom først ut i 1972. Rettelser og tillegg til bind 1 står på s. 374.",
+  "yearReleased": 1987,
+  "coverageFrom": 1900,
+  "coverageTo": 1965,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 3,
+  "indexPage": 5,
+  "farms": [
+    {
+      "name": "Heradstveit",
+      "pageNumber": 9
+    },
+    {
+      "name": "Vangdal",
+      "pageNumber": 13
+    },
+    {
+      "name": "Øvre Aksnes",
+      "pageNumber": 20
+    },
+    {
+      "name": "Nedre Aksnes",
+      "pageNumber": 22
+    },
+    {
+      "name": "Fonneland",
+      "pageNumber": 30
+    },
+    {
+      "name": "Ytre Byrkjeland",
+      "pageNumber": 35
+    },
+    {
+      "name": "Vikøy",
+      "pageNumber": 39
+    },
+    {
+      "name": "Fosso",
+      "pageNumber": 80
+    },
+    {
+      "name": "Tveit",
+      "pageNumber": 84
+    },
+    {
+      "name": "Kaldestad",
+      "pageNumber": 88
+    },
+    {
+      "name": "Sandven",
+      "pageNumber": 98
+    },
+    {
+      "name": "Mo",
+      "pageNumber": 158
+    },
+    {
+      "name": "Reistveit",
+      "pageNumber": 171
+    },
+    {
+      "name": "Træbakken",
+      "pageNumber": 174
+    },
+    {
+      "name": "Nedre Byrkjeland",
+      "pageNumber": 175
+    },
+    {
+      "name": "Øvre Byrkjeland",
+      "pageNumber": 178
+    },
+    {
+      "name": "Neteland",
+      "pageNumber": 183
+    },
+    {
+      "name": "Teigen",
+      "pageNumber": 189
+    },
+    {
+      "name": "Steine",
+      "pageNumber": 191
+    },
+    {
+      "name": "Lid",
+      "pageNumber": 207
+    },
+    {
+      "name": "Skeie",
+      "pageNumber": 215
+    },
+    {
+      "name": "Rosseland",
+      "pageNumber": 222
+    },
+    {
+      "name": "Øvsthus",
+      "pageNumber": 228
+    },
+    {
+      "name": "Midthus",
+      "pageNumber": 233
+    },
+    {
+      "name": "Århus",
+      "pageNumber": 236
+    },
+    {
+      "name": "Nesthus",
+      "pageNumber": 241
+    },
+    {
+      "name": "Skutlaberg",
+      "pageNumber": 246
+    },
+    {
+      "name": "Sæleset",
+      "pageNumber": 248
+    },
+    {
+      "name": "Åsheim",
+      "pageNumber": 250
+    },
+    {
+      "name": "Skålheim",
+      "pageNumber": 253
+    },
+    {
+      "name": "Norheim",
+      "pageNumber": 255
+    },
+    {
+      "name": "Tolo",
+      "pageNumber": 325
+    },
+    {
+      "name": "Valland",
+      "pageNumber": 351
+    },
+    {
+      "name": "Nes",
+      "pageNumber": 370
+    }
+  ]
+}
