@@ -11,7 +11,8 @@ export function AboutPage() {
       <h1>Om registeret</h1>
       <section className="prose">
         <p>
-          {site.siteName} er et register over gårder i bygdebøker. Søk etter et gårdsnavn for å se
+          {site.siteName} er et register over gårder i bygdebøker. Hovedvekten ligger på Vestland
+          fylke, det vil si gamle Hordaland og Sogn og Fjordane. Søk etter et gårdsnavn for å se
           hvilke bøker det står i, og gå rett til siden i den skannede boka hos Nasjonalbiblioteket.
         </p>
         <p>Bøkene ligger ikke her. Registeret inneholder bare navn, sidetall og lenker.</p>
