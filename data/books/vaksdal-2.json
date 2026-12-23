@@ -14,14 +14,17 @@
   "farms": [
     {
       "name": "Børsli",
+      "about": "på Osterøy",
       "pageNumber": 21
     },
     {
       "name": "Blødal",
+      "about": "på Osterøy",
       "pageNumber": 23
     },
     {
       "name": "Blomdal",
+      "about": "på Osterøy",
       "pageNumber": 27
     },
     {
@@ -31,10 +34,12 @@
     },
     {
       "name": "Grøtå",
+      "about": "på Osterøy",
       "pageNumber": 57
     },
     {
       "name": "Fokstad",
+      "about": "på Osterøy",
       "pageNumber": 67
     },
     {

@@ -15,34 +15,42 @@
   "farms": [
     {
       "name": "Veo",
+      "about": "på Osterøy",
       "pageNumber": 17
     },
     {
       "name": "Bukkstein",
+      "about": "på Osterøy",
       "pageNumber": 36
     },
     {
       "name": "Kallvik",
+      "about": "på Osterøy",
       "pageNumber": 50
     },
     {
       "name": "Kallestad",
+      "about": "på Osterøy",
       "pageNumber": 57
     },
     {
       "name": "Mo",
+      "about": "på Osterøy",
       "pageNumber": 68
     },
     {
       "name": "Toskedal",
+      "about": "på Osterøy",
       "pageNumber": 76
     },
     {
       "name": "Grøsvik",
+      "about": "på Osterøy",
       "pageNumber": 92
     },
     {
       "name": "Gammersvik",
+      "about": "på Osterøy",
       "pageNumber": 105
     },
     {
