@@ -17,7 +17,7 @@ export function letterOf(name: string): string | undefined {
  * listed as "Haugland, Indre". Add more here when a book needs them.
  */
 const QUALIFIERS = [
-  'Indre', 'Inste', 'Ytre', 'Ytste', 'Øvre', 'Øvste', 'Nedre', 'Nedste', 'Midtre',
+  'Indre', 'Inste', 'Ytre', 'Ytste', 'Øvre', 'Øvste', 'Nedre', 'Nedste', 'Midtre', 'Midt',
   'Nord', 'Nordre', 'Nore', 'Nora', 'Sør', 'Søre', 'Søra', 'Søndre', 'Aust', 'Austre', 'Øst', 'Østre', 'Vest', 'Vestre',
   'Stor', 'Store', 'Vetle', 'Vesle', 'Litle', 'Lille',
 ].map(fold);

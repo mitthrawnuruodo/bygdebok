@@ -1,0 +1,99 @@
+{
+  "id": "akra",
+  "title": "Bygdebok for Karmøy: Åkra",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2015082448287",
+  "area": "Karmøy",
+  "author": "Arnvid Lillehammer",
+  "about": "Gnr. 1-20 i Karmøy. Register står på s. 649.",
+  "yearReleased": 1980,
+  "coverageFrom": 1600,
+  "coverageTo": 1950,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 3,
+  "indexPage": 5,
+  "farms": [
+    {
+      "name": "Vedøy",
+      "otherNames": [
+        "Salvøynå"
+      ],
+      "pageNumber": 12
+    },
+    {
+      "name": "Sævik",
+      "pageNumber": 28
+    },
+    {
+      "name": "Østhus",
+      "pageNumber": 52
+    },
+    {
+      "name": "Munkejord",
+      "pageNumber": 84
+    },
+    {
+      "name": "Vea",
+      "pageNumber": 126
+    },
+    {
+      "name": "Haringstad",
+      "pageNumber": 156
+    },
+    {
+      "name": "Rangvaldjord",
+      "pageNumber": 169
+    },
+    {
+      "name": "Tangen",
+      "pageNumber": 190
+    },
+    {
+      "name": "Varne",
+      "pageNumber": 203
+    },
+    {
+      "name": "Trælhaug",
+      "pageNumber": 212
+    },
+    {
+      "name": "Mannes",
+      "pageNumber": 222
+    },
+    {
+      "name": "Sæveland",
+      "pageNumber": 261
+    },
+    {
+      "name": "Tjøsvoll",
+      "pageNumber": 303
+    },
+    {
+      "name": "Årvoll",
+      "pageNumber": 331
+    },
+    {
+      "name": "Åkra",
+      "pageNumber": 341
+    },
+    {
+      "name": "Medhaug",
+      "pageNumber": 476
+    },
+    {
+      "name": "Ådland",
+      "pageNumber": 498
+    },
+    {
+      "name": "Fagerland",
+      "pageNumber": 541
+    },
+    {
+      "name": "Øvre Liknes",
+      "pageNumber": 563
+    },
+    {
+      "name": "Nedre Liknes",
+      "pageNumber": 595
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "id": "skudenes",
+  "title": "Bygdebok for Karmøy: Skudenes og Skudeneshavn",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2015082448204",
+  "area": "Karmøy",
+  "author": "Arnvid Lillehammer",
+  "about": "Gnr. 21-56 i Karmøy, og ladestedet Skudeneshavn. Et tillegg står på s. 840 og register på s. 841.",
+  "yearReleased": 1982,
+  "coverageFrom": 1600,
+  "coverageTo": 1950,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 3,
+  "indexPage": 5,
+  "farms": [
+    {
+      "name": "Stava",
+      "pageNumber": 12
+    },
+    {
+      "name": "Ferkingstad",
+      "pageNumber": 46
+    },
+    {
+      "name": "Nes",
+      "pageNumber": 93
+    },
+    {
+      "name": "Stol",
+      "pageNumber": 106
+    },
+    {
+      "name": "Langåker",
+      "pageNumber": 114
+    },
+    {
+      "name": "Kvilhaug",
+      "pageNumber": 165
+    },
+    {
+      "name": "Kvilhaugsvik",
+      "pageNumber": 186
+    },
+    {
+      "name": "Dyrland",
+      "pageNumber": 196
+    },
+    {
+      "name": "Hemnes",
+      "pageNumber": 206
+    },
+    {
+      "name": "Sandhåland",
+      "pageNumber": 230
+    },
+    {
+      "name": "Haga",
+      "pageNumber": 257
+    },
+    {
+      "name": "Vikra",
+      "pageNumber": 273
+    },
+    {
+      "name": "Sandve",
+      "pageNumber": 300
+    },
+    {
+      "name": "Mjølhus",
+      "pageNumber": 333
+    },
+    {
+      "name": "Austnaberg",
+      "pageNumber": 344
+    },
+    {
+      "name": "Kirkeleite",
+      "pageNumber": 347
+    },
+    {
+      "name": "Li",
+      "pageNumber": 353
+    },
+    {
+      "name": "Syre",
+      "pageNumber": 360
+    },
+    {
+      "name": "Grødheim",
+      "pageNumber": 396
+    },
+    {
+      "name": "Nedre Risdal",
+      "pageNumber": 403
+    },
+    {
+      "name": "Øvre Risdal",
+      "pageNumber": 412
+    },
+    {
+      "name": "Håland",
+      "pageNumber": 424
+    },
+    {
+      "name": "Høynes",
+      "pageNumber": 455
+    },
+    {
+      "name": "Selvåg",
+      "pageNumber": 478
+    },
+    {
+      "name": "Kuvik",
+      "pageNumber": 483
+    },
+    {
+      "name": "Neset",
+      "pageNumber": 489
+    },
+    {
+      "name": "Vik",
+      "pageNumber": 494
+    },
+    {
+      "name": "Hillesland",
+      "pageNumber": 564
+    },
+    {
+      "name": "Heggheim",
+      "pageNumber": 585
+    },
+    {
+      "name": "Falnes prestegard",
+      "pageNumber": 594
+    },
+    {
+      "name": "Nedre Falnes",
+      "pageNumber": 616
+    },
+    {
+      "name": "Skitnadal",
+      "pageNumber": 630
+    },
+    {
+      "name": "Hovdastad",
+      "pageNumber": 640
+    },
+    {
+      "name": "Dale",
+      "pageNumber": 652
+    },
+    {
+      "name": "Tjøstheim",
+      "pageNumber": 673
+    },
+    {
+      "name": "Snørteland",
+      "pageNumber": 688
+    },
+    {
+      "name": "Skudeneshavn",
+      "about": "ladested",
+      "pageNumber": 706
+    }
+  ]
+}

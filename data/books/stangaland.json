@@ -1,0 +1,90 @@
+{
+  "id": "stangaland",
+  "title": "Bygdebok for Karmøy: Stangaland og Kopervik",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2015082448203",
+  "area": "Karmøy",
+  "author": "Arnvid Lillehammer",
+  "about": "Gnr. 60-74 i Karmøy, og ladestedet Kopervik. Register står på s. 600.",
+  "yearReleased": 1985,
+  "coverageFrom": 1600,
+  "coverageTo": 1950,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 5,
+  "indexPage": 5,
+  "farms": [
+    {
+      "name": "Sønnstokko",
+      "otherNames": [
+        "Stokke"
+      ],
+      "pageNumber": 12
+    },
+    {
+      "name": "Midtstokko",
+      "otherNames": [
+        "Melstokko"
+      ],
+      "pageNumber": 57
+    },
+    {
+      "name": "Søndenå",
+      "pageNumber": 90
+    },
+    {
+      "name": "Nordstokko",
+      "pageNumber": 109
+    },
+    {
+      "name": "Stangeland",
+      "pageNumber": 172
+    },
+    {
+      "name": "Austrheimsneset",
+      "pageNumber": 225
+    },
+    {
+      "name": "Austrei",
+      "pageNumber": 227
+    },
+    {
+      "name": "Asaldal",
+      "pageNumber": 260
+    },
+    {
+      "name": "Indre Eide",
+      "pageNumber": 265
+    },
+    {
+      "name": "Midt-Eide",
+      "otherNames": [
+        "Øygarden"
+      ],
+      "pageNumber": 298
+    },
+    {
+      "name": "Ytre Eide",
+      "pageNumber": 319
+    },
+    {
+      "name": "Brekke",
+      "pageNumber": 335
+    },
+    {
+      "name": "Skår",
+      "pageNumber": 355
+    },
+    {
+      "name": "Sund",
+      "pageNumber": 372
+    },
+    {
+      "name": "Ytreland",
+      "pageNumber": 398
+    },
+    {
+      "name": "Kopervik",
+      "about": "ladested",
+      "pageNumber": 418
+    }
+  ]
+}

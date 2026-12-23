@@ -1,0 +1,123 @@
+{
+  "id": "torvastad",
+  "title": "Bygdebok for Karmøy: Torvastad",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2016060848211",
+  "area": "Karmøy",
+  "author": "Birger Kjetland",
+  "about": "Redaktør: Arnvid Lillehammer. Moksheim, Norheim og Spanne ligger på fastlandet. Register står på s. 784, rettelser og tillegg på s. 814.",
+  "yearReleased": 1979,
+  "coverageFrom": 1600,
+  "coverageTo": 1950,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 3,
+  "indexPage": 5,
+  "farms": [
+    {
+      "name": "Vikshåland",
+      "pageNumber": 11
+    },
+    {
+      "name": "Nedre Haugo",
+      "pageNumber": 31
+    },
+    {
+      "name": "Øvre Haugo",
+      "pageNumber": 66
+    },
+    {
+      "name": "Stange",
+      "pageNumber": 95
+    },
+    {
+      "name": "Vikingstad",
+      "pageNumber": 134
+    },
+    {
+      "name": "Torvastad",
+      "pageNumber": 180
+    },
+    {
+      "name": "Prestegarden Hovland",
+      "otherNames": [
+        "Hovland"
+      ],
+      "pageNumber": 232
+    },
+    {
+      "name": "Feøy",
+      "otherNames": [
+        "Føynå"
+      ],
+      "pageNumber": 255
+    },
+    {
+      "name": "Grønningen",
+      "pageNumber": 301
+    },
+    {
+      "name": "Sæbø",
+      "pageNumber": 322
+    },
+    {
+      "name": "Skjølingstad",
+      "pageNumber": 333
+    },
+    {
+      "name": "Dale",
+      "pageNumber": 356
+    },
+    {
+      "name": "Håland",
+      "pageNumber": 375
+    },
+    {
+      "name": "Hauske",
+      "pageNumber": 401
+    },
+    {
+      "name": "Osnes",
+      "pageNumber": 433
+    },
+    {
+      "name": "Vibrandsøy",
+      "about": "i Haugesund",
+      "pageNumber": 473
+    },
+    {
+      "name": "Litlasund",
+      "pageNumber": 500
+    },
+    {
+      "name": "Storesund",
+      "pageNumber": 521
+    },
+    {
+      "name": "Gunnarshaug",
+      "pageNumber": 580
+    },
+    {
+      "name": "Nordbø",
+      "pageNumber": 601
+    },
+    {
+      "name": "Øvrabø",
+      "pageNumber": 613
+    },
+    {
+      "name": "Bø",
+      "pageNumber": 638
+    },
+    {
+      "name": "Moksheim",
+      "pageNumber": 683
+    },
+    {
+      "name": "Norheim",
+      "pageNumber": 704
+    },
+    {
+      "name": "Spanne",
+      "pageNumber": 758
+    }
+  ]
+}
