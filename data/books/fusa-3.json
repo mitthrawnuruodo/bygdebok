@@ -1,0 +1,228 @@
+{
+  "id": "fusa-3",
+  "title": "Soga for Fusa, Hålandsdal og Strandvik 3",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018030748543",
+  "area": "Os",
+  "author": "O. B. Skaathun",
+  "about": "Dekker Hålandsdal sokn og første del av Strandvik sokn. Resten av Strandvik står i bind 4.",
+  "yearReleased": 1967,
+  "coverageFrom": 1600,
+  "coverageTo": 1960,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 3,
+  "indexPage": 5,
+  "farms": [
+    {
+      "name": "Ragnhildstveit",
+      "pageNumber": 9
+    },
+    {
+      "name": "Skjelbrei",
+      "pageNumber": 22
+    },
+    {
+      "name": "Ytre Rød",
+      "pageNumber": 29
+    },
+    {
+      "name": "Midtrød",
+      "pageNumber": 39
+    },
+    {
+      "name": "Indre Rød",
+      "pageNumber": 43
+    },
+    {
+      "name": "Håland",
+      "pageNumber": 51
+    },
+    {
+      "name": "Heihilder",
+      "pageNumber": 60
+    },
+    {
+      "name": "Holdhus",
+      "pageNumber": 64
+    },
+    {
+      "name": "Haugarvoll",
+      "pageNumber": 80
+    },
+    {
+      "name": "Berhovda",
+      "pageNumber": 86
+    },
+    {
+      "name": "Kjønn",
+      "pageNumber": 92
+    },
+    {
+      "name": "Bjørndal",
+      "pageNumber": 104
+    },
+    {
+      "name": "Rennesvik",
+      "pageNumber": 124
+    },
+    {
+      "name": "Drageide",
+      "pageNumber": 129
+    },
+    {
+      "name": "Kilen",
+      "pageNumber": 134
+    },
+    {
+      "name": "Tomra",
+      "pageNumber": 141
+    },
+    {
+      "name": "Skogseid",
+      "pageNumber": 154
+    },
+    {
+      "name": "Uglehus",
+      "pageNumber": 178
+    },
+    {
+      "name": "Mehus",
+      "pageNumber": 187
+    },
+    {
+      "name": "Bakka",
+      "pageNumber": 192
+    },
+    {
+      "name": "Teigland",
+      "pageNumber": 196
+    },
+    {
+      "name": "Årra",
+      "about": "Med Mosvoll.",
+      "pageNumber": 209
+    },
+    {
+      "name": "Mosvoll",
+      "about": "Se Årra.",
+      "pageNumber": 209
+    },
+    {
+      "name": "Nedre Bolstad",
+      "pageNumber": 229
+    },
+    {
+      "name": "Brathus",
+      "pageNumber": 251
+    },
+    {
+      "name": "Tveita",
+      "pageNumber": 255
+    },
+    {
+      "name": "Øvre Bolstad",
+      "pageNumber": 262
+    },
+    {
+      "name": "Berge",
+      "pageNumber": 270
+    },
+    {
+      "name": "Berlandstveit",
+      "pageNumber": 277
+    },
+    {
+      "name": "Berland",
+      "pageNumber": 280
+    },
+    {
+      "name": "Solås",
+      "pageNumber": 286
+    },
+    {
+      "name": "Tveitnes",
+      "pageNumber": 292
+    },
+    {
+      "name": "Eide",
+      "pageNumber": 296
+    },
+    {
+      "name": "Åse",
+      "pageNumber": 320
+    },
+    {
+      "name": "Nerhovde",
+      "pageNumber": 329
+    },
+    {
+      "name": "Gjøn",
+      "pageNumber": 338
+    },
+    {
+      "name": "Hammersland",
+      "pageNumber": 367
+    },
+    {
+      "name": "Skòte",
+      "pageNumber": 377
+    },
+    {
+      "name": "Vinnes",
+      "pageNumber": 420
+    },
+    {
+      "name": "Djupvik",
+      "pageNumber": 467
+    },
+    {
+      "name": "Dalland",
+      "pageNumber": 479
+    },
+    {
+      "name": "Rein",
+      "pageNumber": 494
+    },
+    {
+      "name": "Boga",
+      "pageNumber": 499
+    },
+    {
+      "name": "Kvåle",
+      "pageNumber": 505
+    },
+    {
+      "name": "Tuft",
+      "pageNumber": 525
+    },
+    {
+      "name": "Åkre",
+      "pageNumber": 550
+    },
+    {
+      "name": "Lillevik",
+      "pageNumber": 571
+    },
+    {
+      "name": "Storevik",
+      "pageNumber": 591
+    },
+    {
+      "name": "Særvoll",
+      "pageNumber": 608
+    },
+    {
+      "name": "Legland",
+      "pageNumber": 627
+    },
+    {
+      "name": "Hauge",
+      "about": "Med Myro.",
+      "pageNumber": 649
+    },
+    {
+      "name": "Myro",
+      "about": "Se Hauge.",
+      "pageNumber": 649
+    }
+  ]
+}

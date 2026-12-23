@@ -1,0 +1,179 @@
+{
+  "id": "fusa-2",
+  "title": "Soga for Fusa, Hålandsdal og Strandvik 2",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018030748542",
+  "area": "Os",
+  "author": "O. B. Skaathun",
+  "about": "Dekker Fusa sokn.",
+  "yearReleased": 1967,
+  "coverageFrom": 1600,
+  "coverageTo": 1960,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 3,
+  "indexPage": 11,
+  "farms": [
+    {
+      "name": "Bogstrand",
+      "pageNumber": 61
+    },
+    {
+      "name": "Hope",
+      "pageNumber": 73
+    },
+    {
+      "name": "Kolle",
+      "pageNumber": 87
+    },
+    {
+      "name": "Tveit",
+      "pageNumber": 101
+    },
+    {
+      "name": "Vafet",
+      "otherNames": [
+        "Øygard"
+      ],
+      "pageNumber": 112
+    },
+    {
+      "name": "Indre Gangstø",
+      "pageNumber": 119
+    },
+    {
+      "name": "Nedre Boga",
+      "pageNumber": 123
+    },
+    {
+      "name": "Øvre Boga",
+      "pageNumber": 141
+    },
+    {
+      "name": "Gaukstad",
+      "pageNumber": 159
+    },
+    {
+      "name": "Rosvold",
+      "pageNumber": 175
+    },
+    {
+      "name": "Ytre Samnøy",
+      "pageNumber": 187
+    },
+    {
+      "name": "Indre Samnøy",
+      "pageNumber": 195
+    },
+    {
+      "name": "Nordre Holmefjord",
+      "pageNumber": 204
+    },
+    {
+      "name": "Søre Holmefjord",
+      "pageNumber": 220
+    },
+    {
+      "name": "Ådland",
+      "pageNumber": 232
+    },
+    {
+      "name": "Dale",
+      "pageNumber": 260
+    },
+    {
+      "name": "Matland",
+      "pageNumber": 273
+    },
+    {
+      "name": "Havsgard",
+      "pageNumber": 281
+    },
+    {
+      "name": "Helland",
+      "pageNumber": 306
+    },
+    {
+      "name": "Lundarvik",
+      "pageNumber": 329
+    },
+    {
+      "name": "Koldal",
+      "pageNumber": 347
+    },
+    {
+      "name": "Nedre Eikeland",
+      "pageNumber": 363
+    },
+    {
+      "name": "Øvre Eikeland",
+      "pageNumber": 387
+    },
+    {
+      "name": "Austestad",
+      "pageNumber": 406
+    },
+    {
+      "name": "Berge",
+      "pageNumber": 418
+    },
+    {
+      "name": "Vandvik",
+      "pageNumber": 428
+    },
+    {
+      "name": "Kvåle",
+      "pageNumber": 434
+    },
+    {
+      "name": "Bakka",
+      "pageNumber": 440
+    },
+    {
+      "name": "Øvre Gjerdevik",
+      "pageNumber": 453
+    },
+    {
+      "name": "Nedre Gjerdevik",
+      "pageNumber": 463
+    },
+    {
+      "name": "Fusa prestegard",
+      "pageNumber": 471
+    },
+    {
+      "name": "Øpstad",
+      "pageNumber": 491
+    },
+    {
+      "name": "Håland",
+      "pageNumber": 507
+    },
+    {
+      "name": "Opsal",
+      "pageNumber": 510
+    },
+    {
+      "name": "Gjerde",
+      "pageNumber": 527
+    },
+    {
+      "name": "Fòr",
+      "pageNumber": 535
+    },
+    {
+      "name": "Haga",
+      "pageNumber": 557
+    },
+    {
+      "name": "Storli",
+      "pageNumber": 567
+    },
+    {
+      "name": "Litli",
+      "pageNumber": 574
+    },
+    {
+      "name": "Skjørsand",
+      "pageNumber": 580
+    }
+  ]
+}

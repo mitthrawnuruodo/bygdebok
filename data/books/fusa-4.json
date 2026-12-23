@@ -1,0 +1,214 @@
+{
+  "id": "fusa-4",
+  "title": "Soga for Fusa, Hålandsdal og Strandvik 4",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018021529001",
+  "area": "Os",
+  "author": "O. B. Skaathun",
+  "about": "Dekker siste del av Strandvik sokn. Første del står i bind 3. Ættetavler fra s. 639.",
+  "yearReleased": 1967,
+  "coverageFrom": 1600,
+  "coverageTo": 1960,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 3,
+  "indexPage": 5,
+  "farms": [
+    {
+      "name": "Håvik",
+      "pageNumber": 13
+    },
+    {
+      "name": "Ljotåen",
+      "pageNumber": 42
+    },
+    {
+      "name": "Haugen",
+      "pageNumber": 49
+    },
+    {
+      "name": "Sævareid",
+      "pageNumber": 67
+    },
+    {
+      "name": "Henanger",
+      "about": "Med Hjortedal.",
+      "pageNumber": 86
+    },
+    {
+      "name": "Hjortedal",
+      "about": "Se Henanger.",
+      "pageNumber": 86
+    },
+    {
+      "name": "Hatletveit",
+      "pageNumber": 116
+    },
+    {
+      "name": "Markhus",
+      "pageNumber": 140
+    },
+    {
+      "name": "Sandal",
+      "pageNumber": 157
+    },
+    {
+      "name": "Engjavik",
+      "pageNumber": 169
+    },
+    {
+      "name": "Mjånes",
+      "pageNumber": 192
+    },
+    {
+      "name": "Revna",
+      "pageNumber": 204
+    },
+    {
+      "name": "Selsvoll",
+      "pageNumber": 243
+    },
+    {
+      "name": "Russås",
+      "pageNumber": 254
+    },
+    {
+      "name": "Øvre Haga",
+      "pageNumber": 259
+    },
+    {
+      "name": "Nedre Haga",
+      "pageNumber": 272
+    },
+    {
+      "name": "Store Baldersheim",
+      "pageNumber": 299
+    },
+    {
+      "name": "Vesle Baldersheim",
+      "pageNumber": 320
+    },
+    {
+      "name": "Tveit",
+      "about": "Med Skomtveit.",
+      "pageNumber": 330
+    },
+    {
+      "name": "Skomtveit",
+      "about": "Se Tveit.",
+      "pageNumber": 330
+    },
+    {
+      "name": "Sørtveit",
+      "pageNumber": 358
+    },
+    {
+      "name": "Kleppe",
+      "pageNumber": 367
+    },
+    {
+      "name": "Vesle Bårdtveit",
+      "pageNumber": 380
+    },
+    {
+      "name": "Store Bårdtveit",
+      "pageNumber": 383
+    },
+    {
+      "name": "Solvang",
+      "about": "Med Årvik.",
+      "pageNumber": 400
+    },
+    {
+      "name": "Årvik",
+      "about": "Se Solvang.",
+      "pageNumber": 400
+    },
+    {
+      "name": "Femanger",
+      "pageNumber": 423
+    },
+    {
+      "name": "Yddal",
+      "pageNumber": 431
+    },
+    {
+      "name": "Skår",
+      "pageNumber": 439
+    },
+    {
+      "name": "Hjartnes",
+      "pageNumber": 449
+    },
+    {
+      "name": "Nordtveit",
+      "pageNumber": 459
+    },
+    {
+      "name": "Hjartåker",
+      "pageNumber": 489
+    },
+    {
+      "name": "Sundvor",
+      "pageNumber": 509
+    },
+    {
+      "name": "Lygre",
+      "pageNumber": 522
+    },
+    {
+      "name": "Austefjord",
+      "pageNumber": 540
+    },
+    {
+      "name": "Fosså",
+      "pageNumber": 549
+    },
+    {
+      "name": "Sundfjord",
+      "pageNumber": 551
+    },
+    {
+      "name": "Abotnes",
+      "pageNumber": 569
+    },
+    {
+      "name": "Skutlabrotet",
+      "pageNumber": 578
+    },
+    {
+      "name": "Nedre Vågen",
+      "pageNumber": 584
+    },
+    {
+      "name": "Øvre Vågen",
+      "pageNumber": 595
+    },
+    {
+      "name": "Nesbjørgnes",
+      "pageNumber": 603
+    },
+    {
+      "name": "Nesbjørg",
+      "pageNumber": 607
+    },
+    {
+      "name": "Teige",
+      "pageNumber": 615
+    },
+    {
+      "name": "Berge",
+      "pageNumber": 619
+    },
+    {
+      "name": "Bergsvåg",
+      "pageNumber": 625
+    },
+    {
+      "name": "Biskopshavn",
+      "pageNumber": 631
+    },
+    {
+      "name": "Fossåskaret",
+      "pageNumber": 635
+    }
+  ]
+}

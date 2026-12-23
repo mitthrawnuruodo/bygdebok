@@ -29,6 +29,7 @@ test.each([
   ['Øvre Store Vik', ['Øvre Store Vik', 'Store Vik, Øvre']],
   ['Hatvik laksevåg', ['Hatvik laksevåg']],
   ['Vetle-Urdal', ['Vetle-Urdal', 'Urdal, Vetle']],
+  ['Vesle Bårdtveit', ['Vesle Bårdtveit', 'Bårdtveit, Vesle']],
   ['Ytre', ['Ytre']],
   ['Nordstraumen', ['Nordstraumen']],
 ])('%s is listed as %j', (name, names) => expect(listedNames(name)).toEqual(names));
