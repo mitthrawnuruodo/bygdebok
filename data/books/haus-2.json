@@ -5,6 +5,9 @@
   "area": "Haus",
   "author": "Lars Martinusson Ådna",
   "yearReleased": 1959,
+  "coverageFrom": 1600,
+  "coverageTo": 1950,
+  "coverageNote": "omtrentlig",
   "pageOffset": 23,
   "farms": [
     {

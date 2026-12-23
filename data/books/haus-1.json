@@ -6,6 +6,9 @@
   "author": "Lars Martinusson Ådna",
   "about": "Fotografisk opptrykk av utgaven fra 1958.",
   "yearReleased": 1993,
+  "coverageFrom": 1600,
+  "coverageTo": 1950,
+  "coverageNote": "omtrentlig",
   "pageOffset": 19,
   "farms": [
     {
