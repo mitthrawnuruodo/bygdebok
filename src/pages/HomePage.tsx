@@ -1,3 +1,4 @@
+import { compareTitles } from '../../shared/sorting.ts';
 import { BookList } from '../components/BookList.tsx';
 import { LetterStrip } from '../components/LetterStrip.tsx';
 import { SearchForm } from '../components/SearchForm.tsx';
@@ -17,7 +18,7 @@ export function HomePage() {
       </section>
       <section aria-labelledby="boker">
         <h2 id="boker" className="label">Bøker</h2>
-        <BookList books={books} />
+        <BookList books={[...books].sort(compareTitles)} />
       </section>
     </>
   );

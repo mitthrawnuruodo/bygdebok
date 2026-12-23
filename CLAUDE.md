@@ -186,7 +186,7 @@ the start of an alias.
 | `/` | Large search field, letter strip, list of books |
 | `/sok?q=&periode=&sorter=` | Search results |
 | `/bokstav/:letter` | Farm names starting with a letter |
-| `/boker?periode=` | All books, with the period filter |
+| `/boker?periode=` | All books grouped by area, with the period filter |
 | `/bok/:id` | One book and its farms |
 | anything else | "Fant ikke siden", with a link home |
 

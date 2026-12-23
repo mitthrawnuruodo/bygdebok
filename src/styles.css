@@ -374,6 +374,19 @@ section > .label {
   padding-block: 0.5rem 0.875rem;
 }
 
+.area > header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.area h2 {
+  font: 500 1.625rem/1.3 var(--serif);
+}
+
 .name-list li {
   display: flex;
   align-items: center;

@@ -1,4 +1,5 @@
 import { useSearchParams } from 'react-router';
+import { groupByArea } from '../../shared/areas.ts';
 import { BookList } from '../components/BookList.tsx';
 import { OptionLinks } from '../components/OptionLinks.tsx';
 import { inPeriod, periodOptions } from '../periodFilter.ts';
@@ -17,7 +18,15 @@ export function BooksPage() {
         <OptionLinks label="Periode" param="periode" options={periodOptions} />
       </div>
       <p className="count" aria-live="polite">{countBooks(books.length)}</p>
-      {books.length > 0 && <BookList books={books} />}
+      {groupByArea(books).map(({ area, books: inArea }) => (
+        <section key={area ?? ''} className="area">
+          <header>
+            <h2>{area ?? 'Område ikke registrert'}</h2>
+            <span className="count">{countBooks(inArea.length)}</span>
+          </header>
+          <BookList books={inArea} hideArea />
+        </section>
+      ))}
     </>
   );
 }

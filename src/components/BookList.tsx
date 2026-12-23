@@ -1,11 +1,18 @@
 import { useMemo } from 'react';
 import { Link } from 'react-router';
-import { compareTitles } from '../../shared/sorting.ts';
+import { formatPeriod } from '../../shared/periods.ts';
 import type { IndexBook } from '../../shared/types.ts';
 import { useIndex } from '../store.ts';
 import { areaAndPeriod, countFarms } from '../text.ts';
 
-export function BookList({ books }: { books: IndexBook[] }) {
+interface Props {
+  books: IndexBook[];
+  /** Leave out the area where a heading already gives it. */
+  hideArea?: boolean;
+}
+
+/** Lists the books in the order given. */
+export function BookList({ books, hideArea = false }: Props) {
   const { farms } = useIndex();
   const farmCounts = useMemo(() => {
     const counts = new Map<string, number>();
@@ -15,11 +22,11 @@ export function BookList({ books }: { books: IndexBook[] }) {
 
   return (
     <ul className="card book-list">
-      {[...books].sort(compareTitles).map((book) => (
+      {books.map((book) => (
         <li key={book.id}>
           <Link className="book-title" to={`/bok/${book.id}`}>{book.title}</Link>
           <p className="meta">
-            {areaAndPeriod(book)} - {countFarms(farmCounts.get(book.id) ?? 0)}
+            {hideArea ? formatPeriod(book) : areaAndPeriod(book)} - {countFarms(farmCounts.get(book.id) ?? 0)}
           </p>
         </li>
       ))}
