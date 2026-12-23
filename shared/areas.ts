@@ -28,18 +28,30 @@ export interface RegionGroup {
 export const regionOf = (regions: Region[], book: Pick<IndexBook, 'area' | 'region'>) =>
   book.region ?? regions.find(({ areas }) => book.area !== undefined && areas.includes(book.area))?.name;
 
-/** Regions and areas outside any region, together in Norwegian order. Unknown areas last. */
+export const FAMILY_BOOKS = 'Slektsbøker';
+
+/** Regions and areas outside any region, together in Norwegian order. Then family books without
+ * an area, and unknown areas last. */
 export function groupByRegion(books: IndexBook[], regions: Region[] = []): RegionGroup[] {
   const byRegion = new Map<string, IndexBook[]>();
   const others: IndexBook[] = [];
+  const families: IndexBook[] = [];
   for (const book of books) {
     const region = regionOf(regions, book);
-    if (region === undefined) others.push(book);
+    if (book.kind === 'family' && !book.area && !region) families.push(book);
+    else if (region === undefined) others.push(book);
     else byRegion.set(region, [...(byRegion.get(region) ?? []), book]);
   }
-  return [
+  families.sort((a, b) => compareNames(a.title, b.title));
+  const familyGroup = { name: FAMILY_BOOKS, isRegion: false, areas: [{ area: FAMILY_BOOKS, books: families }] };
+  const groups = [
     ...[...byRegion].map(([name, inRegion]) => ({ name, isRegion: true, areas: groupByArea(inRegion) })),
     ...groupByArea(others).map((group) => ({ name: group.area, isRegion: false, areas: [group] })),
   ].sort((a, b) =>
     Number(!a.name) - Number(!b.name) || compareNames(a.name ?? '', b.name ?? ''));
+  if (families.length > 0) {
+    const unknown = groups.findIndex(({ name }) => !name);
+    groups.splice(unknown < 0 ? groups.length : unknown, 0, familyGroup);
+  }
+  return groups;
 }

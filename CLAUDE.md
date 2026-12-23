@@ -69,11 +69,12 @@ Book. Required: `id`, `title`, `nbUrl`, `pageOffset`, `farms`. Everything else i
 | `yearReleased` | integer | Publication year, not the period covered |
 | `coverageFrom`, `coverageTo` | integer or null | Period covered, see below |
 | `coverageNote` | string | For fuzzy cases, for example "mest 1800-1900" |
-| `indexPage` | integer | Printed page number of the book's farm index |
+| `indexPage` | integer | Printed page number of the book's farm index, or of the index of persons in a family book |
 | `indexPageOffsetOverride` | integer | Only where the book's offset does not apply to the farm index |
 | `pageOffset` | integer | Differs from book to book, so it has no default. May be 0 or negative |
 | `available` | boolean | Default true. False: not readable online, so show no scan links |
 | `restricted` | boolean | Default false. True: readers must log in and be granted access by nb.no. Marked "Krever tilgang hos nb.no", links are kept |
+| `kind` | string | Only for books that are not about farms: `history` for a general history or a biography, `family` for a book about one family. Lists leave out the period and the number of farms. A family book without an `area` is listed under "Slektsbøker", after the regions |
 
 Farm. Only `name` is required.
 

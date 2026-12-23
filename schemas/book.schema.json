@@ -65,6 +65,10 @@
       "description": "True if readers must log in and be granted access by nb.no. Default false",
       "type": "boolean"
     },
+    "kind": {
+      "description": "Only for books that are not about farms: \"history\" for a general history or a biography, \"family\" for a book about one family. Lists then leave out the period and the number of farms",
+      "enum": ["history", "family"]
+    },
     "farms": {
       "type": "array",
       "items": { "$ref": "#/definitions/farm" }

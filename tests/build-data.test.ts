@@ -109,3 +109,9 @@ test('parts of a farm are in the book, but not in the index', () => {
   expect(readJson(join(out, bookA)).farms[0].parts).toEqual(parts);
   expect(readJson(join(out, 'index.json')).farms[0]).not.toHaveProperty('parts');
 });
+
+test('the kind of a book is in the index', () => {
+  change(bookA, { kind: 'history' });
+  buildData(data, out);
+  expect(readJson(join(out, 'index.json')).books[0].kind).toBe('history');
+});

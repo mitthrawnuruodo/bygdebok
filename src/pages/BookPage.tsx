@@ -34,13 +34,14 @@ function BookDetails({ book }: { book: IndexBook }) {
   useEffect(() => void loadBook(book.id), [loadBook, book.id]);
   useTitle(book.title);
   const region = regionOf(useIndex().site.regions ?? [], book);
+  const hidePeriod = book.kind && book.coverageFrom == null && book.coverageTo == null && !book.coverageNote;
 
   return (
     <>
       <h1>{book.title}</h1>
       <dl className="book-facts">
         <Fact term="Område">{[book.area, region].filter(Boolean).join(', ') || undefined}</Fact>
-        <Fact term="Periode">{formatPeriod(book)}</Fact>
+        <Fact term="Periode">{hidePeriod ? undefined : formatPeriod(book)}</Fact>
         <Fact term="Forfatter">{book.author}</Fact>
         <Fact term="Utgitt">{book.yearReleased}</Fact>
       </dl>
@@ -51,7 +52,7 @@ function BookDetails({ book }: { book: IndexBook }) {
       {full?.status === 'ready' && (
         <>
           {full.data.about && <p className="about">{full.data.about}</p>}
-          <Farms book={book} farms={full.data.farms} />
+          {(!book.kind || full.data.farms.length > 0) && <Farms book={book} farms={full.data.farms} />}
         </>
       )}
     </>
@@ -76,7 +77,9 @@ function BookLinks({ book }: { book: IndexBook }) {
     <p className="book-links">
       <ExternalLink href={link}>Åpne boka på nb.no</ExternalLink>
       {indexHref && (
-        <ExternalLink href={indexHref}>Åpne gårdsregisteret, s. {book.indexPage}</ExternalLink>
+        <ExternalLink href={indexHref}>
+          Åpne {book.kind === 'family' ? 'personregisteret' : 'gårdsregisteret'}, s. {book.indexPage}
+        </ExternalLink>
       )}
     </p>
   );

@@ -128,6 +128,7 @@ function readBook(form: HTMLFormElement, original: Partial<Book>): Book {
     // The defaults are true and false, so a default is only kept if the file already says so
     available: available.checked ? original.available || undefined : false,
     restricted: restricted.checked || (original.restricted === false ? false : undefined),
+    kind: textOf(form, 'kind'),
   };
   // Farms stay last in the file, also when a field is added
   return { ...withFields(metadata as object, fields), farms } as Book;

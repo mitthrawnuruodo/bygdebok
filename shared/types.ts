@@ -47,6 +47,8 @@ export interface Book {
   available?: boolean;
   /** Readers must apply to nb.no for access. */
   restricted?: boolean;
+  /** Only for books that are not about farms: a general history or biography, or one family. */
+  kind?: 'history' | 'family';
   farms: Farm[];
 }
 

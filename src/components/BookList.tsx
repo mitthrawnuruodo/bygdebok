@@ -26,12 +26,22 @@ export function BookList({ books, hideArea = false }: Props) {
       {books.map((book) => (
         <li key={book.id}>
           <Link className="book-title" to={`/bok/${book.id}`}>{book.title}</Link>
-          <p className="meta">
-            {hideArea ? formatShortPeriod(book) : areaAndPeriod(book)} - {countFarms(farmCounts.get(book.id) ?? 0)}
-          </p>
+          <BookMeta book={book} farmCount={farmCounts.get(book.id) ?? 0} hideArea={hideArea} />
           <AccessNote book={book} />
         </li>
       ))}
     </ul>
+  );
+}
+
+function BookMeta({ book, farmCount, hideArea }: { book: IndexBook; farmCount: number; hideArea: boolean }) {
+  if (book.kind) {
+    const text = book.area ?? (book.kind === 'family' ? 'Slektsbok' : undefined);
+    return hideArea || !text ? null : <p className="meta">{text}</p>;
+  }
+  return (
+    <p className="meta">
+      {hideArea ? formatShortPeriod(book) : areaAndPeriod(book)} - {countFarms(farmCount)}
+    </p>
   );
 }

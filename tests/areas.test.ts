@@ -55,3 +55,15 @@ test('a book can name another region than its area has, so an area can be under 
     ['Sørbygd', [['Vik', ['b']]]],
   ]);
 });
+
+test('family books without an area come after the regions, before unknown areas', () => {
+  const family = (id: string, area?: string) => ({ ...book(id, area), kind: 'family' as const });
+  const books = [book('unknown'), family('b'), family('a'), family('c', 'Vik'), book('os', 'Os')];
+  expect(groupByRegion(books, regions).map(({ name, areas }) =>
+    [name, areas.flatMap(({ books: b }) => b.map(({ id }) => id))])).toEqual([
+    ['Nordbygd', ['c']],
+    ['Os', ['os']],
+    ['Slektsbøker', ['a', 'b']],
+    [undefined, ['unknown']],
+  ]);
+});
