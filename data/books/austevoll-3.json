@@ -1,0 +1,62 @@
+{
+  "id": "austevoll-3",
+  "title": "Austevoll 3: Gard og ætt, tidligere Bekkjarvik kapellsokn",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2007111601075",
+  "area": "Austevoll",
+  "author": "Austevoll redaksjonsnemnd",
+  "about": "Dekker de sørlige delene av Selbjørn og Huftarøy, som hørte til Fitjar fram til 1964. Sidetallene viser til \"Ættesoge\". Omtalen av selve gården står rett foran.",
+  "yearReleased": 1991,
+  "coverageFrom": 1519,
+  "pageOffset": 1,
+  "indexPage": 7,
+  "farms": [
+    {
+      "name": "Otterå",
+      "pageNumber": 30
+    },
+    {
+      "name": "Brekke",
+      "pageNumber": 48
+    },
+    {
+      "name": "Husavik",
+      "pageNumber": 74
+    },
+    {
+      "name": "Vinnes",
+      "pageNumber": 108
+    },
+    {
+      "name": "Blænes",
+      "pageNumber": 183
+    },
+    {
+      "name": "Vik",
+      "pageNumber": 221
+    },
+    {
+      "name": "Uglenes",
+      "pageNumber": 256
+    },
+    {
+      "name": "Søre Drivenes",
+      "pageNumber": 301
+    },
+    {
+      "name": "Bekkjarvik",
+      "pageNumber": 361
+    },
+    {
+      "name": "Sætre",
+      "pageNumber": 389
+    },
+    {
+      "name": "Grasdal",
+      "pageNumber": 397
+    },
+    {
+      "name": "Gauksheim",
+      "pageNumber": 444
+    }
+  ]
+}

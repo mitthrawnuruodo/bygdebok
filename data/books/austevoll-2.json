@@ -1,0 +1,114 @@
+{
+  "id": "austevoll-2",
+  "title": "Austevoll 2: Gard og ætt, Austevoll sokn",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2017063048098",
+  "area": "Austevoll",
+  "author": "Johan Tufteland",
+  "about": "Dekker Austevoll sokn. Sidetallene viser til \"Ættesoge\". Omtalen av selve gården står rett foran.",
+  "yearReleased": 1981,
+  "coverageFrom": 1519,
+  "pageOffset": 3,
+  "indexPage": 5,
+  "farms": [
+    {
+      "name": "Sandtorv med Krosshamn",
+      "pageNumber": 22
+    },
+    {
+      "name": "Hundvåkøy med Skår",
+      "pageNumber": 60
+    },
+    {
+      "name": "Økland",
+      "pageNumber": 87
+    },
+    {
+      "name": "Toranger",
+      "pageNumber": 131
+    },
+    {
+      "name": "Troland",
+      "pageNumber": 182
+    },
+    {
+      "name": "Melingen",
+      "pageNumber": 208
+    },
+    {
+      "name": "Austevoll",
+      "pageNumber": 231
+    },
+    {
+      "name": "Bakholmen med Austre og Vestre Pirholmen",
+      "pageNumber": 266
+    },
+    {
+      "name": "Huftarøy med Haugland",
+      "pageNumber": 291
+    },
+    {
+      "name": "Hufthammar",
+      "pageNumber": 317
+    },
+    {
+      "name": "Birkeland",
+      "pageNumber": 339
+    },
+    {
+      "name": "Storebø med Røstøy, Blåsternes og Notanes",
+      "pageNumber": 392
+    },
+    {
+      "name": "Bjånes med Bjånesøy",
+      "pageNumber": 484
+    },
+    {
+      "name": "Bjelland",
+      "pageNumber": 503
+    },
+    {
+      "name": "Haukanes med Kolbeinshamn",
+      "pageNumber": 523
+    },
+    {
+      "name": "Sandvik",
+      "pageNumber": 554
+    },
+    {
+      "name": "Bratta",
+      "pageNumber": 564
+    },
+    {
+      "name": "Såtendal",
+      "pageNumber": 577
+    },
+    {
+      "name": "Nordeide og Søreide",
+      "pageNumber": 593
+    },
+    {
+      "name": "Naustheller",
+      "pageNumber": 624
+    },
+    {
+      "name": "Vassnes",
+      "pageNumber": 635
+    },
+    {
+      "name": "Heimark",
+      "pageNumber": 650
+    },
+    {
+      "name": "Drøna med Straumøy",
+      "pageNumber": 676
+    },
+    {
+      "name": "Bussesund",
+      "pageNumber": 707
+    },
+    {
+      "name": "Kolbeinsvik med Nauthella",
+      "pageNumber": 718
+    }
+  ]
+}
