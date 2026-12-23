@@ -1,0 +1,332 @@
+{
+  "id": "strandebarm-2",
+  "title": "Strandebarm og Varaldsøy i gamal og ny tid 2: Gards og ættesoga",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2011031120033",
+  "area": "Strandebarm og Varaldsøy",
+  "author": "Anders Næss og Olav Kolltveit",
+  "yearReleased": 1950,
+  "coverageFrom": 1600,
+  "coverageTo": 1940,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 5,
+  "indexPage": 5,
+  "farms": [
+    {
+      "name": "Askesletta",
+      "pageNumber": 171
+    },
+    {
+      "name": "Bakka",
+      "pageNumber": 241
+    },
+    {
+      "name": "Berge",
+      "pageNumber": 314
+    },
+    {
+      "name": "Bergtun",
+      "pageNumber": 14
+    },
+    {
+      "name": "Breievne",
+      "pageNumber": 233
+    },
+    {
+      "name": "Brekke",
+      "pageNumber": 376
+    },
+    {
+      "name": "Nedre Bru",
+      "pageNumber": 295
+    },
+    {
+      "name": "Øvre Bru",
+      "pageNumber": 308
+    },
+    {
+      "name": "Indre Børsheim",
+      "pageNumber": 262
+    },
+    {
+      "name": "Midtre Børsheim",
+      "pageNumber": 256
+    },
+    {
+      "name": "Ytre Børsheim",
+      "pageNumber": 249
+    },
+    {
+      "name": "Byrkjenes",
+      "pageNumber": 406
+    },
+    {
+      "name": "Dysvik",
+      "pageNumber": 182
+    },
+    {
+      "name": "Engjadal",
+      "pageNumber": 380
+    },
+    {
+      "name": "Femsteinevik",
+      "pageNumber": 7
+    },
+    {
+      "name": "Flogedal",
+      "pageNumber": 173
+    },
+    {
+      "name": "Fosse",
+      "pageNumber": 351
+    },
+    {
+      "name": "Furhovda",
+      "pageNumber": 30
+    },
+    {
+      "name": "Gjerde",
+      "about": "I Strandebarm.",
+      "pageNumber": 195
+    },
+    {
+      "name": "Gjerde",
+      "about": "På Varaldsøy.",
+      "pageNumber": 102
+    },
+    {
+      "name": "Gjuvsland",
+      "pageNumber": 110
+    },
+    {
+      "name": "Gravdal",
+      "pageNumber": 22
+    },
+    {
+      "name": "Grønevik",
+      "pageNumber": 9
+    },
+    {
+      "name": "Grøning",
+      "pageNumber": 277
+    },
+    {
+      "name": "Haukanes",
+      "pageNumber": 84
+    },
+    {
+      "name": "Haukås",
+      "about": "På Varaldsøy.",
+      "pageNumber": 133
+    },
+    {
+      "name": "Nedre Haukås",
+      "pageNumber": 396
+    },
+    {
+      "name": "Øvre Haukås",
+      "pageNumber": 392
+    },
+    {
+      "name": "Havn",
+      "pageNumber": 179
+    },
+    {
+      "name": "Hisdalen",
+      "pageNumber": 172
+    },
+    {
+      "name": "Hjartnes",
+      "pageNumber": 442
+    },
+    {
+      "name": "Håbrekke",
+      "pageNumber": 338
+    },
+    {
+      "name": "Ivarhus",
+      "pageNumber": 330
+    },
+    {
+      "name": "Kjeravik",
+      "pageNumber": 163
+    },
+    {
+      "name": "Kolltveit",
+      "pageNumber": 457
+    },
+    {
+      "name": "Kysnes",
+      "pageNumber": 479
+    },
+    {
+      "name": "Lambadal",
+      "pageNumber": 238
+    },
+    {
+      "name": "Leirstein",
+      "pageNumber": 57
+    },
+    {
+      "name": "Linga",
+      "pageNumber": 427
+    },
+    {
+      "name": "Litlafosse",
+      "pageNumber": 410
+    },
+    {
+      "name": "Litlelinga",
+      "pageNumber": 419
+    },
+    {
+      "name": "Ljones",
+      "pageNumber": 465
+    },
+    {
+      "name": "Mundheim",
+      "pageNumber": 35
+    },
+    {
+      "name": "Nedrevåge",
+      "otherNames": [
+        "Nedre Våge"
+      ],
+      "pageNumber": 154
+    },
+    {
+      "name": "Nernes",
+      "pageNumber": 70
+    },
+    {
+      "name": "Nes",
+      "pageNumber": 61
+    },
+    {
+      "name": "Nygard",
+      "pageNumber": 225
+    },
+    {
+      "name": "Indre Oma",
+      "pageNumber": 218
+    },
+    {
+      "name": "Ytre Oma",
+      "pageNumber": 203
+    },
+    {
+      "name": "Risa",
+      "pageNumber": 268
+    },
+    {
+      "name": "Rødi",
+      "pageNumber": 417
+    },
+    {
+      "name": "Røyrvik",
+      "pageNumber": 434
+    },
+    {
+      "name": "Sandvik",
+      "pageNumber": 168
+    },
+    {
+      "name": "Sjuseter",
+      "pageNumber": 390
+    },
+    {
+      "name": "Skjelnes",
+      "pageNumber": 122
+    },
+    {
+      "name": "Skogasel",
+      "pageNumber": 345
+    },
+    {
+      "name": "Solbjørg",
+      "pageNumber": 398
+    },
+    {
+      "name": "Svinland",
+      "pageNumber": 158
+    },
+    {
+      "name": "Tangarås",
+      "pageNumber": 283
+    },
+    {
+      "name": "Tegland",
+      "pageNumber": 176
+    },
+    {
+      "name": "Tordal",
+      "pageNumber": 402
+    },
+    {
+      "name": "Torgeirstveit",
+      "pageNumber": 46
+    },
+    {
+      "name": "Trå",
+      "pageNumber": 149
+    },
+    {
+      "name": "Tufti",
+      "pageNumber": 387
+    },
+    {
+      "name": "Tveit",
+      "about": "I Mundheimsdalen.",
+      "pageNumber": 50
+    },
+    {
+      "name": "Tveit",
+      "about": "I Strandebarm.",
+      "pageNumber": 448
+    },
+    {
+      "name": "Tveit",
+      "about": "På Varaldsøy.",
+      "pageNumber": 138
+    },
+    {
+      "name": "Ugletveit",
+      "pageNumber": 452
+    },
+    {
+      "name": "Vestervik",
+      "pageNumber": 18
+    },
+    {
+      "name": "Viki",
+      "pageNumber": 190
+    },
+    {
+      "name": "Øvre Våge",
+      "pageNumber": 144
+    },
+    {
+      "name": "Øvsthus",
+      "pageNumber": 96
+    },
+    {
+      "name": "Øyarhavn",
+      "pageNumber": 73
+    },
+    {
+      "name": "Øye",
+      "pageNumber": 104
+    },
+    {
+      "name": "Øynateigane",
+      "pageNumber": 82
+    },
+    {
+      "name": "Åkre",
+      "pageNumber": 90
+    },
+    {
+      "name": "Åse",
+      "pageNumber": 228
+    }
+  ]
+}
