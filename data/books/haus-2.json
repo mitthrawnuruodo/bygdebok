@@ -1,0 +1,162 @@
+{
+  "id": "haus-2",
+  "title": "Haus i soga og segn 17, 2: Ætt og æle (ættarbok). Haus sokn",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018030648552",
+  "area": "Haus",
+  "author": "Lars Martinusson Ådna",
+  "yearReleased": 1959,
+  "pageOffset": 23,
+  "farms": [
+    {
+      "name": "Nordre Askeland",
+      "pageNumber": 130
+    },
+    {
+      "name": "Søre Askeland",
+      "pageNumber": 120
+    },
+    {
+      "name": "Blom",
+      "pageNumber": 247
+    },
+    {
+      "name": "Hansdal",
+      "pageNumber": 1
+    },
+    {
+      "name": "Hausvik",
+      "otherNames": [
+        "Haus"
+      ],
+      "pageNumber": 175
+    },
+    {
+      "name": "Hausberg",
+      "pageNumber": 109
+    },
+    {
+      "name": "Havrå",
+      "pageNumber": 260
+    },
+    {
+      "name": "Herland",
+      "pageNumber": 386
+    },
+    {
+      "name": "Holo",
+      "pageNumber": 397
+    },
+    {
+      "name": "Hundhamar",
+      "pageNumber": 238
+    },
+    {
+      "name": "Kaustøl",
+      "pageNumber": 107
+    },
+    {
+      "name": "Kvisti",
+      "pageNumber": 230
+    },
+    {
+      "name": "Midtre Mjelda",
+      "pageNumber": 63
+    },
+    {
+      "name": "Nedre Mjelda",
+      "pageNumber": 81
+    },
+    {
+      "name": "Øvre Mjelda",
+      "pageNumber": 41
+    },
+    {
+      "name": "Risnes",
+      "pageNumber": 330
+    },
+    {
+      "name": "Rivenes",
+      "pageNumber": 165
+    },
+    {
+      "name": "Romslo",
+      "pageNumber": 342
+    },
+    {
+      "name": "Rødland",
+      "pageNumber": 9
+    },
+    {
+      "name": "Skulstad",
+      "pageNumber": 284
+    },
+    {
+      "name": "Indre Songstad",
+      "pageNumber": 369
+    },
+    {
+      "name": "Ytre Songstad",
+      "pageNumber": 380
+    },
+    {
+      "name": "Sundland",
+      "pageNumber": 115
+    },
+    {
+      "name": "Indre Takkvam",
+      "pageNumber": 403
+    },
+    {
+      "name": "Ytre Takkvam",
+      "pageNumber": 414
+    },
+    {
+      "name": "Trengreid",
+      "pageNumber": 308
+    },
+    {
+      "name": "Trengreiddal",
+      "pageNumber": 304
+    },
+    {
+      "name": "Tunes",
+      "pageNumber": 434
+    },
+    {
+      "name": "Tunestveit",
+      "pageNumber": 425
+    },
+    {
+      "name": "Vemmalvik",
+      "pageNumber": 276
+    },
+    {
+      "name": "Nordre Veset",
+      "pageNumber": 22
+    },
+    {
+      "name": "Søre Veset",
+      "pageNumber": 29
+    },
+    {
+      "name": "Vikno",
+      "pageNumber": 216
+    },
+    {
+      "name": "Vinås",
+      "pageNumber": 38
+    },
+    {
+      "name": "Votlo",
+      "pageNumber": 138
+    },
+    {
+      "name": "Åsheim",
+      "pageNumber": 203
+    },
+    {
+      "name": "Øyjord",
+      "pageNumber": 301
+    }
+  ]
+}

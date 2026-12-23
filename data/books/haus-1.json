@@ -1,0 +1,175 @@
+{
+  "id": "haus-1",
+  "title": "Haus i soga og segn 17, 1: Ætt og æle (ættarbok). Gjerstad sokn",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2012022208040",
+  "area": "Haus",
+  "author": "Lars Martinusson Ådna",
+  "about": "Fotografisk opptrykk av utgaven fra 1958.",
+  "yearReleased": 1993,
+  "pageOffset": 19,
+  "farms": [
+    {
+      "name": "Anntun",
+      "pageNumber": 267
+    },
+    {
+      "name": "Austad",
+      "pageNumber": 376
+    },
+    {
+      "name": "Borgo",
+      "pageNumber": 73
+    },
+    {
+      "name": "Byrkjeland",
+      "pageNumber": 262
+    },
+    {
+      "name": "Espevoll",
+      "pageNumber": 398
+    },
+    {
+      "name": "Fitjo",
+      "pageNumber": 162
+    },
+    {
+      "name": "Foksdal",
+      "pageNumber": 173
+    },
+    {
+      "name": "Gjerstad",
+      "pageNumber": 274
+    },
+    {
+      "name": "Greve",
+      "pageNumber": 92
+    },
+    {
+      "name": "Hakenes",
+      "pageNumber": 222
+    },
+    {
+      "name": "Halland",
+      "pageNumber": 17
+    },
+    {
+      "name": "Hartveit",
+      "pageNumber": 325
+    },
+    {
+      "name": "Hatland",
+      "pageNumber": 121
+    },
+    {
+      "name": "Haugo",
+      "pageNumber": 25
+    },
+    {
+      "name": "Hovdo",
+      "pageNumber": 255
+    },
+    {
+      "name": "Kaldeklauv",
+      "pageNumber": 205
+    },
+    {
+      "name": "Kleiveland",
+      "pageNumber": 38
+    },
+    {
+      "name": "Kleppe",
+      "pageNumber": 236
+    },
+    {
+      "name": "Koppen",
+      "pageNumber": 436
+    },
+    {
+      "name": "Kupo",
+      "otherNames": [
+        "Hagebø"
+      ],
+      "pageNumber": 249
+    },
+    {
+      "name": "Litun",
+      "pageNumber": 338
+    },
+    {
+      "name": "Loftås",
+      "pageNumber": 1
+    },
+    {
+      "name": "Lono",
+      "pageNumber": 107
+    },
+    {
+      "name": "Lostad",
+      "pageNumber": 150
+    },
+    {
+      "name": "Mele",
+      "pageNumber": 381
+    },
+    {
+      "name": "Mykjing",
+      "pageNumber": 182
+    },
+    {
+      "name": "Njåstad",
+      "pageNumber": 226
+    },
+    {
+      "name": "Presttun",
+      "pageNumber": 320
+    },
+    {
+      "name": "Revheim",
+      "pageNumber": 54
+    },
+    {
+      "name": "Rongve",
+      "pageNumber": 403
+    },
+    {
+      "name": "Skistad",
+      "pageNumber": 313
+    },
+    {
+      "name": "Skjerping",
+      "pageNumber": 344
+    },
+    {
+      "name": "Skor",
+      "pageNumber": 99
+    },
+    {
+      "name": "Småland",
+      "pageNumber": 9
+    },
+    {
+      "name": "Solbjørg",
+      "pageNumber": 292
+    },
+    {
+      "name": "Tjelland",
+      "pageNumber": 368
+    },
+    {
+      "name": "Tveitarås",
+      "pageNumber": 363
+    },
+    {
+      "name": "Vedo",
+      "pageNumber": 349
+    },
+    {
+      "name": "Vevle",
+      "pageNumber": 419
+    },
+    {
+      "name": "Vevletveit",
+      "pageNumber": 49
+    }
+  ]
+}

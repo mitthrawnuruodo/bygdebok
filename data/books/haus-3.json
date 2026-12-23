@@ -1,0 +1,111 @@
+{
+  "id": "haus-3",
+  "title": "Haus i soga og segn 17, 3: Ætt og æle (ættarbok). Ådna sokn",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2014120826002",
+  "area": "Haus",
+  "author": "Lars Martinusson Ådna",
+  "yearReleased": 1964,
+  "pageOffset": 27,
+  "farms": [
+    {
+      "name": "Audland",
+      "pageNumber": 259
+    },
+    {
+      "name": "Bjørndal",
+      "pageNumber": 241
+    },
+    {
+      "name": "Borgo",
+      "pageNumber": 420
+    },
+    {
+      "name": "Breisteinsli",
+      "pageNumber": 621
+    },
+    {
+      "name": "Espeland",
+      "pageNumber": 184
+    },
+    {
+      "name": "Garnes",
+      "pageNumber": 1
+    },
+    {
+      "name": "Gaupås",
+      "pageNumber": 607
+    },
+    {
+      "name": "Haugland",
+      "pageNumber": 571
+    },
+    {
+      "name": "Haugo",
+      "pageNumber": 400
+    },
+    {
+      "name": "Haukeland",
+      "pageNumber": 313
+    },
+    {
+      "name": "Kvamme",
+      "pageNumber": 545
+    },
+    {
+      "name": "Li",
+      "pageNumber": 295
+    },
+    {
+      "name": "Lono",
+      "pageNumber": 363
+    },
+    {
+      "name": "Minne",
+      "pageNumber": 252
+    },
+    {
+      "name": "Mjeldheim",
+      "pageNumber": 494
+    },
+    {
+      "name": "Neset",
+      "pageNumber": 202
+    },
+    {
+      "name": "Ramsdal",
+      "pageNumber": 234
+    },
+    {
+      "name": "Rødland",
+      "pageNumber": 464
+    },
+    {
+      "name": "Seim",
+      "pageNumber": 54
+    },
+    {
+      "name": "Skåldal",
+      "pageNumber": 225
+    },
+    {
+      "name": "Tångeland",
+      "pageNumber": 447
+    },
+    {
+      "name": "Ytre Ådna",
+      "pageNumber": 522
+    },
+    {
+      "name": "Ådna",
+      "pageNumber": 98
+    },
+    {
+      "name": "Ådnatveit",
+      "pageNumber": 172
+    },
+    {
+      "name": "Åsheim",
+      "pageNumber": 44
+    }
+  ]
+}
