@@ -6,6 +6,9 @@
   "author": "Ernst Berge Drange",
   "about": "Sidetallene viser til delen om folka på hver gård. Omtalen av selve gården står like foran.",
   "yearReleased": 1986,
+  "coverageFrom": 1600,
+  "coverageTo": 1980,
+  "coverageNote": "omtrentlig",
   "pageOffset": 3,
   "indexPage": 4,
   "farms": [
