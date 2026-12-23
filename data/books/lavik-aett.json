@@ -1,0 +1,208 @@
+{
+  "id": "lavik-aett",
+  "title": "Ættebok for Lavik",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2020100248529",
+  "area": "Lavik",
+  "author": "Anders O. Torvund",
+  "about": "Slektene på hver gård i gamle Lavik kommune.",
+  "yearReleased": 1983,
+  "coverageFrom": 1650,
+  "coverageTo": 1980,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 3,
+  "indexPage": 9,
+  "farms": [
+    {
+      "name": "Bekken",
+      "pageNumber": 12
+    },
+    {
+      "name": "Hellebø",
+      "pageNumber": 15
+    },
+    {
+      "name": "Værholm",
+      "pageNumber": 23
+    },
+    {
+      "name": "Lavik",
+      "pageNumber": 30
+    },
+    {
+      "name": "Kvammen",
+      "pageNumber": 53
+    },
+    {
+      "name": "Bosdal",
+      "pageNumber": 63
+    },
+    {
+      "name": "Avedal",
+      "pageNumber": 70
+    },
+    {
+      "name": "Solheim",
+      "pageNumber": 77
+    },
+    {
+      "name": "Strandos",
+      "pageNumber": 81
+    },
+    {
+      "name": "Sørestrand",
+      "pageNumber": 90
+    },
+    {
+      "name": "Nordstrand",
+      "pageNumber": 96
+    },
+    {
+      "name": "Gudmundsos",
+      "pageNumber": 101
+    },
+    {
+      "name": "Bjørkehaug",
+      "pageNumber": 104
+    },
+    {
+      "name": "Stølsbotn",
+      "pageNumber": 107
+    },
+    {
+      "name": "Mølmesdal",
+      "pageNumber": 110
+    },
+    {
+      "name": "Støldal",
+      "pageNumber": 124
+    },
+    {
+      "name": "Kjønås",
+      "pageNumber": 129
+    },
+    {
+      "name": "Indre Hjelmeland",
+      "pageNumber": 132
+    },
+    {
+      "name": "Bilsbakke",
+      "pageNumber": 137
+    },
+    {
+      "name": "Ytre Hjelmeland",
+      "pageNumber": 143
+    },
+    {
+      "name": "Nygård",
+      "pageNumber": 148
+    },
+    {
+      "name": "Baug",
+      "pageNumber": 151
+    },
+    {
+      "name": "Bruås",
+      "pageNumber": 157
+    },
+    {
+      "name": "Bruåsdal",
+      "pageNumber": 165
+    },
+    {
+      "name": "Espevik",
+      "pageNumber": 168
+    },
+    {
+      "name": "Ringreide",
+      "pageNumber": 170
+    },
+    {
+      "name": "Alværa",
+      "pageNumber": 177
+    },
+    {
+      "name": "Rå",
+      "pageNumber": 184
+    },
+    {
+      "name": "Råsberg",
+      "pageNumber": 197
+    },
+    {
+      "name": "Aven",
+      "pageNumber": 201
+    },
+    {
+      "name": "Ytre Torvund",
+      "pageNumber": 211
+    },
+    {
+      "name": "Indre Torvund",
+      "pageNumber": 226
+    },
+    {
+      "name": "Mjelleli",
+      "pageNumber": 243
+    },
+    {
+      "name": "Ytre Norevik",
+      "pageNumber": 250
+    },
+    {
+      "name": "Indre Norevik",
+      "pageNumber": 262
+    },
+    {
+      "name": "Sanden",
+      "pageNumber": 269
+    },
+    {
+      "name": "Fludal",
+      "pageNumber": 269
+    },
+    {
+      "name": "Sørevik",
+      "pageNumber": 274
+    },
+    {
+      "name": "Massnes",
+      "pageNumber": 281
+    },
+    {
+      "name": "Massnesberg",
+      "pageNumber": 288
+    },
+    {
+      "name": "Haukhella",
+      "pageNumber": 290
+    },
+    {
+      "name": "Østerbø",
+      "pageNumber": 293
+    },
+    {
+      "name": "Årnes",
+      "pageNumber": 314
+    },
+    {
+      "name": "Kroken",
+      "pageNumber": 328
+    },
+    {
+      "name": "Brekken",
+      "pageNumber": 333
+    },
+    {
+      "name": "Myren",
+      "pageNumber": 338
+    },
+    {
+      "name": "Indre Trædal",
+      "pageNumber": 345
+    },
+    {
+      "name": "Ytre Trædal",
+      "pageNumber": 350
+    }
+  ]
+}
