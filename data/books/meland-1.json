@@ -1,0 +1,97 @@
+{
+  "id": "meland-1",
+  "title": "Mellom bakkar og berg 1: Gard og ætt i Meland",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018030748122",
+  "area": "Meland",
+  "author": "Geir Kleiveland og Beate Homlong",
+  "about": "Sidetallene viser til delen om folket på hver gård. Omtalen av selve gården står like foran.",
+  "yearReleased": 2004,
+  "coverageFrom": 1600,
+  "coverageTo": 2000,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 3,
+  "indexPage": 6,
+  "farms": [
+    {
+      "name": "Skjelanger",
+      "pageNumber": 33
+    },
+    {
+      "name": "Husebø",
+      "pageNumber": 77
+    },
+    {
+      "name": "Sætre",
+      "pageNumber": 120
+    },
+    {
+      "name": "Bratshaug",
+      "pageNumber": 138
+    },
+    {
+      "name": "Kårbø",
+      "pageNumber": 161
+    },
+    {
+      "name": "Landsvik",
+      "pageNumber": 194
+    },
+    {
+      "name": "Skurtveit",
+      "pageNumber": 232
+    },
+    {
+      "name": "Io",
+      "pageNumber": 264
+    },
+    {
+      "name": "Øpso",
+      "pageNumber": 306
+    },
+    {
+      "name": "Eikeland",
+      "pageNumber": 326
+    },
+    {
+      "name": "Ryland",
+      "pageNumber": 365
+    },
+    {
+      "name": "Skintveit",
+      "pageNumber": 403
+    },
+    {
+      "name": "Vikebø",
+      "pageNumber": 431
+    },
+    {
+      "name": "Åsebø",
+      "pageNumber": 470
+    },
+    {
+      "name": "Rossland",
+      "pageNumber": 492
+    },
+    {
+      "name": "Ytre Sæbø",
+      "about": "Uten fast bosetning. Området hørte til gården Ytre Sæbø på Radøy.",
+      "pageNumber": 523
+    },
+    {
+      "name": "Nordre Ådland",
+      "pageNumber": 548
+    },
+    {
+      "name": "Søre Ådland",
+      "pageNumber": 559
+    },
+    {
+      "name": "Refskar",
+      "pageNumber": 583
+    },
+    {
+      "name": "Gaustad",
+      "pageNumber": 604
+    }
+  ]
+}

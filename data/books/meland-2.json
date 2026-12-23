@@ -1,0 +1,76 @@
+{
+  "id": "meland-2",
+  "title": "Mellom bakkar og berg 2: Gard og ætt i Meland",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2017030648033",
+  "area": "Meland",
+  "author": "Geir Kleiveland og Beate Homlong",
+  "about": "Sidetallene viser til delen om folket på hver gård. Omtalen av selve gården står like foran.",
+  "yearReleased": 2004,
+  "coverageFrom": 1600,
+  "coverageTo": 2000,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 3,
+  "indexPage": 6,
+  "farms": [
+    {
+      "name": "Gripen",
+      "pageNumber": 28
+    },
+    {
+      "name": "Myrtveit",
+      "pageNumber": 47
+    },
+    {
+      "name": "Håtuft",
+      "pageNumber": 71
+    },
+    {
+      "name": "Hestdal",
+      "pageNumber": 96
+    },
+    {
+      "name": "Hestnes",
+      "pageNumber": 117
+    },
+    {
+      "name": "Skarpeneset",
+      "pageNumber": 136
+    },
+    {
+      "name": "Espetveit",
+      "pageNumber": 158
+    },
+    {
+      "name": "Grasdal",
+      "pageNumber": 179
+    },
+    {
+      "name": "Moldekleiv",
+      "pageNumber": 204
+    },
+    {
+      "name": "Sundet",
+      "pageNumber": 246
+    },
+    {
+      "name": "Flatøy",
+      "pageNumber": 292
+    },
+    {
+      "name": "Fosse",
+      "pageNumber": 358
+    },
+    {
+      "name": "Langeland",
+      "pageNumber": 414
+    },
+    {
+      "name": "Frekhaug",
+      "pageNumber": 462
+    },
+    {
+      "name": "Mjåtveit",
+      "pageNumber": 560
+    }
+  ]
+}

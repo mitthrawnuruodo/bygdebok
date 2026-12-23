@@ -1,0 +1,96 @@
+{
+  "id": "meland-3",
+  "title": "Mellom bakkar og berg 3: Gard og ætt i Meland",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018030748121",
+  "area": "Meland",
+  "author": "Geir Kleiveland og Beate Homlong",
+  "about": "Sidetallene viser til delen om folket på hver gård. Omtalen av selve gården står like foran.",
+  "yearReleased": 2004,
+  "coverageFrom": 1600,
+  "coverageTo": 2000,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 3,
+  "indexPage": 6,
+  "farms": [
+    {
+      "name": "Leirvik",
+      "pageNumber": 28
+    },
+    {
+      "name": "Fløksand",
+      "pageNumber": 52
+    },
+    {
+      "name": "Ytre Brakstad",
+      "pageNumber": 100
+    },
+    {
+      "name": "Indre Brakstad",
+      "pageNumber": 123
+    },
+    {
+      "name": "Bjørndal",
+      "pageNumber": 148
+    },
+    {
+      "name": "Sjurdal",
+      "pageNumber": 163
+    },
+    {
+      "name": "Vollo",
+      "pageNumber": 178
+    },
+    {
+      "name": "Hjertås",
+      "pageNumber": 203
+    },
+    {
+      "name": "Holme",
+      "pageNumber": 245
+    },
+    {
+      "name": "Øvre Tveit",
+      "pageNumber": 288
+    },
+    {
+      "name": "Nedre Tveit",
+      "pageNumber": 304
+    },
+    {
+      "name": "Røyset",
+      "pageNumber": 328
+    },
+    {
+      "name": "Erstad",
+      "pageNumber": 349
+    },
+    {
+      "name": "Hopland",
+      "pageNumber": 380
+    },
+    {
+      "name": "Meland",
+      "pageNumber": 410
+    },
+    {
+      "name": "Bjørnestad",
+      "pageNumber": 432
+    },
+    {
+      "name": "Øvre Sagstad",
+      "pageNumber": 460
+    },
+    {
+      "name": "Nedre Sagstad",
+      "pageNumber": 485
+    },
+    {
+      "name": "Øvre Dale",
+      "pageNumber": 518
+    },
+    {
+      "name": "Nedre Dale",
+      "pageNumber": 538
+    }
+  ]
+}
