@@ -191,7 +191,8 @@ the start of an alias.
 | anything else | "Fant ikke siden", with a link home |
 
 - **All pages:** header with site name, "Bla gjennom" and "Alle bøker". Footer: "Lenker går
-  til skannede sider hos Nasjonalbiblioteket." and the tree link, if set. Search, filter and
+  til skannede sider hos Nasjonalbiblioteket.", the tree link, if set, a link for reporting
+  errors as GitHub issues, and a choice of colours (Auto, Lys, Mørk). Search, filter and
   sort live in the URL, so results can be shared and the back button works.
 - **Search results:** "23 treff i 9 bøker" and the spellings included through aliases. Group
   by book; each group header has title, area, period and number of hits. Each row has farm
@@ -301,7 +302,8 @@ It edits the files in `data/`; publishing is still a git commit and push by hand
 
 - Link to nb.no only. Never embed, proxy, scrape or download its pages. Some books can only
   be read from Norway or with special access.
-- No analytics, cookies or tracking.
+- No analytics, cookies or tracking. The choice of colours is kept in the reader's own browser
+  (`localStorage`) and is never sent anywhere.
 
 ## Build phases
 

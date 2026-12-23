@@ -7,6 +7,9 @@ import type { SiteIndex } from '../../shared/types.ts';
 import { useStore } from '../store.ts';
 import { ExternalLink } from './ExternalLink.tsx';
 import { LoadError, Loading } from './Status.tsx';
+import { ThemeSwitch } from './ThemeSwitch.tsx';
+
+const ISSUES_URL = 'https://github.com/mitthrawnuruodo/bygdebok/issues/new';
 
 /** "Bla gjennom" opens the first letter that has any farms. */
 function firstLetter(index?: SiteIndex): string {
@@ -63,6 +66,8 @@ export function Layout() {
         <div className="column">
           <p>Lenker går til skannede sider hos Nasjonalbiblioteket.</p>
           {data?.site.treeUrl && <ExternalLink href={data.site.treeUrl}>Slektstre</ExternalLink>}
+          <ExternalLink href={ISSUES_URL}>Meld fra om feil</ExternalLink>
+          <ThemeSwitch />
         </div>
       </footer>
       <ScrollRestoration />

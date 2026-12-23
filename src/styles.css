@@ -1,34 +1,28 @@
+/* light-dark() follows color-scheme: the system's, unless the reader has chosen one. */
 :root {
   color-scheme: light dark;
-  --bg: #f0f0e3;
-  --surface: #f8f7ef; /* cards */
-  --border: #e4c7b9; /* dividers and card edges */
-  --text: #56453f;
-  --muted: #8b645b; /* on --surface only; too weak on --bg */
-  --link: #6e4a42; /* also for small labels on --bg */
+  --bg: light-dark(#f0f0e3, #2a211e);
+  --surface: light-dark(#f8f7ef, #362b27); /* cards */
+  --border: light-dark(#e4c7b9, #56453f); /* dividers and card edges */
+  --text: light-dark(#56453f, #f0f0e3);
+  --muted: light-dark(#8b645b, #bbaa93); /* on --surface only; too weak on --bg */
+  --link: light-dark(#6e4a42, #c39e89); /* also for small labels on --bg */
   --accent: #a57765; /* rules, active tab, input borders, focus; never text */
-  --mark: #e4c7b9; /* highlighted search match */
-  --button-bg: #56453f;
-  --button-text: #f0f0e3;
+  --mark: light-dark(#e4c7b9, #6e4a42); /* highlighted search match */
+  --button-bg: light-dark(#56453f, #f0f0e3);
+  --button-text: light-dark(#f0f0e3, #2a211e);
 
   --display: 'Bodoni Moda', Didot, 'Times New Roman', serif;
   --serif: 'EB Garamond', Garamond, serif;
   --sans: Inter, system-ui, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #2a211e;
-    --surface: #362b27;
-    --border: #56453f;
-    --text: #f0f0e3;
-    --muted: #bbaa93;
-    --link: #c39e89;
-    --accent: #a57765;
-    --mark: #6e4a42;
-    --button-bg: #f0f0e3;
-    --button-text: #2a211e;
-  }
+:root[data-theme='light'] {
+  color-scheme: light;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
 }
 
 *,
@@ -197,7 +191,8 @@ main.column {
 }
 
 .site-header nav a,
-.options a {
+.options a,
+.options button {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -209,12 +204,14 @@ main.column {
 }
 
 .site-header nav a:hover,
-.options a:hover {
+.options a:hover,
+.options button:hover {
   text-decoration: underline;
 }
 
 .site-header nav a[aria-current],
-.options a[aria-current] {
+.options a[aria-current],
+.options button[aria-pressed='true'] {
   border-bottom-color: var(--accent);
   color: var(--text);
 }
@@ -303,6 +300,18 @@ button:hover {
   flex-wrap: wrap;
   align-items: center;
   gap: 0 1.25rem;
+}
+
+/* After the general button style, which it undoes */
+.options button {
+  padding: 0;
+  border-width: 2px 0;
+  background: none;
+  color: var(--link);
+}
+
+.options button[aria-pressed='true'] {
+  color: var(--text);
 }
 
 /* Letters */
