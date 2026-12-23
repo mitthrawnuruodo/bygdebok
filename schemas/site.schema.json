@@ -10,6 +10,23 @@
       "description": "Family tree link in the footer. Null hides it",
       "type": ["string", "null"],
       "pattern": "^https?://\\S+$"
+    },
+    "regions": {
+      "description": "Larger districts used as main headings in the book list. Areas are spelled as in the books. Areas not listed here stand on their own",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "areas"],
+        "properties": {
+          "name": { "type": "string", "pattern": "\\S" },
+          "areas": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "type": "string", "pattern": "\\S" }
+          }
+        }
+      }
     }
   }
 }

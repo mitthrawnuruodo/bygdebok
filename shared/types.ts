@@ -45,9 +45,16 @@ export interface Aliases {
   groups: AliasGroups;
 }
 
+/** A larger district that gathers several areas under one heading. */
+export interface Region {
+  name: string;
+  areas: string[];
+}
+
 export interface Site {
   siteName: string;
   treeUrl: string | null;
+  regions?: Region[];
 }
 
 /** Book metadata as stored in index.json. */

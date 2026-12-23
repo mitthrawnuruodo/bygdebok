@@ -1,5 +1,5 @@
 import { expect, test } from 'vitest';
-import { groupByArea } from '../shared/areas.ts';
+import { groupByArea, groupByRegion, regionOf } from '../shared/areas.ts';
 
 const book = (id: string, area?: string, coverageFrom?: number) => ({
   id, title: id, nbUrl: 'https://www.nb.no/items/x', pageOffset: 0, area, coverageFrom,
@@ -22,3 +22,27 @@ test('groups books by area, in Norwegian order and by period, with unknown areas
 });
 
 test('no books gives no groups', () => expect(groupByArea([])).toEqual([]));
+
+const regions = [{ name: 'Nordbygd', areas: ['Vik', 'Eide', 'Tom'] }];
+
+test('gathers areas under their region, among the areas that have none', () => {
+  const books = [book('unknown'), book('vik', 'Vik'), book('os', 'Os'), book('eide', 'Eide'), book('fana', 'Fana')];
+  expect(groupByRegion(books, regions).map(({ name, isRegion, areas }) =>
+    [name, isRegion, areas.map(({ area }) => area)])).toEqual([
+    ['Fana', false, ['Fana']],
+    ['Nordbygd', true, ['Eide', 'Vik']],
+    ['Os', false, ['Os']],
+    [undefined, false, [undefined]],
+  ]);
+});
+
+test('an area with the same name as a region keeps its own heading', () => {
+  const books = [book('a', 'Nordbygd'), book('b', 'Vik')];
+  expect(groupByRegion(books, regions).map(({ isRegion }) => isRegion).sort()).toEqual([false, true]);
+});
+
+test('finds the region of an area', () => {
+  expect(regionOf(regions, 'Vik')).toBe('Nordbygd');
+  expect(regionOf(regions, 'Os')).toBeUndefined();
+  expect(regionOf(regions, undefined)).toBeUndefined();
+});

@@ -1,5 +1,6 @@
 import { type ReactNode, useEffect, useRef } from 'react';
 import { useParams, useSearchParams } from 'react-router';
+import { regionOf } from '../../shared/areas.ts';
 import { bookLink, indexLink } from '../../shared/links.ts';
 import { formatPeriod } from '../../shared/periods.ts';
 import { type FarmMatch, searchFarms } from '../../shared/search.ts';
@@ -31,12 +32,13 @@ function BookDetails({ book }: { book: IndexBook }) {
   const loadBook = useStore((state) => state.loadBook);
   useEffect(() => void loadBook(book.id), [loadBook, book.id]);
   useTitle(book.title);
+  const region = regionOf(useIndex().site.regions ?? [], book.area);
 
   return (
     <>
       <h1>{book.title}</h1>
       <dl className="book-facts">
-        <Fact term="Område">{book.area}</Fact>
+        <Fact term="Område">{region ? `${book.area}, ${region}` : book.area}</Fact>
         <Fact term="Periode">{formatPeriod(book)}</Fact>
         <Fact term="Forfatter">{book.author}</Fact>
         <Fact term="Utgitt">{book.yearReleased}</Fact>

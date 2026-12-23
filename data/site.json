@@ -1,4 +1,60 @@
 {
   "siteName": "Bygdebøker på Vestlandet",
-  "treeUrl": null
+  "treeUrl": null,
+  "regions": [
+    {
+      "name": "Hardanger",
+      "areas": [
+        "Kvam",
+        "Ullensvang",
+        "Ulvik"
+      ]
+    },
+    {
+      "name": "Sunnfjord",
+      "areas": [
+        "Askvoll",
+        "Fjaler",
+        "Flora",
+        "Førde",
+        "Gaular",
+        "Jølster",
+        "Naustdal"
+      ]
+    },
+    {
+      "name": "Ytre Sogn",
+      "areas": [
+        "Gulen",
+        "Hyllestad",
+        "Høyanger",
+        "Solund"
+      ]
+    },
+    {
+      "name": "Indre Sogn",
+      "areas": [
+        "Aurland",
+        "Balestrand",
+        "Leikanger",
+        "Luster",
+        "Lærdal",
+        "Sogndal",
+        "Vik",
+        "Årdal"
+      ]
+    },
+    {
+      "name": "Nordfjord",
+      "areas": [
+        "Bremanger",
+        "Eid",
+        "Gloppen",
+        "Hornindal",
+        "Selje",
+        "Stryn",
+        "Vågsøy"
+      ]
+    }
+  ]
 }

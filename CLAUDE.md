@@ -103,6 +103,11 @@ First real book (these are the only confirmed facts):
 placeholder. While `treeUrl` is null, the footer shows no tree link. It will later be an
 `http://` address; do not rewrite it to https.
 
+`data/site.json` may also have `regions`: `[{ "name": "Sunnfjord", "areas": ["Askvoll", "Fjaler"] }]`.
+A region is a main heading above the areas in the list of all books. Areas are spelled as in the
+books' `area`, and may be listed before they have a book. An area in no region stands on its own.
+The build fails if an area is in two regions.
+
 ### Page links
 
 Books are scanned with extra pages, so printed and web page numbers differ:
@@ -189,7 +194,7 @@ the start of an alias.
 | `/` | Large search field, letter strip, list of books |
 | `/sok?q=&periode=&sorter=` | Search results |
 | `/bokstav/:letter` | Farm names starting with a letter |
-| `/boker?periode=` | All books grouped by area, with the period filter |
+| `/boker?periode=` | All books grouped by region and area, with the period filter |
 | `/bok/:id` | One book and its farms |
 | `/om` | About the project, and access to books at nb.no |
 | anything else | "Fant ikke siden", with a link home |

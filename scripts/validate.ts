@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { Ajv, type ErrorObject, type ValidateFunction } from 'ajv';
 import { fold } from '../shared/search.ts';
-import type { AliasGroups, Aliases, Book, Site } from '../shared/types.ts';
+import type { AliasGroups, Aliases, Book, Region, Site } from '../shared/types.ts';
 
 const ajv = new Ajv({ allErrors: true, allowUnionTypes: true });
 
@@ -65,6 +65,18 @@ export function validateAliases(data: unknown): string[] {
   return errors.length > 0 ? errors : repeatedSpellings((data as Aliases).groups);
 }
 
+function repeatedAreas(regions: Region[]): string[] {
+  const seen = new Map<string, string>();
+  return regions.flatMap(({ name, areas }, r) =>
+    areas.flatMap((area, a) => {
+      const other = seen.get(area);
+      seen.set(area, other ?? name);
+      return other === undefined ? [] : [`regions[${r}].areas[${a}]: "${area}" is already in ${other}`];
+    }),
+  );
+}
+
 export function validateSite(data: unknown): string[] {
-  return schemaErrors(siteSchema, data);
+  const errors = schemaErrors(siteSchema, data);
+  return errors.length > 0 ? errors : repeatedAreas((data as Site).regions ?? []);
 }
