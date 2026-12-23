@@ -17,9 +17,9 @@ export function letterOf(name: string): string | undefined {
  * listed as "Haugland, Indre". Add more here when a book needs them.
  */
 const QUALIFIERS = [
-  'Indre', 'Inste', 'Ytre', 'Ytste', 'Øvre', 'Øvste', 'Nedre', 'Nedste', 'Midtre', 'Midt',
+  'Indre', 'Inste', 'Inst', 'Ytre', 'Ytste', 'Ytst', 'Øvre', 'Øvste', 'Nedre', 'Nedste', 'Midtre', 'Midt',
   'Nord', 'Nordre', 'Nore', 'Nora', 'Norda', 'Sør', 'Søre', 'Søra', 'Søndre', 'Aust', 'Austre', 'Øst', 'Østre', 'Vest', 'Vestre',
-  'Stor', 'Store', 'Vetle', 'Vesle', 'Litle', 'Lille', 'Flat', 'Bratt',
+  'Stor', 'Store', 'Vetle', 'Vesle', 'Litle', 'Lille', 'Flat', 'Bratt', 'Fram',
 ].map(fold);
 
 /** Dialect forms of the same first words, as in "Nera-Helland" for Nedre Helland. */

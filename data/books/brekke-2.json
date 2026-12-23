@@ -1,0 +1,120 @@
+{
+  "id": "brekke-2",
+  "title": "Brekke herred 2: Gard, tun og ætt",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018050848017",
+  "area": "Brekke",
+  "author": "Ludvig Engesæter",
+  "about": "Om gårdsnavnene i herredet på s. XII, og gårdsnummer og løpenummer på s. XV. Fortsettelsen står i Brekke sokn: Tun og ætt.",
+  "yearReleased": 1944,
+  "coverageFrom": 1600,
+  "coverageTo": 1940,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 21,
+  "indexPage": 5,
+  "indexPageOffsetOverride": 3,
+  "farms": [
+    {
+      "name": "Indre Oppedal",
+      "pageNumber": 3
+    },
+    {
+      "name": "Ytre Oppedal",
+      "pageNumber": 131
+    },
+    {
+      "name": "Sætre",
+      "pageNumber": 187
+    },
+    {
+      "name": "Asheim",
+      "pageNumber": 215
+    },
+    {
+      "name": "Instefjord",
+      "pageNumber": 283
+    },
+    {
+      "name": "Kringlen",
+      "pageNumber": 333
+    },
+    {
+      "name": "Yndesdal",
+      "pageNumber": 355
+    },
+    {
+      "name": "Verkland",
+      "otherNames": [
+        "Wergeland"
+      ],
+      "pageNumber": 405
+    },
+    {
+      "name": "Engesæter",
+      "pageNumber": 481
+    },
+    {
+      "name": "Tynning",
+      "pageNumber": 539
+    },
+    {
+      "name": "Øvre Haugland",
+      "pageNumber": 573
+    },
+    {
+      "name": "Nedre Haugland",
+      "pageNumber": 599
+    },
+    {
+      "name": "Fram-Brekke",
+      "pageNumber": 647
+    },
+    {
+      "name": "Lovisendal",
+      "pageNumber": 685
+    },
+    {
+      "name": "Sjøstova",
+      "about": "gjestgiveri",
+      "pageNumber": 717
+    },
+    {
+      "name": "Ytre Brekke",
+      "pageNumber": 723
+    },
+    {
+      "name": "Indre Takle",
+      "pageNumber": 759
+    },
+    {
+      "name": "Midttakle",
+      "pageNumber": 791
+    },
+    {
+      "name": "Ytre Takle",
+      "pageNumber": 835
+    },
+    {
+      "name": "Botnen",
+      "pageNumber": 859
+    },
+    {
+      "name": "Indre Hjartholm",
+      "pageNumber": 873
+    },
+    {
+      "name": "Ytre Hjartholm",
+      "pageNumber": 902
+    },
+    {
+      "name": "Sandvik",
+      "otherNames": [
+        "Bålen"
+      ],
+      "pageNumber": 917
+    },
+    {
+      "name": "Breidvik",
+      "pageNumber": 927
+    }
+  ]
+}

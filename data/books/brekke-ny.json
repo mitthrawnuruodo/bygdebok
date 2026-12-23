@@ -1,0 +1,108 @@
+{
+  "id": "brekke-ny",
+  "title": "Brekke sokn: Tun og ætt",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2011030808048",
+  "area": "Brekke",
+  "author": "Bjarne Dåe (red.)",
+  "about": "Fortsetter gårds- og ættesoga i Brekke herred 2 av Ludvig Engesæter.",
+  "yearReleased": 2003,
+  "coverageFrom": 1900,
+  "coverageTo": 2000,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 1,
+  "indexPage": 8,
+  "farms": [
+    {
+      "name": "Indre Oppedal",
+      "pageNumber": 11
+    },
+    {
+      "name": "Ytre Oppedal",
+      "pageNumber": 81
+    },
+    {
+      "name": "Sætre",
+      "pageNumber": 113
+    },
+    {
+      "name": "Asheim",
+      "pageNumber": 139
+    },
+    {
+      "name": "Instefjord",
+      "pageNumber": 175
+    },
+    {
+      "name": "Kringla",
+      "pageNumber": 201
+    },
+    {
+      "name": "Yndesdal",
+      "pageNumber": 219
+    },
+    {
+      "name": "Verkland",
+      "pageNumber": 249
+    },
+    {
+      "name": "Engesæter",
+      "pageNumber": 271
+    },
+    {
+      "name": "Tynning",
+      "pageNumber": 301
+    },
+    {
+      "name": "Øvre Haugland",
+      "pageNumber": 333
+    },
+    {
+      "name": "Nedre Haugland",
+      "pageNumber": 353
+    },
+    {
+      "name": "Fram-Brekke",
+      "pageNumber": 373
+    },
+    {
+      "name": "Lovisendal",
+      "pageNumber": 401
+    },
+    {
+      "name": "Ytre Brekke",
+      "pageNumber": 423
+    },
+    {
+      "name": "Inst-Takle",
+      "pageNumber": 457
+    },
+    {
+      "name": "Midt-Takle",
+      "pageNumber": 471
+    },
+    {
+      "name": "Ytst-Takle",
+      "pageNumber": 491
+    },
+    {
+      "name": "Botnen",
+      "pageNumber": 505
+    },
+    {
+      "name": "Indre Hjartholm",
+      "pageNumber": 513
+    },
+    {
+      "name": "Ytre Hjartholm",
+      "pageNumber": 533
+    },
+    {
+      "name": "Bålen",
+      "pageNumber": 543
+    },
+    {
+      "name": "Breidvik",
+      "pageNumber": 571
+    }
+  ]
+}
