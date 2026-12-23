@@ -1,0 +1,112 @@
+{
+  "id": "modalen-1",
+  "title": "Bygdebok for Modalen herad 1: Gards- og ættesoga. Mo sokn og Eksingedalen sokn",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2016061748114",
+  "area": "Modalen",
+  "author": "Sigmund Lillejord og Eilef Steinsland",
+  "about": "Andre utgave, med rettelser og nye opplysninger. Førsteutgaven kom i 1976.",
+  "yearReleased": 1984,
+  "coverageFrom": 1600,
+  "coverageTo": 1960,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 3,
+  "indexPage": 8,
+  "farms": [
+    {
+      "name": "Nipen",
+      "pageNumber": 11
+    },
+    {
+      "name": "Dyrkolbotn",
+      "pageNumber": 21
+    },
+    {
+      "name": "Eiterdalen",
+      "pageNumber": 29
+    },
+    {
+      "name": "Nottveit",
+      "pageNumber": 35
+    },
+    {
+      "name": "Mostraum",
+      "pageNumber": 56
+    },
+    {
+      "name": "Langedal",
+      "pageNumber": 77
+    },
+    {
+      "name": "Mo",
+      "pageNumber": 91
+    },
+    {
+      "name": "Otterstad",
+      "pageNumber": 130
+    },
+    {
+      "name": "Nedre Helland",
+      "pageNumber": 171
+    },
+    {
+      "name": "Almelid",
+      "pageNumber": 205
+    },
+    {
+      "name": "Farestveit",
+      "pageNumber": 227
+    },
+    {
+      "name": "Øvre Helland",
+      "pageNumber": 269
+    },
+    {
+      "name": "Nåmdal",
+      "pageNumber": 300
+    },
+    {
+      "name": "Straume",
+      "pageNumber": 321
+    },
+    {
+      "name": "Steinsland",
+      "pageNumber": 352
+    },
+    {
+      "name": "Nygard",
+      "pageNumber": 382
+    },
+    {
+      "name": "Høvik",
+      "pageNumber": 407
+    },
+    {
+      "name": "Vetlejord",
+      "pageNumber": 435
+    },
+    {
+      "name": "Nese",
+      "pageNumber": 457
+    },
+    {
+      "name": "Flatekvål",
+      "pageNumber": 480
+    },
+    {
+      "name": "Lavik",
+      "pageNumber": 516
+    },
+    {
+      "name": "Lavikhaugen",
+      "pageNumber": 553
+    },
+    {
+      "name": "Fjellanger",
+      "pageNumber": 565
+    },
+    {
+      "name": "Yksendalen",
+      "pageNumber": 581
+    }
+  ]
+}
