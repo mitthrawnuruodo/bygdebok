@@ -32,7 +32,7 @@ test('a farm is labelled by the first name that matched', () => {
     return first && [first.kind, first.form];
   };
   expect(match('Tveit')).toEqual(['name', 'Tveit']);
-  expect(match('Tvedt')).toEqual(['other', 'Tveit']);
+  expect(match('Tvedt')).toEqual(['alias', 'Tveit']);
   expect(match('Tved')).toEqual(['other', 'Tved']);
   expect(match('Þveit')).toEqual(['rygh', 'Þveit']);
   expect(match('Berg')).toBeUndefined();
@@ -42,6 +42,7 @@ test('label texts', () => {
   expect(matchLabels).toEqual({
     name: null,
     other: 'Annen navneform',
+    alias: 'Lignende skrivemåte',
     rygh: 'Historisk form (Rygh)',
   });
 });

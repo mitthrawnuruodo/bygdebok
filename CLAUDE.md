@@ -186,8 +186,9 @@ the start of an alias.
 | empty or spaces | nothing | |
 
 - Test each farm's `name`, then `otherNames`, then Rygh forms. A farm appears once, labelled
-  by the first that matched: no label for a direct name match, "Annen navneform" for an alias
-  or other name, "Historisk form (Rygh)" for a Rygh form.
+  by the first that matched: no label for a direct name match, "Annen navneform" for
+  another name in the book, "Lignende skrivemåte" for an alias, "Historisk form (Rygh)" for a
+  Rygh form.
 - Allow one-letter queries, since farms called Å exist. Within a book, put exact matches
   first.
 - Highlight the whole matching word. Do not map character positions from folded text back to

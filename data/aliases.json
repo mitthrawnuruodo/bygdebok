@@ -725,7 +725,8 @@
     [
       "Sellevold",
       "Selevoll",
-      "Sellevoll"
+      "Sellevoll",
+      "Selevold"
     ],
     [
       "Stafsnes",
@@ -810,7 +811,8 @@
     ],
     [
       "Enervoll",
-      "Einervoll"
+      "Einervoll",
+      "Einervold"
     ],
     [
       "Melhus",
@@ -853,6 +855,7 @@
       "Husstøl"
     ],
     [
+      "Hægland",
       "Hegland",
       "Heggland"
     ],
@@ -875,6 +878,106 @@
     [
       "Tveita",
       "Tveito"
+    ],
+    [
+      "Askvold",
+      "Askvoll"
+    ],
+    [
+      "Austevold",
+      "Austevoll"
+    ],
+    [
+      "Bråvold",
+      "Bråvoll"
+    ],
+    [
+      "Bøkevold",
+      "Bøkevoll"
+    ],
+    [
+      "Bøsæter",
+      "Bøseter"
+    ],
+    [
+      "Espevold",
+      "Espevoll"
+    ],
+    [
+      "Grindevold",
+      "Grindevoll"
+    ],
+    [
+      "Haugarvold",
+      "Haugarvoll"
+    ],
+    [
+      "Herevold",
+      "Herevoll"
+    ],
+    [
+      "Korsvold",
+      "Korsvoll"
+    ],
+    [
+      "Kvitavold",
+      "Kvitavoll"
+    ],
+    [
+      "Ljosvold",
+      "Ljosvoll"
+    ],
+    [
+      "Midtsæter",
+      "Midtseter"
+    ],
+    [
+      "Mosevold",
+      "Mosevoll"
+    ],
+    [
+      "Mosvold",
+      "Mosvoll"
+    ],
+    [
+      "Myksvold",
+      "Myksvoll"
+    ],
+    [
+      "Nordrevold",
+      "Nordrevoll"
+    ],
+    [
+      "Rosvold",
+      "Rosvoll"
+    ],
+    [
+      "Selsvold",
+      "Selsvoll"
+    ],
+    [
+      "Smievold",
+      "Smievoll"
+    ],
+    [
+      "Steindalsæter",
+      "Steindalseter"
+    ],
+    [
+      "Særvold",
+      "Særvoll"
+    ],
+    [
+      "Tirevold",
+      "Tirevoll"
+    ],
+    [
+      "Tjøsvold",
+      "Tjøsvoll"
+    ],
+    [
+      "Årvold",
+      "Årvoll"
     ]
   ]
 }

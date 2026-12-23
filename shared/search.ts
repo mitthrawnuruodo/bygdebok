@@ -64,11 +64,12 @@ export function aliasSpellings(query: string, groups: AliasGroups): string[] {
     !typed.some((word) => fold(spelling).startsWith(word)));
 }
 
-export type MatchKind = 'name' | 'other' | 'rygh';
+export type MatchKind = 'name' | 'other' | 'alias' | 'rygh';
 
 export const matchLabels: Record<MatchKind, string | null> = {
   name: null,
   other: 'Annen navneform',
+  alias: 'Lignende skrivemåte',
   rygh: 'Historisk form (Rygh)',
 };
 
@@ -83,7 +84,8 @@ export interface FarmMatch<T> {
 
 /**
  * Tests the name, then other names, then Rygh forms. The first match counts, but a name that
- * holds what was typed goes before one found through an alias.
+ * holds what was typed goes before one found through an alias. An alias is a spelling shared by
+ * all books, and says nothing about how this farm was written, so it has a label of its own.
  */
 function matchFarm<T extends SearchableFarm>(
   farm: T,
@@ -92,8 +94,10 @@ function matchFarm<T extends SearchableFarm>(
 ): FarmMatch<T> | null {
   if (matchesDirectly(farm.name)) return { farm, kind: 'name', form: farm.name };
   const others = farm.otherNames ?? [];
-  const other = others.find(matchesDirectly) ?? [farm.name, ...others].find(matches);
+  const other = others.find(matchesDirectly);
   if (other !== undefined) return { farm, kind: 'other', form: other };
+  const alias = [farm.name, ...others].find(matches);
+  if (alias !== undefined) return { farm, kind: 'alias', form: alias };
   const rygh = farm.ryghForms?.find(({ form }) => matches(form));
   return rygh ? { farm, kind: 'rygh', form: rygh.form } : null;
 }
