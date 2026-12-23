@@ -1,0 +1,329 @@
+{
+  "id": "fitjar-2",
+  "title": "Fitjar bygdebok 2: Gards- og ættesoge",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2013082008140",
+  "area": "Fitjar",
+  "author": "Simon Steinsbø",
+  "about": "Resten av Fitjar står i bind 1. Gårdene som ble overført til Austevoll kommune, er ikke med.",
+  "yearReleased": 1986,
+  "coverageFrom": 1519,
+  "coverageTo": 1980,
+  "pageOffset": 3,
+  "indexPage": 5,
+  "farms": [
+    {
+      "name": "Tveita",
+      "pageNumber": 11,
+      "parts": [
+        {
+          "label": "Tveitatræ",
+          "pageNumber": 40
+        }
+      ]
+    },
+    {
+      "name": "Vik",
+      "pageNumber": 41,
+      "parts": [
+        {
+          "label": "Stølsmyro",
+          "pageNumber": 49
+        },
+        {
+          "label": "Vindsåsen",
+          "pageNumber": 59
+        },
+        {
+          "label": "Vikheio",
+          "pageNumber": 72
+        }
+      ]
+    },
+    {
+      "name": "Nesbø",
+      "pageNumber": 73,
+      "parts": [
+        {
+          "label": "Nesbøneset",
+          "pageNumber": 80
+        }
+      ]
+    },
+    {
+      "name": "Vestbøstad",
+      "pageNumber": 87
+    },
+    {
+      "name": "Rimbareid",
+      "pageNumber": 147,
+      "parts": [
+        {
+          "label": "Tongana",
+          "pageNumber": 166
+        },
+        {
+          "label": "Indre Sandgåto",
+          "pageNumber": 186
+        },
+        {
+          "label": "Sandgåto",
+          "pageNumber": 197
+        }
+      ]
+    },
+    {
+      "name": "Prestbø",
+      "pageNumber": 201,
+      "parts": [
+        {
+          "label": "Prestbøhagen",
+          "pageNumber": 208
+        },
+        {
+          "label": "Prestbøsjøen",
+          "pageNumber": 217
+        },
+        {
+          "label": "Prestbødalen",
+          "pageNumber": 227
+        },
+        {
+          "label": "Fittiehuus",
+          "pageNumber": 229
+        }
+      ]
+    },
+    {
+      "name": "Skålavikjo",
+      "pageNumber": 233
+    },
+    {
+      "name": "Fitjar",
+      "pageNumber": 257,
+      "parts": [
+        {
+          "label": "Vestre Bakkjen",
+          "pageNumber": 270
+        },
+        {
+          "label": "Austre Bakkjen",
+          "pageNumber": 275
+        },
+        {
+          "label": "Elvaspannstegen",
+          "pageNumber": 277
+        },
+        {
+          "label": "Træet",
+          "pageNumber": 278
+        }
+      ]
+    },
+    {
+      "name": "Vodl",
+      "pageNumber": 355
+    },
+    {
+      "name": "Havn",
+      "pageNumber": 363,
+      "parts": [
+        {
+          "label": "Havnestølen",
+          "pageNumber": 381
+        }
+      ]
+    },
+    {
+      "name": "Breivikjo",
+      "pageNumber": 383
+    },
+    {
+      "name": "Årskog",
+      "pageNumber": 390
+    },
+    {
+      "name": "Landa",
+      "pageNumber": 402
+    },
+    {
+      "name": "Gloppo",
+      "pageNumber": 423
+    },
+    {
+      "name": "Lillenes",
+      "pageNumber": 439
+    },
+    {
+      "name": "Skumsnes",
+      "pageNumber": 446
+    },
+    {
+      "name": "Litle Tuftaland",
+      "pageNumber": 465
+    },
+    {
+      "name": "Store Tuftaland",
+      "pageNumber": 476
+    },
+    {
+      "name": "Tveit",
+      "pageNumber": 493
+    },
+    {
+      "name": "Nordre Stokkjen",
+      "pageNumber": 504
+    },
+    {
+      "name": "Sandvikjo",
+      "pageNumber": 511
+    },
+    {
+      "name": "Nedre Levåg",
+      "pageNumber": 528,
+      "parts": [
+        {
+          "label": "Skåro",
+          "pageNumber": 538
+        },
+        {
+          "label": "Levågsneset",
+          "pageNumber": 541
+        },
+        {
+          "label": "Færøysund",
+          "pageNumber": 542
+        }
+      ]
+    },
+    {
+      "name": "Øvre Levåg",
+      "pageNumber": 552
+    },
+    {
+      "name": "Nordre Engjavikjo",
+      "pageNumber": 559,
+      "parts": [
+        {
+          "label": "Skåtet",
+          "pageNumber": 574
+        },
+        {
+          "label": "Neset",
+          "pageNumber": 576
+        },
+        {
+          "label": "Havnahaugen",
+          "pageNumber": 577
+        },
+        {
+          "label": "Kulebakkjen",
+          "pageNumber": 577
+        },
+        {
+          "label": "Bjørkjestølen",
+          "pageNumber": 577
+        },
+        {
+          "label": "Tongana",
+          "pageNumber": 578
+        },
+        {
+          "label": "Klubben",
+          "pageNumber": 578
+        }
+      ]
+    },
+    {
+      "name": "Midtre Engjavikjo",
+      "pageNumber": 580
+    },
+    {
+      "name": "Søre Engjavikjo",
+      "pageNumber": 587,
+      "parts": [
+        {
+          "label": "Sæto",
+          "pageNumber": 598
+        }
+      ]
+    },
+    {
+      "name": "Hovland",
+      "pageNumber": 599
+    },
+    {
+      "name": "Vistvikjo",
+      "pageNumber": 616,
+      "parts": [
+        {
+          "label": "Kalhagevikjo",
+          "pageNumber": 627
+        },
+        {
+          "label": "Hagen",
+          "pageNumber": 627
+        }
+      ]
+    },
+    {
+      "name": "Hageberg",
+      "pageNumber": 628,
+      "parts": [
+        {
+          "label": "Øvrastøo",
+          "pageNumber": 638
+        },
+        {
+          "label": "Døsvikjo",
+          "pageNumber": 639
+        }
+      ]
+    },
+    {
+      "name": "Nordre Raunholm",
+      "pageNumber": 640,
+      "parts": [
+        {
+          "label": "Krabbavikjo",
+          "pageNumber": 652
+        },
+        {
+          "label": "Eikjehaugen",
+          "pageNumber": 653
+        },
+        {
+          "label": "Engjelsplasset",
+          "pageNumber": 653
+        }
+      ]
+    },
+    {
+      "name": "Søre Raunholm",
+      "pageNumber": 654,
+      "parts": [
+        {
+          "label": "Litlehagen",
+          "pageNumber": 665
+        }
+      ]
+    },
+    {
+      "name": "Eide",
+      "pageNumber": 667,
+      "parts": [
+        {
+          "label": "Klubben",
+          "pageNumber": 686
+        },
+        {
+          "label": "Uteløeplasset",
+          "pageNumber": 686
+        },
+        {
+          "label": "Nakkjen",
+          "pageNumber": 687
+        }
+      ]
+    }
+  ]
+}

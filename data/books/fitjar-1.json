@@ -1,0 +1,626 @@
+{
+  "id": "fitjar-1",
+  "title": "Fitjar bygdebok 1: Gards- og ættesoge",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2015073008102",
+  "area": "Fitjar",
+  "author": "Simon Steinsbø",
+  "about": "Resten av Fitjar står i bind 2. Gårdene som ble overført til Austevoll kommune, er ikke med.",
+  "yearReleased": 1986,
+  "coverageFrom": 1519,
+  "coverageTo": 1980,
+  "pageOffset": 3,
+  "indexPage": 5,
+  "farms": [
+    {
+      "name": "Nord-Fodno",
+      "otherNames": [
+        "Nordfodno"
+      ],
+      "pageNumber": 11
+    },
+    {
+      "name": "Sør-Fodno",
+      "otherNames": [
+        "Sørfodno"
+      ],
+      "pageNumber": 21
+    },
+    {
+      "name": "Kjeholmen",
+      "otherNames": [
+        "Smedholmen"
+      ],
+      "pageNumber": 50
+    },
+    {
+      "name": "Gloppholmen",
+      "otherNames": [
+        "Skaffarholmen"
+      ],
+      "pageNumber": 57
+    },
+    {
+      "name": "Engesund",
+      "pageNumber": 63,
+      "parts": [
+        {
+          "label": "Flatholmen",
+          "pageNumber": 77
+        },
+        {
+          "label": "Revet",
+          "pageNumber": 81
+        },
+        {
+          "label": "Gassen",
+          "pageNumber": 83
+        },
+        {
+          "label": "Dyrholmen",
+          "pageNumber": 86
+        },
+        {
+          "label": "Skatholmen",
+          "pageNumber": 87
+        },
+        {
+          "label": "Stølstøo",
+          "pageNumber": 87
+        }
+      ]
+    },
+    {
+      "name": "Ivarsøyo",
+      "pageNumber": 90,
+      "parts": [
+        {
+          "label": "Avløypet",
+          "pageNumber": 105
+        },
+        {
+          "label": "Ivarsøyneset",
+          "pageNumber": 108
+        }
+      ]
+    },
+    {
+      "name": "Longøyo",
+      "pageNumber": 111
+    },
+    {
+      "name": "Bukkholmen",
+      "pageNumber": 116
+    },
+    {
+      "name": "Siglo",
+      "pageNumber": 121,
+      "parts": [
+        {
+          "label": "Slåttholmen",
+          "pageNumber": 131
+        }
+      ]
+    },
+    {
+      "name": "Torsdagsøyo",
+      "pageNumber": 132,
+      "parts": [
+        {
+          "label": "Flatøyo",
+          "pageNumber": 138
+        }
+      ]
+    },
+    {
+      "name": "Austre Eggøyo",
+      "pageNumber": 141
+    },
+    {
+      "name": "Eidøyo",
+      "otherNames": [
+        "Vestre Eggøyo"
+      ],
+      "pageNumber": 149
+    },
+    {
+      "name": "Hanøyo",
+      "pageNumber": 155
+    },
+    {
+      "name": "Eidet",
+      "pageNumber": 160
+    },
+    {
+      "name": "Kvarven",
+      "pageNumber": 170,
+      "parts": [
+        {
+          "label": "Svevikjo",
+          "pageNumber": 177
+        }
+      ]
+    },
+    {
+      "name": "Torgjo",
+      "pageNumber": 183,
+      "parts": [
+        {
+          "label": "Spannsholmen",
+          "pageNumber": 193
+        }
+      ]
+    },
+    {
+      "name": "Brandasund",
+      "otherNames": [
+        "Gisøyo"
+      ],
+      "pageNumber": 195,
+      "parts": [
+        {
+          "label": "Slåtterøy fyr",
+          "pageNumber": 204
+        },
+        {
+          "label": "Persplasset",
+          "pageNumber": 205
+        }
+      ]
+    },
+    {
+      "name": "Ølvesøyo",
+      "pageNumber": 212,
+      "parts": [
+        {
+          "label": "Fureholmen",
+          "pageNumber": 216
+        }
+      ]
+    },
+    {
+      "name": "Sørvikjo",
+      "pageNumber": 222,
+      "parts": [
+        {
+          "label": "Midtvikjo",
+          "pageNumber": 227
+        },
+        {
+          "label": "Vonheim (Lambholmen)",
+          "pageNumber": 229
+        }
+      ]
+    },
+    {
+      "name": "Nordvikjo",
+      "pageNumber": 231
+    },
+    {
+      "name": "Kvedna",
+      "pageNumber": 236
+    },
+    {
+      "name": "Kvednaneset",
+      "pageNumber": 244,
+      "parts": [
+        {
+          "label": "Soløyo",
+          "pageNumber": 249
+        }
+      ]
+    },
+    {
+      "name": "Risøyo",
+      "pageNumber": 253,
+      "parts": [
+        {
+          "label": "Risøytræ",
+          "pageNumber": 258
+        }
+      ]
+    },
+    {
+      "name": "Tverdarøyo",
+      "otherNames": [
+        "Tverdarvik"
+      ],
+      "pageNumber": 263,
+      "parts": [
+        {
+          "label": "Bakkjen",
+          "pageNumber": 266
+        },
+        {
+          "label": "Saugholmen",
+          "pageNumber": 268
+        },
+        {
+          "label": "Marlaukevikjo",
+          "pageNumber": 269
+        },
+        {
+          "label": "Soløyholmen",
+          "pageNumber": 270
+        },
+        {
+          "label": "Soløyo",
+          "pageNumber": 271
+        }
+      ]
+    },
+    {
+      "name": "Natterøyo",
+      "pageNumber": 273,
+      "parts": [
+        {
+          "label": "Natterøyhaugen",
+          "pageNumber": 279
+        },
+        {
+          "label": "Barlindvikjo",
+          "pageNumber": 280
+        },
+        {
+          "label": "Uro",
+          "pageNumber": 280
+        }
+      ]
+    },
+    {
+      "name": "Tranøyo",
+      "pageNumber": 282,
+      "parts": [
+        {
+          "label": "Varaneset",
+          "pageNumber": 287
+        },
+        {
+          "label": "Kvakholmen",
+          "pageNumber": 289
+        },
+        {
+          "label": "Rinholmen",
+          "pageNumber": 289
+        },
+        {
+          "label": "Bårholmen",
+          "pageNumber": 292
+        }
+      ]
+    },
+    {
+      "name": "Dalen",
+      "pageNumber": 295,
+      "parts": [
+        {
+          "label": "Stora Brendøyo",
+          "pageNumber": 301
+        },
+        {
+          "label": "Arholmen",
+          "pageNumber": 303
+        },
+        {
+          "label": "Litla Brendøyo",
+          "pageNumber": 305
+        }
+      ]
+    },
+    {
+      "name": "Hatlevikjo",
+      "pageNumber": 308,
+      "parts": [
+        {
+          "label": "Stora Bukkøyo",
+          "pageNumber": 317
+        },
+        {
+          "label": "Træ",
+          "pageNumber": 325
+        },
+        {
+          "label": "Litle Bukkøyo",
+          "pageNumber": 326
+        },
+        {
+          "label": "Løkjene",
+          "pageNumber": 326
+        },
+        {
+          "label": "Søramyr",
+          "pageNumber": 327
+        }
+      ]
+    },
+    {
+      "name": "Kuvikjo",
+      "pageNumber": 330
+    },
+    {
+      "name": "Aga",
+      "pageNumber": 337,
+      "parts": [
+        {
+          "label": "Aganeset",
+          "pageNumber": 343
+        },
+        {
+          "label": "Haugsetervikjo (Holet)",
+          "pageNumber": 351
+        },
+        {
+          "label": "Monsvikjo",
+          "pageNumber": 358
+        },
+        {
+          "label": "Krabbavikjo",
+          "pageNumber": 361
+        },
+        {
+          "label": "Agasøster",
+          "pageNumber": 367
+        },
+        {
+          "label": "Dalen",
+          "pageNumber": 370
+        },
+        {
+          "label": "Vestreplasset",
+          "pageNumber": 373
+        },
+        {
+          "label": "Hedlo (Solli)",
+          "pageNumber": 374
+        },
+        {
+          "label": "Orrøyo",
+          "pageNumber": 376
+        },
+        {
+          "label": "Øspøyo",
+          "pageNumber": 379
+        },
+        {
+          "label": "Nordre Øspøyo",
+          "pageNumber": 381
+        },
+        {
+          "label": "Ytra Neset",
+          "pageNumber": 381
+        },
+        {
+          "label": "Klaksøyo",
+          "pageNumber": 382
+        },
+        {
+          "label": "Grunnesundsholmen",
+          "pageNumber": 384
+        },
+        {
+          "label": "Farholmen",
+          "pageNumber": 386
+        },
+        {
+          "label": "Tjødnadalen",
+          "pageNumber": 386
+        },
+        {
+          "label": "Sjøbuplasset",
+          "pageNumber": 387
+        },
+        {
+          "label": "Langholmen",
+          "pageNumber": 387
+        },
+        {
+          "label": "Seiavikjo (Årland)",
+          "pageNumber": 388
+        },
+        {
+          "label": "Kasatåo",
+          "pageNumber": 388
+        }
+      ]
+    },
+    {
+      "name": "Vedøyo",
+      "pageNumber": 393
+    },
+    {
+      "name": "Tongjen",
+      "pageNumber": 401
+    },
+    {
+      "name": "Fattigmannshavn",
+      "pageNumber": 408
+    },
+    {
+      "name": "Sætravikjo",
+      "pageNumber": 416
+    },
+    {
+      "name": "Straumøyo",
+      "pageNumber": 423,
+      "parts": [
+        {
+          "label": "Nordre Dalen",
+          "pageNumber": 428
+        }
+      ]
+    },
+    {
+      "name": "Hjelmen",
+      "pageNumber": 430,
+      "parts": [
+        {
+          "label": "Kråko eller Høyvikjo",
+          "pageNumber": 436
+        }
+      ]
+    },
+    {
+      "name": "Helland",
+      "pageNumber": 438,
+      "parts": [
+        {
+          "label": "Koløyo",
+          "pageNumber": 445
+        },
+        {
+          "label": "Koløystø (Nymark)",
+          "pageNumber": 448
+        },
+        {
+          "label": "Synningjo",
+          "pageNumber": 458
+        },
+        {
+          "label": "Hellandsneset",
+          "pageNumber": 468
+        },
+        {
+          "label": "Korsvikjo",
+          "pageNumber": 490
+        },
+        {
+          "label": "Hellandsstølen",
+          "pageNumber": 495
+        }
+      ]
+    },
+    {
+      "name": "Hovstad",
+      "pageNumber": 500,
+      "parts": [
+        {
+          "label": "Sælevikjo",
+          "pageNumber": 539
+        },
+        {
+          "label": "Berget",
+          "pageNumber": 543
+        },
+        {
+          "label": "Skomyro",
+          "pageNumber": 545
+        },
+        {
+          "label": "Jordnåo",
+          "pageNumber": 548
+        },
+        {
+          "label": "Rognaldsvåg",
+          "pageNumber": 548
+        },
+        {
+          "label": "Søre Skaret",
+          "pageNumber": 551
+        },
+        {
+          "label": "Skaraneset",
+          "pageNumber": 554
+        },
+        {
+          "label": "Hermannsplass",
+          "pageNumber": 556
+        },
+        {
+          "label": "Vinsjevikjo",
+          "pageNumber": 558
+        },
+        {
+          "label": "Russavikjo",
+          "pageNumber": 559
+        },
+        {
+          "label": "Vastølen",
+          "pageNumber": 560
+        }
+      ]
+    },
+    {
+      "name": "Tislavoll",
+      "pageNumber": 564,
+      "parts": [
+        {
+          "label": "Midttun",
+          "pageNumber": 574
+        }
+      ]
+    },
+    {
+      "name": "Storavikjo",
+      "pageNumber": 589,
+      "parts": [
+        {
+          "label": "Træ",
+          "pageNumber": 596
+        },
+        {
+          "label": "Lien",
+          "pageNumber": 597
+        },
+        {
+          "label": "Bøkjeneset",
+          "pageNumber": 603
+        },
+        {
+          "label": "Ragnaplasset",
+          "pageNumber": 606
+        },
+        {
+          "label": "Lønevågen",
+          "pageNumber": 609
+        },
+        {
+          "label": "Pilarvikjo",
+          "pageNumber": 610
+        },
+        {
+          "label": "Myro",
+          "pageNumber": 612
+        }
+      ]
+    },
+    {
+      "name": "Søre Stokkjen",
+      "pageNumber": 615,
+      "parts": [
+        {
+          "label": "Geitaneset",
+          "pageNumber": 621
+        },
+        {
+          "label": "Myro",
+          "pageNumber": 631
+        },
+        {
+          "label": "Haugen",
+          "pageNumber": 634
+        }
+      ]
+    },
+    {
+      "name": "Rødland",
+      "pageNumber": 639,
+      "parts": [
+        {
+          "label": "Dalen",
+          "pageNumber": 666
+        }
+      ]
+    },
+    {
+      "name": "Sæterbø",
+      "pageNumber": 667
+    },
+    {
+      "name": "Liarbø",
+      "pageNumber": 677
+    },
+    {
+      "name": "Årbø",
+      "pageNumber": 684
+    }
+  ]
+}

@@ -94,7 +94,8 @@
     ],
     [
       "Rødland",
-      "Røydland"
+      "Røydland",
+      "Raudland"
     ],
     [
       "Nygård",
@@ -1056,7 +1057,9 @@
     ],
     [
       "Breidvik",
-      "Breivik"
+      "Breivik",
+      "Breivika",
+      "Breivikjo"
     ],
     [
       "Engesæter",
@@ -1344,11 +1347,155 @@
     ],
     [
       "Sætrevik",
-      "Setrevik"
+      "Setrevik",
+      "Sætravikjo"
     ],
     [
       "Føyen",
       "Føyno"
+    ],
+    [
+      "Ivarsøy",
+      "Ivarsøya",
+      "Ivarsøyo"
+    ],
+    [
+      "Torsdagsøy",
+      "Torsdagsøya",
+      "Torsdagsøyo"
+    ],
+    [
+      "Eggøy",
+      "Eggøya",
+      "Eggøyo"
+    ],
+    [
+      "Eidøy",
+      "Eidøya",
+      "Eidøyo"
+    ],
+    [
+      "Hanøy",
+      "Hanøya",
+      "Hanøyo"
+    ],
+    [
+      "Gisøy",
+      "Gisøya",
+      "Gisøyo"
+    ],
+    [
+      "Ølvesøy",
+      "Ølvesøya",
+      "Ølvesøyo"
+    ],
+    [
+      "Risøy",
+      "Risøya",
+      "Risøyo"
+    ],
+    [
+      "Tverdarøy",
+      "Tverdarøya",
+      "Tverdarøyo"
+    ],
+    [
+      "Natterøy",
+      "Natterøya",
+      "Natterøyo"
+    ],
+    [
+      "Tranøy",
+      "Tranøya",
+      "Tranøyo"
+    ],
+    [
+      "Vedøy",
+      "Vedøya",
+      "Vedøyo"
+    ],
+    [
+      "Straumøy",
+      "Straumøya",
+      "Straumøyo"
+    ],
+    [
+      "Langøy",
+      "Langøya",
+      "Longøyo"
+    ],
+    [
+      "Sørvik",
+      "Sørvika",
+      "Sørvikjo"
+    ],
+    [
+      "Nordvik",
+      "Nordvika",
+      "Nordvikjo"
+    ],
+    [
+      "Hatlevik",
+      "Hatlevika",
+      "Hatlevikjo"
+    ],
+    [
+      "Kuvik",
+      "Kuvika",
+      "Kuvikjo"
+    ],
+    [
+      "Storavik",
+      "Storavika",
+      "Storavikjo"
+    ],
+    [
+      "Stokken",
+      "Stokkjen"
+    ],
+    [
+      "Kverna",
+      "Kvedna"
+    ],
+    [
+      "Sæterbø",
+      "Seterbø"
+    ],
+    [
+      "Tislavoll",
+      "Tislevoll"
+    ],
+    [
+      "Voll",
+      "Vodl"
+    ],
+    [
+      "Sandvik",
+      "Sandvika",
+      "Sandvikjo"
+    ],
+    [
+      "Skålavik",
+      "Skålavika",
+      "Skålavikjo"
+    ],
+    [
+      "Engjavik",
+      "Engjavika",
+      "Engjavikjo"
+    ],
+    [
+      "Vistvik",
+      "Vistvika",
+      "Vistvikjo"
+    ],
+    [
+      "Gloppa",
+      "Gloppo"
+    ],
+    [
+      "Tuftaland",
+      "Tufteland"
     ]
   ]
 }
