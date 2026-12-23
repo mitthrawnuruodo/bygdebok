@@ -1,0 +1,168 @@
+{
+  "id": "naustdal-1",
+  "title": "Naustdal bygdebok 1: Gards- og ættesoge. Gnr. 20-99",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2017030348012",
+  "area": "Sunnfjord",
+  "author": "Geir Kleiveland",
+  "about": "Dekker gårdene langs fjorden, fra Horne til og med Naustdal sentrum. Sidetallene viser til \"Ættesoge\". Gårdssoga står rett foran. Rettelser står i bind 2, s. 902.",
+  "yearReleased": 1995,
+  "coverageFrom": 1600,
+  "coverageTo": 1990,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 3,
+  "indexPage": 5,
+  "farms": [
+    {
+      "name": "Horne",
+      "pageNumber": 39
+    },
+    {
+      "name": "Kvellestad",
+      "pageNumber": 68
+    },
+    {
+      "name": "Kleiva",
+      "pageNumber": 91
+    },
+    {
+      "name": "Apnaset",
+      "pageNumber": 107
+    },
+    {
+      "name": "Seljevollen",
+      "pageNumber": 129
+    },
+    {
+      "name": "Seter",
+      "pageNumber": 139
+    },
+    {
+      "name": "Apalset",
+      "pageNumber": 154
+    },
+    {
+      "name": "Årset",
+      "pageNumber": 173
+    },
+    {
+      "name": "Vassbotnen",
+      "pageNumber": 191
+    },
+    {
+      "name": "Vevring",
+      "pageNumber": 217
+    },
+    {
+      "name": "Engjabøen",
+      "pageNumber": 251
+    },
+    {
+      "name": "Gryta",
+      "pageNumber": 275
+    },
+    {
+      "name": "Horsevika",
+      "pageNumber": 306
+    },
+    {
+      "name": "Medvatna",
+      "pageNumber": 322
+    },
+    {
+      "name": "Øvre Redalen",
+      "pageNumber": 335
+    },
+    {
+      "name": "Nedre Redalen",
+      "pageNumber": 356
+    },
+    {
+      "name": "Underli",
+      "pageNumber": 376
+    },
+    {
+      "name": "Gjøringebøen",
+      "pageNumber": 391
+    },
+    {
+      "name": "Russenes",
+      "pageNumber": 406
+    },
+    {
+      "name": "Helleneset",
+      "pageNumber": 418
+    },
+    {
+      "name": "Vatne",
+      "pageNumber": 433
+    },
+    {
+      "name": "Vatnelia",
+      "pageNumber": 450
+    },
+    {
+      "name": "Mortensbakken",
+      "pageNumber": 461
+    },
+    {
+      "name": "Helle",
+      "pageNumber": 483
+    },
+    {
+      "name": "Einevollen",
+      "pageNumber": 515
+    },
+    {
+      "name": "Storelia",
+      "pageNumber": 530
+    },
+    {
+      "name": "Andalen",
+      "pageNumber": 542
+    },
+    {
+      "name": "Buanes",
+      "pageNumber": 559
+    },
+    {
+      "name": "Frammarsvika",
+      "pageNumber": 575
+    },
+    {
+      "name": "Slettehaugen",
+      "pageNumber": 598
+    },
+    {
+      "name": "Øvrebø",
+      "pageNumber": 614
+    },
+    {
+      "name": "Arekletten",
+      "pageNumber": 625
+    },
+    {
+      "name": "Holmeset",
+      "pageNumber": 637
+    },
+    {
+      "name": "Liabøen",
+      "pageNumber": 652
+    },
+    {
+      "name": "Sæla",
+      "pageNumber": 671
+    },
+    {
+      "name": "Kringla",
+      "pageNumber": 700
+    },
+    {
+      "name": "Mallasvika",
+      "pageNumber": 712
+    },
+    {
+      "name": "Naustdal",
+      "pageNumber": 758
+    }
+  ]
+}

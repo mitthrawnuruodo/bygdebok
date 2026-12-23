@@ -68,7 +68,7 @@ test('highlights whole words and keeps the original spelling', () => {
 test('lists the spellings included through aliases', () => {
   expect(aliasSpellings('nedre hauge', groups)).toEqual(['Haug', 'Hauga', 'Haugo']);
   expect(aliasSpellings('Berg', groups)).toEqual([]);
-  expect(aliasSpellings('skje', groups)).toEqual(['Skeie']);
+  expect(aliasSpellings('skje', groups)).toEqual(['Skeie', 'Skei']);
   expect(aliasSpellings('hau', groups)).toEqual([]);
 });
 

@@ -1,0 +1,176 @@
+{
+  "id": "forde-1",
+  "title": "Førde bygdebok 1: Gardssoge og soga om folket",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2010112208002",
+  "area": "Sunnfjord",
+  "author": "Finn Borgen Førsund",
+  "about": "Dekker Holsen sokn og deler av Førde sokn. Sidetallene viser til \"Soga om folket\". Gårdssoga står rett foran.",
+  "yearReleased": 1990,
+  "coverageFrom": 1600,
+  "coverageTo": 1980,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 1,
+  "indexPage": 9,
+  "farms": [
+    {
+      "name": "Årskog",
+      "pageNumber": 20
+    },
+    {
+      "name": "Myra",
+      "pageNumber": 34
+    },
+    {
+      "name": "Grøning",
+      "pageNumber": 52
+    },
+    {
+      "name": "Frøysland",
+      "pageNumber": 70
+    },
+    {
+      "name": "Gjerland",
+      "pageNumber": 94
+    },
+    {
+      "name": "Nes",
+      "pageNumber": 112
+    },
+    {
+      "name": "Hårklau",
+      "pageNumber": 131
+    },
+    {
+      "name": "Rørvika",
+      "pageNumber": 148
+    },
+    {
+      "name": "Holsen",
+      "pageNumber": 170
+    },
+    {
+      "name": "Fletene",
+      "pageNumber": 203
+    },
+    {
+      "name": "Høgset",
+      "pageNumber": 219
+    },
+    {
+      "name": "Viskedalen",
+      "pageNumber": 233
+    },
+    {
+      "name": "Husetuft",
+      "pageNumber": 244
+    },
+    {
+      "name": "Nydalen",
+      "pageNumber": 262
+    },
+    {
+      "name": "Farsund",
+      "pageNumber": 282
+    },
+    {
+      "name": "Soleim",
+      "pageNumber": 293
+    },
+    {
+      "name": "Kusslia",
+      "pageNumber": 307
+    },
+    {
+      "name": "Mo",
+      "pageNumber": 325
+    },
+    {
+      "name": "Stevollen",
+      "pageNumber": 335
+    },
+    {
+      "name": "Åsane",
+      "pageNumber": 354
+    },
+    {
+      "name": "Kinna",
+      "pageNumber": 374
+    },
+    {
+      "name": "Byrkjeflot",
+      "pageNumber": 383
+    },
+    {
+      "name": "Lia",
+      "pageNumber": 393
+    },
+    {
+      "name": "Refsdalen",
+      "pageNumber": 404
+    },
+    {
+      "name": "Ålbost",
+      "pageNumber": 418
+    },
+    {
+      "name": "Masdalen",
+      "pageNumber": 433
+    },
+    {
+      "name": "Etrelia",
+      "pageNumber": 444
+    },
+    {
+      "name": "Digreneset",
+      "pageNumber": 457
+    },
+    {
+      "name": "Sunde",
+      "pageNumber": 471
+    },
+    {
+      "name": "Hagen",
+      "pageNumber": 488
+    },
+    {
+      "name": "Bruland",
+      "pageNumber": 513
+    },
+    {
+      "name": "Via",
+      "pageNumber": 553
+    },
+    {
+      "name": "Terva",
+      "pageNumber": 588
+    },
+    {
+      "name": "Kvamme",
+      "pageNumber": 603
+    },
+    {
+      "name": "Flugedalen",
+      "pageNumber": 614
+    },
+    {
+      "name": "Kvamsås",
+      "pageNumber": 620
+    },
+    {
+      "name": "Grimelandslia",
+      "pageNumber": 631
+    },
+    {
+      "name": "Grimeland",
+      "pageNumber": 648
+    },
+    {
+      "name": "Skogstad",
+      "pageNumber": 663
+    },
+    {
+      "name": "Haugen",
+      "pageNumber": 669
+    }
+  ]
+}

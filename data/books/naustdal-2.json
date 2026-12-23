@@ -1,0 +1,232 @@
+{
+  "id": "naustdal-2",
+  "title": "Naustdal bygdebok 2: Gards- og ættesoge. Gnr. 100-153",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2011080908128",
+  "area": "Sunnfjord",
+  "author": "Geir Kleiveland",
+  "about": "Dekker Dalen. Sidetallene viser til \"Ættesoge\". Gårdssoga står rett foran. Rettelser til bind 1 står på s. 902.",
+  "yearReleased": 1997,
+  "coverageFrom": 1600,
+  "coverageTo": 1990,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 3,
+  "indexPage": 5,
+  "farms": [
+    {
+      "name": "Jonstad",
+      "pageNumber": 19
+    },
+    {
+      "name": "Skei",
+      "pageNumber": 50
+    },
+    {
+      "name": "Veien",
+      "pageNumber": 63
+    },
+    {
+      "name": "Hove",
+      "pageNumber": 80
+    },
+    {
+      "name": "Reiakvam",
+      "pageNumber": 104
+    },
+    {
+      "name": "Horstad",
+      "pageNumber": 128
+    },
+    {
+      "name": "Solheim",
+      "pageNumber": 159
+    },
+    {
+      "name": "Furehaugen",
+      "pageNumber": 187
+    },
+    {
+      "name": "Åmot",
+      "pageNumber": 203
+    },
+    {
+      "name": "Løtuft",
+      "pageNumber": 223
+    },
+    {
+      "name": "Byrkjefloten",
+      "pageNumber": 235
+    },
+    {
+      "name": "Åmotslia",
+      "pageNumber": 243
+    },
+    {
+      "name": "Fitje",
+      "pageNumber": 252
+    },
+    {
+      "name": "Ullaland",
+      "pageNumber": 273
+    },
+    {
+      "name": "Hamra",
+      "pageNumber": 296
+    },
+    {
+      "name": "Kleiva",
+      "pageNumber": 308
+    },
+    {
+      "name": "Herstad",
+      "pageNumber": 329
+    },
+    {
+      "name": "Savland",
+      "pageNumber": 348
+    },
+    {
+      "name": "Sundet",
+      "pageNumber": 360
+    },
+    {
+      "name": "Slettemarka",
+      "pageNumber": 370
+    },
+    {
+      "name": "Teigen",
+      "pageNumber": 381
+    },
+    {
+      "name": "Berget",
+      "pageNumber": 391
+    },
+    {
+      "name": "Svoa",
+      "pageNumber": 406
+    },
+    {
+      "name": "Stranda",
+      "pageNumber": 416
+    },
+    {
+      "name": "Vona",
+      "pageNumber": 427
+    },
+    {
+      "name": "Neset",
+      "pageNumber": 438
+    },
+    {
+      "name": "Svorstølen",
+      "pageNumber": 450
+    },
+    {
+      "name": "Fimland",
+      "pageNumber": 469
+    },
+    {
+      "name": "Brufloten",
+      "pageNumber": 506
+    },
+    {
+      "name": "Reinene",
+      "pageNumber": 519
+    },
+    {
+      "name": "Trodalsstranda",
+      "pageNumber": 528
+    },
+    {
+      "name": "Skaflestad",
+      "pageNumber": 536
+    },
+    {
+      "name": "Espeland",
+      "pageNumber": 552
+    },
+    {
+      "name": "Heia",
+      "pageNumber": 565
+    },
+    {
+      "name": "Byrkjeland",
+      "pageNumber": 581
+    },
+    {
+      "name": "Nedre Kalland",
+      "pageNumber": 608
+    },
+    {
+      "name": "Øvre Kalland",
+      "pageNumber": 629
+    },
+    {
+      "name": "Ospehaugen",
+      "pageNumber": 642
+    },
+    {
+      "name": "Smådal",
+      "pageNumber": 654
+    },
+    {
+      "name": "Rognebakken",
+      "pageNumber": 665
+    },
+    {
+      "name": "Indrekvam",
+      "pageNumber": 678
+    },
+    {
+      "name": "Stehoggane",
+      "pageNumber": 696
+    },
+    {
+      "name": "Bakken",
+      "pageNumber": 710
+    },
+    {
+      "name": "Kleppe",
+      "pageNumber": 720
+    },
+    {
+      "name": "Kvame",
+      "pageNumber": 731
+    },
+    {
+      "name": "Åse",
+      "pageNumber": 752
+    },
+    {
+      "name": "Byrkjelia",
+      "pageNumber": 773
+    },
+    {
+      "name": "Sollia",
+      "pageNumber": 786
+    },
+    {
+      "name": "Kleppstølen",
+      "pageNumber": 794
+    },
+    {
+      "name": "Øydbost",
+      "pageNumber": 803
+    },
+    {
+      "name": "Espe",
+      "pageNumber": 814
+    },
+    {
+      "name": "Helgås",
+      "pageNumber": 825
+    },
+    {
+      "name": "Hukset",
+      "pageNumber": 842
+    },
+    {
+      "name": "Grimset",
+      "pageNumber": 860
+    }
+  ]
+}
