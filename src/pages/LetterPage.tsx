@@ -31,8 +31,7 @@ function LetterNames({ letter }: { letter: string }) {
             <li key={name}>
               <div>
                 <Link className="farm-name" to={searchPath(query)}>{name}</Link>
-                {spellings.length > 0 && <i className="spellings">{spellings.join(', ')}</i>}
-                {mainNames.length > 0 && <i className="spellings">se {mainNames.join(', ')}</i>}
+                <Spellings spellings={spellings} mainNames={mainNames} />
               </div>
               <span className="meta">{countBooks(bookCount)}</span>
             </li>
@@ -41,4 +40,9 @@ function LetterNames({ letter }: { letter: string }) {
       )}
     </>
   );
+}
+
+function Spellings({ spellings, mainNames }: { spellings: string[]; mainNames: string[] }) {
+  const parts = [spellings.join(', '), mainNames.length > 0 && `se ${mainNames.join(', ')}`].filter(Boolean);
+  return parts.length > 0 && <i className="spellings">{parts.join(' - ')}</i>;
 }
