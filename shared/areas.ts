@@ -24,6 +24,9 @@ export interface RegionGroup {
   areas: AreaGroup[];
 }
 
+export const bookCount = ({ areas }: RegionGroup): number =>
+  areas.reduce((sum, { books }) => sum + books.length, 0);
+
 /** The book's own region if it has one, otherwise the region its area is listed under. */
 export const regionOf = (regions: Region[], book: Pick<IndexBook, 'area' | 'region'>) =>
   book.region ?? regions.find(({ areas }) => book.area !== undefined && areas.includes(book.area))?.name;

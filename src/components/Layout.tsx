@@ -19,14 +19,16 @@ function firstLetter(index?: SiteIndex): string {
 /** After following a link, continue from the new page's content. */
 function useFocusOnNavigation() {
   const main = useRef<HTMLElement>(null);
-  const { pathname } = useLocation();
+  const { pathname, hash } = useLocation();
   const navigationType = useNavigationType();
   const previous = useRef(pathname);
   useEffect(() => {
     if (previous.current === pathname) return;
     previous.current = pathname;
+    // A page may already have moved the focus to the heading in the address
+    if (hash && document.activeElement?.id === hash.slice(1)) return;
     if (navigationType === 'PUSH') main.current?.focus({ preventScroll: true });
-  }, [pathname, navigationType]);
+  }, [pathname, hash, navigationType]);
   return main;
 }
 

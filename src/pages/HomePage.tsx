@@ -1,12 +1,12 @@
-import { compareTitles } from '../../shared/sorting.ts';
-import { BookList } from '../components/BookList.tsx';
+import { Link } from 'react-router';
+import { bookCount, groupByRegion, regionAnchor } from '../../shared/areas.ts';
 import { LetterStrip } from '../components/LetterStrip.tsx';
 import { SearchForm } from '../components/SearchForm.tsx';
 import { useIndex } from '../store.ts';
+import { countBooks } from '../text.ts';
 import { useTitle } from '../useTitle.ts';
 
 export function HomePage() {
-  const { books } = useIndex();
   useTitle();
   return (
     <>
@@ -16,10 +16,30 @@ export function HomePage() {
         <h2 id="bokstaver" className="label">Bla gjennom gårdsnavn</h2>
         <LetterStrip />
       </section>
-      <section aria-labelledby="boker">
-        <h2 id="boker" className="label">Bøker</h2>
-        <BookList books={[...books].sort(compareTitles)} />
+      <section aria-labelledby="regioner">
+        <h2 id="regioner" className="label">Bøker etter region</h2>
+        <RegionList />
       </section>
     </>
+  );
+}
+
+/** Links to the regions in the list of all books. */
+function RegionList() {
+  const { books, site } = useIndex();
+  return (
+    <ul className="card name-list">
+      {groupByRegion(books, site.regions).map((group) => {
+        const { name } = group;
+        return (
+          <li key={`${group.isRegion} ${name}`}>
+            <Link className="book-title" to={name ? `/boker#${regionAnchor(name)}` : '/boker'}>
+              {name ?? 'Område ikke registrert'}
+            </Link>
+            <span className="meta">{countBooks(bookCount(group))}</span>
+          </li>
+        );
+      })}
+    </ul>
   );
 }

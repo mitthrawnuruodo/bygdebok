@@ -195,8 +195,9 @@ whole words only, are labelled like an alias, and do not need to be listed in `a
   by the first that matched: no label for a direct name match, "Annen navneform" for
   another name in the book, "Lignende skrivemåte" for an alias, "Historisk form (Rygh)" for a
   Rygh form.
-- Allow one-letter queries, since farms called Å exist. Within a book, put exact matches
-  first.
+- Allow one-letter queries, since farms called Å exist. Exact matches come
+  first: books where a name holds what was typed as whole words go before the other books, whatever
+  the sort order. Within a book, names that are just what was typed go before those that hold it.
 - Highlight the whole matching word. Do not map character positions from folded text back to
   the original, because folding changes the length.
 
@@ -204,10 +205,10 @@ whole words only, are labelled like an alias, and do not need to be listed in `a
 
 | Route | Content |
 |---|---|
-| `/` | Large search field, letter strip, list of books |
+| `/` | Large search field, letter strip, list of regions with number of books |
 | `/sok?q=&periode=&sorter=` | Search results |
 | `/bokstav/:letter` | Farm names starting with a letter |
-| `/boker?periode=` | All books grouped by region and area, with the period filter and links to each region |
+| `/boker?visning=&periode=` | All books, grouped by region and area with links to each region (default), or alphabetical. Period filter in both |
 | `/bok/:id` | One book and its farms |
 | `/om` | About the project, and access to books at nb.no |
 | anything else | "Fant ikke siden", with a link home |
