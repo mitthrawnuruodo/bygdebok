@@ -9,11 +9,12 @@ export const fold = (s: string): string =>
 export const words = (s: string): string[] => fold(s).split(/[\s,-]+/).filter(Boolean);
 
 /**
- * A folded word with its old ending in the modern spelling, so that Sandvig and Sandvik are
- * equal. Only for endings that are regular; other spellings belong in data/aliases.json.
+ * A folded word with regular old spellings made modern, so that Sandvig and Sandvik are equal,
+ * and Houge and Hauge. Spellings that are not regular belong in data/aliases.json.
  */
 const modernise = (word: string): string =>
-  word.replace(/vig$/, 'vik').replace(/næs$/, 'nes').replace(/tvedt?$/, 'tveit');
+  word.replaceAll('houg', 'haug')
+    .replace(/vig$/, 'vik').replace(/næs$/, 'nes').replace(/tvedt?$/, 'tveit');
 
 /**
  * Aliases for a typed word: every group with a spelling that starts with it, so that "skje"
@@ -27,7 +28,7 @@ const findAliases = (typed: string, groups: AliasGroups): string[] =>
 
 /**
  * One test per word in the query, working on folded words. Typed text matches
- * the start of a word; aliases and old endings match whole words only.
+ * the start of a word; aliases and old spellings match whole words only.
  */
 function wordTests(query: string, groups: AliasGroups): ((word: string) => boolean)[] {
   return words(query).map((typed) => {
@@ -38,7 +39,7 @@ function wordTests(query: string, groups: AliasGroups): ((word: string) => boole
   });
 }
 
-/** What was typed and nothing else: no aliases and no old endings. */
+/** What was typed and nothing else: no aliases and no old spellings. */
 const directTests = (query: string): ((word: string) => boolean)[] =>
   words(query).map((typed) => (word) => word.startsWith(typed));
 
@@ -70,7 +71,7 @@ export function splitMatches(query: string, name: string, groups: AliasGroups): 
 
 const capitalise = (word: string): string => word.charAt(0).toLocaleUpperCase('nb') + word.slice(1);
 
-/** Spellings a query finds only through aliases or old endings, not by what was typed. */
+/** Spellings a query finds only through aliases or old spellings, not by what was typed. */
 export function aliasSpellings(query: string, groups: AliasGroups): string[] {
   const typed = words(query);
   const spellings = typed.flatMap((word) =>

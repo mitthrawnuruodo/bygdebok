@@ -176,13 +176,14 @@ finds Skeie while typing. The other spellings in that alias group match whole wo
 Otherwise a search for Hauge would also return every Haugland. A single letter does not match
 the start of an alias.
 
-Three old endings are regular, and equal to the modern ones in search: -vig and -vik, -næs and
--nes, -tvedt or -tved and -tveit. They match whole words only, are labelled like an alias, and do
-not need to be listed in `aliases.json`.
+Some old spellings are regular, and equal to the modern ones in search: the endings -vig and -vik,
+-næs and -nes, -tvedt or -tved and -tveit, and "houg" for "haug" anywhere in a word. They match
+whole words only, are labelled like an alias, and do not need to be listed in `aliases.json`.
 
 | Query | Finds | Does not find |
 |---|---|---|
 | Hauge | Hauge, Nedre Hauge, Øvre Haug, Haugen | Haugland |
+| Houge | Hauge, Øvre Haug | Haugland |
 | Tvedt | Tvedt, Tveit | Tveitane |
 | Tved | Tvedt, Tveit | Tveitane |
 | Sandvig | Sandvik | Sandviken |
