@@ -3,6 +3,19 @@
   "treeUrl": null,
   "regions": [
     {
+      "name": "Sunnhordland",
+      "areas": [
+        "Bømlo",
+        "Etne",
+        "Fitjar",
+        "Kvinnherad",
+        "Stord",
+        "Sveio",
+        "Tysnes",
+        "Ølen"
+      ]
+    },
+    {
       "name": "Hardanger",
       "areas": [
         "Jondal",
@@ -10,6 +23,48 @@
         "Strandebarm og Varaldsøy",
         "Ullensvang",
         "Ulvik"
+      ]
+    },
+    {
+      "name": "Midhordland",
+      "areas": [
+        "Arna",
+        "Askøy",
+        "Austevoll",
+        "Bergen",
+        "Fana",
+        "Fjell",
+        "Fusa",
+        "Laksevåg",
+        "Os",
+        "Samnanger",
+        "Sund",
+        "Øygarden",
+        "Åsane"
+      ]
+    },
+    {
+      "name": "Voss",
+      "areas": [
+        "Evanger",
+        "Voss"
+      ]
+    },
+    {
+      "name": "Nordhordland",
+      "areas": [
+        "Austrheim",
+        "Fedje",
+        "Hamre",
+        "Haus",
+        "Hosanger",
+        "Lindås",
+        "Masfjorden",
+        "Meland",
+        "Modalen",
+        "Osterøy",
+        "Radøy",
+        "Vaksdal"
       ]
     },
     {

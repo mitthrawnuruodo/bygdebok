@@ -22,6 +22,10 @@
       "description": "Parish, municipality or district covered",
       "$ref": "#/definitions/text"
     },
+    "region": {
+      "description": "Only where the book belongs under another main heading than its area does in site.json. Must be one of the regions there",
+      "$ref": "#/definitions/text"
+    },
     "author": { "$ref": "#/definitions/text" },
     "about": { "description": "Our own text", "$ref": "#/definitions/text" },
     "yearReleased": {

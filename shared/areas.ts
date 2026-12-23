@@ -24,18 +24,22 @@ export interface RegionGroup {
   areas: AreaGroup[];
 }
 
-export const regionOf = (regions: Region[], area: string | undefined) =>
-  regions.find(({ areas }) => area !== undefined && areas.includes(area))?.name;
+/** The book's own region if it has one, otherwise the region its area is listed under. */
+export const regionOf = (regions: Region[], book: Pick<IndexBook, 'area' | 'region'>) =>
+  book.region ?? regions.find(({ areas }) => book.area !== undefined && areas.includes(book.area))?.name;
 
 /** Regions and areas outside any region, together in Norwegian order. Unknown areas last. */
 export function groupByRegion(books: IndexBook[], regions: Region[] = []): RegionGroup[] {
-  const groups: RegionGroup[] = [];
-  for (const group of groupByArea(books)) {
-    const region = regionOf(regions, group.area);
-    const existing = region && groups.find(({ name, isRegion }) => isRegion && name === region);
-    if (existing) existing.areas.push(group);
-    else groups.push({ name: region ?? group.area, isRegion: region !== undefined, areas: [group] });
+  const byRegion = new Map<string, IndexBook[]>();
+  const others: IndexBook[] = [];
+  for (const book of books) {
+    const region = regionOf(regions, book);
+    if (region === undefined) others.push(book);
+    else byRegion.set(region, [...(byRegion.get(region) ?? []), book]);
   }
-  return groups.sort((a, b) =>
+  return [
+    ...[...byRegion].map(([name, inRegion]) => ({ name, isRegion: true, areas: groupByArea(inRegion) })),
+    ...groupByArea(others).map((group) => ({ name: group.area, isRegion: false, areas: [group] })),
+  ].sort((a, b) =>
     Number(!a.name) - Number(!b.name) || compareNames(a.name ?? '', b.name ?? ''));
 }

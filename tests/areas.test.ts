@@ -42,7 +42,16 @@ test('an area with the same name as a region keeps its own heading', () => {
 });
 
 test('finds the region of an area', () => {
-  expect(regionOf(regions, 'Vik')).toBe('Nordbygd');
-  expect(regionOf(regions, 'Os')).toBeUndefined();
-  expect(regionOf(regions, undefined)).toBeUndefined();
+  expect(regionOf(regions, { area: 'Vik' })).toBe('Nordbygd');
+  expect(regionOf(regions, { area: 'Os' })).toBeUndefined();
+  expect(regionOf(regions, {})).toBeUndefined();
+});
+
+test('a book can name another region than its area has, so an area can be under two', () => {
+  const books = [book('a', 'Vik'), { ...book('b', 'Vik'), region: 'Sørbygd' }];
+  expect(groupByRegion(books, regions).map(({ name, areas }) =>
+    [name, areas.map(({ area, books: b }) => [area, b.map(({ id }) => id)])])).toEqual([
+    ['Nordbygd', [['Vik', ['a']]]],
+    ['Sørbygd', [['Vik', ['b']]]],
+  ]);
 });

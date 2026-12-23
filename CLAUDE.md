@@ -64,6 +64,7 @@ Book. Required: `id`, `title`, `nbUrl`, `pageOffset`, `farms`. Everything else i
 | `title` | string | |
 | `nbUrl` | string | nb.no item URL without a query string |
 | `area` | string | Parish, municipality or district covered |
+| `region` | string | Only where the book belongs under another region than its area does in `site.json` |
 | `author`, `about` | string | `about` is our own text |
 | `yearReleased` | integer | Publication year, not the period covered |
 | `coverageFrom`, `coverageTo` | integer or null | Period covered, see below |
@@ -106,7 +107,8 @@ placeholder. While `treeUrl` is null, the footer shows no tree link. It will lat
 `data/site.json` may also have `regions`: `[{ "name": "Sunnfjord", "areas": ["Askvoll", "Fjaler"] }]`.
 A region is a main heading above the areas in the list of all books. Areas are spelled as in the
 books' `area`, and may be listed before they have a book. An area in no region stands on its own.
-The build fails if an area is in two regions.
+The build fails if an area is in two regions. Where an area is split, as Haus is, the books that
+belong elsewhere name their own `region`.
 
 ### Page links
 

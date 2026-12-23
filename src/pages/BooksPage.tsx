@@ -28,7 +28,7 @@ export function BooksPage() {
                 {countBooks(areas.reduce((sum, { books: inArea }) => sum + inArea.length, 0))}
               </span>
             </header>
-            {areas.map((group) => <Area key={group.area} group={group} heading="h3" />)}
+            {areas.map((group) => <Area key={group.area ?? ''} group={group} heading="h3" />)}
           </section>
         ) : (
           <Area key={name ?? ''} group={areas[0]} heading="h2" />

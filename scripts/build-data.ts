@@ -62,6 +62,11 @@ export function buildData(dataDir: string, outDir: string): SiteIndex {
   const site = readFile<Site>(join(dataDir, 'site.json'), validateSite, errors);
   const aliases = readFile<Aliases>(join(dataDir, 'aliases.json'), validateAliases, errors);
   const books = readBooks(join(dataDir, 'books'), errors);
+  const regions = site?.regions?.map(({ name }) => name) ?? [];
+  for (const { id, region } of site ? books : []) {
+    if (region === undefined || regions.includes(region)) continue;
+    errors.push(`${join(dataDir, 'books', `${id}.json`)}: region: "${region}" is not in site.json`);
+  }
   if (!site || !aliases || errors.length > 0) throw new Error(errors.join('\n'));
 
   const index: SiteIndex = {

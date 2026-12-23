@@ -32,13 +32,13 @@ function BookDetails({ book }: { book: IndexBook }) {
   const loadBook = useStore((state) => state.loadBook);
   useEffect(() => void loadBook(book.id), [loadBook, book.id]);
   useTitle(book.title);
-  const region = regionOf(useIndex().site.regions ?? [], book.area);
+  const region = regionOf(useIndex().site.regions ?? [], book);
 
   return (
     <>
       <h1>{book.title}</h1>
       <dl className="book-facts">
-        <Fact term="Område">{region ? `${book.area}, ${region}` : book.area}</Fact>
+        <Fact term="Område">{[book.area, region].filter(Boolean).join(', ') || undefined}</Fact>
         <Fact term="Periode">{formatPeriod(book)}</Fact>
         <Fact term="Forfatter">{book.author}</Fact>
         <Fact term="Utgitt">{book.yearReleased}</Fact>

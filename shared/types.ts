@@ -23,6 +23,8 @@ export interface Book {
   title: string;
   nbUrl: string;
   area?: string;
+  /** Only where the book belongs to another region than its area does in site.json. */
+  region?: string;
   author?: string;
   about?: string;
   yearReleased?: number;
