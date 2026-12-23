@@ -65,6 +65,17 @@ test('exact matches come first, then Norwegian order', () => {
   expect(names).toEqual(['Aa', 'Aarvik', 'Åse']);
 });
 
+test('names that hold what was typed as whole words come before longer words and aliases', () => {
+  const farms = [
+    { name: 'Haug' }, { name: 'Haugen' }, { name: 'Bakke', otherNames: ['Hauge'] },
+    { name: 'Nedre Hauge' }, { name: 'Hauge' },
+  ];
+  const found = searchFarms('hauge', farms, [['Hauge', 'Haug']]);
+  expect(found.map(({ farm, exact }) => [farm.name, exact])).toEqual([
+    ['Hauge', true], ['Bakke', true], ['Nedre Hauge', true], ['Haug', false], ['Haugen', false],
+  ]);
+});
+
 test('farms sharing a name are kept apart', () => {
   expect(searchFarms('Hauge', [{ name: 'Hauge' }, { name: 'Hauge' }], groups)).toHaveLength(2);
 });

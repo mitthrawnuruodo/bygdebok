@@ -96,6 +96,8 @@ export interface FarmMatch<T> {
   kind: MatchKind;
   /** The spelling that matched, which may differ from the farm's name. */
   form: string;
+  /** The words typed are whole words in one of the farm's names, as Hauge is in Nedre Hauge. */
+  exact: boolean;
 }
 
 /**
@@ -107,7 +109,7 @@ function matchFarm<T extends SearchableFarm>(
   farm: T,
   matchesDirectly: (name: string) => boolean,
   matches: (name: string) => boolean,
-): FarmMatch<T> | null {
+): Omit<FarmMatch<T>, 'exact'> | null {
   if (matchesDirectly(farm.name)) return { farm, kind: 'name', form: farm.name };
   const others = farm.otherNames ?? [];
   const other = others.find(matchesDirectly);
@@ -118,7 +120,10 @@ function matchFarm<T extends SearchableFarm>(
   return rygh ? { farm, kind: 'rygh', form: rygh.form } : null;
 }
 
-/** Matching farms, each listed once: exact name matches first, then by name. */
+/**
+ * Matching farms, each listed once: first the names that are just what was typed, then those that
+ * hold it as whole words, then the rest. Each part is sorted by name.
+ */
 export function searchFarms<T extends SearchableFarm>(
   query: string,
   farms: T[],
@@ -126,9 +131,16 @@ export function searchFarms<T extends SearchableFarm>(
 ): FarmMatch<T>[] {
   const matchesDirectly = nameMatcher(directTests(query));
   const matches = nameMatcher(wordTests(query, groups));
-  const wanted = words(query).join(' ');
-  const inexact = (farm: T) => Number(words(farm.name).join(' ') !== wanted);
+  const typed = words(query);
+  const holdsWords = nameMatcher(typed.map((wanted) => (word) => word === wanted));
+  const different = (farm: T) => Number(words(farm.name).join(' ') !== typed.join(' '));
   return farms
-    .flatMap((farm) => matchFarm(farm, matchesDirectly, matches) ?? [])
-    .sort((a, b) => inexact(a.farm) - inexact(b.farm) || compareNames(a.farm.name, b.farm.name));
+    .flatMap((farm) => {
+      const match = matchFarm(farm, matchesDirectly, matches);
+      return match ? [{ ...match, exact: [farm.name, ...farm.otherNames ?? []].some(holdsWords) }] : [];
+    })
+    .sort((a, b) =>
+      different(a.farm) - different(b.farm)
+      || Number(b.exact) - Number(a.exact)
+      || compareNames(a.farm.name, b.farm.name));
 }

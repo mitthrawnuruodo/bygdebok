@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef } from 'react';
 import { Link, useLocation, useNavigate, useSearchParams } from 'react-router';
-import { type BookResult, searchBooks } from '../../shared/results.ts';
+import { type BookResult, exactFirst, searchBooks } from '../../shared/results.ts';
 import { aliasSpellings } from '../../shared/search.ts';
 import { comparePeriods, compareTitles } from '../../shared/sorting.ts';
 import { AccessNote } from '../components/AccessNote.tsx';
@@ -29,7 +29,7 @@ export function SearchPage() {
   const allResults = useMemo(() => searchBooks(query, index), [query, index]);
   const results = allResults
     .filter(({ book }) => inPeriod(book, period))
-    .sort((a, b) => compare(a.book, b.book));
+    .sort(exactFirst(compare));
   const hits = results.reduce((sum, { matches }) => sum + matches.length, 0);
   const spellings = aliasSpellings(query, index.aliasGroups);
   useTitle(query ? `Søk: ${query}` : 'Søk');

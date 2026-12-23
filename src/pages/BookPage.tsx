@@ -91,7 +91,7 @@ function Farms({ book, farms }: { book: IndexBook; farms: Farm[] }) {
   const filter = params.get('filter')?.trim() ?? '';
   const searchable = farms.map((farm) => ({ ...farm, ryghForms: farm.rygh?.forms }));
 
-  const matches: FarmMatch<Farm>[] = filter
+  const matches: Omit<FarmMatch<Farm>, 'exact'>[] = filter
     ? searchFarms(filter, searchable, aliasGroups)
     : searchable
         .map((farm) => ({ farm, kind: 'name' as const, form: farm.name }))
