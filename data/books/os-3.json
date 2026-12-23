@@ -3,14 +3,232 @@
   "title": "Os: eit utsyn over Osbygdi frå gamall tid til no. 3: Gards- og ættesoga",
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018030748082",
   "pageOffset": 3,
+  "indexPage": 5,
   "farms": [
+    {
+      "name": "Berge",
+      "pageNumber": 660
+    },
+    {
+      "name": "Bjånes",
+      "pageNumber": 642
+    },
+    {
+      "name": "Bjørnen",
+      "pageNumber": 240
+    },
+    {
+      "name": "Borgen",
+      "pageNumber": 510
+    },
+    {
+      "name": "Bø",
+      "pageNumber": 585
+    },
+    {
+      "name": "Døsen",
+      "pageNumber": 57
+    },
+    {
+      "name": "Eide",
+      "pageNumber": 675
+    },
+    {
+      "name": "Ferstad",
+      "pageNumber": 248
+    },
+    {
+      "name": "Garvik",
+      "otherNames": [
+        "Skogen"
+      ],
+      "pageNumber": 478
+    },
+    {
+      "name": "Gjemdal",
+      "pageNumber": 746
+    },
+    {
+      "name": "Grindevoll",
+      "pageNumber": 64
+    },
+    {
+      "name": "Halhjem",
+      "pageNumber": 195
+    },
+    {
+      "name": "Hatvik",
+      "pageNumber": 649
+    },
+    {
+      "name": "Hatvik laksevåg",
+      "pageNumber": 658
+    },
+    {
+      "name": "Hauge",
+      "pageNumber": 536
+    },
+    {
+      "name": "Indre Haugland",
+      "pageNumber": 176
+    },
+    {
+      "name": "Ytre Haugland",
+      "pageNumber": 137
+    },
     {
       "name": "Heggland",
       "pageNumber": 687
     },
     {
+      "name": "Heggeland",
+      "otherNames": [
+        "Spansteigen"
+      ],
+      "pageNumber": 740
+    },
+    {
+      "name": "Hetleflåten",
+      "pageNumber": 484
+    },
+    {
+      "name": "Hjelle",
+      "pageNumber": 519
+    },
+    {
+      "name": "Hovland",
+      "pageNumber": 11
+    },
+    {
+      "name": "Klyva",
+      "pageNumber": 632
+    },
+    {
+      "name": "Kuven",
+      "pageNumber": 378
+    },
+    {
+      "name": "Indre Lekven",
+      "pageNumber": 281
+    },
+    {
+      "name": "Ytre Lekven",
+      "pageNumber": 266
+    },
+    {
+      "name": "Lien",
+      "pageNumber": 776
+    },
+    {
+      "name": "Lunde",
+      "pageNumber": 216
+    },
+    {
+      "name": "Lunden",
+      "pageNumber": 498
+    },
+    {
+      "name": "Lyssand",
+      "pageNumber": 563
+    },
+    {
+      "name": "Lønningdal",
+      "pageNumber": 784
+    },
+    {
+      "name": "Midthus",
+      "pageNumber": 728
+    },
+    {
+      "name": "Midtsæter",
+      "pageNumber": 812
+    },
+    {
+      "name": "Indre Moberg",
+      "pageNumber": 333
+    },
+    {
+      "name": "Ytre Moberg",
+      "pageNumber": 303
+    },
+    {
+      "name": "Mobergslien",
+      "pageNumber": 294
+    },
+    {
+      "name": "Molda",
+      "pageNumber": 616
+    },
+    {
+      "name": "Os",
+      "pageNumber": 415
+    },
+    {
+      "name": "Osøyri",
+      "pageNumber": 438
+    },
+    {
+      "name": "Nedre Rød",
+      "pageNumber": 767
+    },
+    {
+      "name": "Øvre Rød",
+      "pageNumber": 758
+    },
+    {
+      "name": "Skjeie",
+      "pageNumber": 28
+    },
+    {
+      "name": "Steindalsæter",
+      "pageNumber": 820
+    },
+    {
+      "name": "Storum",
+      "pageNumber": 99
+    },
+    {
       "name": "Særvoll",
       "pageNumber": 116
+    },
+    {
+      "name": "Særvollsvik",
+      "otherNames": [
+        "Viken"
+      ],
+      "pageNumber": 132
+    },
+    {
+      "name": "Indre Tuen",
+      "pageNumber": 87
+    },
+    {
+      "name": "Ytre Tuen",
+      "pageNumber": 75
+    },
+    {
+      "name": "Tveit",
+      "pageNumber": 715
+    },
+    {
+      "name": "Tøsdal",
+      "pageNumber": 490
+    },
+    {
+      "name": "Ulven",
+      "pageNumber": 359
+    },
+    {
+      "name": "Valle",
+      "pageNumber": 530
+    },
+    {
+      "name": "Øvredal",
+      "pageNumber": 798
+    },
+    {
+      "name": "Øvreide",
+      "pageNumber": 705
     }
   ]
 }
