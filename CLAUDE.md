@@ -68,6 +68,7 @@ Book. Required: `id`, `title`, `nbUrl`, `pageOffset`, `farms`. Everything else i
 | `coverageFrom`, `coverageTo` | integer or null | Period covered, see below |
 | `coverageNote` | string | For fuzzy cases, for example "mest 1800-1900" |
 | `indexPage` | integer | Printed page number of the book's farm index |
+| `indexPageOffsetOverride` | integer | Only where the book's offset does not apply to the farm index |
 | `pageOffset` | integer | Differs from book to book, so it has no default. May be 0 or negative |
 | `available` | boolean | Default true. False: not readable online, so show no scan links |
 | `restricted` | boolean | Default false. True: readers must log in and be granted access by nb.no. Marked "Krever tilgang hos nb.no", links are kept |

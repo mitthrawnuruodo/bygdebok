@@ -30,6 +30,7 @@ export interface Book {
   coverageTo?: number | null;
   coverageNote?: string;
   indexPage?: number;
+  indexPageOffsetOverride?: number;
   pageOffset: number;
   available?: boolean;
   /** Readers must apply to nb.no for access. */

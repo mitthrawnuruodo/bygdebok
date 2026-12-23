@@ -19,6 +19,14 @@ export function pageLink(
   return `${link}?page=${pageNumber + pageOffset}`;
 }
 
+/** Link to the book's farm index, or null if its page is not known. */
+export function indexLink(
+  book: LinkBook & Pick<Book, 'indexPage' | 'indexPageOffsetOverride'>,
+): string | null {
+  if (book.indexPage === undefined) return null;
+  return pageLink(book, book.indexPage, book.indexPageOffsetOverride);
+}
+
 export function farmLink(book: LinkBook, farm: LinkFarm): string | null {
   return pageLink(book, farm.pageNumber, farm.pageOffsetOverride);
 }

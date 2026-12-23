@@ -1,6 +1,6 @@
 import { expect, test } from 'vitest';
 import os3 from '../data/books/os-3.json';
-import { bookLink, farmLink, pageLink } from '../shared/links.ts';
+import { bookLink, farmLink, indexLink, pageLink } from '../shared/links.ts';
 
 test('Heggland in Os 3 opens web page 690', () => {
   const heggland = os3.farms.find((farm) => farm.name === 'Heggland')!;
@@ -26,4 +26,10 @@ test('an unavailable book has no links', () => {
   const unavailable = { ...book, available: false };
   expect(bookLink(unavailable)).toBeNull();
   expect(farmLink(unavailable, { pageNumber: 10 })).toBeNull();
+});
+
+test('the farm index may have its own offset', () => {
+  expect(indexLink(book)).toBeNull();
+  expect(indexLink({ ...book, indexPage: 12 })).toBe(`${book.nbUrl}?page=15`);
+  expect(indexLink({ ...book, indexPage: 12, indexPageOffsetOverride: 1 })).toBe(`${book.nbUrl}?page=13`);
 });

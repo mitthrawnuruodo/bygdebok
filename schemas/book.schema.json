@@ -43,6 +43,10 @@
       "type": "integer",
       "minimum": 1
     },
+    "indexPageOffsetOverride": {
+      "description": "Only where the book's offset does not apply to the farm index",
+      "type": "integer"
+    },
     "pageOffset": {
       "description": "Web page number minus printed page number. May be 0 or negative",
       "type": "integer"

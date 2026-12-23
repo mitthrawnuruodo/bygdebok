@@ -1,6 +1,6 @@
 import { type ReactNode, useEffect, useRef } from 'react';
 import { useParams, useSearchParams } from 'react-router';
-import { bookLink, pageLink } from '../../shared/links.ts';
+import { bookLink, indexLink } from '../../shared/links.ts';
 import { formatPeriod } from '../../shared/periods.ts';
 import { type FarmMatch, searchFarms } from '../../shared/search.ts';
 import { compareNames, comparePages } from '../../shared/sorting.ts';
@@ -67,13 +67,13 @@ function Fact({ term, children }: { term: string; children: ReactNode }) {
 
 function BookLinks({ book }: { book: IndexBook }) {
   const link = bookLink(book);
-  const indexLink = book.indexPage === undefined ? null : pageLink(book, book.indexPage);
+  const indexHref = indexLink(book);
   if (!link) return <p className="book-links">Ikke tilgjengelig på nett</p>;
   return (
     <p className="book-links">
       <ExternalLink href={link}>Åpne boka på nb.no</ExternalLink>
-      {indexLink && (
-        <ExternalLink href={indexLink}>Åpne gårdsregisteret, s. {book.indexPage}</ExternalLink>
+      {indexHref && (
+        <ExternalLink href={indexHref}>Åpne gårdsregisteret, s. {book.indexPage}</ExternalLink>
       )}
     </p>
   );

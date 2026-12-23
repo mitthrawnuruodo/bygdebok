@@ -1,0 +1,211 @@
+{
+  "id": "samnanger-2",
+  "title": "Samnanger 2: soga um gardane og ættene",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2017010548138",
+  "area": "Os",
+  "author": "Nils Lauvskard",
+  "yearReleased": 1954,
+  "coverageFrom": 1850,
+  "coverageTo": 1950,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 3,
+  "indexPage": 12,
+  "indexPageOffsetOverride": 1,
+  "farms": [
+    {
+      "name": "Solbjørg",
+      "pageNumber": 17
+    },
+    {
+      "name": "Rolvsvåg",
+      "pageNumber": 24
+    },
+    {
+      "name": "Våga",
+      "pageNumber": 29
+    },
+    {
+      "name": "Trengreide",
+      "pageNumber": 36
+    },
+    {
+      "name": "Nordbø",
+      "pageNumber": 39
+    },
+    {
+      "name": "Skjelåna",
+      "pageNumber": 43
+    },
+    {
+      "name": "Haugen",
+      "pageNumber": 44
+    },
+    {
+      "name": "Holdhus",
+      "pageNumber": 46
+    },
+    {
+      "name": "Midtre Hisdal",
+      "pageNumber": 48
+    },
+    {
+      "name": "Indre Hisdal",
+      "pageNumber": 49
+    },
+    {
+      "name": "Skard",
+      "pageNumber": 50
+    },
+    {
+      "name": "Lid",
+      "pageNumber": 53
+    },
+    {
+      "name": "Øen",
+      "pageNumber": 57
+    },
+    {
+      "name": "Kleppe",
+      "pageNumber": 58
+    },
+    {
+      "name": "Nedre Kvernes",
+      "pageNumber": 60
+    },
+    {
+      "name": "Øvre Kvernes",
+      "pageNumber": 61
+    },
+    {
+      "name": "Ådland",
+      "otherNames": [
+        "Aarland"
+      ],
+      "pageNumber": 61
+    },
+    {
+      "name": "Reistad",
+      "pageNumber": 67
+    },
+    {
+      "name": "Nordvik",
+      "pageNumber": 75
+    },
+    {
+      "name": "Steintveit",
+      "pageNumber": 77
+    },
+    {
+      "name": "Rudne",
+      "pageNumber": 80
+    },
+    {
+      "name": "Lauvskard",
+      "pageNumber": 84
+    },
+    {
+      "name": "Haukanes",
+      "pageNumber": 88
+    },
+    {
+      "name": "Gjerde",
+      "pageNumber": 90
+    },
+    {
+      "name": "Steinsland",
+      "pageNumber": 102
+    },
+    {
+      "name": "Haga",
+      "pageNumber": 110
+    },
+    {
+      "name": "Indre Tysse",
+      "pageNumber": 117
+    },
+    {
+      "name": "Tveitarås",
+      "pageNumber": 138
+    },
+    {
+      "name": "Tveit",
+      "pageNumber": 141
+    },
+    {
+      "name": "Langeland",
+      "pageNumber": 147
+    },
+    {
+      "name": "Grønsdal",
+      "pageNumber": 153
+    },
+    {
+      "name": "Kvitingen",
+      "pageNumber": 156
+    },
+    {
+      "name": "Høysæter",
+      "pageNumber": 159
+    },
+    {
+      "name": "Svensdal",
+      "pageNumber": 164
+    },
+    {
+      "name": "Børdal",
+      "pageNumber": 167
+    },
+    {
+      "name": "Jarland",
+      "pageNumber": 170
+    },
+    {
+      "name": "Haug",
+      "pageNumber": 172
+    },
+    {
+      "name": "Ulland",
+      "pageNumber": 174
+    },
+    {
+      "name": "Frøland",
+      "pageNumber": 175
+    },
+    {
+      "name": "Totland",
+      "pageNumber": 178
+    },
+    {
+      "name": "Tysseland",
+      "pageNumber": 180
+    },
+    {
+      "name": "Gåsdal",
+      "pageNumber": 182
+    },
+    {
+      "name": "Ytre Tysse",
+      "pageNumber": 183
+    },
+    {
+      "name": "Gaupholm",
+      "pageNumber": 210
+    },
+    {
+      "name": "Sandvik",
+      "pageNumber": 219
+    },
+    {
+      "name": "Djuvik",
+      "pageNumber": 228
+    },
+    {
+      "name": "Sævell",
+      "pageNumber": 229
+    },
+    {
+      "name": "Utskot",
+      "pageNumber": 231
+    }
+  ]
+}

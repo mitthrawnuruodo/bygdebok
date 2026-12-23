@@ -1,0 +1,19 @@
+{
+  "id": "samnanger-staalby",
+  "title": "Nils Stålby: karolinen i Samnanger",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2010071903016",
+  "area": "Os",
+  "author": "Atle Austestad",
+  "about": "Ikke en bygdebok, men historien om den svenske soldaten og krigsfangen Nils Stålby, som kom til Tveit i Samnanger. Etterslekten står fra s. 87.",
+  "yearReleased": 1995,
+  "coverageFrom": 1696,
+  "coverageTo": 1733,
+  "coverageNote": "Nils Stålbys levetid",
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Tveit",
+      "pageNumber": 69
+    }
+  ]
+}
