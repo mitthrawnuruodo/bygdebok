@@ -1,0 +1,276 @@
+{
+  "id": "hyllestad-2",
+  "title": "Hyllestad bygdebok 2: Soga om folket",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2014060324001",
+  "area": "Hyllestad",
+  "author": "Inger Kellmer og Finn Borgen Førsund",
+  "about": "Gnr. 22-24 og 56-104: resten av Hyllestad sokn, og Bø sokn. Resten av kommunen står i bind 1.",
+  "yearReleased": 1993,
+  "coverageFrom": 1600,
+  "coverageTo": 1990,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 3,
+  "indexPage": 9,
+  "farms": [
+    {
+      "name": "Røstenskar",
+      "about": "i Hyllestad sokn",
+      "pageNumber": 11
+    },
+    {
+      "name": "Skor",
+      "about": "i Hyllestad sokn",
+      "pageNumber": 15
+    },
+    {
+      "name": "Solåsen",
+      "about": "i Hyllestad sokn",
+      "pageNumber": 48
+    },
+    {
+      "name": "Kolgrov",
+      "about": "i Hyllestad sokn",
+      "pageNumber": 54
+    },
+    {
+      "name": "Atterås",
+      "about": "i Hyllestad sokn",
+      "pageNumber": 67
+    },
+    {
+      "name": "Byrkjeland",
+      "about": "i Hyllestad sokn",
+      "pageNumber": 85
+    },
+    {
+      "name": "Eide",
+      "about": "i Hyllestad sokn",
+      "pageNumber": 100
+    },
+    {
+      "name": "Systad",
+      "about": "i Hyllestad sokn",
+      "pageNumber": 109
+    },
+    {
+      "name": "Buvika",
+      "about": "i Hyllestad sokn",
+      "pageNumber": 129
+    },
+    {
+      "name": "Tauning",
+      "about": "i Hyllestad sokn",
+      "pageNumber": 133
+    },
+    {
+      "name": "Indre Dale",
+      "about": "i Hyllestad sokn",
+      "pageNumber": 141
+    },
+    {
+      "name": "Ytre Dale",
+      "about": "i Hyllestad sokn",
+      "pageNumber": 151
+    },
+    {
+      "name": "Øvrås",
+      "about": "i Hyllestad sokn",
+      "pageNumber": 162
+    },
+    {
+      "name": "Alefjellet",
+      "about": "i Hyllestad sokn",
+      "pageNumber": 168
+    },
+    {
+      "name": "Markhus",
+      "about": "i Hyllestad sokn",
+      "pageNumber": 173
+    },
+    {
+      "name": "Akse",
+      "about": "i Hyllestad sokn",
+      "pageNumber": 176
+    },
+    {
+      "name": "Sætre",
+      "about": "i Hyllestad sokn",
+      "pageNumber": 195
+    },
+    {
+      "name": "Berge",
+      "about": "i Hyllestad sokn",
+      "pageNumber": 201
+    },
+    {
+      "name": "Rønset",
+      "about": "i Hyllestad sokn",
+      "pageNumber": 217
+    },
+    {
+      "name": "Sørefjorden",
+      "about": "i Hyllestad sokn",
+      "pageNumber": 231
+    },
+    {
+      "name": "Einevollen",
+      "about": "i Hyllestad sokn",
+      "pageNumber": 242
+    },
+    {
+      "name": "Lia",
+      "about": "i Hyllestad sokn",
+      "pageNumber": 249
+    },
+    {
+      "name": "Nes",
+      "about": "i Hyllestad sokn",
+      "pageNumber": 253
+    },
+    {
+      "name": "Gjerde",
+      "about": "i Hyllestad sokn",
+      "pageNumber": 258
+    },
+    {
+      "name": "Hyllestad",
+      "about": "i Hyllestad sokn",
+      "pageNumber": 262
+    },
+    {
+      "name": "Sæsol",
+      "about": "i Hyllestad sokn",
+      "pageNumber": 282
+    },
+    {
+      "name": "Myklebust",
+      "about": "i Hyllestad sokn",
+      "pageNumber": 293
+    },
+    {
+      "name": "Kleive",
+      "about": "i Hyllestad sokn",
+      "pageNumber": 310
+    },
+    {
+      "name": "Sågnes",
+      "about": "i Bø sokn",
+      "pageNumber": 316
+    },
+    {
+      "name": "Sætevika",
+      "about": "i Bø sokn",
+      "pageNumber": 331
+    },
+    {
+      "name": "Nesje",
+      "about": "i Bø sokn",
+      "pageNumber": 340
+    },
+    {
+      "name": "Rysjedalen",
+      "about": "i Bø sokn",
+      "pageNumber": 346
+    },
+    {
+      "name": "Ytre Bø",
+      "about": "i Bø sokn",
+      "pageNumber": 357
+    },
+    {
+      "name": "Indre Bø",
+      "about": "i Bø sokn",
+      "pageNumber": 376
+    },
+    {
+      "name": "Stigestrand",
+      "about": "i Bø sokn",
+      "pageNumber": 387
+    },
+    {
+      "name": "Espeland",
+      "about": "i Bø sokn",
+      "pageNumber": 391
+    },
+    {
+      "name": "Nes",
+      "about": "i Bø sokn",
+      "pageNumber": 404
+    },
+    {
+      "name": "Indre Løland",
+      "about": "i Bø sokn",
+      "pageNumber": 417
+    },
+    {
+      "name": "Ytre Løland",
+      "about": "i Bø sokn",
+      "pageNumber": 429
+    },
+    {
+      "name": "Foss",
+      "about": "i Bø sokn",
+      "pageNumber": 436
+    },
+    {
+      "name": "Ås",
+      "about": "i Bø sokn",
+      "pageNumber": 447
+    },
+    {
+      "name": "Handalen",
+      "about": "i Bø sokn",
+      "pageNumber": 458
+    },
+    {
+      "name": "Lonebotnen",
+      "about": "i Bø sokn",
+      "pageNumber": 472
+    },
+    {
+      "name": "Lia",
+      "about": "i Bø sokn",
+      "pageNumber": 478
+    },
+    {
+      "name": "Haukåsen",
+      "about": "i Bø sokn",
+      "pageNumber": 482
+    },
+    {
+      "name": "Løvåsen",
+      "about": "i Bø sokn",
+      "pageNumber": 485
+    },
+    {
+      "name": "Leirvik",
+      "about": "i Bø sokn",
+      "pageNumber": 492
+    },
+    {
+      "name": "Heggebøen",
+      "about": "i Bø sokn",
+      "pageNumber": 508
+    },
+    {
+      "name": "Djupevika",
+      "about": "i Bø sokn",
+      "pageNumber": 526
+    },
+    {
+      "name": "Bråstad",
+      "about": "i Bø sokn",
+      "pageNumber": 530
+    },
+    {
+      "name": "Tveita",
+      "about": "i Bø sokn",
+      "pageNumber": 538
+    },
+    {
+      "name": "Brensdalen",
+      "about": "i Bø sokn",
+      "pageNumber": 549
+    }
+  ]
+}

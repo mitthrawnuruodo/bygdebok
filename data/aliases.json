@@ -173,7 +173,8 @@
     ],
     [
       "Skår",
-      "Skåro"
+      "Skåro",
+      "Skor"
     ],
     [
       "Vernøy",
@@ -402,7 +403,8 @@
     ],
     [
       "Djupvik",
-      "Djuvik"
+      "Djuvik",
+      "Djupevika"
     ],
     [
       "Trengereide",
@@ -722,7 +724,8 @@
     ],
     [
       "Sellevold",
-      "Selevoll"
+      "Selevoll",
+      "Sellevoll"
     ],
     [
       "Stafsnes",
@@ -852,6 +855,26 @@
     [
       "Hegland",
       "Heggland"
+    ],
+    [
+      "Lien",
+      "Lia"
+    ],
+    [
+      "Skorpa",
+      "Skorpo"
+    ],
+    [
+      "Leirpoll",
+      "Leirpollen"
+    ],
+    [
+      "Kleiva",
+      "Kleive"
+    ],
+    [
+      "Tveita",
+      "Tveito"
     ]
   ]
 }

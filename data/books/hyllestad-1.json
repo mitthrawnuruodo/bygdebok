@@ -1,0 +1,276 @@
+{
+  "id": "hyllestad-1",
+  "title": "Hyllestad bygdebok 1: Soga om folket",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2007111300016",
+  "area": "Hyllestad",
+  "author": "Inger Kellmer og Finn Borgen Førsund",
+  "about": "Gnr. 1-21 og 25-55: Øn sokn og første del av Hyllestad sokn. Resten av Hyllestad står i bind 2.",
+  "yearReleased": 1990,
+  "coverageFrom": 1600,
+  "coverageTo": 1990,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 1,
+  "indexPage": 13,
+  "farms": [
+    {
+      "name": "Laberget",
+      "about": "i Øn sokn",
+      "pageNumber": 15
+    },
+    {
+      "name": "Varlia",
+      "about": "i Øn sokn",
+      "pageNumber": 20
+    },
+    {
+      "name": "Kjøpstad",
+      "about": "i Øn sokn",
+      "pageNumber": 26
+    },
+    {
+      "name": "Våge",
+      "about": "i Øn sokn",
+      "pageNumber": 34
+    },
+    {
+      "name": "Bordvika",
+      "about": "i Øn sokn",
+      "pageNumber": 40
+    },
+    {
+      "name": "Sandnes",
+      "about": "i Øn sokn",
+      "pageNumber": 49
+    },
+    {
+      "name": "Sellevoll",
+      "about": "i Øn sokn",
+      "pageNumber": 54
+    },
+    {
+      "name": "Myklebust",
+      "about": "i Øn sokn",
+      "pageNumber": 61
+    },
+    {
+      "name": "Bjørnestad",
+      "about": "i Øn sokn",
+      "pageNumber": 79
+    },
+    {
+      "name": "Rutle",
+      "about": "i Øn sokn",
+      "pageNumber": 92
+    },
+    {
+      "name": "Teigeneset",
+      "about": "i Øn sokn",
+      "pageNumber": 101
+    },
+    {
+      "name": "Teige",
+      "about": "i Øn sokn",
+      "pageNumber": 103
+    },
+    {
+      "name": "Trausdalen",
+      "about": "i Øn sokn",
+      "pageNumber": 110
+    },
+    {
+      "name": "Lybakken",
+      "about": "i Øn sokn",
+      "pageNumber": 124
+    },
+    {
+      "name": "Ramsgrø",
+      "about": "i Øn sokn",
+      "pageNumber": 126
+    },
+    {
+      "name": "Liane",
+      "about": "i Øn sokn",
+      "pageNumber": 132
+    },
+    {
+      "name": "Horne",
+      "about": "i Øn sokn",
+      "pageNumber": 147
+    },
+    {
+      "name": "Vassenden",
+      "about": "i Øn sokn",
+      "pageNumber": 160
+    },
+    {
+      "name": "Hydalen",
+      "about": "i Øn sokn",
+      "pageNumber": 164
+    },
+    {
+      "name": "Sundbotnen",
+      "about": "i Øn sokn",
+      "pageNumber": 175
+    },
+    {
+      "name": "Midttun",
+      "about": "i Øn sokn",
+      "pageNumber": 186
+    },
+    {
+      "name": "Leirpollen",
+      "about": "i Øn sokn",
+      "pageNumber": 191
+    },
+    {
+      "name": "Indre Hatlem",
+      "about": "i Øn sokn",
+      "pageNumber": 196
+    },
+    {
+      "name": "Ytre Hatlem",
+      "about": "i Øn sokn",
+      "pageNumber": 206
+    },
+    {
+      "name": "Smilla",
+      "about": "i Øn sokn",
+      "pageNumber": 223
+    },
+    {
+      "name": "Øn",
+      "about": "i Øn sokn",
+      "pageNumber": 236
+    },
+    {
+      "name": "Salbu",
+      "about": "i Øn sokn",
+      "pageNumber": 254
+    },
+    {
+      "name": "Ulvika",
+      "about": "i Øn sokn",
+      "pageNumber": 276
+    },
+    {
+      "name": "Sørbø",
+      "about": "i Øn sokn",
+      "pageNumber": 293
+    },
+    {
+      "name": "Indre Gil",
+      "about": "i Øn sokn",
+      "pageNumber": 308
+    },
+    {
+      "name": "Ytre Gil",
+      "about": "i Øn sokn",
+      "pageNumber": 318
+    },
+    {
+      "name": "Eide",
+      "about": "i Øn sokn",
+      "pageNumber": 327
+    },
+    {
+      "name": "Åsmul",
+      "about": "i Øn sokn",
+      "pageNumber": 338
+    },
+    {
+      "name": "Borsholmen",
+      "about": "i Øn sokn",
+      "pageNumber": 350
+    },
+    {
+      "name": "Skiveneset",
+      "about": "i Øn sokn",
+      "pageNumber": 357
+    },
+    {
+      "name": "Skivenesvågen",
+      "about": "i Øn sokn",
+      "pageNumber": 371
+    },
+    {
+      "name": "Hatløyna",
+      "about": "i Øn sokn",
+      "pageNumber": 375
+    },
+    {
+      "name": "Ytre Skorpa",
+      "about": "i Øn sokn",
+      "pageNumber": 379
+    },
+    {
+      "name": "Indre Skorpa",
+      "about": "i Øn sokn",
+      "pageNumber": 381
+    },
+    {
+      "name": "Porten",
+      "about": "i Øn sokn",
+      "pageNumber": 386
+    },
+    {
+      "name": "Storakjen",
+      "about": "i Øn sokn",
+      "pageNumber": 396
+    },
+    {
+      "name": "Sagosen",
+      "about": "i Øn sokn",
+      "pageNumber": 402
+    },
+    {
+      "name": "Risnes",
+      "about": "i Hyllestad sokn",
+      "pageNumber": 405
+    },
+    {
+      "name": "Hovland",
+      "about": "i Hyllestad sokn",
+      "pageNumber": 424
+    },
+    {
+      "name": "Lundeland",
+      "about": "i Hyllestad sokn",
+      "pageNumber": 440
+    },
+    {
+      "name": "Lekva",
+      "about": "i Hyllestad sokn",
+      "pageNumber": 448
+    },
+    {
+      "name": "Rindane",
+      "about": "i Hyllestad sokn",
+      "pageNumber": 460
+    },
+    {
+      "name": "Lireid",
+      "about": "i Hyllestad sokn",
+      "pageNumber": 464
+    },
+    {
+      "name": "Hovlandsvågen",
+      "about": "i Hyllestad sokn",
+      "pageNumber": 469
+    },
+    {
+      "name": "Hellem",
+      "about": "i Hyllestad sokn",
+      "pageNumber": 476
+    },
+    {
+      "name": "Ytrefjorden",
+      "about": "i Hyllestad sokn",
+      "pageNumber": 488
+    },
+    {
+      "name": "Indrefjorden",
+      "about": "i Hyllestad sokn",
+      "pageNumber": 495
+    }
+  ]
+}
