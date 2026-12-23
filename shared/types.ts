@@ -32,6 +32,8 @@ export interface Book {
   indexPage?: number;
   pageOffset: number;
   available?: boolean;
+  /** Readers must apply to nb.no for access. */
+  restricted?: boolean;
   farms: Farm[];
 }
 

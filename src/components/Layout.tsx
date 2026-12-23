@@ -5,11 +5,10 @@ import {
 import { letters, lettersInUse } from '../../shared/letters.ts';
 import type { SiteIndex } from '../../shared/types.ts';
 import { useStore } from '../store.ts';
+import { ISSUES_URL } from '../text.ts';
 import { ExternalLink } from './ExternalLink.tsx';
 import { LoadError, Loading } from './Status.tsx';
 import { ThemeSwitch } from './ThemeSwitch.tsx';
-
-const ISSUES_URL = 'https://github.com/mitthrawnuruodo/bygdebok/issues/new';
 
 /** "Bla gjennom" opens the first letter that has any farms. */
 function firstLetter(index?: SiteIndex): string {
@@ -54,6 +53,7 @@ export function Layout() {
               Bla gjennom
             </Link>
             <NavLink to="/boker">Alle bøker</NavLink>
+            <NavLink to="/om">Om</NavLink>
           </nav>
         </div>
       </header>

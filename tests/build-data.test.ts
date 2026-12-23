@@ -86,3 +86,9 @@ test('a failed build keeps the previous output', () => {
   expect(() => buildData(data, out)).toThrow('title: ');
   expect(existsSync(join(out, 'index.json'))).toBe(true);
 });
+
+test('a restricted book is marked in the index', () => {
+  change('books/test-a.json', { restricted: true });
+  buildData(data, out);
+  expect(readJson(join(out, 'index.json')).books[0].restricted).toBe(true);
+});

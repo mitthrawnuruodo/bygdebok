@@ -70,6 +70,7 @@ Book. Required: `id`, `title`, `nbUrl`, `pageOffset`, `farms`. Everything else i
 | `indexPage` | integer | Printed page number of the book's farm index |
 | `pageOffset` | integer | Differs from book to book, so it has no default. May be 0 or negative |
 | `available` | boolean | Default true. False: not readable online, so show no scan links |
+| `restricted` | boolean | Default false. True: readers must log in and be granted access by nb.no. Marked "Krever tilgang hos nb.no", links are kept |
 
 Farm. Only `name` is required.
 
@@ -188,9 +189,10 @@ the start of an alias.
 | `/bokstav/:letter` | Farm names starting with a letter |
 | `/boker?periode=` | All books grouped by area, with the period filter |
 | `/bok/:id` | One book and its farms |
+| `/om` | About the project, and access to books at nb.no |
 | anything else | "Fant ikke siden", with a link home |
 
-- **All pages:** header with site name, "Bla gjennom" and "Alle bøker". Footer: "Lenker går
+- **All pages:** header with site name, "Bla gjennom", "Alle bøker" and "Om". Footer: "Lenker går
   til skannede sider hos Nasjonalbiblioteket.", the tree link, if set, a link for reporting
   errors as GitHub issues, and a choice of colours (Auto, Lys, Mørk). Search, filter and
   sort live in the URL, so results can be shared and the back button works.

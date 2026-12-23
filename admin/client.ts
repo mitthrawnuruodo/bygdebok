@@ -111,6 +111,7 @@ class BookFile {
 function readBook(form: HTMLFormElement, original: Partial<Book>): Book {
   const { farms = [], ...metadata } = original;
   const available = field(form, 'available') as HTMLInputElement;
+  const restricted = field(form, 'restricted') as HTMLInputElement;
   const fields: Partial<Record<keyof Book, unknown>> = {
     id: textOf(form, 'id'),
     title: textOf(form, 'title'),
@@ -124,8 +125,9 @@ function readBook(form: HTMLFormElement, original: Partial<Book>): Book {
     coverageNote: textOf(form, 'coverageNote'),
     indexPage: numberOf(form, 'indexPage'),
     pageOffset: numberOf(form, 'pageOffset'),
-    // True is the default, so it is only kept if the file already says so
+    // The defaults are true and false, so a default is only kept if the file already says so
     available: available.checked ? original.available || undefined : false,
+    restricted: restricted.checked || (original.restricted === false ? false : undefined),
   };
   // Farms stay last in the file, also when a field is added
   return { ...withFields(metadata as object, fields), farms } as Book;
@@ -156,9 +158,10 @@ function connectOffsetHelp(form: HTMLFormElement) {
 
 function bookForm(original: Partial<Book>, save: (form: HTMLFormElement) => Promise<string>) {
   const form = formFrom('book-form');
-  const { farms: _farms, available, ...values } = original;
+  const { farms: _farms, available, restricted, ...values } = original;
   fill(form, values);
   (field(form, 'available') as HTMLInputElement).checked = available !== false;
+  (field(form, 'restricted') as HTMLInputElement).checked = restricted === true;
   (field(form, 'id') as HTMLInputElement).readOnly = original.id !== undefined;
   connectOffsetHelp(form);
   form.addEventListener('submit', (event) => {

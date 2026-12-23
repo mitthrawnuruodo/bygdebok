@@ -41,6 +41,7 @@ function makeBook(n: number): Book {
     ...periods[n % periods.length],
     pageOffset: n % 7,
     ...(n % 10 === 2 && { available: false }),
+    ...(n % 10 === 3 && { restricted: true }),
     farms: Array.from({ length: 100 }, (_, i) => makeFarm(n, i)),
   };
 }

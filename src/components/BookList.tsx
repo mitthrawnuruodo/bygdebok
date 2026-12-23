@@ -4,6 +4,7 @@ import { formatPeriod } from '../../shared/periods.ts';
 import type { IndexBook } from '../../shared/types.ts';
 import { useIndex } from '../store.ts';
 import { areaAndPeriod, countFarms } from '../text.ts';
+import { AccessNote } from './AccessNote.tsx';
 
 interface Props {
   books: IndexBook[];
@@ -28,6 +29,7 @@ export function BookList({ books, hideArea = false }: Props) {
           <p className="meta">
             {hideArea ? formatPeriod(book) : areaAndPeriod(book)} - {countFarms(farmCounts.get(book.id) ?? 0)}
           </p>
+          <AccessNote book={book} />
         </li>
       ))}
     </ul>

@@ -3,6 +3,7 @@ import { Link, useLocation, useNavigate, useSearchParams } from 'react-router';
 import { type BookResult, searchBooks } from '../../shared/results.ts';
 import { aliasSpellings } from '../../shared/search.ts';
 import { comparePeriods, compareTitles } from '../../shared/sorting.ts';
+import { AccessNote } from '../components/AccessNote.tsx';
 import { FarmRow } from '../components/FarmRow.tsx';
 import { type Option, OptionLinks } from '../components/OptionLinks.tsx';
 import { SearchForm } from '../components/SearchForm.tsx';
@@ -102,6 +103,7 @@ function ResultGroup({ book, matches, query }: BookResult & { query: string }) {
           <h2><Link className="book-title" to={`/bok/${book.id}`}>{book.title}</Link></h2>
           <p className="meta">{areaAndPeriod(book)}</p>
           {book.available === false && <p className="meta">Ikke tilgjengelig på nett</p>}
+          <AccessNote book={book} />
         </div>
         <span className="meta">{countHits(matches.length)}</span>
       </header>

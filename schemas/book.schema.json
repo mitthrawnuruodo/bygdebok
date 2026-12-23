@@ -51,6 +51,10 @@
       "description": "False if the book cannot be read online. Default true",
       "type": "boolean"
     },
+    "restricted": {
+      "description": "True if readers must log in and be granted access by nb.no. Default false",
+      "type": "boolean"
+    },
     "farms": {
       "type": "array",
       "items": { "$ref": "#/definitions/farm" }
