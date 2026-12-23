@@ -109,7 +109,6 @@ function Farms({ book, farms }: { book: IndexBook; farms: Farm[] }) {
               {farm.otherNames && farm.otherNames.length > 0 && (
                 <p className="other-names">Også skrevet <i>{farm.otherNames.join(', ')}</i></p>
               )}
-              {farm.about && <p className="about">{farm.about}</p>}
             </FarmRow>
           ))}
         </ul>

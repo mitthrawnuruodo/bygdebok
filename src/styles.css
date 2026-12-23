@@ -466,6 +466,19 @@ p.farm-name {
   padding-block: 0.3125rem;
 }
 
+.farm-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 0.75rem;
+}
+
+.farm-about {
+  color: var(--muted);
+  font: 400 0.9375rem/1.5 var(--sans);
+  white-space: pre-line;
+}
+
 .farm-match {
   display: flex;
   flex-wrap: wrap;
@@ -485,7 +498,6 @@ p.farm-name {
   color: var(--muted);
 }
 
-.farm .about,
 .other-names {
   padding-bottom: 0.375rem;
 }

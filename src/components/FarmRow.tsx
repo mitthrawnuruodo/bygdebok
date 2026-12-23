@@ -7,7 +7,7 @@ import { Highlight } from './Highlight.tsx';
 
 interface Props {
   book: IndexBook;
-  farm: Pick<Farm, 'name' | 'pageNumber' | 'pageOffsetOverride'>;
+  farm: Pick<Farm, 'name' | 'about' | 'pageNumber' | 'pageOffsetOverride'>;
   query?: string;
   match?: { kind: MatchKind; form: string };
   children?: ReactNode;
@@ -19,7 +19,10 @@ export function FarmRow({ book, farm, query = '', match, children }: Props) {
   return (
     <li className="farm">
       <div className="farm-text">
-        <p className="farm-name"><Highlight name={farm.name} query={query} /></p>
+        <div className="farm-heading">
+          <p className="farm-name"><Highlight name={farm.name} query={query} /></p>
+          {farm.about && <p className="farm-about">{farm.about}</p>}
+        </div>
         {label && (
           <p className="farm-match">
             <span className="label">{label}</span>

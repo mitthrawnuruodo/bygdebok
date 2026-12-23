@@ -49,6 +49,7 @@ function toIndexFarms(book: Book): IndexFarm[] {
     bookId: book.id,
     name: farm.name,
     otherNames: farm.otherNames,
+    about: farm.about,
     ryghForms: farm.rygh?.forms,
     pageNumber: farm.pageNumber,
     pageOffsetOverride: farm.pageOffsetOverride,

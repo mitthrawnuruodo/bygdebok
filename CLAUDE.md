@@ -44,7 +44,7 @@ vercel.json
 `build-data` writes:
 
 - `public/generated/index.json`: site settings, alias groups, all book metadata except
-  `about`, and for each farm its book id, `name`, `otherNames`, Rygh forms and page data.
+  `about`, and for each farm its book id, `name`, `otherNames`, `about`, Rygh forms and page data.
   This is everything search results need, including what it takes to build links.
 - `public/generated/books/<id>.json`: the full book, fetched only when that book is opened.
 
@@ -198,7 +198,7 @@ the start of an alias.
   sort live in the URL, so results can be shared and the back button works.
 - **Search results:** "23 treff i 9 bøker" and the spellings included through aliases. Group
   by book; each group header has title, area, period and number of hits. Each row has farm
-  name, label, "s. 687" and "Åpne på nb.no". Sort groups by title or period. Show 10 books,
+  name, label, `about`, "s. 687" and "Åpne på nb.no". Sort groups by title or period. Show 10 books,
   then "Vis flere bøker". This must stay readable for a name found in most of 100 books.
 - **Letters:** A to Å, 29 letters; letters without farms are disabled. Each name appears
   once, with its alias spellings and number of books, linking to its search results. Use the

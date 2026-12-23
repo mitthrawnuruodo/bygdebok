@@ -39,6 +39,7 @@ test('writes the index and one file per book', () => {
       bookId: 'test-a',
       name: 'Nedre Hauge',
       otherNames: ['Haugjo'],
+      about: 'Fiktiv gard.',
       ryghForms: [{ form: 'Haughe', year: 1500 }],
       pageNumber: 10,
       pageOffsetOverride: 5,

@@ -56,6 +56,7 @@ export interface IndexFarm {
   bookId: string;
   name: string;
   otherNames?: string[];
+  about?: string;
   ryghForms?: RyghForm[];
   pageNumber?: number;
   pageOffsetOverride?: number;
