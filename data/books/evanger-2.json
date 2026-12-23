@@ -1,0 +1,193 @@
+{
+  "id": "evanger-2",
+  "title": "Evangerboka 2: Gards- og ættesoga",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2010070708034",
+  "area": "Evanger",
+  "author": "Lars Schjærven og Johannes Gjerdåker",
+  "yearReleased": 1984,
+  "coverageFrom": 1600,
+  "coverageTo": 1960,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 1,
+  "indexPage": 7,
+  "farms": [
+    {
+      "name": "Berge",
+      "pageNumber": 603
+    },
+    {
+      "name": "Bjørgås",
+      "pageNumber": 151
+    },
+    {
+      "name": "Bolstad",
+      "about": "Med Skonsvik.",
+      "pageNumber": 426
+    },
+    {
+      "name": "Bolstad almenning",
+      "pageNumber": 494
+    },
+    {
+      "name": "Brekke",
+      "pageNumber": 651
+    },
+    {
+      "name": "Edal",
+      "pageNumber": 159
+    },
+    {
+      "name": "Elgje",
+      "pageNumber": 131
+    },
+    {
+      "name": "Evanger",
+      "pageNumber": 45
+    },
+    {
+      "name": "Fosse",
+      "about": "I Bergsdalen.",
+      "pageNumber": 683
+    },
+    {
+      "name": "Geitle",
+      "pageNumber": 199
+    },
+    {
+      "name": "Hatlestad",
+      "pageNumber": 587
+    },
+    {
+      "name": "Hosås",
+      "pageNumber": 221
+    },
+    {
+      "name": "Hyljarås",
+      "pageNumber": 286
+    },
+    {
+      "name": "Hærnes",
+      "pageNumber": 335
+    },
+    {
+      "name": "Jørnevik",
+      "pageNumber": 390
+    },
+    {
+      "name": "Kaldestad",
+      "pageNumber": 574
+    },
+    {
+      "name": "Kvilekvål",
+      "pageNumber": 184
+    },
+    {
+      "name": "Lid 1. tun",
+      "pageNumber": 621
+    },
+    {
+      "name": "Lid 2. tun",
+      "pageNumber": 635
+    },
+    {
+      "name": "Litlevik",
+      "pageNumber": 383
+    },
+    {
+      "name": "Mugås",
+      "pageNumber": 141
+    },
+    {
+      "name": "Mykkeltveit",
+      "pageNumber": 295
+    },
+    {
+      "name": "Nakka",
+      "pageNumber": 362
+    },
+    {
+      "name": "Nedre Rasdal",
+      "pageNumber": 502
+    },
+    {
+      "name": "Øvre Rasdal",
+      "pageNumber": 516
+    },
+    {
+      "name": "Røydland",
+      "otherNames": [
+        "Rødland"
+      ],
+      "pageNumber": 549
+    },
+    {
+      "name": "Røyrbakken",
+      "pageNumber": 533
+    },
+    {
+      "name": "Skjerveggen",
+      "pageNumber": 244
+    },
+    {
+      "name": "Øvre Skjerven",
+      "pageNumber": 256
+    },
+    {
+      "name": "Nedre Skjerven",
+      "pageNumber": 264
+    },
+    {
+      "name": "Skorve",
+      "pageNumber": 115
+    },
+    {
+      "name": "Skonsvik",
+      "about": "Se Bolstad.",
+      "pageNumber": 426
+    },
+    {
+      "name": "Småbrekkene",
+      "pageNumber": 563
+    },
+    {
+      "name": "Solarås",
+      "pageNumber": 282
+    },
+    {
+      "name": "Solbjørg",
+      "pageNumber": 616
+    },
+    {
+      "name": "Steine",
+      "pageNumber": 171
+    },
+    {
+      "name": "Storevik",
+      "pageNumber": 372
+    },
+    {
+      "name": "Styve",
+      "pageNumber": 9
+    },
+    {
+      "name": "Svanga",
+      "pageNumber": 234
+    },
+    {
+      "name": "Vassenden",
+      "pageNumber": 415
+    },
+    {
+      "name": "Vestrheimsteigen",
+      "pageNumber": 545
+    },
+    {
+      "name": "Væle",
+      "pageNumber": 310
+    },
+    {
+      "name": "Øyane",
+      "pageNumber": 668
+    }
+  ]
+}

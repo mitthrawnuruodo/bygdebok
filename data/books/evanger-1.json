@@ -1,0 +1,175 @@
+{
+  "id": "evanger-1",
+  "title": "Evangerboka 1: Gards- og ættesoge",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2020022048005",
+  "area": "Evanger",
+  "author": "Lars Schjærven og Johannes Gjerdåker",
+  "yearReleased": 1982,
+  "coverageFrom": 1600,
+  "coverageTo": 1960,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 3,
+  "indexPage": 7,
+  "farms": [
+    {
+      "name": "Akslebjørg",
+      "pageNumber": 625
+    },
+    {
+      "name": "Aldalen",
+      "pageNumber": 43
+    },
+    {
+      "name": "Bergo",
+      "pageNumber": 525
+    },
+    {
+      "name": "Berstad",
+      "pageNumber": 234
+    },
+    {
+      "name": "Bindingbø",
+      "pageNumber": 510
+    },
+    {
+      "name": "Bjørgo",
+      "pageNumber": 211
+    },
+    {
+      "name": "Bjørndalen",
+      "otherNames": [
+        "Teiten"
+      ],
+      "pageNumber": 485
+    },
+    {
+      "name": "Bolstadøyri",
+      "pageNumber": 123
+    },
+    {
+      "name": "Brakestad",
+      "pageNumber": 557
+    },
+    {
+      "name": "Brekkhus",
+      "pageNumber": 410
+    },
+    {
+      "name": "Brunborg",
+      "pageNumber": 281
+    },
+    {
+      "name": "Ekse",
+      "pageNumber": 588
+    },
+    {
+      "name": "Fadnes",
+      "pageNumber": 257
+    },
+    {
+      "name": "Flansås",
+      "pageNumber": 295
+    },
+    {
+      "name": "Fosse",
+      "about": "I Eksingedalen.",
+      "pageNumber": 498
+    },
+    {
+      "name": "Fyre",
+      "pageNumber": 101
+    },
+    {
+      "name": "Geilane",
+      "pageNumber": 202
+    },
+    {
+      "name": "Gullbrå",
+      "pageNumber": 605
+    },
+    {
+      "name": "Hermundsdal",
+      "pageNumber": 9
+    },
+    {
+      "name": "Horvei 1. tun",
+      "pageNumber": 144
+    },
+    {
+      "name": "Horvei 2. tun",
+      "pageNumber": 165
+    },
+    {
+      "name": "Horvik",
+      "pageNumber": 111
+    },
+    {
+      "name": "Kjenes",
+      "pageNumber": 251
+    },
+    {
+      "name": "Langeland",
+      "pageNumber": 378
+    },
+    {
+      "name": "Lien",
+      "pageNumber": 401
+    },
+    {
+      "name": "Luren",
+      "pageNumber": 325
+    },
+    {
+      "name": "Meland",
+      "pageNumber": 56
+    },
+    {
+      "name": "Mestad",
+      "pageNumber": 302
+    },
+    {
+      "name": "Nesheim",
+      "pageNumber": 541
+    },
+    {
+      "name": "Ro",
+      "pageNumber": 351
+    },
+    {
+      "name": "Rongen",
+      "pageNumber": 134
+    },
+    {
+      "name": "Rørgo",
+      "pageNumber": 193
+    },
+    {
+      "name": "Sevaldstad",
+      "pageNumber": 367
+    },
+    {
+      "name": "To",
+      "pageNumber": 339
+    },
+    {
+      "name": "Trefall",
+      "pageNumber": 569
+    },
+    {
+      "name": "Tyssen",
+      "pageNumber": 16
+    },
+    {
+      "name": "Ørreviki",
+      "pageNumber": 228
+    },
+    {
+      "name": "Øvstedal",
+      "pageNumber": 74
+    },
+    {
+      "name": "Århus",
+      "pageNumber": 453
+    }
+  ]
+}
