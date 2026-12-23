@@ -30,7 +30,9 @@ function describe(error: ErrorObject): string {
 }
 
 function schemaErrors(validate: ValidateFunction, data: unknown): string[] {
-  return validate(data) ? [] : (validate.errors ?? []).map(describe);
+  if (validate(data)) return [];
+  // An "if" error only repeats that one of the errors beside it was found
+  return (validate.errors ?? []).filter(({ keyword }) => keyword !== 'if').map(describe);
 }
 
 /** Each validator returns one "field: problem" message per error. */

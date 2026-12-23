@@ -3,7 +3,9 @@
   "title": "Book",
   "type": "object",
   "additionalProperties": false,
-  "required": ["id", "title", "nbUrl", "pageOffset", "farms"],
+  "required": ["id", "title", "nbUrl", "farms"],
+  "if": { "properties": { "farms": { "type": "array", "maxItems": 0 } } },
+  "else": { "required": ["pageOffset"] },
   "properties": {
     "id": {
       "description": "Lowercase ASCII slug, same as the filename without .json",

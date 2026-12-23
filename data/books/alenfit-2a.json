@@ -1,0 +1,160 @@
+{
+  "id": "alenfit-2a",
+  "title": "Bygdebok for Alenfit 2A: Gards- og personhistorie for Seim sokn frå kring 1814 til 1970",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2014072305072",
+  "area": "Hamre",
+  "author": "Nils Hjelmtveit",
+  "about": "2. opplag, med tillegg og rettelser.",
+  "yearReleased": 1981,
+  "coverageFrom": 1814,
+  "coverageTo": 1970,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 1,
+  "indexPage": 5,
+  "farms": [
+    {
+      "name": "Litloksa",
+      "pageNumber": 21
+    },
+    {
+      "name": "Mykletun",
+      "pageNumber": 29
+    },
+    {
+      "name": "Valle",
+      "pageNumber": 33
+    },
+    {
+      "name": "Storoksa",
+      "pageNumber": 41
+    },
+    {
+      "name": "Skare",
+      "pageNumber": 51
+    },
+    {
+      "name": "Bøkevoll",
+      "pageNumber": 62
+    },
+    {
+      "name": "Mongstad",
+      "pageNumber": 67
+    },
+    {
+      "name": "Li",
+      "pageNumber": 87
+    },
+    {
+      "name": "Odrås",
+      "pageNumber": 94
+    },
+    {
+      "name": "Nore Elsås",
+      "pageNumber": 103
+    },
+    {
+      "name": "Søre Elsås",
+      "pageNumber": 106
+    },
+    {
+      "name": "Smedsdal",
+      "pageNumber": 112
+    },
+    {
+      "name": "Fiskeset",
+      "pageNumber": 120
+    },
+    {
+      "name": "Herland",
+      "pageNumber": 129
+    },
+    {
+      "name": "Espeland",
+      "pageNumber": 141
+    },
+    {
+      "name": "Sletta",
+      "pageNumber": 152
+    },
+    {
+      "name": "Hjelmtveit",
+      "pageNumber": 155
+    },
+    {
+      "name": "Søre Kapperdal",
+      "pageNumber": 164
+    },
+    {
+      "name": "Nore Kapperdal",
+      "pageNumber": 169
+    },
+    {
+      "name": "Søre Ikeland",
+      "pageNumber": 173
+    },
+    {
+      "name": "Nore Ikeland",
+      "pageNumber": 179
+    },
+    {
+      "name": "Vatne",
+      "pageNumber": 189
+    },
+    {
+      "name": "Seim",
+      "pageNumber": 205
+    },
+    {
+      "name": "Hopland",
+      "pageNumber": 252
+    },
+    {
+      "name": "Ryland",
+      "pageNumber": 283
+    },
+    {
+      "name": "Totland",
+      "pageNumber": 302
+    },
+    {
+      "name": "Skår",
+      "pageNumber": 320
+    },
+    {
+      "name": "Spurkeland",
+      "pageNumber": 328
+    },
+    {
+      "name": "Nese",
+      "pageNumber": 343
+    },
+    {
+      "name": "Kjenes",
+      "pageNumber": 379
+    },
+    {
+      "name": "Nore Leivestad",
+      "pageNumber": 391
+    },
+    {
+      "name": "Søre Leivestad",
+      "pageNumber": 405
+    },
+    {
+      "name": "Toskeim",
+      "pageNumber": 422
+    },
+    {
+      "name": "Gausereid",
+      "pageNumber": 430
+    },
+    {
+      "name": "Kleivdal",
+      "pageNumber": 447
+    },
+    {
+      "name": "Halsendal",
+      "pageNumber": 457
+    }
+  ]
+}

@@ -76,6 +76,11 @@ test.each([
   expect(existsSync(out)).toBe(false);
 });
 
+test('a book without farms may lack a page offset', () => {
+  change(bookA, { farms: [], pageOffset: undefined });
+  expect(() => buildData(data, out)).not.toThrow();
+});
+
 test('fails on invalid JSON, naming the file', () => {
   writeFileSync(join(data, bookA), '{ "id": ');
   expect(() => buildData(data, out)).toThrow(`${join(data, bookA)}: `);

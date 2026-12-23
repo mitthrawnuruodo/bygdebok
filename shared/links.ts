@@ -12,7 +12,7 @@ export function bookLink(book: LinkBook): string | null {
 export function pageLink(
   book: LinkBook,
   pageNumber?: number,
-  pageOffset = book.pageOffset,
+  pageOffset = book.pageOffset ?? 0,
 ): string | null {
   const link = bookLink(book);
   if (link === null || pageNumber === undefined) return link;

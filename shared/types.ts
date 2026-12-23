@@ -31,7 +31,8 @@ export interface Book {
   coverageNote?: string;
   indexPage?: number;
   indexPageOffsetOverride?: number;
-  pageOffset: number;
+  /** Only missing while `farms` is empty. */
+  pageOffset?: number;
   available?: boolean;
   /** Readers must apply to nb.no for access. */
   restricted?: boolean;

@@ -1,0 +1,310 @@
+{
+  "id": "alenfit-1",
+  "title": "Bygdebok for Alenfit 1: Gards- og personhistorie fram til kring 1814",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2014071608028",
+  "area": "Hamre",
+  "author": "Nils Hjelmtveit",
+  "about": "Dekker Alversund og Seim sokn og deler av Sæbø, Lygra og Hamre sokn.",
+  "yearReleased": 1968,
+  "coverageFrom": 1600,
+  "coverageTo": 1814,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 7,
+  "indexPage": 5,
+  "farms": [
+    {
+      "name": "Fjellsenda",
+      "pageNumber": 48
+    },
+    {
+      "name": "Remme",
+      "pageNumber": 52
+    },
+    {
+      "name": "Soltveit",
+      "pageNumber": 61
+    },
+    {
+      "name": "Alverstraumen",
+      "pageNumber": 73
+    },
+    {
+      "name": "Hilland",
+      "pageNumber": 108
+    },
+    {
+      "name": "Kongsøy",
+      "pageNumber": 115
+    },
+    {
+      "name": "Smedholmen",
+      "pageNumber": 115
+    },
+    {
+      "name": "Alver",
+      "pageNumber": 117
+    },
+    {
+      "name": "Tveiten",
+      "pageNumber": 134
+    },
+    {
+      "name": "Erstad",
+      "pageNumber": 162
+    },
+    {
+      "name": "Kvamme",
+      "pageNumber": 177
+    },
+    {
+      "name": "Håland",
+      "pageNumber": 195
+    },
+    {
+      "name": "Fosse",
+      "pageNumber": 201
+    },
+    {
+      "name": "Selevoll",
+      "pageNumber": 227
+    },
+    {
+      "name": "Litleskare",
+      "pageNumber": 242
+    },
+    {
+      "name": "Titland",
+      "pageNumber": 245
+    },
+    {
+      "name": "Smørdal",
+      "pageNumber": 258
+    },
+    {
+      "name": "Haukås",
+      "about": "i Lygra",
+      "pageNumber": 264
+    },
+    {
+      "name": "Feste",
+      "pageNumber": 269
+    },
+    {
+      "name": "Bruknappen",
+      "pageNumber": 282
+    },
+    {
+      "name": "Berfjord",
+      "pageNumber": 296
+    },
+    {
+      "name": "Langenes",
+      "pageNumber": 307
+    },
+    {
+      "name": "Skotsund",
+      "pageNumber": 311
+    },
+    {
+      "name": "Tofting",
+      "pageNumber": 321
+    },
+    {
+      "name": "Berås",
+      "pageNumber": 332
+    },
+    {
+      "name": "Myksvoll",
+      "pageNumber": 343
+    },
+    {
+      "name": "Litloksa",
+      "pageNumber": 361
+    },
+    {
+      "name": "Mykletun",
+      "pageNumber": 369
+    },
+    {
+      "name": "Valle",
+      "pageNumber": 384
+    },
+    {
+      "name": "Storoksa",
+      "pageNumber": 390
+    },
+    {
+      "name": "Skare",
+      "pageNumber": 402
+    },
+    {
+      "name": "Bøkevoll",
+      "pageNumber": 414
+    },
+    {
+      "name": "Mongstad",
+      "pageNumber": 419
+    },
+    {
+      "name": "Li",
+      "pageNumber": 434
+    },
+    {
+      "name": "Odrås",
+      "pageNumber": 442
+    },
+    {
+      "name": "Elsås",
+      "pageNumber": 454
+    },
+    {
+      "name": "Smedsdal",
+      "pageNumber": 469
+    },
+    {
+      "name": "Fiskeset",
+      "pageNumber": 473
+    },
+    {
+      "name": "Herland",
+      "pageNumber": 484
+    },
+    {
+      "name": "Espeland",
+      "pageNumber": 494
+    },
+    {
+      "name": "Sletta",
+      "pageNumber": 506
+    },
+    {
+      "name": "Hjelmtveit",
+      "pageNumber": 515
+    },
+    {
+      "name": "Kapperdal",
+      "pageNumber": 522
+    },
+    {
+      "name": "Ikeland",
+      "pageNumber": 530
+    },
+    {
+      "name": "Vatne",
+      "pageNumber": 546
+    },
+    {
+      "name": "Seim",
+      "pageNumber": 560
+    },
+    {
+      "name": "Hopland",
+      "pageNumber": 601
+    },
+    {
+      "name": "Ryland",
+      "pageNumber": 644
+    },
+    {
+      "name": "Totland",
+      "pageNumber": 656
+    },
+    {
+      "name": "Skår",
+      "pageNumber": 668
+    },
+    {
+      "name": "Spurkeland",
+      "pageNumber": 673
+    },
+    {
+      "name": "Nese",
+      "pageNumber": 682
+    },
+    {
+      "name": "Kjenes",
+      "pageNumber": 698
+    },
+    {
+      "name": "Leivestad",
+      "pageNumber": 704
+    },
+    {
+      "name": "Toskeim",
+      "pageNumber": 725
+    },
+    {
+      "name": "Gausereid",
+      "pageNumber": 732
+    },
+    {
+      "name": "Kleivdal",
+      "pageNumber": 741
+    },
+    {
+      "name": "Halsendal",
+      "pageNumber": 748
+    },
+    {
+      "name": "Sjauset",
+      "pageNumber": 756
+    },
+    {
+      "name": "Setre",
+      "pageNumber": 764
+    },
+    {
+      "name": "Haukås",
+      "about": "i Hamre",
+      "pageNumber": 773
+    },
+    {
+      "name": "Hodnesdal",
+      "pageNumber": 777
+    },
+    {
+      "name": "Øvstegarden",
+      "pageNumber": 784
+    },
+    {
+      "name": "Midgarden",
+      "pageNumber": 791
+    },
+    {
+      "name": "Leknes",
+      "pageNumber": 800
+    },
+    {
+      "name": "Mundal",
+      "pageNumber": 814
+    },
+    {
+      "name": "Hopsdal",
+      "pageNumber": 840
+    },
+    {
+      "name": "Nepstad",
+      "pageNumber": 850
+    },
+    {
+      "name": "Grøtveit",
+      "pageNumber": 866
+    },
+    {
+      "name": "Gjervik",
+      "pageNumber": 871
+    },
+    {
+      "name": "Åse",
+      "pageNumber": 887
+    },
+    {
+      "name": "Isdal",
+      "pageNumber": 900
+    },
+    {
+      "name": "Flatøy",
+      "pageNumber": 914
+    }
+  ]
+}
