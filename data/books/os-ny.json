@@ -1,0 +1,334 @@
+{
+  "id": "os-ny",
+  "title": "Litt av gards- og ættesoga for Os frå nyare tid, - med noko attåt",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018030748087",
+  "author": "Marta Tveit",
+  "coverageFrom": 1900,
+  "coverageTo": 1990,
+  "coverageNote": "omtrentlig",
+  "indexPage": 9,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Bøsæter",
+      "pageNumber": 13
+    },
+    {
+      "name": "Gaassand",
+      "pageNumber": 14
+    },
+    {
+      "name": "Tømmernes",
+      "pageNumber": 18
+    },
+    {
+      "name": "Røykenes",
+      "pageNumber": 20
+    },
+    {
+      "name": "Haukeland",
+      "pageNumber": 22
+    },
+    {
+      "name": "Sanden",
+      "pageNumber": 25
+    },
+    {
+      "name": "Sælen",
+      "pageNumber": 25
+    },
+    {
+      "name": "Søfteland",
+      "pageNumber": 26
+    },
+    {
+      "name": "Lysekloster",
+      "pageNumber": 53
+    },
+    {
+      "name": "Kalvetræ",
+      "pageNumber": 56
+    },
+    {
+      "name": "Sjøbøen",
+      "pageNumber": 57
+    },
+    {
+      "name": "Sørstraumen",
+      "pageNumber": 58
+    },
+    {
+      "name": "Nordstraumen",
+      "pageNumber": 60
+    },
+    {
+      "name": "Sperrevik",
+      "pageNumber": 63
+    },
+    {
+      "name": "Lysøen",
+      "pageNumber": 70
+    },
+    {
+      "name": "Søvik",
+      "pageNumber": 73
+    },
+    {
+      "name": "Åsen",
+      "pageNumber": 93
+    },
+    {
+      "name": "Salbuvik",
+      "pageNumber": 96
+    },
+    {
+      "name": "Bjoarvik",
+      "pageNumber": 97
+    },
+    {
+      "name": "Indre Drange",
+      "pageNumber": 98
+    },
+    {
+      "name": "Ytre Drange",
+      "pageNumber": 101
+    },
+    {
+      "name": "Balland",
+      "pageNumber": 112
+    },
+    {
+      "name": "Askvik",
+      "pageNumber": 113
+    },
+    {
+      "name": "Forstrønen",
+      "pageNumber": 119
+    },
+    {
+      "name": "Nordstrønen",
+      "pageNumber": 121
+    },
+    {
+      "name": "Sørstrønen",
+      "pageNumber": 159
+    },
+    {
+      "name": "Røttingen",
+      "pageNumber": 165
+    },
+    {
+      "name": "Sundøy",
+      "pageNumber": 187
+    },
+    {
+      "name": "Lepsøy",
+      "pageNumber": 194
+    },
+    {
+      "name": "Hovland",
+      "pageNumber": 202
+    },
+    {
+      "name": "Skeie",
+      "pageNumber": 208
+    },
+    {
+      "name": "Døsen",
+      "pageNumber": 223
+    },
+    {
+      "name": "Grindevoll",
+      "pageNumber": 223
+    },
+    {
+      "name": "Ytre Tuen",
+      "pageNumber": 225
+    },
+    {
+      "name": "Indre Tuen",
+      "pageNumber": 230
+    },
+    {
+      "name": "Storum",
+      "pageNumber": 230
+    },
+    {
+      "name": "Særvoll",
+      "pageNumber": 232
+    },
+    {
+      "name": "Ytre Haugland",
+      "pageNumber": 234
+    },
+    {
+      "name": "Indre Haugland",
+      "pageNumber": 242
+    },
+    {
+      "name": "Halhjem",
+      "pageNumber": 243
+    },
+    {
+      "name": "Lunde",
+      "pageNumber": 248
+    },
+    {
+      "name": "Bjørnen",
+      "pageNumber": 257
+    },
+    {
+      "name": "Ferstad",
+      "pageNumber": 258
+    },
+    {
+      "name": "Ytre Lekven",
+      "pageNumber": 260
+    },
+    {
+      "name": "Indre Lekven",
+      "pageNumber": 263
+    },
+    {
+      "name": "Mobergslien",
+      "pageNumber": 266
+    },
+    {
+      "name": "Ytre Moberg",
+      "pageNumber": 268
+    },
+    {
+      "name": "Indre Moberg",
+      "pageNumber": 279
+    },
+    {
+      "name": "Ulven",
+      "pageNumber": 307
+    },
+    {
+      "name": "Kuven",
+      "pageNumber": 310
+    },
+    {
+      "name": "Os prestegard",
+      "pageNumber": 352
+    },
+    {
+      "name": "Garvik",
+      "pageNumber": 373
+    },
+    {
+      "name": "Hetleflåten",
+      "pageNumber": 375
+    },
+    {
+      "name": "Tøsdal",
+      "pageNumber": 376
+    },
+    {
+      "name": "Lunden",
+      "pageNumber": 379
+    },
+    {
+      "name": "Borgen",
+      "pageNumber": 381
+    },
+    {
+      "name": "Hjelle",
+      "pageNumber": 383
+    },
+    {
+      "name": "Valle",
+      "pageNumber": 384
+    },
+    {
+      "name": "Hauge",
+      "pageNumber": 386
+    },
+    {
+      "name": "Lyssand",
+      "pageNumber": 424
+    },
+    {
+      "name": "Bø",
+      "pageNumber": 438
+    },
+    {
+      "name": "Klyve",
+      "pageNumber": 451
+    },
+    {
+      "name": "Bjånes",
+      "pageNumber": 453
+    },
+    {
+      "name": "Hatvik",
+      "pageNumber": 455
+    },
+    {
+      "name": "Berge",
+      "pageNumber": 457
+    },
+    {
+      "name": "Eide",
+      "pageNumber": 461
+    },
+    {
+      "name": "Heggland",
+      "pageNumber": 464
+    },
+    {
+      "name": "Øvreeide",
+      "pageNumber": 471
+    },
+    {
+      "name": "Tveit",
+      "pageNumber": 474
+    },
+    {
+      "name": "Midthus",
+      "pageNumber": 487
+    },
+    {
+      "name": "Heggeland",
+      "pageNumber": 489
+    },
+    {
+      "name": "Hjemdal",
+      "pageNumber": 490
+    },
+    {
+      "name": "Øvre Rød",
+      "pageNumber": 492
+    },
+    {
+      "name": "Nedre Rød",
+      "pageNumber": 495
+    },
+    {
+      "name": "Lien",
+      "pageNumber": 498
+    },
+    {
+      "name": "Lønningdal",
+      "pageNumber": 500
+    },
+    {
+      "name": "Øvredal",
+      "pageNumber": 507
+    },
+    {
+      "name": "Midtsæter",
+      "pageNumber": 512
+    },
+    {
+      "name": "Bogstrand",
+      "pageNumber": 512
+    },
+    {
+      "name": "Hatleli",
+      "about": "Se Bøsæter.",
+      "pageNumber": 13
+    }
+  ]
+}
