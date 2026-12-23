@@ -1,0 +1,142 @@
+{
+  "id": "masfjorden-1",
+  "title": "Masfjordboka 1",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2008022100025",
+  "area": "Masfjorden",
+  "author": "Lars Nordland",
+  "about": "Gnr. 1-30. Resten av Masfjorden står i bind 2, sammen med navneregisteret på s. 1145. Dette er 3. utgave, redigert av Alf Strand.",
+  "yearReleased": 1995,
+  "coverageFrom": 1600,
+  "coverageTo": 1990,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 1,
+  "indexPage": 9,
+  "farms": [
+    {
+      "name": "Ytre Haugsdal",
+      "pageNumber": 15
+    },
+    {
+      "name": "Rambjør",
+      "pageNumber": 42
+    },
+    {
+      "name": "Hatlevik",
+      "pageNumber": 75
+    },
+    {
+      "name": "Haugsøen",
+      "pageNumber": 86
+    },
+    {
+      "name": "Risnes",
+      "pageNumber": 94
+    },
+    {
+      "name": "Torsvik",
+      "pageNumber": 116
+    },
+    {
+      "name": "Frøisæter",
+      "pageNumber": 139
+    },
+    {
+      "name": "Tangedal",
+      "pageNumber": 170
+    },
+    {
+      "name": "Lille Slidre",
+      "pageNumber": 185
+    },
+    {
+      "name": "Store Slidre",
+      "pageNumber": 210
+    },
+    {
+      "name": "Birkeland",
+      "pageNumber": 248
+    },
+    {
+      "name": "Kvamsdal",
+      "pageNumber": 265
+    },
+    {
+      "name": "Løveid",
+      "pageNumber": 282
+    },
+    {
+      "name": "Hosteland",
+      "pageNumber": 288
+    },
+    {
+      "name": "Raunøen",
+      "otherNames": [
+        "Rognøy"
+      ],
+      "pageNumber": 334
+    },
+    {
+      "name": "Arekletten",
+      "pageNumber": 344
+    },
+    {
+      "name": "Holsnøen",
+      "pageNumber": 360
+    },
+    {
+      "name": "Duesund",
+      "pageNumber": 373
+    },
+    {
+      "name": "Molland",
+      "pageNumber": 397
+    },
+    {
+      "name": "Reknes",
+      "pageNumber": 421
+    },
+    {
+      "name": "Lauvik",
+      "pageNumber": 437
+    },
+    {
+      "name": "Bersvik",
+      "pageNumber": 444
+    },
+    {
+      "name": "Skjeggedal",
+      "pageNumber": 451
+    },
+    {
+      "name": "Ådnekvamme",
+      "pageNumber": 460
+    },
+    {
+      "name": "Totlandsvik",
+      "pageNumber": 473
+    },
+    {
+      "name": "Totland",
+      "pageNumber": 480
+    },
+    {
+      "name": "Nørland",
+      "pageNumber": 492
+    },
+    {
+      "name": "Andvik",
+      "pageNumber": 517
+    },
+    {
+      "name": "Bogen",
+      "otherNames": [
+        "Bauge"
+      ],
+      "pageNumber": 553
+    },
+    {
+      "name": "Sandnes",
+      "pageNumber": 563
+    }
+  ]
+}

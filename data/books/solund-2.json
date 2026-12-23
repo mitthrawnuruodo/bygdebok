@@ -1,0 +1,157 @@
+{
+  "id": "solund-2",
+  "title": "Solund 2: Gards- og ættesoge til 1980",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2012060824035",
+  "area": "Solund",
+  "author": "Alf Steinsøy",
+  "about": "Gnr. 29-61. Resten av Solund står i bind 1. Øya Losna, som ble overført fra Gulen i 1964, står i Gulen i gammal og ny tid 1.",
+  "yearReleased": 1982,
+  "coverageFrom": 1600,
+  "coverageTo": 1980,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 3,
+  "indexPage": 7,
+  "farms": [
+    {
+      "name": "Mårstig",
+      "otherNames": [
+        "Maurstien"
+      ],
+      "pageNumber": 9
+    },
+    {
+      "name": "Strand",
+      "pageNumber": 22
+    },
+    {
+      "name": "Avløyp",
+      "pageNumber": 43
+    },
+    {
+      "name": "Tveranger",
+      "pageNumber": 56
+    },
+    {
+      "name": "Stølen",
+      "pageNumber": 78
+    },
+    {
+      "name": "Lendingen",
+      "pageNumber": 91
+    },
+    {
+      "name": "Fløipollen",
+      "otherNames": [
+        "Vaulen"
+      ],
+      "pageNumber": 100
+    },
+    {
+      "name": "Furevik",
+      "pageNumber": 113
+    },
+    {
+      "name": "Gylta",
+      "pageNumber": 123
+    },
+    {
+      "name": "Hagen",
+      "pageNumber": 136
+    },
+    {
+      "name": "Eide",
+      "pageNumber": 156
+    },
+    {
+      "name": "Nese",
+      "pageNumber": 172
+    },
+    {
+      "name": "Pollen",
+      "pageNumber": 186
+    },
+    {
+      "name": "Hop",
+      "pageNumber": 206
+    },
+    {
+      "name": "Humlevåg",
+      "pageNumber": 224
+    },
+    {
+      "name": "Nesøen",
+      "pageNumber": 236
+    },
+    {
+      "name": "Søre Kråkenes",
+      "pageNumber": 252
+    },
+    {
+      "name": "Kråkevåg",
+      "pageNumber": 262
+    },
+    {
+      "name": "Kråkås",
+      "pageNumber": 275
+    },
+    {
+      "name": "Krakhella",
+      "pageNumber": 284
+    },
+    {
+      "name": "Krakken",
+      "otherNames": [
+        "Engstad"
+      ],
+      "pageNumber": 299
+    },
+    {
+      "name": "Grønnevik",
+      "pageNumber": 316
+    },
+    {
+      "name": "Skarnagel",
+      "pageNumber": 330
+    },
+    {
+      "name": "Engevik",
+      "pageNumber": 348
+    },
+    {
+      "name": "Dumba",
+      "pageNumber": 363
+    },
+    {
+      "name": "Leknesund",
+      "pageNumber": 387
+    },
+    {
+      "name": "Hersvik",
+      "pageNumber": 418
+    },
+    {
+      "name": "Nordre Kråkenes",
+      "pageNumber": 464
+    },
+    {
+      "name": "Vatsøy",
+      "pageNumber": 479
+    },
+    {
+      "name": "Refsøen",
+      "pageNumber": 487
+    },
+    {
+      "name": "Stensøen",
+      "pageNumber": 514
+    },
+    {
+      "name": "Færøy",
+      "pageNumber": 536
+    },
+    {
+      "name": "Viken",
+      "pageNumber": 585
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "id": "solund-1",
+  "title": "Solund 1: Gards- og ættesoge til 1980",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2012060824034",
+  "area": "Solund",
+  "author": "Alf Steinsøy",
+  "about": "Gnr. 1-28. Resten av Solund står i bind 2. Øya Losna, som ble overført fra Gulen i 1964, står i Gulen i gammal og ny tid 1.",
+  "yearReleased": 1982,
+  "coverageFrom": 1600,
+  "coverageTo": 1980,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 7,
+  "indexPage": 11,
+  "farms": [
+    {
+      "name": "Utvær",
+      "pageNumber": 13
+    },
+    {
+      "name": "Indrevær",
+      "pageNumber": 41
+    },
+    {
+      "name": "Nautøy",
+      "pageNumber": 79
+    },
+    {
+      "name": "Husøy",
+      "pageNumber": 118
+    },
+    {
+      "name": "Vågane",
+      "pageNumber": 137
+    },
+    {
+      "name": "Søre Hjønnevåg",
+      "pageNumber": 143
+    },
+    {
+      "name": "Nordre Hjønnevåg",
+      "pageNumber": 153
+    },
+    {
+      "name": "Ødejord",
+      "otherNames": [
+        "Øyjorda"
+      ],
+      "pageNumber": 170
+    },
+    {
+      "name": "Strømmen",
+      "pageNumber": 186
+    },
+    {
+      "name": "Kolgrov",
+      "pageNumber": 209
+    },
+    {
+      "name": "Rørdal",
+      "pageNumber": 236
+    },
+    {
+      "name": "Kverhella",
+      "pageNumber": 252
+    },
+    {
+      "name": "Trovåg",
+      "pageNumber": 269
+    },
+    {
+      "name": "Nåra",
+      "pageNumber": 287
+    },
+    {
+      "name": "Tungodden",
+      "pageNumber": 301
+    },
+    {
+      "name": "Dalesundet",
+      "pageNumber": 312
+    },
+    {
+      "name": "Ravnøen",
+      "otherNames": [
+        "Rånøy"
+      ],
+      "pageNumber": 315
+    },
+    {
+      "name": "Steindal",
+      "pageNumber": 331
+    },
+    {
+      "name": "Tangenes",
+      "pageNumber": 345
+    },
+    {
+      "name": "Ytterøen",
+      "pageNumber": 363
+    },
+    {
+      "name": "Inderøen",
+      "pageNumber": 417
+    },
+    {
+      "name": "Oddekalv",
+      "pageNumber": 433
+    },
+    {
+      "name": "Gåsvær",
+      "pageNumber": 453
+    },
+    {
+      "name": "Lågøy",
+      "pageNumber": 466
+    },
+    {
+      "name": "Stokkevåg",
+      "pageNumber": 489
+    },
+    {
+      "name": "Steinsund",
+      "pageNumber": 503
+    },
+    {
+      "name": "Steinsundholmen",
+      "pageNumber": 536
+    },
+    {
+      "name": "Hardbakke",
+      "pageNumber": 543
+    },
+    {
+      "name": "Lien",
+      "pageNumber": 577
+    },
+    {
+      "name": "Råke",
+      "pageNumber": 589
+    }
+  ]
+}

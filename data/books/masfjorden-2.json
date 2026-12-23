@@ -1,0 +1,142 @@
+{
+  "id": "masfjorden-2",
+  "title": "Masfjordboka 2",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2008022604080",
+  "area": "Masfjorden",
+  "author": "Lars Nordland",
+  "about": "Gnr. 31-61. Resten av Masfjorden står i bind 1. Navneregisteret for begge bind står på s. 1145. Dette er 3. utgave, redigert av Alf Strand.",
+  "yearReleased": 1995,
+  "coverageFrom": 1600,
+  "coverageTo": 1990,
+  "coverageNote": "omtrentlig",
+  "pageOffset": -607,
+  "indexPage": 611,
+  "farms": [
+    {
+      "name": "Åsmundsbotn",
+      "pageNumber": 613
+    },
+    {
+      "name": "Kvamme",
+      "pageNumber": 630
+    },
+    {
+      "name": "Elvik",
+      "pageNumber": 646
+    },
+    {
+      "name": "Hope",
+      "about": "gnr. 34",
+      "pageNumber": 663
+    },
+    {
+      "name": "Mjanger",
+      "pageNumber": 694
+    },
+    {
+      "name": "Kvingedal",
+      "pageNumber": 712
+    },
+    {
+      "name": "Nordre Kvinge",
+      "pageNumber": 727
+    },
+    {
+      "name": "Søndre Kvinge",
+      "pageNumber": 770
+    },
+    {
+      "name": "Einestrand",
+      "pageNumber": 815
+    },
+    {
+      "name": "Eikebotn",
+      "pageNumber": 823
+    },
+    {
+      "name": "Kikall",
+      "pageNumber": 827
+    },
+    {
+      "name": "Fausdal",
+      "pageNumber": 833
+    },
+    {
+      "name": "Eikemo",
+      "pageNumber": 843
+    },
+    {
+      "name": "Sætre",
+      "pageNumber": 852
+    },
+    {
+      "name": "Kalhovda",
+      "pageNumber": 857
+    },
+    {
+      "name": "Furebotten",
+      "pageNumber": 876
+    },
+    {
+      "name": "Solheim",
+      "pageNumber": 888
+    },
+    {
+      "name": "Vågsæter",
+      "pageNumber": 915
+    },
+    {
+      "name": "Hope",
+      "about": "gnr. 46",
+      "pageNumber": 925
+    },
+    {
+      "name": "Hogsvær",
+      "pageNumber": 937
+    },
+    {
+      "name": "Trodal",
+      "pageNumber": 984
+    },
+    {
+      "name": "Store Matre",
+      "pageNumber": 995
+    },
+    {
+      "name": "Fossen",
+      "pageNumber": 1017
+    },
+    {
+      "name": "Kringlebotten",
+      "pageNumber": 1033
+    },
+    {
+      "name": "Lille Matre",
+      "pageNumber": 1046
+    },
+    {
+      "name": "Tverbjør",
+      "pageNumber": 1064
+    },
+    {
+      "name": "Bjørnekletten",
+      "pageNumber": 1073
+    },
+    {
+      "name": "Haukeland",
+      "pageNumber": 1081
+    },
+    {
+      "name": "Kjetteland",
+      "pageNumber": 1088
+    },
+    {
+      "name": "Indre Haugsdal",
+      "pageNumber": 1101
+    },
+    {
+      "name": "Stegalvik",
+      "pageNumber": 1129
+    }
+  ]
+}
