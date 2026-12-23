@@ -1,0 +1,153 @@
+{
+  "id": "odda-2",
+  "title": "Odda, Ullensvang og Kinsarvik i gamal og ny tid 3.2: Odda",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2010090208046",
+  "area": "Ullensvang",
+  "author": "Olav Kolltveit",
+  "about": "På s. 7-8 står en alfabetisk liste over gårdene i begge bøkene om Odda.",
+  "yearReleased": 1967,
+  "coverageFrom": 1600,
+  "coverageTo": 1970,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 3,
+  "indexPage": 5,
+  "farms": [
+    {
+      "name": "Sandvin",
+      "pageNumber": 9
+    },
+    {
+      "name": "Strand",
+      "pageNumber": 39
+    },
+    {
+      "name": "Buer",
+      "pageNumber": 51
+    },
+    {
+      "name": "Jordal",
+      "pageNumber": 64
+    },
+    {
+      "name": "Eide",
+      "pageNumber": 94
+    },
+    {
+      "name": "Vasstun",
+      "pageNumber": 112
+    },
+    {
+      "name": "Mannsåker",
+      "pageNumber": 121
+    },
+    {
+      "name": "Hjøllo",
+      "pageNumber": 140
+    },
+    {
+      "name": "Ragde",
+      "pageNumber": 156
+    },
+    {
+      "name": "Freim",
+      "pageNumber": 165
+    },
+    {
+      "name": "Oddagrenda",
+      "pageNumber": 182
+    },
+    {
+      "name": "Prestegard",
+      "pageNumber": 194
+    },
+    {
+      "name": "Almerket",
+      "otherNames": [
+        "Odda almenning"
+      ],
+      "about": "Ikke en egen gård, men en øyr nedenfor Odda kirke. Hørte opprinnelig til Prestegard.",
+      "pageNumber": 207
+    },
+    {
+      "name": "Opheim",
+      "pageNumber": 218
+    },
+    {
+      "name": "Bustetun",
+      "pageNumber": 238
+    },
+    {
+      "name": "Bakke",
+      "pageNumber": 267
+    },
+    {
+      "name": "Tokheim",
+      "pageNumber": 301
+    },
+    {
+      "name": "Tveit",
+      "about": "Ødegård.",
+      "pageNumber": 321
+    },
+    {
+      "name": "Eitrheim",
+      "pageNumber": 323
+    },
+    {
+      "name": "Edna",
+      "pageNumber": 357
+    },
+    {
+      "name": "Apold",
+      "pageNumber": 365
+    },
+    {
+      "name": "Vikje",
+      "pageNumber": 378
+    },
+    {
+      "name": "Digranes",
+      "pageNumber": 382
+    },
+    {
+      "name": "Kvitno",
+      "pageNumber": 399
+    },
+    {
+      "name": "Åse",
+      "pageNumber": 410
+    },
+    {
+      "name": "Skjelvik",
+      "pageNumber": 420
+    },
+    {
+      "name": "Stana",
+      "pageNumber": 427
+    },
+    {
+      "name": "Teigen",
+      "pageNumber": 436
+    },
+    {
+      "name": "Orre",
+      "pageNumber": 439
+    },
+    {
+      "name": "Isberg",
+      "pageNumber": 441
+    },
+    {
+      "name": "Tyssedal",
+      "pageNumber": 452
+    },
+    {
+      "name": "Skjeggedal",
+      "pageNumber": 462
+    },
+    {
+      "name": "Tyssedalstveit",
+      "pageNumber": 472
+    }
+  ]
+}

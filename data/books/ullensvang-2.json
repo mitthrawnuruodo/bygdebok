@@ -1,0 +1,108 @@
+{
+  "id": "ullensvang-2",
+  "title": "Odda, Ullensvang og Kinsarvik i gamal og ny tid 4.2: Ullensvang",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2010090208051",
+  "area": "Ullensvang",
+  "author": "Olav Kolltveit",
+  "about": "På s. 6-7 står en alfabetisk liste over gårdene i begge bøkene om Ullensvang.",
+  "yearReleased": 1971,
+  "coverageFrom": 1600,
+  "coverageTo": 1970,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 3,
+  "indexPage": 5,
+  "farms": [
+    {
+      "name": "Ernes",
+      "pageNumber": 9
+    },
+    {
+      "name": "Helleland",
+      "pageNumber": 29
+    },
+    {
+      "name": "Eidnes",
+      "pageNumber": 61
+    },
+    {
+      "name": "Lofthus",
+      "pageNumber": 80
+    },
+    {
+      "name": "Opedal",
+      "pageNumber": 105
+    },
+    {
+      "name": "Århus",
+      "pageNumber": 192
+    },
+    {
+      "name": "Ullensvang",
+      "pageNumber": 204
+    },
+    {
+      "name": "Frøynes",
+      "pageNumber": 248
+    },
+    {
+      "name": "Nedre Børve",
+      "pageNumber": 262
+    },
+    {
+      "name": "Øvre Børve",
+      "pageNumber": 291
+    },
+    {
+      "name": "Sandstå",
+      "pageNumber": 330
+    },
+    {
+      "name": "Nedre Sekse",
+      "pageNumber": 339
+    },
+    {
+      "name": "Midtre Sekse",
+      "pageNumber": 354
+    },
+    {
+      "name": "Sekse-Trappetun",
+      "pageNumber": 368
+    },
+    {
+      "name": "Øvre Sekse",
+      "pageNumber": 379
+    },
+    {
+      "name": "Hovland",
+      "pageNumber": 406
+    },
+    {
+      "name": "Kvalnes",
+      "pageNumber": 431
+    },
+    {
+      "name": "Ytre Meland",
+      "pageNumber": 443
+    },
+    {
+      "name": "Indre Meland",
+      "pageNumber": 460
+    },
+    {
+      "name": "Brattespe",
+      "pageNumber": 475
+    },
+    {
+      "name": "Espe",
+      "pageNumber": 485
+    },
+    {
+      "name": "Fresvik",
+      "pageNumber": 517
+    },
+    {
+      "name": "Skjeldås",
+      "pageNumber": 534
+    }
+  ]
+}

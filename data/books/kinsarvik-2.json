@@ -1,0 +1,186 @@
+{
+  "id": "kinsarvik-2",
+  "title": "Odda, Ullensvang og Kinsarvik i gamal og ny tid 5.2: Kinsarvik",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2010090208049",
+  "area": "Ullensvang",
+  "author": "Olav Kolltveit",
+  "yearReleased": 1974,
+  "coverageFrom": 1600,
+  "coverageTo": 1970,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 3,
+  "indexPage": 5,
+  "farms": [
+    {
+      "name": "Kjepso",
+      "pageNumber": 9
+    },
+    {
+      "name": "Lussand",
+      "pageNumber": 17
+    },
+    {
+      "name": "Beggevik",
+      "pageNumber": 32
+    },
+    {
+      "name": "Naustvik",
+      "pageNumber": 37
+    },
+    {
+      "name": "Håstabba",
+      "otherNames": [
+        "Håstabø"
+      ],
+      "pageNumber": 44
+    },
+    {
+      "name": "Kvanndal",
+      "pageNumber": 49
+    },
+    {
+      "name": "Naustflot",
+      "pageNumber": 67
+    },
+    {
+      "name": "Tjoflot",
+      "pageNumber": 74
+    },
+    {
+      "name": "Ulgenes",
+      "pageNumber": 90
+    },
+    {
+      "name": "Vikane",
+      "pageNumber": 97
+    },
+    {
+      "name": "Ytre Djønno",
+      "otherNames": [
+        "Utitun"
+      ],
+      "pageNumber": 105
+    },
+    {
+      "name": "Midtre Djønno",
+      "otherNames": [
+        "Midttun"
+      ],
+      "pageNumber": 124
+    },
+    {
+      "name": "Indre Djønno",
+      "otherNames": [
+        "Innitun"
+      ],
+      "pageNumber": 133
+    },
+    {
+      "name": "Ytre Bu",
+      "pageNumber": 166
+    },
+    {
+      "name": "Indre Bjotveit",
+      "pageNumber": 195
+    },
+    {
+      "name": "Ytre Bjotveit",
+      "pageNumber": 208
+    },
+    {
+      "name": "Ringøy",
+      "pageNumber": 219
+    },
+    {
+      "name": "Ulsnes",
+      "pageNumber": 248
+    },
+    {
+      "name": "Tveisme",
+      "pageNumber": 254
+    },
+    {
+      "name": "Gjelet",
+      "otherNames": [
+        "Hestagjelet"
+      ],
+      "pageNumber": 270
+    },
+    {
+      "name": "Rateig",
+      "pageNumber": 275
+    },
+    {
+      "name": "Berget",
+      "pageNumber": 281
+    },
+    {
+      "name": "Bråvoll",
+      "pageNumber": 285
+    },
+    {
+      "name": "Hus",
+      "otherNames": [
+        "Huse"
+      ],
+      "pageNumber": 293
+    },
+    {
+      "name": "Sandvik",
+      "pageNumber": 336
+    },
+    {
+      "name": "Kinsarvik almenning",
+      "otherNames": [
+        "Almerket"
+      ],
+      "pageNumber": 348
+    },
+    {
+      "name": "Ystanes",
+      "pageNumber": 356
+    },
+    {
+      "name": "Røte",
+      "pageNumber": 385
+    },
+    {
+      "name": "Auganes",
+      "pageNumber": 399
+    },
+    {
+      "name": "Midnes",
+      "pageNumber": 408
+    },
+    {
+      "name": "Ytre Instanes",
+      "otherNames": [
+        "Ystatun"
+      ],
+      "pageNumber": 416
+    },
+    {
+      "name": "Indre Instanes",
+      "otherNames": [
+        "Instatun"
+      ],
+      "pageNumber": 431
+    },
+    {
+      "name": "Ytre Urheim",
+      "pageNumber": 445
+    },
+    {
+      "name": "Indre Urheim",
+      "pageNumber": 461
+    },
+    {
+      "name": "Tveit",
+      "pageNumber": 474
+    },
+    {
+      "name": "Lutro",
+      "pageNumber": 485
+    }
+  ]
+}

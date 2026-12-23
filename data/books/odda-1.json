@@ -1,0 +1,88 @@
+{
+  "id": "odda-1",
+  "title": "Odda, Ullensvang og Kinsarvik i gamal og ny tid 3.1: Odda",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2010090208047",
+  "area": "Ullensvang",
+  "author": "Olav Kolltveit",
+  "about": "Første del av boka er bygdehistorie for årene 1913-1963. Gårdene står fra s. 273.",
+  "yearReleased": 1967,
+  "coverageFrom": 1600,
+  "coverageTo": 1970,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 3,
+  "indexPage": 501,
+  "farms": [
+    {
+      "name": "Seljestad",
+      "pageNumber": 273
+    },
+    {
+      "name": "Bru",
+      "pageNumber": 291
+    },
+    {
+      "name": "Løyning",
+      "pageNumber": 294
+    },
+    {
+      "name": "Torekoven",
+      "pageNumber": 305
+    },
+    {
+      "name": "Vintertun",
+      "pageNumber": 310
+    },
+    {
+      "name": "Vassvik",
+      "pageNumber": 323
+    },
+    {
+      "name": "Jøsendal",
+      "pageNumber": 332
+    },
+    {
+      "name": "Skare",
+      "pageNumber": 357
+    },
+    {
+      "name": "Reinsnos",
+      "pageNumber": 378
+    },
+    {
+      "name": "Tveit",
+      "pageNumber": 396
+    },
+    {
+      "name": "Berge",
+      "pageNumber": 412
+    },
+    {
+      "name": "Låte",
+      "pageNumber": 421
+    },
+    {
+      "name": "Heng",
+      "pageNumber": 432
+    },
+    {
+      "name": "Brekke",
+      "pageNumber": 440
+    },
+    {
+      "name": "Espeland",
+      "pageNumber": 445
+    },
+    {
+      "name": "Vetrhus",
+      "pageNumber": 453
+    },
+    {
+      "name": "Grønsdal",
+      "pageNumber": 460
+    },
+    {
+      "name": "Hildal",
+      "pageNumber": 470
+    }
+  ]
+}

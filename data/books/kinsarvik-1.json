@@ -1,0 +1,92 @@
+{
+  "id": "kinsarvik-1",
+  "title": "Odda, Ullensvang og Kinsarvik i gamal og ny tid 5.1: Kinsarvik",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2010090208048",
+  "area": "Ullensvang",
+  "author": "Olav Kolltveit",
+  "about": "Første del av boka er bygdehistorie. Gårdene står fra s. 139.",
+  "yearReleased": 1974,
+  "coverageFrom": 1600,
+  "coverageTo": 1970,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 3,
+  "indexPage": 7,
+  "farms": [
+    {
+      "name": "Hauso",
+      "pageNumber": 139
+    },
+    {
+      "name": "Årekol",
+      "pageNumber": 175
+    },
+    {
+      "name": "Indre Råen",
+      "pageNumber": 200
+    },
+    {
+      "name": "Indre Langeseter",
+      "pageNumber": 205
+    },
+    {
+      "name": "Ytre Langeseter",
+      "pageNumber": 224
+    },
+    {
+      "name": "Nes",
+      "pageNumber": 240
+    },
+    {
+      "name": "Meland",
+      "pageNumber": 252
+    },
+    {
+      "name": "Trones",
+      "pageNumber": 262
+    },
+    {
+      "name": "Reiseter",
+      "pageNumber": 275
+    },
+    {
+      "name": "Ytre Råen",
+      "pageNumber": 285
+    },
+    {
+      "name": "Utne",
+      "pageNumber": 293
+    },
+    {
+      "name": "Svartveit",
+      "pageNumber": 348
+    },
+    {
+      "name": "Hesthamar",
+      "pageNumber": 363
+    },
+    {
+      "name": "Lote",
+      "pageNumber": 383
+    },
+    {
+      "name": "Vines",
+      "pageNumber": 433
+    },
+    {
+      "name": "Indre Alsåker",
+      "pageNumber": 447
+    },
+    {
+      "name": "Ytre Alsåker",
+      "pageNumber": 481
+    },
+    {
+      "name": "Indre Kvalvik",
+      "pageNumber": 502
+    },
+    {
+      "name": "Ytre Kvalvik",
+      "pageNumber": 515
+    }
+  ]
+}

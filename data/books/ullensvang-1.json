@@ -1,0 +1,108 @@
+{
+  "id": "ullensvang-1",
+  "title": "Odda, Ullensvang og Kinsarvik i gamal og ny tid 4.1: Ullensvang",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2010090208050",
+  "area": "Ullensvang",
+  "author": "Olav Kolltveit",
+  "about": "Første del av boka er bygdehistorie. Gårdene står fra s. 164.",
+  "yearReleased": 1971,
+  "coverageFrom": 1600,
+  "coverageTo": 1970,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 3,
+  "indexPage": 7,
+  "farms": [
+    {
+      "name": "Måge",
+      "pageNumber": 164
+    },
+    {
+      "name": "Lindvik",
+      "pageNumber": 205
+    },
+    {
+      "name": "Gjertveit",
+      "pageNumber": 211
+    },
+    {
+      "name": "Indre Bleie",
+      "pageNumber": 218
+    },
+    {
+      "name": "Midtre Bleie",
+      "pageNumber": 238
+    },
+    {
+      "name": "Ytre Bleie",
+      "pageNumber": 255
+    },
+    {
+      "name": "Reiseter",
+      "pageNumber": 270
+    },
+    {
+      "name": "Måkestad",
+      "pageNumber": 294
+    },
+    {
+      "name": "Kvestad",
+      "pageNumber": 329
+    },
+    {
+      "name": "Kambestad",
+      "pageNumber": 350
+    },
+    {
+      "name": "Store Nå",
+      "pageNumber": 363
+    },
+    {
+      "name": "Litle Nå",
+      "pageNumber": 375
+    },
+    {
+      "name": "Åkre",
+      "pageNumber": 385
+    },
+    {
+      "name": "Skåltveit",
+      "pageNumber": 407
+    },
+    {
+      "name": "Kråkevik",
+      "pageNumber": 416
+    },
+    {
+      "name": "Rogdo",
+      "pageNumber": 431
+    },
+    {
+      "name": "Rogdaberg",
+      "pageNumber": 464
+    },
+    {
+      "name": "Aga",
+      "pageNumber": 475
+    },
+    {
+      "name": "Velure",
+      "pageNumber": 526
+    },
+    {
+      "name": "Indre Jåstad",
+      "pageNumber": 545
+    },
+    {
+      "name": "Ytre Jåstad",
+      "pageNumber": 577
+    },
+    {
+      "name": "Brandstveit",
+      "pageNumber": 601
+    },
+    {
+      "name": "Haustveit",
+      "pageNumber": 612
+    }
+  ]
+}
