@@ -1,0 +1,142 @@
+{
+  "id": "hosanger-1",
+  "title": "Ættebok for Hosanger fram til omlag 1960. 1. del",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018072748136",
+  "area": "Hosanger",
+  "author": "Askild Eknæs",
+  "yearReleased": 2003,
+  "coverageFrom": 1600,
+  "coverageTo": 1960,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 11,
+  "farms": [
+    {
+      "name": "Birkeland",
+      "pageNumber": 654
+    },
+    {
+      "name": "Bysheim",
+      "pageNumber": 152
+    },
+    {
+      "name": "Drangen",
+      "pageNumber": 640
+    },
+    {
+      "name": "Erdalen",
+      "pageNumber": 46
+    },
+    {
+      "name": "Fjellskål",
+      "pageNumber": 234
+    },
+    {
+      "name": "Fjellskålnes",
+      "pageNumber": 254
+    },
+    {
+      "name": "Flatås",
+      "pageNumber": 98
+    },
+    {
+      "name": "Fotland",
+      "pageNumber": 486
+    },
+    {
+      "name": "Fotlandsvåg",
+      "pageNumber": 452
+    },
+    {
+      "name": "Gatland",
+      "pageNumber": 434
+    },
+    {
+      "name": "Geitrem",
+      "pageNumber": 136
+    },
+    {
+      "name": "Grimstad",
+      "pageNumber": 48
+    },
+    {
+      "name": "Grønås",
+      "pageNumber": 84
+    },
+    {
+      "name": "Haugstveit",
+      "pageNumber": 26
+    },
+    {
+      "name": "Heldal",
+      "pageNumber": 262
+    },
+    {
+      "name": "Herland",
+      "pageNumber": 514
+    },
+    {
+      "name": "Hole",
+      "pageNumber": 378
+    },
+    {
+      "name": "Hoshovde",
+      "pageNumber": 282
+    },
+    {
+      "name": "Vestre Kleppe",
+      "pageNumber": 580
+    },
+    {
+      "name": "Austre Kleppe",
+      "pageNumber": 608
+    },
+    {
+      "name": "Langeland",
+      "pageNumber": 2
+    },
+    {
+      "name": "Litland",
+      "pageNumber": 184
+    },
+    {
+      "name": "Løtveit",
+      "pageNumber": 560
+    },
+    {
+      "name": "Mjøs",
+      "pageNumber": 316
+    },
+    {
+      "name": "Nonås",
+      "pageNumber": 106
+    },
+    {
+      "name": "Nordås",
+      "pageNumber": 118
+    },
+    {
+      "name": "Røsland",
+      "pageNumber": 204
+    },
+    {
+      "name": "Svenheim",
+      "pageNumber": 62
+    },
+    {
+      "name": "Tveiten",
+      "pageNumber": 396
+    },
+    {
+      "name": "Vare",
+      "pageNumber": 544
+    },
+    {
+      "name": "Østhus",
+      "pageNumber": 356
+    },
+    {
+      "name": "Åsheim",
+      "pageNumber": 416
+    }
+  ]
+}

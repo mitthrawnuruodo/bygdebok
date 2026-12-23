@@ -1,0 +1,216 @@
+{
+  "id": "hosanger-2",
+  "title": "Ættebok for Hosanger fram til omlag 1960. 2. del",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2011030308070",
+  "area": "Hosanger",
+  "author": "Askild Eknæs",
+  "yearReleased": 2003,
+  "coverageFrom": 1600,
+  "coverageTo": 1960,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 11,
+  "farms": [
+    {
+      "name": "Hanstveit",
+      "pageNumber": 2
+    },
+    {
+      "name": "Bernes",
+      "pageNumber": 32
+    },
+    {
+      "name": "Tysse",
+      "pageNumber": 92
+    },
+    {
+      "name": "Tyssebotn",
+      "otherNames": [
+        "Elvikbotn"
+      ],
+      "pageNumber": 144
+    },
+    {
+      "name": "Kleiveland",
+      "pageNumber": 154
+    },
+    {
+      "name": "Heimvik",
+      "pageNumber": 190
+    },
+    {
+      "name": "Stusdal",
+      "pageNumber": 204
+    },
+    {
+      "name": "Romarheim",
+      "pageNumber": 212
+    },
+    {
+      "name": "Vetle-Urdal",
+      "pageNumber": 252
+    },
+    {
+      "name": "Vike",
+      "pageNumber": 264
+    },
+    {
+      "name": "Stor-Urdal",
+      "pageNumber": 284
+    },
+    {
+      "name": "Eikefet",
+      "pageNumber": 300
+    },
+    {
+      "name": "Eikemo",
+      "pageNumber": 314
+    },
+    {
+      "name": "Sætre",
+      "pageNumber": 327
+    },
+    {
+      "name": "Fjelle",
+      "pageNumber": 332
+    },
+    {
+      "name": "Haukøy",
+      "pageNumber": 344
+    },
+    {
+      "name": "Padøy",
+      "pageNumber": 358
+    },
+    {
+      "name": "Molvik",
+      "pageNumber": 374
+    },
+    {
+      "name": "Mulen",
+      "pageNumber": 392
+    },
+    {
+      "name": "Skår",
+      "pageNumber": 398
+    },
+    {
+      "name": "Husdal",
+      "pageNumber": 408
+    },
+    {
+      "name": "Bjørsvik",
+      "pageNumber": 416
+    },
+    {
+      "name": "Storset",
+      "pageNumber": 458
+    },
+    {
+      "name": "Indre Eide",
+      "pageNumber": 470
+    },
+    {
+      "name": "Ytre Eide",
+      "pageNumber": 506
+    },
+    {
+      "name": "Heltveit",
+      "pageNumber": 538
+    },
+    {
+      "name": "Askvik",
+      "pageNumber": 546
+    },
+    {
+      "name": "Totland",
+      "pageNumber": 556
+    },
+    {
+      "name": "Totlandsviki",
+      "about": "Se også Totland og Øvre Eknes.",
+      "pageNumber": 570
+    },
+    {
+      "name": "Øvre Eknes",
+      "pageNumber": 574
+    },
+    {
+      "name": "Eknesvågen",
+      "pageNumber": 592
+    },
+    {
+      "name": "Nedre Eknes",
+      "pageNumber": 592
+    },
+    {
+      "name": "Bjørndal",
+      "pageNumber": 620
+    },
+    {
+      "name": "Bjørge",
+      "pageNumber": 642
+    },
+    {
+      "name": "Ese",
+      "otherNames": [
+        "Eidsheim"
+      ],
+      "pageNumber": 660
+    },
+    {
+      "name": "Vassel",
+      "pageNumber": 680
+    },
+    {
+      "name": "Indre Eidsnes",
+      "pageNumber": 698
+    },
+    {
+      "name": "Kvammen",
+      "pageNumber": 716
+    },
+    {
+      "name": "Askildsnes",
+      "about": "Se Kleiveland.",
+      "pageNumber": 154
+    },
+    {
+      "name": "Bogen",
+      "about": "Se Kleiveland.",
+      "pageNumber": 154
+    },
+    {
+      "name": "Dalen",
+      "about": "Se Kleiveland.",
+      "pageNumber": 154
+    },
+    {
+      "name": "Furnes",
+      "about": "Se Kleiveland.",
+      "pageNumber": 154
+    },
+    {
+      "name": "Hetlevik",
+      "about": "Se Kleiveland.",
+      "pageNumber": 154
+    },
+    {
+      "name": "Smeviken",
+      "about": "Se Kleiveland.",
+      "pageNumber": 154
+    },
+    {
+      "name": "Langenes",
+      "about": "Se Heimvik.",
+      "pageNumber": 190
+    },
+    {
+      "name": "Lyngnes",
+      "otherNames": [
+        "Toen"
+      ],
+      "about": "Se Heimvik.",
+      "pageNumber": 190
+    }
+  ]
+}

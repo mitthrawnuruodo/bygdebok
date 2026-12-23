@@ -1,0 +1,171 @@
+{
+  "id": "hosanger-ny",
+  "title": "Ættebok for Hosanger sokn",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2015090906073",
+  "area": "Hosanger",
+  "about": "Fortsetter Ættebok for Hosanger fra 1967. Dekker den delen av gamle Hosanger kommune som nå hører til Osterøy. Utgitt av Hosanger Sogelag.",
+  "yearReleased": 2000,
+  "coverageFrom": 1900,
+  "coverageTo": 2000,
+  "coverageNote": "omtrentlig",
+  "indexPage": 5,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Langeland",
+      "pageNumber": 6
+    },
+    {
+      "name": "Haugstveit",
+      "pageNumber": 9
+    },
+    {
+      "name": "Grimstad",
+      "pageNumber": 11
+    },
+    {
+      "name": "Svenheim",
+      "pageNumber": 13
+    },
+    {
+      "name": "Grønås",
+      "pageNumber": 16
+    },
+    {
+      "name": "Flatås",
+      "pageNumber": 18
+    },
+    {
+      "name": "Nonås",
+      "pageNumber": 20
+    },
+    {
+      "name": "Nordås",
+      "pageNumber": 22
+    },
+    {
+      "name": "Geitreim",
+      "pageNumber": 25
+    },
+    {
+      "name": "Bysheim",
+      "pageNumber": 28
+    },
+    {
+      "name": "Litland",
+      "pageNumber": 35
+    },
+    {
+      "name": "Røsland",
+      "pageNumber": 41
+    },
+    {
+      "name": "Fjellskål",
+      "pageNumber": 46
+    },
+    {
+      "name": "Fjellskålnes",
+      "pageNumber": 50
+    },
+    {
+      "name": "Heldal",
+      "pageNumber": 55
+    },
+    {
+      "name": "Hoshovde",
+      "pageNumber": 59
+    },
+    {
+      "name": "Holme",
+      "pageNumber": 64
+    },
+    {
+      "name": "Mjøs",
+      "pageNumber": 69
+    },
+    {
+      "name": "Øvsthus",
+      "pageNumber": 80
+    },
+    {
+      "name": "Hole",
+      "pageNumber": 85
+    },
+    {
+      "name": "Tveiten",
+      "pageNumber": 90
+    },
+    {
+      "name": "Åsheim",
+      "pageNumber": 93
+    },
+    {
+      "name": "Gatlandsnausti",
+      "pageNumber": 97
+    },
+    {
+      "name": "Gatland",
+      "pageNumber": 99
+    },
+    {
+      "name": "Fotlandsvåg",
+      "pageNumber": 104
+    },
+    {
+      "name": "Fotland",
+      "pageNumber": 107
+    },
+    {
+      "name": "Herland",
+      "pageNumber": 116
+    },
+    {
+      "name": "Vare",
+      "pageNumber": 121
+    },
+    {
+      "name": "Løtveit",
+      "pageNumber": 123
+    },
+    {
+      "name": "Vestre Kleppe",
+      "pageNumber": 126
+    },
+    {
+      "name": "Austre Kleppe",
+      "pageNumber": 131
+    },
+    {
+      "name": "Drangen",
+      "pageNumber": 138
+    },
+    {
+      "name": "Birkeland",
+      "pageNumber": 140
+    },
+    {
+      "name": "Hanstveit",
+      "pageNumber": 146
+    },
+    {
+      "name": "Bernes",
+      "pageNumber": 163
+    },
+    {
+      "name": "Tysse",
+      "pageNumber": 178
+    },
+    {
+      "name": "Tyssebotn",
+      "pageNumber": 198
+    },
+    {
+      "name": "Kleiveland",
+      "pageNumber": 199
+    },
+    {
+      "name": "Heimvik",
+      "pageNumber": 202
+    }
+  ]
+}
