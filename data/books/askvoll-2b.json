@@ -1,0 +1,192 @@
+{
+  "id": "askvoll-2b",
+  "title": "Askvoll bygdebok 2B: Folket. Ættarbok frå det 16. århundrad til 1969",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2012041208001",
+  "area": "Sunnfjord",
+  "author": "Abraham Loftheim",
+  "about": "Gnr. 36-79. Fortsetter etter bind 2A, og bind 3 dekker området ved Førdefjorden.",
+  "yearReleased": 1972,
+  "coverageFrom": 1600,
+  "coverageTo": 1969,
+  "coverageNote": "omtrentlig",
+  "pageOffset": -455,
+  "indexPage": 465,
+  "farms": [
+    {
+      "name": "Grytøyra",
+      "pageNumber": 469
+    },
+    {
+      "name": "Våge",
+      "pageNumber": 474
+    },
+    {
+      "name": "Holstad",
+      "pageNumber": 488
+    },
+    {
+      "name": "Korssund",
+      "pageNumber": 493
+    },
+    {
+      "name": "Spord",
+      "pageNumber": 498
+    },
+    {
+      "name": "Øvre Grov",
+      "pageNumber": 504
+    },
+    {
+      "name": "Sauesund",
+      "pageNumber": 510
+    },
+    {
+      "name": "Kumle",
+      "pageNumber": 518
+    },
+    {
+      "name": "England",
+      "pageNumber": 527
+    },
+    {
+      "name": "Gjervik",
+      "pageNumber": 536
+    },
+    {
+      "name": "Grane",
+      "pageNumber": 548
+    },
+    {
+      "name": "Sellevold",
+      "pageNumber": 554
+    },
+    {
+      "name": "Høyvik",
+      "pageNumber": 562
+    },
+    {
+      "name": "Heggøy",
+      "pageNumber": 577
+    },
+    {
+      "name": "Smelvær",
+      "pageNumber": 581
+    },
+    {
+      "name": "Nedre Grov",
+      "pageNumber": 588
+    },
+    {
+      "name": "Leirvåg",
+      "pageNumber": 599
+    },
+    {
+      "name": "Sætre",
+      "pageNumber": 612
+    },
+    {
+      "name": "Vilnes",
+      "pageNumber": 620
+    },
+    {
+      "name": "Løkeland",
+      "pageNumber": 643
+    },
+    {
+      "name": "Herland",
+      "pageNumber": 649
+    },
+    {
+      "name": "Hindøy",
+      "pageNumber": 674
+    },
+    {
+      "name": "Tviberg",
+      "pageNumber": 680
+    },
+    {
+      "name": "Alden",
+      "pageNumber": 687
+    },
+    {
+      "name": "Værøy",
+      "pageNumber": 693
+    },
+    {
+      "name": "Melvær",
+      "pageNumber": 725
+    },
+    {
+      "name": "Gjørøy",
+      "pageNumber": 733
+    },
+    {
+      "name": "Hågøy",
+      "pageNumber": 737
+    },
+    {
+      "name": "Gjelsa",
+      "pageNumber": 740
+    },
+    {
+      "name": "Fedøy",
+      "pageNumber": 745
+    },
+    {
+      "name": "Sandøy",
+      "pageNumber": 750
+    },
+    {
+      "name": "Alisøy og Halsøy",
+      "pageNumber": 756
+    },
+    {
+      "name": "Hellersøy",
+      "pageNumber": 762
+    },
+    {
+      "name": "Kjempenes",
+      "pageNumber": 766
+    },
+    {
+      "name": "Nikøy",
+      "pageNumber": 777
+    },
+    {
+      "name": "Aralden",
+      "pageNumber": 782
+    },
+    {
+      "name": "Lammetun",
+      "pageNumber": 787
+    },
+    {
+      "name": "Einen",
+      "pageNumber": 793
+    },
+    {
+      "name": "Lutentun",
+      "pageNumber": 798
+    },
+    {
+      "name": "Skår",
+      "pageNumber": 805
+    },
+    {
+      "name": "Hovland",
+      "pageNumber": 810
+    },
+    {
+      "name": "Nord-Folkestad",
+      "pageNumber": 824
+    },
+    {
+      "name": "Sør-Folkestad",
+      "pageNumber": 840
+    },
+    {
+      "name": "Haugen",
+      "pageNumber": 853
+    }
+  ]
+}

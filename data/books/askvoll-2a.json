@@ -1,0 +1,169 @@
+{
+  "id": "askvoll-2a",
+  "title": "Askvoll bygdebok 2A: Folket. Ættarbok frå det 16. århundrad til 1969",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2012041008130",
+  "area": "Sunnfjord",
+  "author": "Abraham Loftheim",
+  "about": "Gnr. 1-35. Bind 2B fortsetter med gnr. 36-79, og bind 3 dekker området ved Førdefjorden.",
+  "yearReleased": 1971,
+  "coverageFrom": 1600,
+  "coverageTo": 1969,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 3,
+  "indexPage": 6,
+  "farms": [
+    {
+      "name": "Øvre Grimelid",
+      "pageNumber": 9
+    },
+    {
+      "name": "Nedre Grimelid",
+      "pageNumber": 25
+    },
+    {
+      "name": "Lien",
+      "about": "i Askvoll sokn",
+      "pageNumber": 28
+    },
+    {
+      "name": "Hollevik",
+      "pageNumber": 31
+    },
+    {
+      "name": "Underset",
+      "pageNumber": 40
+    },
+    {
+      "name": "Mjåset",
+      "pageNumber": 55
+    },
+    {
+      "name": "Stubseid",
+      "pageNumber": 74
+    },
+    {
+      "name": "Fjeldet",
+      "pageNumber": 81
+    },
+    {
+      "name": "Fauskevik",
+      "pageNumber": 85
+    },
+    {
+      "name": "Yndestad",
+      "pageNumber": 89
+    },
+    {
+      "name": "Stang",
+      "otherNames": [
+        "Stavanger"
+      ],
+      "pageNumber": 100
+    },
+    {
+      "name": "Stang og Gjerde",
+      "about": "mange bodde her bare midlertidig",
+      "pageNumber": 118
+    },
+    {
+      "name": "Gjerde",
+      "pageNumber": 124
+    },
+    {
+      "name": "Stafsnes",
+      "pageNumber": 136
+    },
+    {
+      "name": "Størdal",
+      "pageNumber": 146
+    },
+    {
+      "name": "Nordeide",
+      "pageNumber": 159
+    },
+    {
+      "name": "Søreide",
+      "pageNumber": 168
+    },
+    {
+      "name": "Fismen",
+      "pageNumber": 176
+    },
+    {
+      "name": "Follevåg",
+      "pageNumber": 180
+    },
+    {
+      "name": "Nord Eimind",
+      "pageNumber": 190
+    },
+    {
+      "name": "Sør Eimind",
+      "pageNumber": 198
+    },
+    {
+      "name": "Røyset",
+      "pageNumber": 209
+    },
+    {
+      "name": "Øvre Askvoll",
+      "pageNumber": 228
+    },
+    {
+      "name": "Nedre Askvoll",
+      "otherNames": [
+        "Prestegarden"
+      ],
+      "about": "med Prestøy",
+      "pageNumber": 263
+    },
+    {
+      "name": "Ask",
+      "pageNumber": 287
+    },
+    {
+      "name": "Fristad",
+      "pageNumber": 320
+    },
+    {
+      "name": "Ringstad",
+      "pageNumber": 336
+    },
+    {
+      "name": "Strømmen",
+      "pageNumber": 343
+    },
+    {
+      "name": "Loftheim",
+      "pageNumber": 377
+    },
+    {
+      "name": "Nes",
+      "pageNumber": 386
+    },
+    {
+      "name": "Olset",
+      "pageNumber": 393
+    },
+    {
+      "name": "Dørhelle",
+      "pageNumber": 408
+    },
+    {
+      "name": "Kviteblik med Sagen",
+      "pageNumber": 419
+    },
+    {
+      "name": "Håvåg med Stråken",
+      "pageNumber": 424
+    },
+    {
+      "name": "Fure med Furenes og Snekkevåg",
+      "pageNumber": 437
+    },
+    {
+      "name": "Furset",
+      "pageNumber": 457
+    }
+  ]
+}

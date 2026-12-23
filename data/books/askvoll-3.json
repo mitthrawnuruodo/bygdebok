@@ -1,0 +1,116 @@
+{
+  "id": "askvoll-3",
+  "title": "Askvoll bygdebok 3: Folket. Slektssoge for Førdefjord-området",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2015091408061",
+  "area": "Sunnfjord",
+  "author": "Svein Åge Knudsen",
+  "about": "Gnr. 80-98, 107-111 og 117. Resten av Askvoll står i bind 2A og 2B.",
+  "yearReleased": 1987,
+  "coverageFrom": 1600,
+  "coverageTo": 1980,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 3,
+  "indexPage": 8,
+  "farms": [
+    {
+      "name": "Hestvik",
+      "pageNumber": 17
+    },
+    {
+      "name": "Rørvik",
+      "pageNumber": 22
+    },
+    {
+      "name": "Løvik",
+      "pageNumber": 32
+    },
+    {
+      "name": "Åsen",
+      "pageNumber": 40
+    },
+    {
+      "name": "Nesskog",
+      "pageNumber": 45
+    },
+    {
+      "name": "Indre Ålen",
+      "pageNumber": 50
+    },
+    {
+      "name": "Ytre Ålen",
+      "pageNumber": 59
+    },
+    {
+      "name": "Kvammen",
+      "pageNumber": 68
+    },
+    {
+      "name": "Leknes",
+      "pageNumber": 81
+    },
+    {
+      "name": "Liset",
+      "pageNumber": 94
+    },
+    {
+      "name": "Hegrenes",
+      "pageNumber": 101
+    },
+    {
+      "name": "Gjelsvik",
+      "pageNumber": 112
+    },
+    {
+      "name": "Bjørndalen",
+      "pageNumber": 136
+    },
+    {
+      "name": "Selvik",
+      "pageNumber": 139
+    },
+    {
+      "name": "Skorven",
+      "pageNumber": 147
+    },
+    {
+      "name": "Hatlelid",
+      "pageNumber": 157
+    },
+    {
+      "name": "Mandelid",
+      "pageNumber": 161
+    },
+    {
+      "name": "Skjærlid",
+      "pageNumber": 165
+    },
+    {
+      "name": "Flokenes",
+      "pageNumber": 170
+    },
+    {
+      "name": "Merkesvik",
+      "pageNumber": 183
+    },
+    {
+      "name": "Nervik",
+      "pageNumber": 190
+    },
+    {
+      "name": "Vågane",
+      "pageNumber": 198
+    },
+    {
+      "name": "Osland",
+      "pageNumber": 217
+    },
+    {
+      "name": "Oslandsbotten",
+      "pageNumber": 226
+    },
+    {
+      "name": "Stavøystrand",
+      "pageNumber": 232
+    }
+  ]
+}
