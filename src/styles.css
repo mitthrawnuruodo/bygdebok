@@ -194,19 +194,22 @@ main.column {
 .site-header nav a,
 .options a,
 .options button {
+  position: relative;
   display: inline-flex;
   align-items: center;
-  justify-content: center;
-  min-width: 2.75rem;
   min-height: 2.75rem;
   border-block: 2px solid transparent;
   font: 500 0.9375rem/1.2 var(--sans);
   text-decoration: none;
 }
 
-/* "Om" is narrower than its touch target, so keep it in line with the site name */
-.site-header nav a:first-child {
-  justify-content: flex-start;
+/* Short words such as "Om" need a wider touch target, but the line should only be as wide as the word */
+.site-header nav a::after,
+.options a::after,
+.options button::after {
+  position: absolute;
+  inset: 0 -0.75rem;
+  content: '';
 }
 
 .site-header nav a:hover,
