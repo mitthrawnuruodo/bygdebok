@@ -20,8 +20,7 @@ export function AboutPage() {
         <h2 id="arbeid">Under arbeid</h2>
         <p>
           Dette er et hobbyprosjekt under arbeid, og nye bygdebøker legges til etter hvert. Så langt
-          har registeret {countBooks(books.length)} med til sammen {countFarms(farms.length)} og
-          mindre steder.
+          er {countFarms(farms.length)} fra {countBooks(books.length)} lagt inn.
         </p>
         <p>
           Det kan være feil i navn og sidetall. Meld gjerne fra hvis du finner noe. Det gjøres på
