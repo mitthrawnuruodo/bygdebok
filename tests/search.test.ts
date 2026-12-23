@@ -66,10 +66,12 @@ test('highlights whole words and keeps the original spelling', () => {
 });
 
 test('lists the spellings included through aliases', () => {
-  expect(aliasSpellings('nedre hauge', groups)).toEqual(['Haug', 'Hauga', 'Haugo']);
-  expect(aliasSpellings('Berg', groups)).toEqual([]);
-  expect(aliasSpellings('skje', groups)).toEqual(['Skeie', 'Skei']);
-  expect(aliasSpellings('hau', groups)).toEqual([]);
+  // A fixed list, so that new spellings in data/aliases.json do not break the test
+  const fixed = [['Hauge', 'Haug', 'Hauga'], ['Skjeie', 'Skeie']];
+  expect(aliasSpellings('nedre hauge', fixed)).toEqual(['Haug', 'Hauga']);
+  expect(aliasSpellings('Berg', fixed)).toEqual([]);
+  expect(aliasSpellings('skje', fixed)).toEqual(['Skeie']);
+  expect(aliasSpellings('hau', fixed)).toEqual([]);
 });
 
 test('a comma does not get in the way', () => {

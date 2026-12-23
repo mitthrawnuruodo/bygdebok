@@ -1,0 +1,140 @@
+{
+  "id": "gaular-6a",
+  "title": "Bygdebok for Gaular 6A: Gardar og folk. Bygstad sokn",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2014111924005",
+  "area": "Sunnfjord",
+  "author": "Jan Anders Timberlid",
+  "about": "Første del av bind 6. Fortsetter i 6B. Personregister for bind 4-6 står i 6B, s. 757.",
+  "yearReleased": 2000,
+  "coverageFrom": 1600,
+  "coverageTo": 2000,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 3,
+  "indexPage": 7,
+  "farms": [
+    {
+      "name": "Fleten",
+      "pageNumber": 15
+    },
+    {
+      "name": "Bjørvik",
+      "pageNumber": 23
+    },
+    {
+      "name": "Birkeland",
+      "pageNumber": 53
+    },
+    {
+      "name": "Eikehaug",
+      "pageNumber": 73
+    },
+    {
+      "name": "Helle",
+      "pageNumber": 81
+    },
+    {
+      "name": "Båtevik",
+      "pageNumber": 97
+    },
+    {
+      "name": "Lending",
+      "pageNumber": 107
+    },
+    {
+      "name": "Grønhaug",
+      "pageNumber": 115
+    },
+    {
+      "name": "Osen",
+      "pageNumber": 127
+    },
+    {
+      "name": "Leirvik",
+      "pageNumber": 151
+    },
+    {
+      "name": "Hagenes",
+      "pageNumber": 165
+    },
+    {
+      "name": "Korsvoll",
+      "pageNumber": 175
+    },
+    {
+      "name": "Leirsand",
+      "pageNumber": 189
+    },
+    {
+      "name": "Furenes",
+      "pageNumber": 199
+    },
+    {
+      "name": "Undeland",
+      "pageNumber": 213
+    },
+    {
+      "name": "Åmot",
+      "pageNumber": 221
+    },
+    {
+      "name": "Åse",
+      "pageNumber": 235
+    },
+    {
+      "name": "Skilbrei",
+      "pageNumber": 265
+    },
+    {
+      "name": "Myren",
+      "pageNumber": 293
+    },
+    {
+      "name": "Kleiva",
+      "pageNumber": 305
+    },
+    {
+      "name": "Langeland",
+      "pageNumber": 315
+    },
+    {
+      "name": "Espeland",
+      "pageNumber": 325
+    },
+    {
+      "name": "Bringeland",
+      "pageNumber": 343
+    },
+    {
+      "name": "Indre Hjelmeland",
+      "pageNumber": 361
+    },
+    {
+      "name": "Ytre Hjelmeland",
+      "pageNumber": 379
+    },
+    {
+      "name": "Nord Fauske",
+      "pageNumber": 393
+    },
+    {
+      "name": "Sør Fauske",
+      "pageNumber": 417
+    },
+    {
+      "name": "Lien",
+      "pageNumber": 427
+    },
+    {
+      "name": "Haugsbø",
+      "pageNumber": 445
+    },
+    {
+      "name": "Eide",
+      "pageNumber": 465
+    },
+    {
+      "name": "Sveen",
+      "pageNumber": 493
+    }
+  ]
+}

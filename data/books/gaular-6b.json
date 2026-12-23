@@ -1,0 +1,75 @@
+{
+  "id": "gaular-6b",
+  "title": "Bygdebok for Gaular 6B: Gardar og folk. Bygstad sokn",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2014111924004",
+  "area": "Sunnfjord",
+  "author": "Jan Anders Timberlid",
+  "about": "Andre del av bind 6. Gårdsregisteret står i 6A, s. 8. Personregister for bind 4-6 står på s. 757. Laukeland, Standnes, Hestad, Sunde og Kleppe kom til Gaular i 1990.",
+  "yearReleased": 2000,
+  "coverageFrom": 1600,
+  "coverageTo": 2000,
+  "coverageNote": "omtrentlig",
+  "pageOffset": -505,
+  "farms": [
+    {
+      "name": "Yndestad",
+      "pageNumber": 513
+    },
+    {
+      "name": "Selberg",
+      "pageNumber": 529
+    },
+    {
+      "name": "Kvamme",
+      "pageNumber": 543
+    },
+    {
+      "name": "Bygstad",
+      "pageNumber": 571
+    },
+    {
+      "name": "Kårstad",
+      "pageNumber": 589
+    },
+    {
+      "name": "Rytne",
+      "pageNumber": 605
+    },
+    {
+      "name": "Berge",
+      "pageNumber": 613
+    },
+    {
+      "name": "Sæle",
+      "pageNumber": 625
+    },
+    {
+      "name": "Njøsen",
+      "pageNumber": 641
+    },
+    {
+      "name": "Kapstad",
+      "pageNumber": 655
+    },
+    {
+      "name": "Laukeland",
+      "pageNumber": 673
+    },
+    {
+      "name": "Standnes",
+      "pageNumber": 689
+    },
+    {
+      "name": "Hestad",
+      "pageNumber": 703
+    },
+    {
+      "name": "Sunde",
+      "pageNumber": 719
+    },
+    {
+      "name": "Kleppe",
+      "pageNumber": 737
+    }
+  ]
+}

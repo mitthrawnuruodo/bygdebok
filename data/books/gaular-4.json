@@ -1,0 +1,220 @@
+{
+  "id": "gaular-4",
+  "title": "Bygdebok for Gaular 4: Gardar og folk. Viksdalen sokn",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2014111924006",
+  "area": "Sunnfjord",
+  "author": "Jan Anders Timberlid",
+  "about": "Personregister for bind 4-6 står i 6B, s. 757.",
+  "yearReleased": 1998,
+  "coverageFrom": 1600,
+  "coverageTo": 1998,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 3,
+  "indexPage": 7,
+  "farms": [
+    {
+      "name": "Horsevik",
+      "pageNumber": 13
+    },
+    {
+      "name": "Nedre Årnes",
+      "pageNumber": 25
+    },
+    {
+      "name": "Nedrestrand",
+      "pageNumber": 33
+    },
+    {
+      "name": "Kirkelid",
+      "pageNumber": 45
+    },
+    {
+      "name": "Øvrestrand",
+      "pageNumber": 55
+    },
+    {
+      "name": "Rørstad",
+      "pageNumber": 69
+    },
+    {
+      "name": "Rørstadbotnen",
+      "pageNumber": 79
+    },
+    {
+      "name": "Årlid",
+      "pageNumber": 87
+    },
+    {
+      "name": "Årteig",
+      "pageNumber": 93
+    },
+    {
+      "name": "Sandene",
+      "pageNumber": 101
+    },
+    {
+      "name": "Tormodset",
+      "pageNumber": 107
+    },
+    {
+      "name": "Hestebeit",
+      "pageNumber": 117
+    },
+    {
+      "name": "Følling",
+      "pageNumber": 127
+    },
+    {
+      "name": "Oppedal",
+      "pageNumber": 143
+    },
+    {
+      "name": "Mjellsmyra",
+      "pageNumber": 161
+    },
+    {
+      "name": "Mjell",
+      "pageNumber": 169
+    },
+    {
+      "name": "Hov",
+      "pageNumber": 187
+    },
+    {
+      "name": "Gjermundstad",
+      "pageNumber": 207
+    },
+    {
+      "name": "Lyngstad",
+      "pageNumber": 221
+    },
+    {
+      "name": "Indre Eldal",
+      "pageNumber": 237
+    },
+    {
+      "name": "Ytre Eldal",
+      "pageNumber": 249
+    },
+    {
+      "name": "Bratteteig",
+      "pageNumber": 259
+    },
+    {
+      "name": "Tjønneland",
+      "pageNumber": 267
+    },
+    {
+      "name": "Bell",
+      "pageNumber": 277
+    },
+    {
+      "name": "Espeset",
+      "pageNumber": 291
+    },
+    {
+      "name": "Hellebust",
+      "pageNumber": 303
+    },
+    {
+      "name": "Tuften",
+      "pageNumber": 321
+    },
+    {
+      "name": "Øvrebotnen",
+      "pageNumber": 333
+    },
+    {
+      "name": "Øvre Kjelstad",
+      "pageNumber": 345
+    },
+    {
+      "name": "Vindheim",
+      "pageNumber": 359
+    },
+    {
+      "name": "Øvre Årnes",
+      "pageNumber": 369
+    },
+    {
+      "name": "Vikum",
+      "pageNumber": 377
+    },
+    {
+      "name": "Solheimsbakke",
+      "pageNumber": 391
+    },
+    {
+      "name": "Solheim",
+      "pageNumber": 397
+    },
+    {
+      "name": "Mosstad",
+      "pageNumber": 417
+    },
+    {
+      "name": "Mosstadhaug",
+      "pageNumber": 425
+    },
+    {
+      "name": "Vallestad",
+      "pageNumber": 435
+    },
+    {
+      "name": "Øen",
+      "pageNumber": 459
+    },
+    {
+      "name": "Råheim",
+      "pageNumber": 485
+    },
+    {
+      "name": "Hetle",
+      "pageNumber": 511
+    },
+    {
+      "name": "Ørnehaug",
+      "pageNumber": 529
+    },
+    {
+      "name": "Haugane",
+      "pageNumber": 539
+    },
+    {
+      "name": "Viken",
+      "pageNumber": 547
+    },
+    {
+      "name": "Hage",
+      "pageNumber": 569
+    },
+    {
+      "name": "Hatlestad",
+      "pageNumber": 583
+    },
+    {
+      "name": "Nes",
+      "pageNumber": 597
+    },
+    {
+      "name": "Kvamen",
+      "pageNumber": 623
+    },
+    {
+      "name": "Roska",
+      "pageNumber": 639
+    },
+    {
+      "name": "Vågen",
+      "pageNumber": 655
+    },
+    {
+      "name": "Hestad",
+      "pageNumber": 667
+    },
+    {
+      "name": "Nedre Kjelstad",
+      "pageNumber": 691
+    }
+  ]
+}

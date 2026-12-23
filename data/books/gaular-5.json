@@ -1,0 +1,164 @@
+{
+  "id": "gaular-5",
+  "title": "Bygdebok for Gaular 5: Gardar og folk. Sande sokn",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2009032404021",
+  "area": "Sunnfjord",
+  "author": "Jan Anders Timberlid",
+  "about": "Personregister for bind 4-6 står i 6B, s. 757.",
+  "yearReleased": 1999,
+  "coverageFrom": 1600,
+  "coverageTo": 1999,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 1,
+  "indexPage": 7,
+  "farms": [
+    {
+      "name": "Dregebø",
+      "pageNumber": 15
+    },
+    {
+      "name": "Øksland",
+      "pageNumber": 27
+    },
+    {
+      "name": "Grytås",
+      "pageNumber": 39
+    },
+    {
+      "name": "Senneset",
+      "pageNumber": 53
+    },
+    {
+      "name": "Årberg",
+      "pageNumber": 69
+    },
+    {
+      "name": "Årbergsbotnen",
+      "pageNumber": 95
+    },
+    {
+      "name": "Birkeland",
+      "pageNumber": 105
+    },
+    {
+      "name": "Hauge",
+      "pageNumber": 115
+    },
+    {
+      "name": "Løfall",
+      "pageNumber": 127
+    },
+    {
+      "name": "Steia",
+      "pageNumber": 143
+    },
+    {
+      "name": "Johannesbakke",
+      "pageNumber": 181
+    },
+    {
+      "name": "Selstad",
+      "pageNumber": 193
+    },
+    {
+      "name": "Hauken",
+      "pageNumber": 209
+    },
+    {
+      "name": "Ytre Eikeland",
+      "pageNumber": 223
+    },
+    {
+      "name": "Indre Eikeland",
+      "pageNumber": 239
+    },
+    {
+      "name": "Skudalsnes",
+      "pageNumber": 253
+    },
+    {
+      "name": "Skudal",
+      "pageNumber": 261
+    },
+    {
+      "name": "Fossevik",
+      "pageNumber": 285
+    },
+    {
+      "name": "Foss",
+      "pageNumber": 297
+    },
+    {
+      "name": "Grøvlebakke",
+      "pageNumber": 315
+    },
+    {
+      "name": "Lien",
+      "pageNumber": 331
+    },
+    {
+      "name": "Birkeflet",
+      "pageNumber": 343
+    },
+    {
+      "name": "Skagen",
+      "pageNumber": 353
+    },
+    {
+      "name": "Sande",
+      "pageNumber": 385
+    },
+    {
+      "name": "Myrmel",
+      "pageNumber": 413
+    },
+    {
+      "name": "Hatlebrekke",
+      "pageNumber": 445
+    },
+    {
+      "name": "Alværen",
+      "pageNumber": 455
+    },
+    {
+      "name": "Sygnebotnen",
+      "pageNumber": 471
+    },
+    {
+      "name": "Sygna",
+      "pageNumber": 485
+    },
+    {
+      "name": "Øvrebø",
+      "pageNumber": 525
+    },
+    {
+      "name": "Årøy",
+      "pageNumber": 535
+    },
+    {
+      "name": "Høgelid",
+      "pageNumber": 547
+    },
+    {
+      "name": "Solås",
+      "pageNumber": 559
+    },
+    {
+      "name": "Dysjeland",
+      "pageNumber": 571
+    },
+    {
+      "name": "Nos",
+      "pageNumber": 585
+    },
+    {
+      "name": "Lundekvam",
+      "pageNumber": 605
+    },
+    {
+      "name": "Lunde",
+      "pageNumber": 629
+    }
+  ]
+}
