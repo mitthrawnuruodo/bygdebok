@@ -1,0 +1,317 @@
+# Bygdebok index - project brief
+
+A small web app that catalogues Norwegian "bygdebøker" (local history books) and the farms
+in each one, with deep links to the scanned pages on nb.no. Hobby genealogy project with one
+maintainer. Starts with one book; may grow to about 100 books with about 100 farms each.
+
+## How to work on this
+
+- Build one phase at a time (see "Build phases"). Stop after each phase, say what to check,
+  and wait for a go-ahead.
+- Ask when something is unclear. Never invent books, farms, page numbers, years or authors.
+  Leave unknown values out. Test data belongs in `tests/fixtures/`, never in `data/`.
+- Use current stable versions. Ask before adding a dependency not named here.
+- Code: TypeScript, small functions, few abstractions.
+- Code comments and docs: British English. UI text: Norwegian bokmål.
+- No emojis or icons. Use " - ", never an em dash. No curly quotes or other Unicode that
+  VS Code flags. The letters æ, ø and å are required and must be written correctly.
+
+## Architecture
+
+- Fully static site: no backend, database, login or serverless functions in production.
+  Nothing may depend on Vercel-specific features, because the host may change.
+- One npm project at the repo root. Vite + React + TypeScript + Zustand + React Router (plain
+  client-side routing). Plain CSS with custom properties. Data loading is `fetch` in the
+  Zustand store; no TanStack Query.
+- Dev dependencies: Ajv (JSON Schema validation), Vitest, and Express (admin tool only).
+- Source data is JSON in git, under `data/`. The build validates it and writes what the
+  browser needs to `public/generated/`, which is git-ignored and never edited by hand.
+- The site is served from the root of its (sub)domain, so Vite `base` stays `/`.
+
+```
+data/books/<id>.json     one file per book, farms nested inside
+data/aliases.json        spelling groups shared across all books
+data/site.json           site name and optional family tree link
+schemas/                 JSON Schemas for the files above
+scripts/build-data.ts    validates data/, writes public/generated/
+shared/                  pure functions and types used by app, script and admin
+src/                     the React app
+admin/                   local-only editing tool, never deployed
+tests/                   Vitest tests, with fixtures/
+vercel.json
+```
+
+`build-data` writes:
+
+- `public/generated/index.json`: site settings, alias groups, all book metadata except
+  `about`, and for each farm its book id, `name`, `otherNames`, Rygh forms and page data.
+  This is everything search results need, including what it takes to build links.
+- `public/generated/books/<id>.json`: the full book, fetched only when that book is opened.
+
+npm scripts: `dev` (build-data, then Vite), `build` (build-data, type check, Vite build),
+`test`, `admin`. The build must fail, naming the file and field, on a schema violation, a
+duplicate book id, an id that differs from its filename, or a spelling that appears in more
+than one alias group.
+
+## Data model
+
+Book. Required: `id`, `title`, `nbUrl`, `pageOffset`, `farms`. Everything else is optional.
+
+| Field | Type | Meaning |
+|---|---|---|
+| `id` | string | Lowercase ASCII slug (`a-z`, `0-9`, `-`), same as the filename |
+| `title` | string | |
+| `nbUrl` | string | nb.no item URL without a query string |
+| `area` | string | Parish, municipality or district covered |
+| `author`, `about` | string | `about` is our own text |
+| `yearReleased` | integer | Publication year, not the period covered |
+| `coverageFrom`, `coverageTo` | integer or null | Period covered, see below |
+| `coverageNote` | string | For fuzzy cases, for example "mest 1800-1900" |
+| `indexPage` | integer | Printed page number of the book's farm index |
+| `pageOffset` | integer | Differs from book to book, so it has no default. May be 0 or negative |
+| `available` | boolean | Default true. False: not readable online, so show no scan links |
+
+Farm. Only `name` is required.
+
+| Field | Type | Meaning |
+|---|---|---|
+| `name` | string | As spelled in this book |
+| `otherNames` | string[] | Other spellings found in this book |
+| `about` | string | Our own text |
+| `pageNumber` | integer | Printed page number, not the web page number |
+| `pageOffsetOverride` | integer | Only where the book's offset does not apply |
+| `rygh` | object | Optional: `ref`, `url`, `forms: [{ "form": string, "year"?: integer }]` |
+
+First real book (these are the only confirmed facts):
+
+```json
+{
+  "id": "os-3",
+  "title": "Bygdebok Os 3",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018030748082",
+  "pageOffset": 3,
+  "farms": [{ "name": "Heggland", "pageNumber": 687 }]
+}
+```
+
+`data/aliases.json`: `{ "groups": [["Tvedt", "Tveit"], ["Hauge", "Haug", "Hauga"]] }`
+
+`data/site.json`: `{ "siteName": "Gardsregister", "treeUrl": null }`. The name is a
+placeholder. While `treeUrl` is null, the footer shows no tree link. It will later be an
+`http://` address; do not rewrite it to https.
+
+### Page links
+
+Books are scanned with extra pages, so printed and web page numbers differ:
+
+    web page = pageNumber + (pageOffsetOverride ?? pageOffset)
+    link     = nbUrl + "?page=" + web page
+
+- Check: in Os 3, Heggland is on printed page 687, so the link ends in `?page=690`. nb.no
+  shows two-page spreads: 689 and 690 both open the spread with printed pages 686-687.
+- No `pageNumber`: link to the book itself. `available: false`: no link, show
+  "Ikke tilgjengelig på nett".
+
+### Period covered
+
+- One null or missing end means open-ended: `coverageTo: 1800` alone is "til 1800".
+- Both missing means unknown, not "all periods". Show "Periode ikke registrert".
+- Filter "Før 1800": `coverageFrom` is missing or below 1800. Filter "Etter 1800":
+  `coverageTo` is missing or above 1800. A book spanning 1800 appears in both, and so does a
+  book with an unknown period, so that nothing is silently hidden.
+
+### Names and identity
+
+- The same name does not mean the same farm. There are many unrelated farms called Hauge.
+  Never merge farms across books; `area` and period tell them apart.
+- `otherNames` is for one farm in one book. `aliases.json` is only for spellings that should
+  always find each other. `rygh` holds forms from O. Rygh, "Norske Gaardnavne", for one
+  specific farm; never copy them into `aliases.json`. Do not copy Rygh's commentary.
+
+## Norwegian text
+
+- Sort with `new Intl.Collator('nb')`, never plain `.sort()`. This gives Z, Æ, Ø, Å and also
+  sorts "Aa" as "Å", so Aarvik is listed under Å.
+- æ, ø and å are separate letters: never fold them to a and o. "Ostby" must not find Østby.
+- "aa" and "å" are equal in search. Normalise to NFC, since pasted text may hold å as two
+  code points. Folding is for comparison only; always display the original spelling.
+
+## Search
+
+Put this in `shared/` with tests. It has been tried against the cases below.
+
+```ts
+const fold = (s: string) =>
+  s.normalize('NFC').trim().toLocaleLowerCase('nb').replaceAll('aa', 'å');
+
+const words = (s: string) => fold(s).split(/[\s-]+/).filter(Boolean);
+
+function matchesName(query: string, name: string, groups: string[][]): boolean {
+  const q = words(query);
+  const n = words(name);
+  return q.length > 0 && q.every((t) => {
+    const aliases = groups.find((g) => g.some((a) => fold(a) === t))?.map(fold) ?? [];
+    return n.some((w) => w.startsWith(t) || aliases.includes(w));
+  });
+}
+```
+
+What was typed matches the start of a word; aliases match whole words only. Otherwise a
+search for Hauge would also return every Haugland.
+
+| Query | Finds | Does not find |
+|---|---|---|
+| Hauge | Hauge, Nedre Hauge, Øvre Haug, Haugen | Haugland |
+| Tvedt | Tvedt, Tveit | Tveitane |
+| Haaland | Haaland, Håland | |
+| Å | Å, Aa, Åse | |
+| empty or spaces | nothing | |
+
+- Test each farm's `name`, then `otherNames`, then Rygh forms. A farm appears once, labelled
+  by the first that matched: no label for a direct name match, "Annen navneform" for an alias
+  or other name, "Historisk form (Rygh)" for a Rygh form.
+- Allow one-letter queries, since farms called Å exist. Within a book, put exact matches
+  first.
+- Highlight the whole matching word. Do not map character positions from folded text back to
+  the original, because folding changes the length.
+
+## Pages
+
+| Route | Content |
+|---|---|
+| `/` | Large search field, letter strip, list of books |
+| `/sok?q=&periode=&sorter=` | Search results |
+| `/bokstav/:letter` | Farm names starting with a letter |
+| `/boker?periode=` | All books, with the period filter |
+| `/bok/:id` | One book and its farms |
+| anything else | "Fant ikke siden", with a link home |
+
+- **All pages:** header with site name, "Bla gjennom" and "Alle bøker". Footer: "Lenker går
+  til skannede sider hos Nasjonalbiblioteket." and the tree link, if set. Search, filter and
+  sort live in the URL, so results can be shared and the back button works.
+- **Search results:** "23 treff i 9 bøker" and the spellings included through aliases. Group
+  by book; each group header has title, area, period and number of hits. Each row has farm
+  name, label, "s. 687" and "Åpne på nb.no". Sort groups by title or period. Show 10 books,
+  then "Vis flere bøker". This must stay readable for a name found in most of 100 books.
+- **Letters:** A to Å, 29 letters; letters without farms are disabled. Each name appears
+  once, with its alias spellings and number of books, linking to its search results. Use the
+  collator to compare first letters, so that "Aa" belongs under Å.
+- **Book:** metadata, link to the scan, link to the index page if known, a filter field, sort
+  by name or page. `about` and other names show under the farm when present.
+- **States:** loading, load failure with "Prøv igjen", no hits, and unknown book id. The SPA
+  fallback can answer a missing JSON file with `index.html` and status 200, so check the
+  content type before parsing, and check the id against the index first.
+- Set `lang="nb"` and a page title per route. External links open in a new tab with
+  `rel="noopener"`.
+
+## Design
+
+Archive-like but sleek and modern. Search and lists dominate. Flat, with 1px borders and no
+shadows, one column up to 864px, generous space. Mobile first. Contrast has been calculated.
+
+```css
+:root {
+  --bg: #f0f0e3;
+  --surface: #f8f7ef;   /* cards */
+  --border: #e4c7b9;    /* dividers and card edges */
+  --text: #56453f;
+  --muted: #8b645b;     /* on --surface only; too weak on --bg */
+  --link: #6e4a42;      /* also for small labels on --bg */
+  --accent: #a57765;    /* rules, active tab, input borders, focus; never text */
+  --mark: #e4c7b9;      /* highlighted search match */
+  --button-bg: #56453f;
+  --button-text: #f0f0e3;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #2a211e;
+    --surface: #362b27;
+    --border: #56453f;
+    --text: #f0f0e3;
+    --muted: #bbaa93;
+    --link: #c39e89;
+    --accent: #a57765;
+    --mark: #6e4a42;
+    --button-bg: #f0f0e3;
+    --button-text: #2a211e;
+  }
+}
+```
+
+Fonts, from Google Fonts with `display=swap`:
+
+- **Bodoni Moda** 500: site name and page titles only, never below 28px. Fallback
+  `Didot, 'Times New Roman', serif`.
+- **EB Garamond** 400, 500 and 400 italic: farm names (about 26px), book titles in lists,
+  other names (italic), body text (18px or more). Fallback `Garamond, serif`.
+- **Inter** 400, 500, 600: labels, buttons, links, metadata and page numbers, with
+  `font-variant-numeric: tabular-nums`. Fallback `system-ui, sans-serif`.
+
+Small labels are 12px Inter, uppercase, letter-spacing 0.12em. A 3px `--accent` rule sits
+under the header; the active tab or sort option has a 2px `--accent` underline. Farm rows are
+name on the left, page number and link on the right, wrapping on small screens.
+
+Accessibility: WCAG AA, semantic HTML, labelled inputs, visible focus, 44px touch targets,
+everything usable by keyboard, number of hits announced with `aria-live="polite"`.
+
+## Admin tool
+
+`npm run admin` starts a small Express server with a simple plain HTML and TypeScript page.
+It edits the files in `data/`; publishing is still a git commit and push by hand.
+
+- Bind to `127.0.0.1` only. It has no login, so it must never be deployed or included in the
+  Vite build. Reject requests whose `Host` or `Origin` is not local.
+- Accept only ids that match the slug rule, so a request cannot reach other files.
+- Add and edit books, and edit alias groups.
+- Help with the offset: enter a printed page number and the web page number that shows it, and
+  the form fills in `pageOffset`. Include a test link to check it on nb.no.
+- Bulk-add farms from a textarea, one "Name, page" per line. Split on the last comma; the page
+  is optional. Preview first, flag invalid lines and names already in the book, and save only
+  after confirmation.
+- Edit farms inline in the book's list, keeping the file's farm order. Farms have no id and
+  two may share a name, so do not use the name as a key.
+- Validate against the same schemas before saving. Write to a temporary file, then rename.
+  Format with `JSON.stringify(data, null, 2) + "\n"` to keep git diffs small.
+
+## Hosting
+
+**Now: Vercel.** Import the GitHub repo; Vercel builds on every push to `main`. Build command
+`npm run build`, output `dist`. No environment variables. `vercel.json`, so that reloading
+`/bok/os-3` works:
+
+```json
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+}
+```
+
+**Later: a subdomain of geek.no** (name not decided). Do not build for this yet. Two options:
+
+1. Keep Vercel, add the subdomain there and create the CNAME record it asks for at the DNS
+   provider. No code changes.
+2. Move to the web hotel (ProISP): upload `dist/` to the subdomain's own folder. No Node
+   there. This needs an `.htaccess` that sends unknown paths to `index.html`.
+
+## Boundaries
+
+- Link to nb.no only. Never embed, proxy, scrape or download its pages. Some books can only
+  be read from Norway or with special access.
+- No analytics, cookies or tracking.
+
+## Build phases
+
+1. **Data:** scaffold, schemas, `data/` with Os 3 as above, `build-data`, and the shared
+   functions for links, periods, sorting and search. Done when tests cover the search table,
+   the 690 link, the period rules and Norwegian sorting, and a broken file fails the build.
+2. **Site:** all routes, using fixtures to try many books and a very common name. Done when
+   `npm run build` passes and every page works at 375px and 1280px, in light and dark mode.
+3. **Deploy:** `vercel.json` and a short README (run, add a book, publish). Done when a direct
+   visit to `/bok/os-3` works on Vercel. The maintainer connects the repo.
+4. **Admin tool.** Until then, the JSON files are edited in VS Code; map the schemas in
+   `.vscode/settings.json` in phase 1 to get validation and autocomplete.
+
+## Not now
+
+Multi-user editing, a backend, linking the same physical farm across books, importing Rygh
+data, automatic deployment to the web hotel.
