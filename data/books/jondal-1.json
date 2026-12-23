@@ -1,0 +1,124 @@
+{
+  "id": "jondal-1",
+  "title": "Jondal kommune 1: Gards- og slektssoge",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2014061308070",
+  "area": "Ullensvang",
+  "author": "Gaute Losnegård",
+  "yearReleased": 2003,
+  "coverageFrom": 1600,
+  "coverageTo": 1990,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 3,
+  "indexPage": 7,
+  "farms": [
+    {
+      "name": "Samlanes",
+      "pageNumber": 40
+    },
+    {
+      "name": "Mæle",
+      "pageNumber": 56
+    },
+    {
+      "name": "Sævarhagen",
+      "pageNumber": 70
+    },
+    {
+      "name": "Vassel",
+      "pageNumber": 87
+    },
+    {
+      "name": "Samland",
+      "pageNumber": 100
+    },
+    {
+      "name": "Øvre Trå",
+      "pageNumber": 126
+    },
+    {
+      "name": "Nedre Trå",
+      "pageNumber": 138
+    },
+    {
+      "name": "Eiken",
+      "pageNumber": 151
+    },
+    {
+      "name": "Bakke",
+      "pageNumber": 165
+    },
+    {
+      "name": "Tveiten",
+      "pageNumber": 193
+    },
+    {
+      "name": "Vik",
+      "about": "i Herand",
+      "pageNumber": 227
+    },
+    {
+      "name": "Haugen",
+      "pageNumber": 250
+    },
+    {
+      "name": "Herandsholmen",
+      "pageNumber": 269
+    },
+    {
+      "name": "Svåsand",
+      "pageNumber": 305
+    },
+    {
+      "name": "Selsvik",
+      "pageNumber": 354
+    },
+    {
+      "name": "Solesnes",
+      "pageNumber": 388
+    },
+    {
+      "name": "Kopre",
+      "pageNumber": 427
+    },
+    {
+      "name": "Brattabø",
+      "pageNumber": 440
+    },
+    {
+      "name": "Flatabø",
+      "pageNumber": 461
+    },
+    {
+      "name": "Kvåle",
+      "pageNumber": 487
+    },
+    {
+      "name": "Baggarden",
+      "pageNumber": 501
+    },
+    {
+      "name": "Digrebrekke",
+      "pageNumber": 511
+    },
+    {
+      "name": "Molve",
+      "pageNumber": 521
+    },
+    {
+      "name": "Handagard",
+      "pageNumber": 532
+    },
+    {
+      "name": "Espeland",
+      "pageNumber": 559
+    },
+    {
+      "name": "Eide",
+      "pageNumber": 579
+    },
+    {
+      "name": "Byrkjeland",
+      "pageNumber": 591
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "jondal-2",
+  "title": "Jondal kommune 2: Gards- og slektssoge",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2014061708005",
+  "area": "Ullensvang",
+  "author": "Gaute Losnegård",
+  "yearReleased": 2003,
+  "coverageFrom": 1600,
+  "coverageTo": 1990,
+  "coverageNote": "omtrentlig",
+  "pageOffset": -605,
+  "indexPage": 615,
+  "farms": [
+    {
+      "name": "Guntveit",
+      "pageNumber": 642
+    },
+    {
+      "name": "Prestegard",
+      "pageNumber": 659
+    },
+    {
+      "name": "Brekke",
+      "pageNumber": 683
+    },
+    {
+      "name": "Underhaug",
+      "pageNumber": 701
+    },
+    {
+      "name": "Vik",
+      "about": "i Jondal",
+      "pageNumber": 776
+    },
+    {
+      "name": "Sætveit",
+      "pageNumber": 819
+    },
+    {
+      "name": "Indre Vikane",
+      "pageNumber": 864
+    },
+    {
+      "name": "Ytre Vikane",
+      "pageNumber": 872
+    },
+    {
+      "name": "Belsnes",
+      "pageNumber": 894
+    },
+    {
+      "name": "Torsnes",
+      "pageNumber": 907
+    },
+    {
+      "name": "Gangdal",
+      "pageNumber": 980
+    },
+    {
+      "name": "Kysnes",
+      "pageNumber": 991
+    }
+  ]
+}
