@@ -19,11 +19,12 @@ export function letterOf(name: string): string | undefined {
 const QUALIFIERS = [
   'Indre', 'Inste', 'Ytre', 'Ytste', 'Øvre', 'Øvste', 'Nedre', 'Nedste', 'Midtre',
   'Nord', 'Nordre', 'Sør', 'Søre', 'Søndre', 'Aust', 'Austre', 'Øst', 'Østre', 'Vest', 'Vestre',
+  'Stor', 'Store', 'Vetle', 'Litle',
 ].map(fold);
 
 /** The ways a name is listed: as written, and with the main name first. */
 export function listedNames(name: string): string[] {
-  const [, first, rest] = /^(\S+)\s+(.+)$/.exec(name) ?? [];
+  const [, first, rest] = /^([^\s-]+)[\s-]+(.+)$/.exec(name) ?? [];
   if (!first || !rest || !QUALIFIERS.includes(fold(first))) return [name];
   return [name, `${rest}, ${first}`];
 }
