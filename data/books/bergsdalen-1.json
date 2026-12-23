@@ -1,0 +1,57 @@
+{
+  "id": "bergsdalen-1",
+  "title": "Bergsdalen 1: Ei fjellbygd i Hordaland",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2011102108079",
+  "area": "Evanger",
+  "yearReleased": 1978,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Røydland",
+      "pageNumber": 45
+    },
+    {
+      "name": "Småbrekkene",
+      "pageNumber": 62
+    },
+    {
+      "name": "Kaldestad",
+      "pageNumber": 73
+    },
+    {
+      "name": "Hatlestad",
+      "pageNumber": 87
+    },
+    {
+      "name": "Berge",
+      "pageNumber": 106
+    },
+    {
+      "name": "Solberg",
+      "pageNumber": 121
+    },
+    {
+      "name": "Øvre Li 1. tun",
+      "pageNumber": 126
+    },
+    {
+      "name": "Nedre Li 2. tun",
+      "pageNumber": 144
+    },
+    {
+      "name": "Brekke",
+      "pageNumber": 165
+    },
+    {
+      "name": "Øyene",
+      "otherNames": [
+        "Øye"
+      ],
+      "pageNumber": 188
+    },
+    {
+      "name": "Fosse",
+      "pageNumber": 206
+    }
+  ]
+}
