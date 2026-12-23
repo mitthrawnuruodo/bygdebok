@@ -208,7 +208,7 @@ whole words only, are labelled like an alias, and do not need to be listed in `a
 | `/` | Large search field, letter strip, list of regions with number of books |
 | `/sok?q=&periode=&sorter=` | Search results |
 | `/bokstav/:letter` | Farm names starting with a letter |
-| `/boker?visning=&periode=` | All books, grouped by region and area with links to each region (default), or alphabetical. Period filter in both |
+| `/boker?visning=` | All books, grouped by region and area with links to each region (default), or alphabetical |
 | `/bok/:id` | One book and its farms |
 | `/om` | About the project, and access to books at nb.no |
 | anything else | "Fant ikke siden", with a link home |

@@ -6,7 +6,6 @@ import {
 import { compareTitles } from '../../shared/sorting.ts';
 import { BookList } from '../components/BookList.tsx';
 import { type Option, OptionLinks } from '../components/OptionLinks.tsx';
-import { inPeriod, periodOptions } from '../periodFilter.ts';
 import { useIndex } from '../store.ts';
 import { countBooks } from '../text.ts';
 import { useTitle } from '../useTitle.ts';
@@ -31,8 +30,7 @@ function useHeadingInAddress() {
 
 export function BooksPage() {
   const [params] = useSearchParams();
-  const { books: allBooks, site } = useIndex();
-  const books = allBooks.filter((book) => inPeriod(book, params.get('periode')));
+  const { books, site } = useIndex();
   const alphabetical = params.get('visning') === 'alfabetisk';
   const groups = alphabetical ? [] : groupByRegion(books, site.regions);
   useTitle('Alle bøker');
@@ -40,26 +38,22 @@ export function BooksPage() {
   return (
     <>
       <h1>Alle bøker</h1>
-      <div className="toolbar">
-        <OptionLinks label="Vis" param="visning" options={viewOptions} />
-        <OptionLinks label="Periode" param="periode" options={periodOptions} />
-      </div>
+      <OptionLinks label="Vis" param="visning" options={viewOptions} />
       <RegionLinks names={groups.flatMap(({ name }) => name ?? [])} />
-      <p className="count" aria-live="polite">{countBooks(books.length)}</p>
-      {alphabetical && books.length > 0 && <BookList books={books.sort(compareTitles)} />}
+      <p className="count">{countBooks(books.length)}</p>
+      {alphabetical && <BookList books={[...books].sort(compareTitles)} />}
       {groups.map((group) => <Region key={`${group.isRegion} ${group.name}`} group={group} />)}
     </>
   );
 }
 
 function RegionLinks({ names }: { names: string[] }) {
-  const { search } = useLocation();
   if (names.length < 2) return null;
   return (
     <nav className="options" aria-label="Regioner">
       <span className="label" aria-hidden="true">Gå til</span>
       {names.map((name) => (
-        <Link key={name} to={{ search, hash: regionAnchor(name) }}>{name}</Link>
+        <Link key={name} to={`#${regionAnchor(name)}`}>{name}</Link>
       ))}
     </nav>
   );
