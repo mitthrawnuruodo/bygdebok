@@ -1,0 +1,328 @@
+{
+  "id": "kyrkjebo-2",
+  "title": "Bygdebok for Kyrkjebø 2: Gardssoga",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2008052204067",
+  "area": "Kyrkjebø",
+  "author": "Adolf Førsund og Sigurd Førsund",
+  "about": "Gårdene i gamle Kyrkjebø kommune, på begge sider av Sognefjorden.",
+  "yearReleased": 1963,
+  "coverageFrom": 1600,
+  "coverageTo": 1960,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 1,
+  "indexPage": 39,
+  "farms": [
+    {
+      "name": "Fitje",
+      "pageNumber": 48
+    },
+    {
+      "name": "Brekke",
+      "pageNumber": 55
+    },
+    {
+      "name": "Øvre Tune",
+      "pageNumber": 69
+    },
+    {
+      "name": "Nedre Tune",
+      "pageNumber": 76
+    },
+    {
+      "name": "Sande",
+      "pageNumber": 88
+    },
+    {
+      "name": "Mjølsvik",
+      "pageNumber": 93
+    },
+    {
+      "name": "Indre Dyrdal",
+      "pageNumber": 100
+    },
+    {
+      "name": "Ytre Dyrdal",
+      "pageNumber": 104
+    },
+    {
+      "name": "Slantevik",
+      "pageNumber": 112
+    },
+    {
+      "name": "Tangen",
+      "pageNumber": 115
+    },
+    {
+      "name": "Heggenes",
+      "pageNumber": 118
+    },
+    {
+      "name": "Stronda",
+      "otherNames": [
+        "Strand",
+        "Skoltestrand"
+      ],
+      "pageNumber": 123
+    },
+    {
+      "name": "Fuglsbø",
+      "pageNumber": 127
+    },
+    {
+      "name": "Vamråk",
+      "pageNumber": 140
+    },
+    {
+      "name": "Søreide",
+      "pageNumber": 146
+    },
+    {
+      "name": "Østerbø",
+      "pageNumber": 165
+    },
+    {
+      "name": "Sørbø",
+      "pageNumber": 177
+    },
+    {
+      "name": "Bjordal",
+      "pageNumber": 184
+    },
+    {
+      "name": "Hest",
+      "pageNumber": 208
+    },
+    {
+      "name": "Førde",
+      "pageNumber": 215
+    },
+    {
+      "name": "Føsund",
+      "pageNumber": 224
+    },
+    {
+      "name": "Osland",
+      "pageNumber": 235
+    },
+    {
+      "name": "Leirnes",
+      "pageNumber": 250
+    },
+    {
+      "name": "Årdal",
+      "pageNumber": 256
+    },
+    {
+      "name": "Svartemyr",
+      "pageNumber": 262
+    },
+    {
+      "name": "Åkre",
+      "pageNumber": 265
+    },
+    {
+      "name": "Norevik",
+      "pageNumber": 287
+    },
+    {
+      "name": "Teigen",
+      "pageNumber": 293
+    },
+    {
+      "name": "Fruteigen",
+      "pageNumber": 297
+    },
+    {
+      "name": "Haukebø",
+      "otherNames": [
+        "Myrekrok"
+      ],
+      "pageNumber": 298
+    },
+    {
+      "name": "Vattekar",
+      "pageNumber": 301
+    },
+    {
+      "name": "Svangtun",
+      "pageNumber": 306
+    },
+    {
+      "name": "Avsnes",
+      "pageNumber": 308
+    },
+    {
+      "name": "Røyrvik",
+      "pageNumber": 312
+    },
+    {
+      "name": "Ullebø",
+      "pageNumber": 318
+    },
+    {
+      "name": "Dyrnesli",
+      "pageNumber": 324
+    },
+    {
+      "name": "Vadheim",
+      "pageNumber": 328
+    },
+    {
+      "name": "Ytredal",
+      "pageNumber": 340
+    },
+    {
+      "name": "Skår",
+      "pageNumber": 346
+    },
+    {
+      "name": "Løbø",
+      "pageNumber": 349
+    },
+    {
+      "name": "Mannebrekke",
+      "pageNumber": 356
+    },
+    {
+      "name": "Markeset",
+      "pageNumber": 360
+    },
+    {
+      "name": "Hovland",
+      "pageNumber": 366
+    },
+    {
+      "name": "Fossen",
+      "pageNumber": 378
+    },
+    {
+      "name": "Hovden",
+      "pageNumber": 382
+    },
+    {
+      "name": "Klævoll",
+      "pageNumber": 394
+    },
+    {
+      "name": "Frivik",
+      "pageNumber": 402
+    },
+    {
+      "name": "Ljotebø",
+      "pageNumber": 409
+    },
+    {
+      "name": "Tronvik",
+      "pageNumber": 413
+    },
+    {
+      "name": "Kyrkjebø",
+      "pageNumber": 415
+    },
+    {
+      "name": "Ramsli",
+      "pageNumber": 429
+    },
+    {
+      "name": "Håland",
+      "otherNames": [
+        "Kyrkjebø-Håland"
+      ],
+      "pageNumber": 433
+    },
+    {
+      "name": "Austrhemisli",
+      "pageNumber": 440
+    },
+    {
+      "name": "Austrheim",
+      "pageNumber": 443
+    },
+    {
+      "name": "Nordeide",
+      "pageNumber": 458
+    },
+    {
+      "name": "Berge",
+      "pageNumber": 470
+    },
+    {
+      "name": "Ytre Berge",
+      "pageNumber": 472
+    },
+    {
+      "name": "Øvre Berge",
+      "pageNumber": 484
+    },
+    {
+      "name": "Indre Berge",
+      "pageNumber": 490
+    },
+    {
+      "name": "Høyanger",
+      "pageNumber": 508
+    },
+    {
+      "name": "Øren",
+      "pageNumber": 511
+    },
+    {
+      "name": "Hjetland",
+      "pageNumber": 518
+    },
+    {
+      "name": "Håland",
+      "otherNames": [
+        "Høyangs-Håland"
+      ],
+      "pageNumber": 526
+    },
+    {
+      "name": "Dale",
+      "pageNumber": 534
+    },
+    {
+      "name": "Sæbø",
+      "pageNumber": 551
+    },
+    {
+      "name": "Måren",
+      "pageNumber": 562
+    },
+    {
+      "name": "Måredal",
+      "otherNames": [
+        "Midslott"
+      ],
+      "pageNumber": 572
+    },
+    {
+      "name": "Flæte",
+      "pageNumber": 575
+    },
+    {
+      "name": "Byrkjosen",
+      "pageNumber": 582
+    },
+    {
+      "name": "Fludal",
+      "pageNumber": 582
+    },
+    {
+      "name": "Langenes",
+      "pageNumber": 582
+    },
+    {
+      "name": "Sandabotten",
+      "pageNumber": 582
+    },
+    {
+      "name": "Sanden",
+      "pageNumber": 582
+    },
+    {
+      "name": "Viken",
+      "pageNumber": 582
+    }
+  ]
+}
