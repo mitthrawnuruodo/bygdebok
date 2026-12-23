@@ -405,6 +405,11 @@ section > .label {
   font: 500 1.625rem/1.3 var(--serif);
 }
 
+/* Where the region links lead */
+h2[id] {
+  scroll-margin-top: 1rem;
+}
+
 .region > header {
   padding-bottom: 0.25rem;
   border-bottom: 1px solid var(--accent);

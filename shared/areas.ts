@@ -28,6 +28,12 @@ export interface RegionGroup {
 export const regionOf = (regions: Region[], book: Pick<IndexBook, 'area' | 'region'>) =>
   book.region ?? regions.find(({ areas }) => book.area !== undefined && areas.includes(book.area))?.name;
 
+/** The id of a region's heading: "Indre Sogn" becomes "indre-sogn". */
+export const regionAnchor = (name: string) =>
+  name.normalize('NFC').toLocaleLowerCase('nb')
+    .replaceAll('æ', 'ae').replaceAll('ø', 'o').replaceAll('å', 'a')
+    .replace(/[^a-z0-9]+/g, '-');
+
 export const FAMILY_BOOKS = 'Slektsbøker';
 
 /** Regions and areas outside any region, together in Norwegian order. Then family books without
