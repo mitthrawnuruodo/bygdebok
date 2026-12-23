@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="nb">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Admin</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/site.css" />
+    <link rel="stylesheet" href="/admin.css" />
+    <script type="module" src="/admin/client.ts"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="column">
+        <a class="site-name" href="/">Admin</a>
+        <nav aria-label="Hovedmeny">
+          <a href="/">Bøker</a>
+          <a href="/?ny">Ny bok</a>
+          <a href="/?navneformer">Navneformer</a>
+        </nav>
+      </div>
+    </header>
+    <main id="app" class="column"></main>
+
+    <template id="book-form">
+      <form class="card fields">
+        <label>Id
+          <input name="id" required pattern="[a-z0-9]+(-[a-z0-9]+)*" autocomplete="off" />
+          <small>Bare a-z, 0-9 og bindestrek, for eksempel os-3. Kan ikke endres senere.</small>
+        </label>
+        <label>Tittel <input name="title" required autocomplete="off" /></label>
+        <label class="wide">Adresse på nb.no
+          <input name="nbUrl" type="url" required autocomplete="off" />
+          <small>Alt etter spørsmålstegnet blir fjernet.</small>
+        </label>
+        <label>Område <input name="area" autocomplete="off" /></label>
+        <label>Forfatter <input name="author" autocomplete="off" /></label>
+        <label>Utgitt år <input name="yearReleased" type="number" step="1" /></label>
+        <label>Gårdsregister på trykt side <input name="indexPage" type="number" step="1" min="1" /></label>
+        <label>Dekker fra år <input name="coverageFrom" type="number" step="1" /></label>
+        <label>Dekker til år <input name="coverageTo" type="number" step="1" /></label>
+        <label class="wide">Merknad om perioden
+          <input name="coverageNote" autocomplete="off" />
+          <small>For eksempel "mest 1800-1900".</small>
+        </label>
+        <label class="wide">Omtale <textarea name="about" rows="4"></textarea></label>
+        <label class="wide check">
+          <input name="available" type="checkbox" /> Tilgjengelig på nett
+        </label>
+        <fieldset class="wide">
+          <legend>Sideforskyvning</legend>
+          <p class="wide">Finn en side i boka på nb.no og skriv inn begge tallene, så regnes forskyvningen ut.</p>
+          <label>Trykt sidetall <input id="printed" type="number" step="1" min="1" /></label>
+          <label>Tallet etter ?page= på nb.no <input id="web" type="number" step="1" min="1" /></label>
+          <label>Forskyvning <input name="pageOffset" type="number" step="1" required /></label>
+          <p class="test-link"></p>
+        </fieldset>
+        <div class="wide actions">
+          <button type="submit">Lagre bok</button>
+          <p class="message" role="status"></p>
+        </div>
+      </form>
+    </template>
+
+    <template id="farm-form">
+      <form class="fields">
+        <label>Navn <input name="name" required autocomplete="off" /></label>
+        <label>Trykt sidetall <input name="pageNumber" type="number" step="1" min="1" /></label>
+        <label>Andre navneformer i boka <textarea name="otherNames" rows="3"></textarea>
+          <small>En per linje.</small>
+        </label>
+        <label>Egen forskyvning <input name="pageOffsetOverride" type="number" step="1" />
+          <small>Bare hvis bokas forskyvning ikke stemmer her.</small>
+        </label>
+        <label class="wide">Omtale <textarea name="about" rows="3"></textarea></label>
+        <fieldset class="wide">
+          <legend>Rygh, Norske Gaardnavne</legend>
+          <label>Henvisning <input name="ryghRef" autocomplete="off" /></label>
+          <label>Adresse <input name="ryghUrl" type="url" autocomplete="off" /></label>
+          <label class="wide">Historiske former <textarea name="ryghForms" rows="3"></textarea>
+            <small>En per linje: "Form, år". Året kan utelates.</small>
+          </label>
+        </fieldset>
+        <div class="wide actions">
+          <button type="submit">Lagre gård</button>
+          <button type="button" class="plain cancel">Avbryt</button>
+          <button type="button" class="plain delete">Slett gård</button>
+          <p class="message" role="status"></p>
+        </div>
+      </form>
+    </template>
+
+    <template id="bulk-form">
+      <form class="card fields">
+        <label class="wide">En gård per linje: "Navn, side". Siden kan utelates.
+          <textarea name="lines" rows="8" required spellcheck="false"></textarea>
+        </label>
+        <div class="wide actions">
+          <button type="submit">Forhåndsvis</button>
+          <p class="message" role="status"></p>
+        </div>
+        <div class="wide preview" hidden>
+          <ul></ul>
+          <button type="button" class="confirm"></button>
+        </div>
+      </form>
+    </template>
+
+    <template id="alias-form">
+      <form class="card fields">
+        <p class="wide">
+          Navneformer som alltid skal finne hverandre i søk, skilt med komma. Bare enkeltord, og
+          hver form kan bare stå i en gruppe.
+        </p>
+        <ul class="wide groups"></ul>
+        <div class="wide actions">
+          <button type="submit">Lagre navneformer</button>
+          <button type="button" class="plain add">Ny gruppe</button>
+          <p class="message" role="status"></p>
+        </div>
+      </form>
+    </template>
+  </body>
+</html>

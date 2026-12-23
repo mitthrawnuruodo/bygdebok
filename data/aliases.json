@@ -1,6 +1,13 @@
 {
   "groups": [
-    ["Tvedt", "Tveit"],
-    ["Hauge", "Haug", "Hauga"]
+    [
+      "Tvedt",
+      "Tveit"
+    ],
+    [
+      "Hauge",
+      "Haug",
+      "Hauga"
+    ]
   ]
 }

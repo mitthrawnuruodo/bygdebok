@@ -21,8 +21,19 @@ The site opens at http://localhost:5173. Restart `npm run dev` after changing an
 | `npm run dev` | Checks the data and starts the site locally |
 | `npm test` | Runs the tests |
 | `npm run build` | Checks the data and types, and builds the site to `dist/` |
+| `npm run admin` | Starts the local editing tool |
 
-## Add a book
+## Edit with the admin tool
+
+Run `npm run admin` and open http://127.0.0.1:5180. Here you can add and edit books, farms and
+spelling groups, calculate `pageOffset` and paste in a list of farms. Everything is checked
+before it is saved to `data/`.
+
+The tool has no login and only answers this computer. It is not part of the published site.
+Saving does not publish anything: see "Publish" below. Books and farms added by mistake can be
+undone with git.
+
+## Add a book by hand
 
 1. Create `data/books/<id>.json`. The id uses only `a-z`, `0-9` and `-`, and must be the same
    as the filename. VS Code suggests fields and underlines mistakes.
