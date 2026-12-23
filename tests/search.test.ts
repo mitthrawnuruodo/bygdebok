@@ -10,6 +10,13 @@ test.each([
   ['Hauge', ['Hauge', 'Nedre Hauge', 'Øvre Haug', 'Haugen'], ['Haugland']],
   ['Tvedt', ['Tvedt', 'Tveit'], ['Tveitane']],
   ['Tved', ['Tvedt', 'Tveit'], ['Tveitane']],
+  ['Sandvig', ['Sandvik', 'Sandvig', 'Ytre Sandvik'], ['Sandviken', 'Sandvin']],
+  ['Sandvik', ['Sandvik', 'Sandvig', 'Sandviken'], ['Sandvin']],
+  ['Lervig', ['Lervik'], ['Lerviken']],
+  ['Sandnæs', ['Sandnes'], ['Sandneset', 'Sande']],
+  ['Næs', ['Nes'], ['Neset', 'Nese']],
+  ['Mjeltvedt', ['Mjeltveit'], ['Mjeltveitane']],
+  ['Mjeltved', ['Mjeltveit', 'Mjeltvedt'], ['Mjeltveitane']],
   ['skje', ['Skjeie', 'Skeie'], ['Skeiene']],
   ['øvree', ['Øvreeide', 'Øvreide'], ['Øvredal']],
   ['hj', ['Hjemdal', 'Gjemdal'], ['Gjeilane']],
@@ -34,6 +41,7 @@ test('a farm is labelled by the first name that matched', () => {
   expect(match('Tveit')).toEqual(['name', 'Tveit']);
   expect(match('Tvedt')).toEqual(['alias', 'Tveit']);
   expect(match('Tved')).toEqual(['other', 'Tved']);
+  expect(searchFarms('Sandvig', [{ name: 'Sandvik' }], [])[0]?.kind).toBe('alias');
   expect(match('Þveit')).toEqual(['rygh', 'Þveit']);
   expect(match('Berg')).toBeUndefined();
 });
@@ -73,6 +81,9 @@ test('lists the spellings included through aliases', () => {
   expect(aliasSpellings('Berg', fixed)).toEqual([]);
   expect(aliasSpellings('skje', fixed)).toEqual(['Skeie']);
   expect(aliasSpellings('hau', fixed)).toEqual([]);
+  expect(aliasSpellings('Sandvig', fixed)).toEqual(['Sandvik']);
+  expect(aliasSpellings('Tvedt', [['Tvedt', 'Tveit']])).toEqual(['Tveit']);
+  expect(aliasSpellings('Lervig', [['Leirvik', 'Lervik']])).toEqual(['Leirvik', 'Lervik']);
 });
 
 test('a comma does not get in the way', () => {

@@ -9,29 +9,41 @@ export const fold = (s: string): string =>
 export const words = (s: string): string[] => fold(s).split(/[\s,-]+/).filter(Boolean);
 
 /**
+ * A folded word with its old ending in the modern spelling, so that Sandvig and Sandvik are
+ * equal. Only for endings that are regular; other spellings belong in data/aliases.json.
+ */
+const modernise = (word: string): string =>
+  word.replace(/vig$/, 'vik').replace(/næs$/, 'nes').replace(/tvedt?$/, 'tveit');
+
+/**
  * Aliases for a typed word: every group with a spelling that starts with it, so that "skje"
  * finds Skeie while typing. A single letter must be the whole spelling.
  */
 const findAliases = (typed: string, groups: AliasGroups): string[] =>
   groups
     .filter((group) => group.map(fold).some((alias) =>
-      alias === typed || (typed.length > 1 && alias.startsWith(typed))))
+      modernise(alias) === modernise(typed) || (typed.length > 1 && alias.startsWith(typed))))
     .flat();
 
 /**
  * One test per word in the query, working on folded words. Typed text matches
- * the start of a word; aliases match whole words only.
+ * the start of a word; aliases and old endings match whole words only.
  */
 function wordTests(query: string, groups: AliasGroups): ((word: string) => boolean)[] {
   return words(query).map((typed) => {
     const aliases = findAliases(typed, groups).map(fold);
-    return (word) => word.startsWith(typed) || aliases.includes(word);
+    const modern = modernise(typed);
+    return (word) =>
+      word.startsWith(typed) || aliases.includes(word) || modernise(word) === modern;
   });
 }
 
-/** Prepares the query once, so that it can be tested against many names. */
-function nameMatcher(query: string, groups: AliasGroups): (name: string) => boolean {
-  const tests = wordTests(query, groups);
+/** What was typed and nothing else: no aliases and no old endings. */
+const directTests = (query: string): ((word: string) => boolean)[] =>
+  words(query).map((typed) => (word) => word.startsWith(typed));
+
+/** Takes tests prepared once for the query, so that they can be used on many names. */
+function nameMatcher(tests: ((word: string) => boolean)[]): (name: string) => boolean {
   return (name) => {
     const n = words(name);
     return tests.length > 0 && tests.every((matches) => n.some(matches));
@@ -39,7 +51,7 @@ function nameMatcher(query: string, groups: AliasGroups): (name: string) => bool
 }
 
 export function matchesName(query: string, name: string, groups: AliasGroups): boolean {
-  return nameMatcher(query, groups)(name);
+  return nameMatcher(wordTests(query, groups))(name);
 }
 
 export interface NamePart {
@@ -56,10 +68,13 @@ export function splitMatches(query: string, name: string, groups: AliasGroups): 
     .map((text) => ({ text, hit: tests.some((matches) => matches(fold(text))) }));
 }
 
-/** Spellings a query finds only through aliases, not by what was typed. */
+const capitalise = (word: string): string => word.charAt(0).toLocaleUpperCase('nb') + word.slice(1);
+
+/** Spellings a query finds only through aliases or old endings, not by what was typed. */
 export function aliasSpellings(query: string, groups: AliasGroups): string[] {
   const typed = words(query);
-  const spellings = typed.flatMap((word) => findAliases(word, groups));
+  const spellings = typed.flatMap((word) =>
+    [...findAliases(word, groups), capitalise(modernise(word))]);
   return [...new Set(spellings)].filter((spelling) =>
     !typed.some((word) => fold(spelling).startsWith(word)));
 }
@@ -108,8 +123,8 @@ export function searchFarms<T extends SearchableFarm>(
   farms: T[],
   groups: AliasGroups,
 ): FarmMatch<T>[] {
-  const matchesDirectly = nameMatcher(query, []);
-  const matches = nameMatcher(query, groups);
+  const matchesDirectly = nameMatcher(directTests(query));
+  const matches = nameMatcher(wordTests(query, groups));
   const wanted = words(query).join(' ');
   const inexact = (farm: T) => Number(words(farm.name).join(' ') !== wanted);
   return farms
