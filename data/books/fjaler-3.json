@@ -1,0 +1,240 @@
+{
+  "id": "fjaler-3",
+  "title": "Fjaler 3: Gards- og ættesoge. Dale og Guddal sokn",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018030648503",
+  "area": "Sunnfjord",
+  "author": "Ragnvald Fagerheim og Magne Fagerheim",
+  "about": "Guddal sokn begynner med Lindelid, s. 218. Rettelser til dette og tidligere bind står foran gårdsregisteret, til og med s. 442.",
+  "yearReleased": 1976,
+  "coverageFrom": 1520,
+  "coverageTo": 1975,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 3,
+  "indexPage": 443,
+  "farms": [
+    {
+      "name": "Sundal",
+      "pageNumber": 11
+    },
+    {
+      "name": "Aase",
+      "pageNumber": 18
+    },
+    {
+      "name": "Øye",
+      "pageNumber": 21
+    },
+    {
+      "name": "Brattelid",
+      "pageNumber": 26
+    },
+    {
+      "name": "Hauge",
+      "pageNumber": 29
+    },
+    {
+      "name": "Myklebust",
+      "pageNumber": 38
+    },
+    {
+      "name": "Buttedal",
+      "pageNumber": 52
+    },
+    {
+      "name": "Strand",
+      "pageNumber": 62
+    },
+    {
+      "name": "Rakneberg",
+      "pageNumber": 70
+    },
+    {
+      "name": "Stav",
+      "pageNumber": 77
+    },
+    {
+      "name": "Flekke",
+      "pageNumber": 81
+    },
+    {
+      "name": "Igelkjøn",
+      "pageNumber": 110
+    },
+    {
+      "name": "Lending",
+      "pageNumber": 122
+    },
+    {
+      "name": "Leirpoll",
+      "pageNumber": 125
+    },
+    {
+      "name": "Solheim",
+      "pageNumber": 129
+    },
+    {
+      "name": "Eikevik",
+      "pageNumber": 139
+    },
+    {
+      "name": "Fuglevatn",
+      "pageNumber": 142
+    },
+    {
+      "name": "Kusæl",
+      "pageNumber": 146
+    },
+    {
+      "name": "Espedal",
+      "pageNumber": 151
+    },
+    {
+      "name": "Hovland",
+      "pageNumber": 166
+    },
+    {
+      "name": "Loneland",
+      "pageNumber": 183
+    },
+    {
+      "name": "Svinevik",
+      "pageNumber": 190
+    },
+    {
+      "name": "Sande",
+      "pageNumber": 196
+    },
+    {
+      "name": "Hellebust",
+      "pageNumber": 197
+    },
+    {
+      "name": "Rennestraum",
+      "pageNumber": 205
+    },
+    {
+      "name": "Lindelid",
+      "pageNumber": 218
+    },
+    {
+      "name": "Bjordal",
+      "pageNumber": 223
+    },
+    {
+      "name": "Eikelid",
+      "pageNumber": 243
+    },
+    {
+      "name": "Hatlebrekke",
+      "pageNumber": 247
+    },
+    {
+      "name": "Marosen",
+      "pageNumber": 250
+    },
+    {
+      "name": "Ulvedal",
+      "pageNumber": 253
+    },
+    {
+      "name": "Løbrot",
+      "pageNumber": 257
+    },
+    {
+      "name": "Noven",
+      "pageNumber": 260
+    },
+    {
+      "name": "Boge",
+      "pageNumber": 263
+    },
+    {
+      "name": "Huseklepp",
+      "pageNumber": 269
+    },
+    {
+      "name": "Guddal",
+      "pageNumber": 277
+    },
+    {
+      "name": "Kalstad",
+      "pageNumber": 282
+    },
+    {
+      "name": "Steinset",
+      "pageNumber": 291
+    },
+    {
+      "name": "Ytre Heggheim",
+      "pageNumber": 299
+    },
+    {
+      "name": "Indre Heggheim",
+      "pageNumber": 302
+    },
+    {
+      "name": "Sørebø",
+      "pageNumber": 312
+    },
+    {
+      "name": "Byrkjosen",
+      "pageNumber": 322
+    },
+    {
+      "name": "Skitnevik",
+      "pageNumber": 325
+    },
+    {
+      "name": "Grøvlen",
+      "pageNumber": 330
+    },
+    {
+      "name": "Langeland",
+      "pageNumber": 336
+    },
+    {
+      "name": "Gallefoss",
+      "pageNumber": 344
+    },
+    {
+      "name": "Røyrbotn",
+      "pageNumber": 352
+    },
+    {
+      "name": "Svartefoss",
+      "pageNumber": 356
+    },
+    {
+      "name": "Dingsøyr",
+      "pageNumber": 363
+    },
+    {
+      "name": "Ødemark",
+      "pageNumber": 375
+    },
+    {
+      "name": "Tuland",
+      "pageNumber": 379
+    },
+    {
+      "name": "Engen",
+      "pageNumber": 386
+    },
+    {
+      "name": "Yndestad",
+      "pageNumber": 394
+    },
+    {
+      "name": "Espenes",
+      "pageNumber": 402
+    },
+    {
+      "name": "Hovlandsdal",
+      "pageNumber": 407
+    },
+    {
+      "name": "Nautsund",
+      "pageNumber": 424
+    }
+  ]
+}

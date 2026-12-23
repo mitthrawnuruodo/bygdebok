@@ -1,0 +1,274 @@
+{
+  "id": "fjaler-ny-a",
+  "title": "Fjaler: Gards- og ættesoge. 2. utgåve, bind A",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2011030708083",
+  "area": "Sunnfjord",
+  "author": "Atle Ness",
+  "about": "Fører Fjaler 1-3 fra 1976 videre fram til omkring 2000. Bind B fortsetter med Steien, og gårdsregisteret for begge bindene står på s. 10-11.",
+  "yearReleased": 2003,
+  "coverageFrom": 1900,
+  "coverageTo": 2000,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 1,
+  "indexPage": 10,
+  "farms": [
+    {
+      "name": "Helle",
+      "pageNumber": 17
+    },
+    {
+      "name": "Ytre Vårdal",
+      "pageNumber": 36
+    },
+    {
+      "name": "Indre Vårdal",
+      "pageNumber": 47
+    },
+    {
+      "name": "Vik",
+      "pageNumber": 59
+    },
+    {
+      "name": "Holmedal",
+      "pageNumber": 76
+    },
+    {
+      "name": "Helleset",
+      "pageNumber": 100
+    },
+    {
+      "name": "Mork",
+      "pageNumber": 103
+    },
+    {
+      "name": "Blakstad",
+      "pageNumber": 106
+    },
+    {
+      "name": "Tveit",
+      "pageNumber": 108
+    },
+    {
+      "name": "Håland",
+      "pageNumber": 110
+    },
+    {
+      "name": "Engebø",
+      "pageNumber": 112
+    },
+    {
+      "name": "Bakke",
+      "pageNumber": 114
+    },
+    {
+      "name": "Kleppenes",
+      "pageNumber": 122
+    },
+    {
+      "name": "Boge",
+      "pageNumber": 126
+    },
+    {
+      "name": "Liset",
+      "pageNumber": 130
+    },
+    {
+      "name": "Rivedal",
+      "pageNumber": 132
+    },
+    {
+      "name": "Vindheim",
+      "pageNumber": 142
+    },
+    {
+      "name": "Vagstad",
+      "pageNumber": 144
+    },
+    {
+      "name": "Hyllset",
+      "pageNumber": 147
+    },
+    {
+      "name": "Teinås",
+      "pageNumber": 152
+    },
+    {
+      "name": "Brendehaug",
+      "pageNumber": 153
+    },
+    {
+      "name": "Holt",
+      "pageNumber": 158
+    },
+    {
+      "name": "Lone",
+      "pageNumber": 159
+    },
+    {
+      "name": "Hellevik",
+      "pageNumber": 164
+    },
+    {
+      "name": "Eiken",
+      "pageNumber": 194
+    },
+    {
+      "name": "Tyssekvam",
+      "pageNumber": 197
+    },
+    {
+      "name": "Tyssedal",
+      "pageNumber": 199
+    },
+    {
+      "name": "Gjølanger",
+      "pageNumber": 202
+    },
+    {
+      "name": "Langenes",
+      "pageNumber": 207
+    },
+    {
+      "name": "Agnaldsvik",
+      "pageNumber": 209
+    },
+    {
+      "name": "Kalhagen",
+      "pageNumber": 212
+    },
+    {
+      "name": "Ytre Åsnes",
+      "pageNumber": 216
+    },
+    {
+      "name": "Bakkebø",
+      "pageNumber": 225
+    },
+    {
+      "name": "Arstein",
+      "pageNumber": 229
+    },
+    {
+      "name": "Indre Åsnes",
+      "pageNumber": 236
+    },
+    {
+      "name": "Eikerol",
+      "pageNumber": 241
+    },
+    {
+      "name": "Hauge",
+      "pageNumber": 244
+    },
+    {
+      "name": "Tysse",
+      "pageNumber": 248
+    },
+    {
+      "name": "Elde",
+      "pageNumber": 260
+    },
+    {
+      "name": "Hernes",
+      "pageNumber": 266
+    },
+    {
+      "name": "Haugland",
+      "pageNumber": 270
+    },
+    {
+      "name": "Eikenes",
+      "pageNumber": 298
+    },
+    {
+      "name": "Heggnes",
+      "pageNumber": 301
+    },
+    {
+      "name": "Bortheim",
+      "pageNumber": 304
+    },
+    {
+      "name": "Øen",
+      "pageNumber": 311
+    },
+    {
+      "name": "Fossedal",
+      "pageNumber": 316
+    },
+    {
+      "name": "Laukeland",
+      "pageNumber": 319
+    },
+    {
+      "name": "Standnes",
+      "pageNumber": 323
+    },
+    {
+      "name": "Hestad",
+      "pageNumber": 326
+    },
+    {
+      "name": "Sunde",
+      "pageNumber": 332
+    },
+    {
+      "name": "Kleppe",
+      "pageNumber": 337
+    },
+    {
+      "name": "Sagevik",
+      "pageNumber": 340
+    },
+    {
+      "name": "Nistad",
+      "pageNumber": 343
+    },
+    {
+      "name": "Halsnes",
+      "pageNumber": 348
+    },
+    {
+      "name": "Holmelid",
+      "pageNumber": 351
+    },
+    {
+      "name": "Nordre Strand",
+      "pageNumber": 353
+    },
+    {
+      "name": "Strandenes",
+      "pageNumber": 357
+    },
+    {
+      "name": "Sætenes",
+      "pageNumber": 361
+    },
+    {
+      "name": "Yksnebjør",
+      "pageNumber": 364
+    },
+    {
+      "name": "Einehaug",
+      "pageNumber": 380
+    },
+    {
+      "name": "Østenstad",
+      "pageNumber": 381
+    },
+    {
+      "name": "Torset",
+      "pageNumber": 382
+    },
+    {
+      "name": "Dale",
+      "about": "gard nr. 63",
+      "pageNumber": 384
+    },
+    {
+      "name": "Dale",
+      "about": "gard nr. 263",
+      "pageNumber": 440
+    }
+  ]
+}

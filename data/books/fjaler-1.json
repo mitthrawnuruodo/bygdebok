@@ -1,0 +1,184 @@
+{
+  "id": "fjaler-1",
+  "title": "Fjaler 1: Gards- og ættesoge. Holmedal sokn",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018030648532",
+  "area": "Sunnfjord",
+  "author": "Ragnvald Fagerheim og Magne Fagerheim",
+  "yearReleased": 1976,
+  "coverageFrom": 1520,
+  "coverageTo": 1975,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 3,
+  "indexPage": 469,
+  "farms": [
+    {
+      "name": "Helle",
+      "pageNumber": 11
+    },
+    {
+      "name": "Ytre Vårdal",
+      "pageNumber": 31
+    },
+    {
+      "name": "Indre Vårdal",
+      "pageNumber": 49
+    },
+    {
+      "name": "Vik",
+      "pageNumber": 65
+    },
+    {
+      "name": "Holmedal",
+      "pageNumber": 88
+    },
+    {
+      "name": "Helleset",
+      "pageNumber": 115
+    },
+    {
+      "name": "Mork",
+      "pageNumber": 123
+    },
+    {
+      "name": "Blakstad",
+      "pageNumber": 129
+    },
+    {
+      "name": "Tveit",
+      "pageNumber": 134
+    },
+    {
+      "name": "Håland",
+      "pageNumber": 141
+    },
+    {
+      "name": "Engebø",
+      "pageNumber": 146
+    },
+    {
+      "name": "Bakke",
+      "pageNumber": 152
+    },
+    {
+      "name": "Kleppenes",
+      "pageNumber": 171
+    },
+    {
+      "name": "Boge",
+      "pageNumber": 181
+    },
+    {
+      "name": "Liset",
+      "pageNumber": 188
+    },
+    {
+      "name": "Rivedal",
+      "pageNumber": 197
+    },
+    {
+      "name": "Vindheim",
+      "pageNumber": 222
+    },
+    {
+      "name": "Vagstad",
+      "pageNumber": 231
+    },
+    {
+      "name": "Hyllset",
+      "pageNumber": 240
+    },
+    {
+      "name": "Teinås",
+      "pageNumber": 250
+    },
+    {
+      "name": "Brendehaug",
+      "pageNumber": 254
+    },
+    {
+      "name": "Holt",
+      "pageNumber": 262
+    },
+    {
+      "name": "Lone",
+      "pageNumber": 268
+    },
+    {
+      "name": "Hellevik",
+      "pageNumber": 281
+    },
+    {
+      "name": "Eiken",
+      "pageNumber": 307
+    },
+    {
+      "name": "Tyssekvam",
+      "pageNumber": 316
+    },
+    {
+      "name": "Tyssedal",
+      "pageNumber": 321
+    },
+    {
+      "name": "Gjølanger",
+      "pageNumber": 329
+    },
+    {
+      "name": "Langenes",
+      "pageNumber": 336
+    },
+    {
+      "name": "Agnaldsvik",
+      "pageNumber": 340
+    },
+    {
+      "name": "Kalhagen",
+      "pageNumber": 347
+    },
+    {
+      "name": "Ytre Åsnes",
+      "pageNumber": 355
+    },
+    {
+      "name": "Bakkebø",
+      "pageNumber": 366
+    },
+    {
+      "name": "Arstein",
+      "pageNumber": 373
+    },
+    {
+      "name": "Indre Åsnes",
+      "pageNumber": 384
+    },
+    {
+      "name": "Eikarol",
+      "pageNumber": 393
+    },
+    {
+      "name": "Hauge",
+      "pageNumber": 399
+    },
+    {
+      "name": "Tysse",
+      "pageNumber": 408
+    },
+    {
+      "name": "Elde",
+      "pageNumber": 431
+    },
+    {
+      "name": "Hernes",
+      "about": "hører nå til Dale sokn",
+      "pageNumber": 441
+    },
+    {
+      "name": "Ytre Hovland",
+      "otherNames": [
+        "Haugland"
+      ],
+      "about": "hører nå til Dale sokn",
+      "pageNumber": 449
+    }
+  ]
+}

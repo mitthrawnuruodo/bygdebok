@@ -1,0 +1,318 @@
+{
+  "id": "fjaler-ny-b",
+  "title": "Fjaler: Gards- og ættesoge. 2. utgåve, bind B",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2011030708084",
+  "area": "Sunnfjord",
+  "author": "Atle Ness",
+  "about": "Fører Fjaler 1-3 fra 1976 videre fram til omkring 2000. Fortsetter etter bind A. En oversikt over prestene i Fjaler 1540-2000 står på s. 824.",
+  "yearReleased": 2003,
+  "coverageFrom": 1900,
+  "coverageTo": 2000,
+  "coverageNote": "omtrentlig",
+  "pageOffset": -455,
+  "indexPage": 463,
+  "farms": [
+    {
+      "name": "Steien",
+      "pageNumber": 465
+    },
+    {
+      "name": "Bjerga",
+      "pageNumber": 502
+    },
+    {
+      "name": "Jarstad",
+      "pageNumber": 544
+    },
+    {
+      "name": "Refsnes",
+      "pageNumber": 549
+    },
+    {
+      "name": "Berge",
+      "pageNumber": 553
+    },
+    {
+      "name": "Vosseteig",
+      "pageNumber": 558
+    },
+    {
+      "name": "Haugen",
+      "pageNumber": 560
+    },
+    {
+      "name": "Sletteland",
+      "pageNumber": 574
+    },
+    {
+      "name": "Ormehaug",
+      "pageNumber": 581
+    },
+    {
+      "name": "Risting",
+      "pageNumber": 583
+    },
+    {
+      "name": "Haugsbakke",
+      "pageNumber": 584
+    },
+    {
+      "name": "Håland",
+      "pageNumber": 588
+    },
+    {
+      "name": "Løset",
+      "pageNumber": 596
+    },
+    {
+      "name": "Skadal",
+      "pageNumber": 599
+    },
+    {
+      "name": "Norddal",
+      "pageNumber": 603
+    },
+    {
+      "name": "Steiestøl",
+      "pageNumber": 607
+    },
+    {
+      "name": "Tømmerbakke",
+      "pageNumber": 611
+    },
+    {
+      "name": "Herstad",
+      "pageNumber": 612
+    },
+    {
+      "name": "Sundal",
+      "pageNumber": 613
+    },
+    {
+      "name": "Aase",
+      "pageNumber": 616
+    },
+    {
+      "name": "Øye",
+      "pageNumber": 618
+    },
+    {
+      "name": "Brattelid",
+      "pageNumber": 620
+    },
+    {
+      "name": "Hauge",
+      "pageNumber": 621
+    },
+    {
+      "name": "Myklebust",
+      "pageNumber": 625
+    },
+    {
+      "name": "Buttedal",
+      "pageNumber": 630
+    },
+    {
+      "name": "Strand",
+      "pageNumber": 632
+    },
+    {
+      "name": "Rakneberg",
+      "pageNumber": 636
+    },
+    {
+      "name": "Stav",
+      "pageNumber": 638
+    },
+    {
+      "name": "Flekke",
+      "pageNumber": 640
+    },
+    {
+      "name": "Igelkjøn",
+      "pageNumber": 682
+    },
+    {
+      "name": "Lending",
+      "pageNumber": 687
+    },
+    {
+      "name": "Leirpoll",
+      "pageNumber": 690
+    },
+    {
+      "name": "Solheim",
+      "pageNumber": 693
+    },
+    {
+      "name": "Eikevik",
+      "pageNumber": 700
+    },
+    {
+      "name": "Fuglevatn",
+      "otherNames": [
+        "Gytten"
+      ],
+      "pageNumber": 702
+    },
+    {
+      "name": "Kusæl",
+      "otherNames": [
+        "Solbø"
+      ],
+      "pageNumber": 703
+    },
+    {
+      "name": "Espedal",
+      "pageNumber": 704
+    },
+    {
+      "name": "Hovland",
+      "pageNumber": 711
+    },
+    {
+      "name": "Loneland",
+      "pageNumber": 718
+    },
+    {
+      "name": "Sande",
+      "pageNumber": 722
+    },
+    {
+      "name": "Hellebust",
+      "pageNumber": 724
+    },
+    {
+      "name": "Rennestraum",
+      "pageNumber": 729
+    },
+    {
+      "name": "Lindelid",
+      "pageNumber": 735
+    },
+    {
+      "name": "Bjordal",
+      "pageNumber": 738
+    },
+    {
+      "name": "Eikelid",
+      "pageNumber": 744
+    },
+    {
+      "name": "Hatlebrekke",
+      "pageNumber": 745
+    },
+    {
+      "name": "Marosen",
+      "pageNumber": 746
+    },
+    {
+      "name": "Ulvedal",
+      "pageNumber": 747
+    },
+    {
+      "name": "Løbrot",
+      "pageNumber": 748
+    },
+    {
+      "name": "Noven",
+      "pageNumber": 749
+    },
+    {
+      "name": "Boge",
+      "pageNumber": 750
+    },
+    {
+      "name": "Huseklepp",
+      "pageNumber": 752
+    },
+    {
+      "name": "Guddal",
+      "pageNumber": 756
+    },
+    {
+      "name": "Kalstad",
+      "pageNumber": 758
+    },
+    {
+      "name": "Steinset",
+      "pageNumber": 763
+    },
+    {
+      "name": "Ytre Heggheim",
+      "pageNumber": 768
+    },
+    {
+      "name": "Indre Heggheim",
+      "pageNumber": 770
+    },
+    {
+      "name": "Sørebø",
+      "pageNumber": 772
+    },
+    {
+      "name": "Birkås",
+      "about": "gard nr. 122, kalt Byrkjosen i Fjaler 3",
+      "pageNumber": 775
+    },
+    {
+      "name": "Skitnevik",
+      "otherNames": [
+        "Vika"
+      ],
+      "pageNumber": 777
+    },
+    {
+      "name": "Grøvlen",
+      "pageNumber": 779
+    },
+    {
+      "name": "Langeland",
+      "pageNumber": 781
+    },
+    {
+      "name": "Gallefoss",
+      "pageNumber": 784
+    },
+    {
+      "name": "Røyrbotn",
+      "pageNumber": 788
+    },
+    {
+      "name": "Svartefoss",
+      "pageNumber": 789
+    },
+    {
+      "name": "Dingsøyr",
+      "pageNumber": 792
+    },
+    {
+      "name": "Ødemark",
+      "pageNumber": 796
+    },
+    {
+      "name": "Tuland",
+      "pageNumber": 797
+    },
+    {
+      "name": "Engen",
+      "pageNumber": 800
+    },
+    {
+      "name": "Yndestad",
+      "pageNumber": 805
+    },
+    {
+      "name": "Espenes",
+      "pageNumber": 809
+    },
+    {
+      "name": "Hovlandsdal",
+      "pageNumber": 811
+    },
+    {
+      "name": "Nautsund",
+      "pageNumber": 822
+    }
+  ]
+}

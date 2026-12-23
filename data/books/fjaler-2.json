@@ -1,0 +1,177 @@
+{
+  "id": "fjaler-2",
+  "title": "Fjaler 2: Gards- og ættesoge. Dale sokn",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018030648533",
+  "area": "Sunnfjord",
+  "author": "Ragnvald Fagerheim og Magne Fagerheim",
+  "about": "Laukeland, Standnes, Hestad, Sunde og Kleppe kom til Gaular i 1990 og står også i \"Bygdebok for Gaular 6B\".",
+  "yearReleased": 1976,
+  "coverageFrom": 1520,
+  "coverageTo": 1975,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 3,
+  "indexPage": 473,
+  "farms": [
+    {
+      "name": "Eikenes",
+      "about": "hører nå til Holmedal sokn",
+      "pageNumber": 11
+    },
+    {
+      "name": "Heggnes",
+      "pageNumber": 18
+    },
+    {
+      "name": "Bortheim",
+      "pageNumber": 26
+    },
+    {
+      "name": "Øen",
+      "pageNumber": 40
+    },
+    {
+      "name": "Fossedal",
+      "pageNumber": 51
+    },
+    {
+      "name": "Laukeland",
+      "pageNumber": 63
+    },
+    {
+      "name": "Standnes",
+      "pageNumber": 76
+    },
+    {
+      "name": "Hestad",
+      "pageNumber": 86
+    },
+    {
+      "name": "Sunde",
+      "pageNumber": 100
+    },
+    {
+      "name": "Kleppe",
+      "pageNumber": 117
+    },
+    {
+      "name": "Sagevik",
+      "pageNumber": 128
+    },
+    {
+      "name": "Nistad",
+      "pageNumber": 135
+    },
+    {
+      "name": "Halsnes",
+      "pageNumber": 146
+    },
+    {
+      "name": "Holmelid",
+      "pageNumber": 149
+    },
+    {
+      "name": "Nordre Strand",
+      "pageNumber": 155
+    },
+    {
+      "name": "Strandenes",
+      "pageNumber": 167
+    },
+    {
+      "name": "Sætenes",
+      "pageNumber": 177
+    },
+    {
+      "name": "Yksnebjør",
+      "pageNumber": 186
+    },
+    {
+      "name": "Einehaug",
+      "pageNumber": 206
+    },
+    {
+      "name": "Østenstad",
+      "pageNumber": 211
+    },
+    {
+      "name": "Torset",
+      "pageNumber": 215
+    },
+    {
+      "name": "Dale",
+      "pageNumber": 220
+    },
+    {
+      "name": "Steien",
+      "pageNumber": 272
+    },
+    {
+      "name": "Bjerga",
+      "pageNumber": 304
+    },
+    {
+      "name": "Jarstad",
+      "pageNumber": 327
+    },
+    {
+      "name": "Refsnes",
+      "pageNumber": 338
+    },
+    {
+      "name": "Berge",
+      "pageNumber": 347
+    },
+    {
+      "name": "Vosseteig",
+      "pageNumber": 362
+    },
+    {
+      "name": "Haugen",
+      "pageNumber": 366
+    },
+    {
+      "name": "Sletteland",
+      "pageNumber": 380
+    },
+    {
+      "name": "Ormehaug",
+      "pageNumber": 398
+    },
+    {
+      "name": "Risting",
+      "pageNumber": 404
+    },
+    {
+      "name": "Haugsbakke",
+      "pageNumber": 407
+    },
+    {
+      "name": "Håland",
+      "pageNumber": 413
+    },
+    {
+      "name": "Løset",
+      "pageNumber": 432
+    },
+    {
+      "name": "Skadal",
+      "pageNumber": 440
+    },
+    {
+      "name": "Norddal",
+      "pageNumber": 451
+    },
+    {
+      "name": "Steiestøl",
+      "pageNumber": 458
+    },
+    {
+      "name": "Tømmerbakke",
+      "pageNumber": 462
+    },
+    {
+      "name": "Herstad",
+      "pageNumber": 465
+    }
+  ]
+}
