@@ -21,7 +21,8 @@
     [
       "Skjeie",
       "Skeie",
-      "Skei"
+      "Skei",
+      "Skjeid"
     ],
     [
       "Klyva",
@@ -483,7 +484,8 @@
     ],
     [
       "Kvammen",
-      "Kvamen"
+      "Kvamen",
+      "Kvamin"
     ],
     [
       "Horsevik",
@@ -519,7 +521,186 @@
     ],
     [
       "Navnløs",
-      "Namnløs"
+      "Namnløs",
+      "Namnlaus"
+    ],
+    [
+      "Sandnes",
+      "Sandnese"
+    ],
+    [
+      "Årdal",
+      "Årdalen",
+      "Ordalin",
+      "Ordal"
+    ],
+    [
+      "Erikstad",
+      "Eirikstad",
+      "Ærekstad"
+    ],
+    [
+      "Helgheim",
+      "Helgjeim"
+    ],
+    [
+      "Fugle",
+      "Fygla"
+    ],
+    [
+      "Skrede",
+      "Skre"
+    ],
+    [
+      "Håheim",
+      "Håeim"
+    ],
+    [
+      "Paulen",
+      "Paulin"
+    ],
+    [
+      "Klakegg",
+      "Klakkeggje"
+    ],
+    [
+      "Heggheim",
+      "Heggjeim"
+    ],
+    [
+      "Flatjord",
+      "Flatjorda"
+    ],
+    [
+      "Veitebergsbakke",
+      "Veitebergsbakkjin"
+    ],
+    [
+      "Veiteberg",
+      "Veitebergje"
+    ],
+    [
+      "Øygard",
+      "Øygarden",
+      "Øydgardin"
+    ],
+    [
+      "Befring",
+      "Bevring"
+    ],
+    [
+      "Fossheim",
+      "Fosseim"
+    ],
+    [
+      "Viken",
+      "Vikja"
+    ],
+    [
+      "Søgnesand",
+      "Sygnesand"
+    ],
+    [
+      "Sægrov",
+      "Sigrovane"
+    ],
+    [
+      "Dvergsdal",
+      "Dvergsdalen"
+    ],
+    [
+      "Myklebust",
+      "Myklebost"
+    ],
+    [
+      "Sandal",
+      "Sandalen",
+      "Sanddalin"
+    ],
+    [
+      "Brenden",
+      "Brendane"
+    ],
+    [
+      "Tåhaug",
+      "Todhogjin"
+    ],
+    [
+      "Hammar",
+      "Hamar"
+    ],
+    [
+      "Kjelsnes",
+      "Kjelsnese"
+    ],
+    [
+      "Gjesdal",
+      "Gjesdalin",
+      "Jesdalin"
+    ],
+    [
+      "Espehaug",
+      "Ospehogjin"
+    ],
+    [
+      "Lergrovbakke",
+      "Leirgrovbakkjin"
+    ],
+    [
+      "Birkeli",
+      "Byrkjelida"
+    ],
+    [
+      "Slåtten",
+      "Slåttune"
+    ],
+    [
+      "Grimsbø",
+      "Grimsbøen"
+    ],
+    [
+      "Insteinstad",
+      "Einsteinstad"
+    ],
+    [
+      "Støfring",
+      "Styvring"
+    ],
+    [
+      "Hjelmbrekke",
+      "Hjelmbrekka"
+    ],
+    [
+      "Flugekvam",
+      "Flugekvamin"
+    ],
+    [
+      "Storetræet",
+      "Storetred"
+    ],
+    [
+      "Årset",
+      "Orset"
+    ],
+    [
+      "Vassenden",
+      "Vassendin"
+    ],
+    [
+      "Svidal",
+      "Sviddalin"
+    ],
+    [
+      "Sårheim",
+      "Såreim"
+    ],
+    [
+      "Ålhus",
+      "Olhus"
+    ],
+    [
+      "Hegrenes",
+      "Hegnes"
     ]
   ]
 }

@@ -1,0 +1,320 @@
+{
+  "id": "jolster-1967",
+  "title": "Soga um Jølst fram til 1801 og litevetta um Breim",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2015091029001",
+  "area": "Sunnfjord",
+  "author": "Albert Abramson Joleik",
+  "about": "Boka har ikke gårdsregister, men gårdene følger rekkefølgen i matrikkelen fra 1907. Joleik skriver mange gårdsnavn nær dialekten. Fortsetter i \"Bygdebok for Jølster: Ættesoge 1801-1974\".",
+  "yearReleased": 1967,
+  "coverageFrom": 1500,
+  "coverageTo": 1801,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 15,
+  "farms": [
+    {
+      "name": "Juklestad",
+      "otherNames": [
+        "Sande"
+      ],
+      "pageNumber": 86
+    },
+    {
+      "name": "Sandnese",
+      "pageNumber": 88
+    },
+    {
+      "name": "Ordalin",
+      "pageNumber": 94
+    },
+    {
+      "name": "Ytre Ordalin",
+      "pageNumber": 100
+    },
+    {
+      "name": "Indre Ordalin",
+      "pageNumber": 113
+    },
+    {
+      "name": "Eirikstad",
+      "pageNumber": 118
+    },
+    {
+      "name": "Helgjeim",
+      "pageNumber": 127
+    },
+    {
+      "name": "Hus",
+      "pageNumber": 135
+    },
+    {
+      "name": "Fygla",
+      "pageNumber": 141
+    },
+    {
+      "name": "Skre",
+      "pageNumber": 153
+    },
+    {
+      "name": "Håheim",
+      "pageNumber": 162
+    },
+    {
+      "name": "Paulin",
+      "pageNumber": 171
+    },
+    {
+      "name": "Klakkeggje",
+      "pageNumber": 175
+    },
+    {
+      "name": "Heggjeim",
+      "pageNumber": 192
+    },
+    {
+      "name": "Flatjorda",
+      "pageNumber": 200
+    },
+    {
+      "name": "Veitebergsbakkjin",
+      "pageNumber": 205
+    },
+    {
+      "name": "Veitebergje",
+      "pageNumber": 204
+    },
+    {
+      "name": "Navnløs Nordre og Sydre",
+      "pageNumber": 217
+    },
+    {
+      "name": "Aamot",
+      "pageNumber": 227
+    },
+    {
+      "name": "Fonn",
+      "pageNumber": 232
+    },
+    {
+      "name": "Søre Namnlaus Øydgardin",
+      "pageNumber": 241
+    },
+    {
+      "name": "Bevring",
+      "pageNumber": 243
+    },
+    {
+      "name": "Lyngstad",
+      "pageNumber": 258
+    },
+    {
+      "name": "Grepstad",
+      "pageNumber": 262
+    },
+    {
+      "name": "Bolset",
+      "pageNumber": 272
+    },
+    {
+      "name": "Fosseim",
+      "pageNumber": 285
+    },
+    {
+      "name": "Skjeid",
+      "pageNumber": 296
+    },
+    {
+      "name": "Vikja",
+      "pageNumber": 300
+    },
+    {
+      "name": "Kjøsnes",
+      "pageNumber": 308
+    },
+    {
+      "name": "Ripe",
+      "pageNumber": 320
+    },
+    {
+      "name": "Lunde",
+      "pageNumber": 325
+    },
+    {
+      "name": "Sygnesand",
+      "pageNumber": 332
+    },
+    {
+      "name": "Sigrovane",
+      "pageNumber": 346
+    },
+    {
+      "name": "Sunde",
+      "pageNumber": 353
+    },
+    {
+      "name": "Dvergsdalen",
+      "pageNumber": 363
+    },
+    {
+      "name": "Myklebost",
+      "pageNumber": 383
+    },
+    {
+      "name": "Åsen",
+      "pageNumber": 414
+    },
+    {
+      "name": "Sandalen",
+      "pageNumber": 421
+    },
+    {
+      "name": "Brendane",
+      "pageNumber": 445
+    },
+    {
+      "name": "Todhogjin",
+      "pageNumber": 448
+    },
+    {
+      "name": "Strand",
+      "pageNumber": 450
+    },
+    {
+      "name": "Hamar",
+      "pageNumber": 459
+    },
+    {
+      "name": "Kjelsnese",
+      "pageNumber": 467
+    },
+    {
+      "name": "Gjesdalin",
+      "pageNumber": 469
+    },
+    {
+      "name": "Ospehogjin",
+      "pageNumber": 486
+    },
+    {
+      "name": "Leirgrovbakkjin",
+      "pageNumber": 491
+    },
+    {
+      "name": "Øygarden",
+      "otherNames": [
+        "Byrkjelida"
+      ],
+      "pageNumber": 494
+    },
+    {
+      "name": "Kvamin",
+      "pageNumber": 499
+    },
+    {
+      "name": "Slaattune",
+      "pageNumber": 507
+    },
+    {
+      "name": "Grimsbøen",
+      "pageNumber": 511
+    },
+    {
+      "name": "Einsteinstad",
+      "pageNumber": 514
+    },
+    {
+      "name": "Eikaas",
+      "pageNumber": 520
+    },
+    {
+      "name": "Styvring",
+      "pageNumber": 532
+    },
+    {
+      "name": "Hjelmbrekka",
+      "pageNumber": 543
+    },
+    {
+      "name": "Flugekvamin",
+      "pageNumber": 547
+    },
+    {
+      "name": "Storetred",
+      "pageNumber": 550
+    },
+    {
+      "name": "Fluge",
+      "pageNumber": 555
+    },
+    {
+      "name": "Orset",
+      "pageNumber": 564
+    },
+    {
+      "name": "Vassenden",
+      "pageNumber": 571
+    },
+    {
+      "name": "Løset",
+      "pageNumber": 576
+    },
+    {
+      "name": "Sviddalin",
+      "pageNumber": 583
+    },
+    {
+      "name": "Stølen",
+      "pageNumber": 604
+    },
+    {
+      "name": "Berg",
+      "pageNumber": 617
+    },
+    {
+      "name": "Ytre Berg",
+      "pageNumber": 626
+    },
+    {
+      "name": "Indre Berg",
+      "pageNumber": 628
+    },
+    {
+      "name": "Solheim",
+      "pageNumber": 635
+    },
+    {
+      "name": "Solheimnese",
+      "pageNumber": 642
+    },
+    {
+      "name": "Saareim",
+      "pageNumber": 645
+    },
+    {
+      "name": "Olhus Prestegard",
+      "pageNumber": 660
+    },
+    {
+      "name": "Nerbø",
+      "about": "kalt Nedre Bø i bygdeboka fra 1985",
+      "pageNumber": 675
+    },
+    {
+      "name": "Øvrebø",
+      "about": "kalt Øvre Bø i bygdeboka fra 1985",
+      "pageNumber": 691
+    },
+    {
+      "name": "Hegnes",
+      "pageNumber": 708
+    },
+    {
+      "name": "Bjørset",
+      "pageNumber": 727
+    },
+    {
+      "name": "Breim",
+      "about": "kapittel om bygda Breim",
+      "pageNumber": 735
+    }
+  ]
+}
