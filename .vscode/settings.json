@@ -1,0 +1,7 @@
+{
+  "json.schemas": [
+    { "fileMatch": ["/data/books/*.json"], "url": "./schemas/book.schema.json" },
+    { "fileMatch": ["/data/aliases.json"], "url": "./schemas/aliases.schema.json" },
+    { "fileMatch": ["/data/site.json"], "url": "./schemas/site.schema.json" }
+  ]
+}

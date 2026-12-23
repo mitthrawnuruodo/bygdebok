@@ -1,0 +1,15 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Site settings",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["siteName", "treeUrl"],
+  "properties": {
+    "siteName": { "type": "string", "pattern": "\\S" },
+    "treeUrl": {
+      "description": "Family tree link in the footer. Null hides it",
+      "type": ["string", "null"],
+      "pattern": "^https?://\\S+$"
+    }
+  }
+}

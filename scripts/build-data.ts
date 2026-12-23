@@ -1,0 +1,91 @@
+import { mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { basename, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import type { Aliases, Book, IndexBook, IndexFarm, Site, SiteIndex } from '../shared/types.ts';
+import { validateAliases, validateBook, validateSite } from './validate.ts';
+
+/** Reads and validates one file, adding any problems to `errors`. */
+function readFile<T>(
+  file: string,
+  validate: (data: unknown) => string[],
+  errors: string[],
+): T | null {
+  try {
+    const data: unknown = JSON.parse(readFileSync(file, 'utf8'));
+    const problems = validate(data);
+    errors.push(...problems.map((problem) => `${file}: ${problem}`));
+    return problems.length === 0 ? (data as T) : null;
+  } catch (error) {
+    errors.push(`${file}: ${(error as Error).message}`);
+    return null;
+  }
+}
+
+function readBooks(dir: string, errors: string[]): Book[] {
+  const files = readdirSync(dir).filter((name) => name.endsWith('.json')).sort();
+  const fileById = new Map<string, string>();
+  return files.flatMap((name) => {
+    const file = join(dir, name);
+    const checkBook = (data: unknown) => {
+      const problems = validateBook(data, basename(name, '.json'));
+      const id = (data as Partial<Book> | null)?.id;
+      if (typeof id !== 'string') return problems;
+      const other = fileById.get(id);
+      if (other) problems.push(`id: "${id}" is already used in ${other}`);
+      else fileById.set(id, file);
+      return problems;
+    };
+    const book = readFile<Book>(file, checkBook, errors);
+    return book ? [book] : [];
+  });
+}
+
+function toIndexBook({ about: _about, farms: _farms, ...metadata }: Book): IndexBook {
+  return metadata;
+}
+
+function toIndexFarms(book: Book): IndexFarm[] {
+  return book.farms.map((farm) => ({
+    bookId: book.id,
+    name: farm.name,
+    otherNames: farm.otherNames,
+    ryghForms: farm.rygh?.forms,
+    pageNumber: farm.pageNumber,
+    pageOffsetOverride: farm.pageOffsetOverride,
+  }));
+}
+
+/** Validates everything first, so a broken file never leaves partial output. */
+export function buildData(dataDir: string, outDir: string): SiteIndex {
+  const errors: string[] = [];
+  const site = readFile<Site>(join(dataDir, 'site.json'), validateSite, errors);
+  const aliases = readFile<Aliases>(join(dataDir, 'aliases.json'), validateAliases, errors);
+  const books = readBooks(join(dataDir, 'books'), errors);
+  if (!site || !aliases || errors.length > 0) throw new Error(errors.join('\n'));
+
+  const index: SiteIndex = {
+    site,
+    aliasGroups: aliases.groups,
+    books: books.map(toIndexBook),
+    farms: books.flatMap(toIndexFarms),
+  };
+  rmSync(outDir, { recursive: true, force: true });
+  mkdirSync(join(outDir, 'books'), { recursive: true });
+  writeFileSync(join(outDir, 'index.json'), JSON.stringify(index));
+  for (const book of books) {
+    writeFileSync(join(outDir, 'books', `${book.id}.json`), JSON.stringify(book));
+  }
+  return index;
+}
+
+// Runs only when started as a script, not when imported by a test.
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  process.chdir(fileURLToPath(new URL('..', import.meta.url)));
+  try {
+    const { books, farms } = buildData('data', 'public/generated');
+    console.log(`build-data: ${books.length} book(s), ${farms.length} farm(s)`);
+  } catch (error) {
+    console.error(`build-data failed:\n${(error as Error).message}`);
+    process.exit(1);
+  }
+}

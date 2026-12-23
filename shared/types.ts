@@ -1,0 +1,67 @@
+export interface RyghForm {
+  form: string;
+  year?: number;
+}
+
+export interface Rygh {
+  ref?: string;
+  url?: string;
+  forms?: RyghForm[];
+}
+
+export interface Farm {
+  name: string;
+  otherNames?: string[];
+  about?: string;
+  pageNumber?: number;
+  pageOffsetOverride?: number;
+  rygh?: Rygh;
+}
+
+export interface Book {
+  id: string;
+  title: string;
+  nbUrl: string;
+  area?: string;
+  author?: string;
+  about?: string;
+  yearReleased?: number;
+  coverageFrom?: number | null;
+  coverageTo?: number | null;
+  coverageNote?: string;
+  indexPage?: number;
+  pageOffset: number;
+  available?: boolean;
+  farms: Farm[];
+}
+
+export type AliasGroups = string[][];
+
+export interface Aliases {
+  groups: AliasGroups;
+}
+
+export interface Site {
+  siteName: string;
+  treeUrl: string | null;
+}
+
+/** Book metadata as stored in index.json. */
+export type IndexBook = Omit<Book, 'about' | 'farms'>;
+
+/** What search results need to know about a farm. */
+export interface IndexFarm {
+  bookId: string;
+  name: string;
+  otherNames?: string[];
+  ryghForms?: RyghForm[];
+  pageNumber?: number;
+  pageOffsetOverride?: number;
+}
+
+export interface SiteIndex {
+  site: Site;
+  aliasGroups: AliasGroups;
+  books: IndexBook[];
+  farms: IndexFarm[];
+}

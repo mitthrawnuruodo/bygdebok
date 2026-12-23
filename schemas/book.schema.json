@@ -1,0 +1,111 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Book",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "title", "nbUrl", "pageOffset", "farms"],
+  "properties": {
+    "id": {
+      "description": "Lowercase ASCII slug, same as the filename without .json",
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "title": { "$ref": "#/definitions/text" },
+    "nbUrl": {
+      "description": "nb.no item URL without a query string",
+      "type": "string",
+      "pattern": "^https://www\\.nb\\.no/items/[^\\s?#]+$"
+    },
+    "area": {
+      "description": "Parish, municipality or district covered",
+      "$ref": "#/definitions/text"
+    },
+    "author": { "$ref": "#/definitions/text" },
+    "about": { "description": "Our own text", "$ref": "#/definitions/text" },
+    "yearReleased": {
+      "description": "Publication year, not the period covered",
+      "type": "integer"
+    },
+    "coverageFrom": {
+      "description": "First year covered. Null or missing means open-ended",
+      "type": ["integer", "null"]
+    },
+    "coverageTo": {
+      "description": "Last year covered. Null or missing means open-ended",
+      "type": ["integer", "null"]
+    },
+    "coverageNote": {
+      "description": "For fuzzy cases, for example \"mest 1800-1900\"",
+      "$ref": "#/definitions/text"
+    },
+    "indexPage": {
+      "description": "Printed page number of the book's farm index",
+      "type": "integer",
+      "minimum": 1
+    },
+    "pageOffset": {
+      "description": "Web page number minus printed page number. May be 0 or negative",
+      "type": "integer"
+    },
+    "available": {
+      "description": "False if the book cannot be read online. Default true",
+      "type": "boolean"
+    },
+    "farms": {
+      "type": "array",
+      "items": { "$ref": "#/definitions/farm" }
+    }
+  },
+  "definitions": {
+    "text": {
+      "description": "Not empty, and no spaces at either end",
+      "type": "string",
+      "pattern": "^\\S([\\s\\S]*\\S)?$"
+    },
+    "farm": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name"],
+      "properties": {
+        "name": { "description": "As spelled in this book", "$ref": "#/definitions/text" },
+        "otherNames": {
+          "description": "Other spellings found in this book",
+          "type": "array",
+          "items": { "$ref": "#/definitions/text" }
+        },
+        "about": { "description": "Our own text", "$ref": "#/definitions/text" },
+        "pageNumber": {
+          "description": "Printed page number, not the web page number",
+          "type": "integer",
+          "minimum": 1
+        },
+        "pageOffsetOverride": {
+          "description": "Only where the book's offset does not apply",
+          "type": "integer"
+        },
+        "rygh": { "$ref": "#/definitions/rygh" }
+      }
+    },
+    "rygh": {
+      "description": "Forms from O. Rygh, \"Norske Gaardnavne\", for this specific farm",
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "ref": { "$ref": "#/definitions/text" },
+        "url": { "type": "string", "pattern": "^https?://\\S+$" },
+        "forms": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["form"],
+            "properties": {
+              "form": { "$ref": "#/definitions/text" },
+              "year": { "type": "integer" }
+            }
+          }
+        }
+      }
+    }
+  }
+}

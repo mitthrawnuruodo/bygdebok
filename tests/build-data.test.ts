@@ -1,0 +1,88 @@
+import { cpSync, existsSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { afterEach, beforeEach, expect, test } from 'vitest';
+import { buildData } from '../scripts/build-data.ts';
+
+const fixtures = fileURLToPath(new URL('./fixtures/valid', import.meta.url));
+let root: string;
+let data: string;
+let out: string;
+
+beforeEach(() => {
+  root = mkdtempSync(join(tmpdir(), 'bygdebok-'));
+  data = join(root, 'data');
+  out = join(root, 'generated');
+  cpSync(fixtures, data, { recursive: true });
+});
+
+afterEach(() => rmSync(root, { recursive: true, force: true }));
+
+const readJson = (file: string) => JSON.parse(readFileSync(file, 'utf8'));
+
+function change(file: string, changes: object) {
+  const path = join(data, file);
+  writeFileSync(path, JSON.stringify({ ...readJson(path), ...changes }));
+}
+
+test('writes the index and one file per book', () => {
+  buildData(data, out);
+  const index = readJson(join(out, 'index.json'));
+  expect(index.site.siteName).toBe('Testregister');
+  expect(index.aliasGroups).toHaveLength(2);
+  expect(index.books.map((book: { id: string }) => book.id)).toEqual(['test-a', 'test-b']);
+  expect(index.books[0]).not.toHaveProperty('about');
+  expect(index.books[0]).not.toHaveProperty('farms');
+  expect(index.farms).toEqual([
+    {
+      bookId: 'test-a',
+      name: 'Nedre Hauge',
+      otherNames: ['Haugjo'],
+      ryghForms: [{ form: 'Haughe', year: 1500 }],
+      pageNumber: 10,
+      pageOffsetOverride: 5,
+    },
+    { bookId: 'test-a', name: 'Å' },
+  ]);
+  expect(readJson(join(out, 'books/test-a.json'))).toEqual(readJson(join(data, 'books/test-a.json')));
+});
+
+test('removes generated files for deleted books', () => {
+  buildData(data, out);
+  rmSync(join(data, 'books/test-b.json'));
+  buildData(data, out);
+  expect(readdirSync(join(out, 'books'))).toEqual(['test-a.json']);
+});
+
+const bookA = 'books/test-a.json';
+
+test.each([
+  ['wrong type', bookA, { farms: [{ name: 'Hauge', pageNumber: '10' }] }, 'farms[0].pageNumber: must be integer'],
+  ['missing field', bookA, { pageOffset: undefined }, 'pageOffset: is required'],
+  ['unknown field', bookA, { titel: 'x' }, 'titel: unknown field'],
+  ['query string in nbUrl', bookA, { nbUrl: 'https://www.nb.no/items/A?page=1' }, 'nbUrl: '],
+  ['invalid slug', bookA, { id: 'Test_A' }, 'id: must match pattern'],
+  ['id differs from filename', bookA, { id: 'test-c' }, 'id: "test-c" differs from the filename'],
+  ['duplicate id', 'books/test-b.json', { id: 'test-a' }, 'id: "test-a" is already used in'],
+  ['reversed period', bookA, { coverageFrom: 1900, coverageTo: 1800 }, 'coverageFrom: 1900 is later than'],
+  ['alias in two groups', 'aliases.json', { groups: [['Haaland', 'Holand'], ['Håland', 'Haland']] }, 'groups[1][0]: "Håland" is already in groups[0]'],
+  ['alias with two words', 'aliases.json', { groups: [['Nedre Hauge', 'Hauge']] }, 'groups[0][0]: must match pattern'],
+  ['invalid tree link', 'site.json', { treeUrl: 'example.com' }, 'treeUrl: must match pattern'],
+])('fails on %s, naming file and field', (_name, file, changes, message) => {
+  change(file, changes);
+  expect(() => buildData(data, out)).toThrow(`${join(data, file)}: ${message}`);
+  expect(existsSync(out)).toBe(false);
+});
+
+test('fails on invalid JSON, naming the file', () => {
+  writeFileSync(join(data, bookA), '{ "id": ');
+  expect(() => buildData(data, out)).toThrow(`${join(data, bookA)}: `);
+});
+
+test('a failed build keeps the previous output', () => {
+  buildData(data, out);
+  change(bookA, { title: '' });
+  expect(() => buildData(data, out)).toThrow('title: ');
+  expect(existsSync(join(out, 'index.json'))).toBe(true);
+});

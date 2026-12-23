@@ -1,0 +1,21 @@
+{
+  "id": "test-a",
+  "title": "Testbok A",
+  "nbUrl": "https://www.nb.no/items/TEST-A",
+  "area": "Testbygd",
+  "about": "Fiktiv bok for testing.",
+  "coverageFrom": null,
+  "coverageTo": 1800,
+  "pageOffset": -2,
+  "farms": [
+    {
+      "name": "Nedre Hauge",
+      "otherNames": ["Haugjo"],
+      "about": "Fiktiv gard.",
+      "pageNumber": 10,
+      "pageOffsetOverride": 5,
+      "rygh": { "ref": "Test 1", "forms": [{ "form": "Haughe", "year": 1500 }] }
+    },
+    { "name": "Å" }
+  ]
+}

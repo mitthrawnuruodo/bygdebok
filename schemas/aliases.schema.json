@@ -1,0 +1,22 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Spelling groups shared across all books",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["groups"],
+  "properties": {
+    "groups": {
+      "type": "array",
+      "items": {
+        "type": "array",
+        "minItems": 2,
+        "uniqueItems": true,
+        "items": {
+          "description": "A single word, because search compares aliases word by word",
+          "type": "string",
+          "pattern": "^[^\\s-]+$"
+        }
+      }
+    }
+  }
+}
