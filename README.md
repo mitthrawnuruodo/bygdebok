@@ -35,8 +35,9 @@ undone with git.
 
 ## Add a book by hand
 
-1. Create `data/books/<id>.json`. The id uses only `a-z`, `0-9` and `-`, and must be the same
-   as the filename. VS Code suggests fields and underlines mistakes.
+1. Create `data/books/<id>.json`. Keep the id short: the area and volume number, such as `os-3`
+   or `fana-4`. It uses only `a-z`, `0-9` and `-`, and must be the same as the filename.
+   VS Code suggests fields and underlines mistakes.
 
    ```json
    {
