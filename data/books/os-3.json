@@ -229,6 +229,169 @@
     {
       "name": "Øvreide",
       "pageNumber": 705
+    },
+    {
+      "name": "Bratlund",
+      "otherNames": [
+        "Solbakken"
+      ],
+      "about": "Se Ytre Moberg.",
+      "pageNumber": 303
+    },
+    {
+      "name": "Fagertun",
+      "about": "Se Kuven.",
+      "pageNumber": 378
+    },
+    {
+      "name": "Finnebrekken",
+      "about": "Se Hauge.",
+      "pageNumber": 536
+    },
+    {
+      "name": "Flaterås",
+      "about": "Se Os.",
+      "pageNumber": 415
+    },
+    {
+      "name": "Flåten",
+      "about": "Se Kuven.",
+      "pageNumber": 378
+    },
+    {
+      "name": "Gjeilane",
+      "about": "Se Klyva.",
+      "pageNumber": 632
+    },
+    {
+      "name": "Hagevik",
+      "about": "Se Hovland.",
+      "pageNumber": 11
+    },
+    {
+      "name": "Haugsneset",
+      "about": "Se Hauge.",
+      "pageNumber": 536
+    },
+    {
+      "name": "Herevoll",
+      "about": "Se Lunde.",
+      "pageNumber": 216
+    },
+    {
+      "name": "Kilen",
+      "about": "Se Berge.",
+      "pageNumber": 660
+    },
+    {
+      "name": "Klyvalien",
+      "about": "Se Klyva.",
+      "pageNumber": 632
+    },
+    {
+      "name": "Kolskogen",
+      "about": "Se Ulven.",
+      "pageNumber": 359
+    },
+    {
+      "name": "Kuventræ",
+      "about": "Se Kuven.",
+      "pageNumber": 378
+    },
+    {
+      "name": "Litlestraumen",
+      "about": "Se Hjelle. Også omtalt under Søfteland i band II.",
+      "pageNumber": 519
+    },
+    {
+      "name": "Lonane",
+      "about": "Se Hatvik.",
+      "pageNumber": 649
+    },
+    {
+      "name": "Lundetræ",
+      "about": "Se Lunden.",
+      "pageNumber": 498
+    },
+    {
+      "name": "Nygård",
+      "about": "Se Garvik (Skogen).",
+      "pageNumber": 478
+    },
+    {
+      "name": "Nymark",
+      "about": "Se Garvik (Skogen).",
+      "pageNumber": 478
+    },
+    {
+      "name": "Orrebakken",
+      "about": "Se Hauge.",
+      "pageNumber": 536
+    },
+    {
+      "name": "Osgrinden",
+      "about": "Se Os.",
+      "pageNumber": 415
+    },
+    {
+      "name": "Osstølen",
+      "about": "Se Os.",
+      "pageNumber": 415
+    },
+    {
+      "name": "Sagebakken",
+      "about": "Se Skjeie.",
+      "pageNumber": 28
+    },
+    {
+      "name": "Skavhellen",
+      "about": "Se Eide.",
+      "pageNumber": 675
+    },
+    {
+      "name": "Solstrand",
+      "about": "Se Hauge.",
+      "pageNumber": 536
+    },
+    {
+      "name": "Stemåstræ",
+      "about": "Se Lønningdal.",
+      "pageNumber": 784
+    },
+    {
+      "name": "Sveen",
+      "about": "Se Os.",
+      "pageNumber": 415
+    },
+    {
+      "name": "Svegane",
+      "about": "Se Ulven.",
+      "pageNumber": 359
+    },
+    {
+      "name": "Utgjerdet",
+      "about": "Se Os.",
+      "pageNumber": 415
+    },
+    {
+      "name": "Utgjerdet",
+      "about": "Se Tveit.",
+      "pageNumber": 715
+    },
+    {
+      "name": "Vaksinen",
+      "about": "Se Ulven.",
+      "pageNumber": 359
+    },
+    {
+      "name": "Vaktdalen",
+      "about": "Se Ulven.",
+      "pageNumber": 359
+    },
+    {
+      "name": "Vashaugen",
+      "about": "Se Ferstad.",
+      "pageNumber": 248
     }
   ]
 }
