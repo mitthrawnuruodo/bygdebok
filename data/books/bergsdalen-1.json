@@ -4,6 +4,9 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2011102108079",
   "area": "Evanger",
   "yearReleased": 1978,
+  "coverageFrom": 1600,
+  "coverageTo": 1975,
+  "coverageNote": "omtrentlig",
   "pageOffset": 3,
   "farms": [
     {
