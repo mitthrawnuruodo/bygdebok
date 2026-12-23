@@ -1,0 +1,75 @@
+{
+  "id": "hamre-2",
+  "title": "Hamre 2: Gards- og ættesoge for tidlegare Hamre kommune og sokn på Osterøy",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2020061148501",
+  "area": "Hamre",
+  "author": "Håkon S. Aasheim",
+  "yearReleased": 1990,
+  "coverageFrom": 1600,
+  "coverageTo": 1980,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 3,
+  "indexPage": 5,
+  "farms": [
+    {
+      "name": "Mjelstad",
+      "otherNames": [
+        "Nore Mjelstad",
+        "Søre Mjelstad"
+      ],
+      "pageNumber": 9
+    },
+    {
+      "name": "Mosevoll",
+      "pageNumber": 56
+    },
+    {
+      "name": "Raknes",
+      "otherNames": [
+        "Nedre Raknes",
+        "Øvre Raknes"
+      ],
+      "pageNumber": 73
+    },
+    {
+      "name": "Reigstad",
+      "otherNames": [
+        "Nore Reigstad",
+        "Søre Reigstad"
+      ],
+      "pageNumber": 186
+    },
+    {
+      "name": "Runnhovde",
+      "pageNumber": 314
+    },
+    {
+      "name": "Ryskeland",
+      "pageNumber": 392
+    },
+    {
+      "name": "Sandal",
+      "pageNumber": 426
+    },
+    {
+      "name": "Skår",
+      "pageNumber": 455
+    },
+    {
+      "name": "Tepstad",
+      "pageNumber": 485
+    },
+    {
+      "name": "Tirevoll",
+      "pageNumber": 523
+    },
+    {
+      "name": "Tveiten",
+      "pageNumber": 530
+    },
+    {
+      "name": "Valestand",
+      "pageNumber": 553
+    }
+  ]
+}

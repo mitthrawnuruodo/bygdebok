@@ -1,0 +1,111 @@
+{
+  "id": "hamre-1",
+  "title": "Hamre 1: Gards- og ættesoge for tidlegare Hamre kommune og sokn på Osterøy",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2010080308058",
+  "area": "Hamre",
+  "author": "Håkon S. Aasheim",
+  "yearReleased": 1990,
+  "coverageFrom": 1600,
+  "coverageTo": 1980,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 3,
+  "indexPage": 5,
+  "farms": [
+    {
+      "name": "Angelskår",
+      "pageNumber": 9
+    },
+    {
+      "name": "Birkeland",
+      "pageNumber": 33
+    },
+    {
+      "name": "Bleikli",
+      "pageNumber": 73
+    },
+    {
+      "name": "Brakvatne",
+      "pageNumber": 97
+    },
+    {
+      "name": "Burkeland",
+      "pageNumber": 115
+    },
+    {
+      "name": "Børveit",
+      "pageNumber": 166
+    },
+    {
+      "name": "Dale",
+      "otherNames": [
+        "Fugledal"
+      ],
+      "pageNumber": 194
+    },
+    {
+      "name": "Daltveit",
+      "pageNumber": 229
+    },
+    {
+      "name": "Eide",
+      "pageNumber": 256
+    },
+    {
+      "name": "Eikeland",
+      "pageNumber": 291
+    },
+    {
+      "name": "Elvik",
+      "pageNumber": 325
+    },
+    {
+      "name": "Erstad",
+      "pageNumber": 340
+    },
+    {
+      "name": "Eversdal",
+      "otherNames": [
+        "Edvardsdal"
+      ],
+      "pageNumber": 352
+    },
+    {
+      "name": "Hamre",
+      "otherNames": [
+        "Hamre Prestegard",
+        "Litlehamre"
+      ],
+      "pageNumber": 363
+    },
+    {
+      "name": "Hjelvik",
+      "pageNumber": 464
+    },
+    {
+      "name": "Horsås",
+      "pageNumber": 527
+    },
+    {
+      "name": "Hustruli",
+      "about": "Med Klubben.",
+      "pageNumber": 545
+    },
+    {
+      "name": "Klubben",
+      "about": "Se Hustruli.",
+      "pageNumber": 545
+    },
+    {
+      "name": "Håland",
+      "otherNames": [
+        "Nore Håland",
+        "Søre Håland"
+      ],
+      "pageNumber": 574
+    },
+    {
+      "name": "Kvammen",
+      "pageNumber": 607
+    }
+  ]
+}
