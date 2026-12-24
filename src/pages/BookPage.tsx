@@ -5,7 +5,7 @@ import { bookLink, indexLink } from '../../shared/links.ts';
 import { formatPeriod } from '../../shared/periods.ts';
 import { type FarmMatch, searchFarms } from '../../shared/search.ts';
 import { compareNames, comparePages } from '../../shared/sorting.ts';
-import type { Farm, IndexBook } from '../../shared/types.ts';
+import type { Farm, IndexBook, Section } from '../../shared/types.ts';
 import { AccessNote } from '../components/AccessNote.tsx';
 import { ExternalLink } from '../components/ExternalLink.tsx';
 import { FarmParts } from '../components/FarmParts.tsx';
@@ -42,7 +42,7 @@ function BookDetails({ book }: { book: IndexBook }) {
     <>
       <h1>{book.title}</h1>
       <dl className="book-facts">
-        <Fact term="Område">{[book.area, region].filter(Boolean).join(', ') || undefined}</Fact>
+        <Fact term="Område">{[...new Set([book.area, region])].filter(Boolean).join(', ') || undefined}</Fact>
         <Fact term="Periode">{hidePeriod ? undefined : formatPeriod(book)}</Fact>
         <Fact term="Forfatter">{book.author}</Fact>
         <Fact term="Utgitt">{book.yearReleased}</Fact>
@@ -54,6 +54,7 @@ function BookDetails({ book }: { book: IndexBook }) {
       {full?.status === 'ready' && (
         <>
           {full.data.about && <p className="about">{full.data.about}</p>}
+          {full.data.sections && <Sections book={book} sections={full.data.sections} />}
           {(!book.kind || full.data.farms.length > 0) && <Farms book={book} farms={full.data.farms} />}
         </>
       )}
@@ -80,10 +81,25 @@ function BookLinks({ book }: { book: IndexBook }) {
       <ExternalLink href={link}>Åpne boka på nb.no</ExternalLink>
       {indexHref && (
         <ExternalLink href={indexHref}>
-          Åpne {book.kind === 'family' ? 'personregisteret' : 'gårdsregisteret'}, s. {book.indexPage}
+          Åpne {book.kind === 'family' ? 'registeret' : 'gårdsregisteret'}, s. {book.indexPage}
         </ExternalLink>
       )}
     </p>
+  );
+}
+
+function Sections({ book, sections }: { book: IndexBook; sections: Section[] }) {
+  const isFamily = book.kind === 'family';
+  return (
+    <section className="farms" aria-label={isFamily ? 'Slektsgreiner' : 'Deler av boka'}>
+      <ul className="card">
+        {sections.map((section, i) => (
+          <FarmRow key={i} book={book} farm={section}>
+            <FarmParts book={book} farm={section} label={isFamily ? 'Linjer' : 'Deler'} open />
+          </FarmRow>
+        ))}
+      </ul>
+    </section>
   );
 }
 

@@ -27,6 +27,9 @@ export interface Farm {
   rygh?: Rygh;
 }
 
+/** A main part of a book that is not divided by farms, such as one branch of a family. */
+export type Section = Pick<Farm, 'name' | 'about' | 'pageNumber' | 'pageOffsetOverride' | 'parts'>;
+
 export interface Book {
   id: string;
   title: string;
@@ -42,13 +45,15 @@ export interface Book {
   coverageNote?: string;
   indexPage?: number;
   indexPageOffsetOverride?: number;
-  /** Only missing while `farms` is empty. */
+  /** Only missing while `farms` is empty and there are no `sections`. */
   pageOffset?: number;
   available?: boolean;
   /** Readers must apply to nb.no for access. */
   restricted?: boolean;
   /** Only for books that are not about farms: a general history or biography, or one family. */
   kind?: 'history' | 'family';
+  /** Shown on the book page only, and never counted or found as farms. */
+  sections?: Section[];
   farms: Farm[];
 }
 
@@ -75,7 +80,7 @@ export interface Site {
 }
 
 /** Book metadata as stored in index.json. */
-export type IndexBook = Omit<Book, 'about' | 'farms'>;
+export type IndexBook = Omit<Book, 'about' | 'sections' | 'farms'>;
 
 /** What search results need to know about a farm. */
 export interface IndexFarm {

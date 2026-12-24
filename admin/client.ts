@@ -159,7 +159,7 @@ function connectOffsetHelp(form: HTMLFormElement) {
 
 function bookForm(original: Partial<Book>, save: (form: HTMLFormElement) => Promise<string>) {
   const form = formFrom('book-form');
-  const { farms: _farms, available, restricted, ...values } = original;
+  const { farms: _farms, sections: _sections, available, restricted, ...values } = original;
   fill(form, values);
   (field(form, 'available') as HTMLInputElement).checked = available !== false;
   (field(form, 'restricted') as HTMLInputElement).checked = restricted === true;

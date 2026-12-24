@@ -62,6 +62,8 @@ const bookA = 'books/test-a.json';
 test.each([
   ['wrong type', bookA, { farms: [{ name: 'Hauge', pageNumber: '10' }] }, 'farms[0].pageNumber: must be integer'],
   ['part without a page', bookA, { farms: [{ name: 'Hauge', parts: [{ label: 'Bnr. 1' }] }] }, 'farms[0].parts[0].pageNumber: is required'],
+  ['section without a page', bookA, { sections: [{ name: 'Greina' }] }, 'sections[0].pageNumber: is required'],
+  ['sections without a page offset', bookA, { farms: [], sections: [{ name: 'Greina', pageNumber: 1 }], pageOffset: undefined }, 'pageOffset: is required'],
   ['missing field', bookA, { pageOffset: undefined }, 'pageOffset: is required'],
   ['unknown field', bookA, { titel: 'x' }, 'titel: unknown field'],
   ['query string in nbUrl', bookA, { nbUrl: 'https://www.nb.no/items/A?page=1' }, 'nbUrl: '],
@@ -112,6 +114,16 @@ test('parts of a farm are in the book, but not in the index', () => {
   buildData(data, out);
   expect(readJson(join(out, bookA)).farms[0].parts).toEqual(parts);
   expect(readJson(join(out, 'index.json')).farms[0]).not.toHaveProperty('parts');
+});
+
+test('sections are in the book, but not in the index or among the farms', () => {
+  const sections = [{ name: 'Greina', pageNumber: 11, parts: [{ label: 'Linja', pageNumber: 13 }] }];
+  change(bookA, { farms: [], sections });
+  buildData(data, out);
+  expect(readJson(join(out, bookA)).sections).toEqual(sections);
+  const index = readJson(join(out, 'index.json'));
+  expect(index.books[0]).not.toHaveProperty('sections');
+  expect(index.farms.some(({ name }: { name: string }) => name === 'Greina')).toBe(false);
 });
 
 test('the kind of a book is in the index', () => {

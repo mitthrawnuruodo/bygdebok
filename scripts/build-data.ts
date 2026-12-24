@@ -41,7 +41,7 @@ function readBooks(dir: string, errors: string[]): Book[] {
   });
 }
 
-function toIndexBook({ about: _about, farms: _farms, ...metadata }: Book): IndexBook {
+function toIndexBook({ about: _about, sections: _sections, farms: _farms, ...metadata }: Book): IndexBook {
   return metadata;
 }
 

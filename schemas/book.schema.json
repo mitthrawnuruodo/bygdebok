@@ -4,7 +4,10 @@
   "type": "object",
   "additionalProperties": false,
   "required": ["id", "title", "nbUrl", "farms"],
-  "if": { "properties": { "farms": { "type": "array", "maxItems": 0 } } },
+  "if": {
+    "properties": { "farms": { "type": "array", "maxItems": 0 } },
+    "not": { "required": ["sections"] }
+  },
   "else": { "required": ["pageOffset"] },
   "properties": {
     "id": {
@@ -45,7 +48,7 @@
       "$ref": "#/definitions/text"
     },
     "indexPage": {
-      "description": "Printed page number of the book's farm index",
+      "description": "Printed page number of the book's farm index, or of the index of persons or family lines in a family book",
       "type": "integer",
       "minimum": 1
     },
@@ -68,6 +71,12 @@
     "kind": {
       "description": "Only for books that are not about farms: \"history\" for a general history or a biography, \"family\" for a book about one family. Lists then leave out the period and the number of farms",
       "enum": ["history", "family"]
+    },
+    "sections": {
+      "description": "Main parts of a book that is not divided by farms, such as the branches of a family. Shown on the book page only",
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/definitions/section" }
     },
     "farms": {
       "type": "array",
@@ -108,6 +117,30 @@
           "items": { "$ref": "#/definitions/part" }
         },
         "rygh": { "$ref": "#/definitions/rygh" }
+      }
+    },
+    "section": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "pageNumber"],
+      "properties": {
+        "name": { "description": "As spelled in this book", "$ref": "#/definitions/text" },
+        "about": { "description": "Our own text", "$ref": "#/definitions/text" },
+        "pageNumber": {
+          "description": "Printed page number, not the web page number",
+          "type": "integer",
+          "minimum": 1
+        },
+        "pageOffsetOverride": {
+          "description": "Only where the book's offset does not apply",
+          "type": "integer"
+        },
+        "parts": {
+          "description": "Places inside the section, such as each family line",
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/definitions/part" }
+        }
       }
     },
     "part": {

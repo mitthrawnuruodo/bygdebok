@@ -1,0 +1,87 @@
+{
+  "id": "miltzow",
+  "title": "Miltzow-ætti paa Voss",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2011092608072",
+  "area": "Voss",
+  "kind": "family",
+  "author": "Arnfinn Finne",
+  "about": "Slektsbok, ordnet etter slektslinjer og ikke etter gårder. Uppigardslina, N'igardslina, Lydvalina og Ringheimslina er deler av Finneslina. Den skannede utgaven er et faksimileopptrykk fra 1977.",
+  "yearReleased": 1926,
+  "pageOffset": 1,
+  "indexPage": 259,
+  "sections": [
+    {
+      "name": "Finnesgreini",
+      "pageNumber": 11,
+      "parts": [
+        {
+          "label": "Finneslina",
+          "pageNumber": 13
+        },
+        {
+          "label": "Uppigardslina",
+          "pageNumber": 14
+        },
+        {
+          "label": "N'igardslina",
+          "pageNumber": 25
+        },
+        {
+          "label": "Lydvalina",
+          "pageNumber": 50
+        },
+        {
+          "label": "Ringheimslina",
+          "pageNumber": 90
+        },
+        {
+          "label": "Mosefinnslina",
+          "pageNumber": 96
+        },
+        {
+          "label": "Fennalina",
+          "pageNumber": 123
+        },
+        {
+          "label": "Rokslina",
+          "pageNumber": 127
+        },
+        {
+          "label": "Fjos'lina",
+          "pageNumber": 157
+        },
+        {
+          "label": "Bøjarlina",
+          "pageNumber": 163
+        }
+      ]
+    },
+    {
+      "name": "Raudstadgreini",
+      "pageNumber": 174,
+      "parts": [
+        {
+          "label": "Trænslina",
+          "pageNumber": 175
+        },
+        {
+          "label": "Jeraldslina",
+          "pageNumber": 184
+        },
+        {
+          "label": "Eideslina",
+          "pageNumber": 189
+        },
+        {
+          "label": "Sæveslina",
+          "pageNumber": 191
+        },
+        {
+          "label": "Raudstadlina",
+          "pageNumber": 224
+        }
+      ]
+    }
+  ],
+  "farms": []
+}
