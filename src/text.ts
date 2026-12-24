@@ -24,13 +24,15 @@ export const countNames = (n: number) => `${n} navn`;
 
 export const searchPath = (query: string) => `/sok?${new URLSearchParams({ q: query })}`;
 
+const hasPeriod = ({ coverageFrom, coverageTo, coverageNote }: IndexBook): boolean =>
+  coverageFrom != null || coverageTo != null || Boolean(coverageNote);
+
 /** "Bygdebok A. Område: Os. Periode: 1700-1900. 86 gårder.", leaving out what is missing. */
 export function describeBook(book: IndexBook, farmCount: number): string {
-  const hasPeriod = book.coverageFrom != null || book.coverageTo != null || book.coverageNote;
   return [
     book.title,
     book.area && `Område: ${book.area}`,
-    hasPeriod && `Periode: ${formatShortPeriod(book)}`,
+    hasPeriod(book) && `Periode: ${formatShortPeriod(book)}`,
     farmCount > 0 && countFarms(farmCount),
   ].filter(Boolean).map((part) => `${part}.`).join(' ');
 }
@@ -38,3 +40,11 @@ export function describeBook(book: IndexBook, farmCount: number): string {
 /** "Os, 1700-1900", leaving out an unknown area. */
 export const areaAndPeriod = (book: IndexBook) =>
   [book.area, formatShortPeriod(book)].filter(Boolean).join(', ');
+
+/** The line under a title in the book lists. An unknown period is left out while there are no farms. */
+export function summariseBook(book: IndexBook, farmCount: number, hideArea: boolean): string {
+  const showPeriod = farmCount > 0 || hasPeriod(book);
+  const facts = [!hideArea && book.area, showPeriod && formatShortPeriod(book)].filter(Boolean).join(', ');
+  const farms = farmCount > 0 ? countFarms(farmCount) : 'Gårdene er ikke registrert ennå';
+  return [facts, farms].filter(Boolean).join(' - ');
+}

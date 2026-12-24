@@ -135,6 +135,8 @@ Books are scanned with extra pages, so printed and web page numbers differ:
 - Both missing means unknown, not "all periods". Show "Periode ikke registrert".
 - Lists show only the years. `coverageNote` is shown on the book page, and in lists only when there
   are no years.
+- A book without farms yet says "Gårdene er ikke registrert ennå" in lists, instead of a number, and
+  leaves out an unknown period. Its own page has no list of farms, so `about` should say why.
 - Filter "Før 1800": `coverageFrom` is missing or below 1800. Filter "Etter 1800":
   `coverageTo` is missing or above 1800. A book spanning 1800 appears in both, and so does a
   book with an unknown period, so that nothing is silently hidden.

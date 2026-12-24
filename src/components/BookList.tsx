@@ -1,9 +1,8 @@
 import { useMemo } from 'react';
 import { Link } from 'react-router';
-import { formatShortPeriod } from '../../shared/periods.ts';
 import type { IndexBook } from '../../shared/types.ts';
 import { useIndex } from '../store.ts';
-import { areaAndPeriod, countFarms } from '../text.ts';
+import { summariseBook } from '../text.ts';
 import { AccessNote } from './AccessNote.tsx';
 
 interface Props {
@@ -39,9 +38,5 @@ function BookMeta({ book, farmCount, hideArea }: { book: IndexBook; farmCount: n
     const text = book.area ?? (book.kind === 'family' ? 'Slektsbok' : undefined);
     return hideArea || !text ? null : <p className="meta">{text}</p>;
   }
-  return (
-    <p className="meta">
-      {hideArea ? formatShortPeriod(book) : areaAndPeriod(book)} - {countFarms(farmCount)}
-    </p>
-  );
+  return <p className="meta">{summariseBook(book, farmCount, hideArea)}</p>;
 }

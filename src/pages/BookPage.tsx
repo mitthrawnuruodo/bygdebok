@@ -55,7 +55,7 @@ function BookDetails({ book }: { book: IndexBook }) {
         <>
           {full.data.about && <p className="about">{full.data.about}</p>}
           {full.data.sections && <Sections book={book} sections={full.data.sections} />}
-          {(!book.kind || full.data.farms.length > 0) && <Farms book={book} farms={full.data.farms} />}
+          {full.data.farms.length > 0 && <Farms book={book} farms={full.data.farms} />}
         </>
       )}
     </>
