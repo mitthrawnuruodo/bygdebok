@@ -1,0 +1,152 @@
+{
+  "id": "ulvik-2",
+  "title": "Ulvik 2: Gards- og ættesoga. Syse-Vallavik",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2011102608052",
+  "area": "Ulvik",
+  "author": "Olav Kolltveit, Johannes Kvestad og Torbjørn Dyrvik",
+  "about": "Gårdene med gårdsnummer 51-81. Gårdsnummer 32-50 står i bind 1. Ættesoga bygger i hovedsak på Ættar-bok for Ulvik av Aam. K. Bu.",
+  "yearReleased": 1987,
+  "coverageFrom": 1600,
+  "coverageTo": 1985,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 3,
+  "indexPage": 5,
+  "farms": [
+    {
+      "name": "Syse",
+      "pageNumber": 9
+    },
+    {
+      "name": "Øvre Hakestad",
+      "pageNumber": 30
+    },
+    {
+      "name": "Nedre Hakestad",
+      "pageNumber": 76
+    },
+    {
+      "name": "Ljono",
+      "pageNumber": 124
+    },
+    {
+      "name": "Oppheim",
+      "pageNumber": 152
+    },
+    {
+      "name": "Langvasstølen",
+      "pageNumber": 175
+    },
+    {
+      "name": "Vestrheim",
+      "pageNumber": 177
+    },
+    {
+      "name": "Aurdal",
+      "pageNumber": 193
+    },
+    {
+      "name": "Solbjørgo",
+      "otherNames": [
+        "Solberg"
+      ],
+      "pageNumber": 209
+    },
+    {
+      "name": "Litle Bergo",
+      "pageNumber": 215
+    },
+    {
+      "name": "Midt Bergo",
+      "pageNumber": 215
+    },
+    {
+      "name": "Store Bergo",
+      "pageNumber": 215
+    },
+    {
+      "name": "Byrse",
+      "otherNames": [
+        "Børsheim"
+      ],
+      "pageNumber": 232
+    },
+    {
+      "name": "Lindebrekke",
+      "pageNumber": 248
+    },
+    {
+      "name": "Undeland",
+      "otherNames": [
+        "Audneland"
+      ],
+      "pageNumber": 261
+    },
+    {
+      "name": "Sponheim",
+      "pageNumber": 274
+    },
+    {
+      "name": "Hjelmevoll",
+      "pageNumber": 308
+    },
+    {
+      "name": "Hydle",
+      "pageNumber": 322
+    },
+    {
+      "name": "Skeie",
+      "pageNumber": 341
+    },
+    {
+      "name": "Vambheim",
+      "pageNumber": 363
+    },
+    {
+      "name": "Lisebrekke",
+      "pageNumber": 391
+    },
+    {
+      "name": "Kyrkjeteigen",
+      "pageNumber": 396
+    },
+    {
+      "name": "Fryste",
+      "otherNames": [
+        "Frøystein"
+      ],
+      "pageNumber": 397
+    },
+    {
+      "name": "Indre Tveito",
+      "pageNumber": 412
+    },
+    {
+      "name": "Ytre Tveito",
+      "pageNumber": 412
+    },
+    {
+      "name": "Hetlenes",
+      "pageNumber": 430
+    },
+    {
+      "name": "Åsheim",
+      "pageNumber": 433
+    },
+    {
+      "name": "Nesheim",
+      "pageNumber": 443
+    },
+    {
+      "name": "Vangen",
+      "pageNumber": 455
+    },
+    {
+      "name": "Hallanger",
+      "pageNumber": 463
+    },
+    {
+      "name": "Vallavik",
+      "pageNumber": 494
+    }
+  ]
+}

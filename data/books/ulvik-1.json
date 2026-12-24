@@ -1,0 +1,95 @@
+{
+  "id": "ulvik-1",
+  "title": "Ulvik 1: Gards- og ættesoga",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2012080925001",
+  "area": "Ulvik",
+  "author": "Olav Kolltveit, Johannes Kvestad og Torbjørn Dyrvik",
+  "about": "Første del av boka er bygdehistorie. Gårdene står fra s. 235 og har gårdsnummer 32-50. Resten står i bind 2. Ættesoga bygger i hovedsak på Ættar-bok for Ulvik av Aam. K. Bu.",
+  "yearReleased": 1987,
+  "coverageFrom": 1600,
+  "coverageTo": 1985,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 3,
+  "indexPage": 5,
+  "farms": [
+    {
+      "name": "Bagnsnes",
+      "otherNames": [
+        "Brunen"
+      ],
+      "pageNumber": 235
+    },
+    {
+      "name": "Bolstad",
+      "pageNumber": 239
+    },
+    {
+      "name": "Bagne",
+      "pageNumber": 250
+    },
+    {
+      "name": "Holkasvik",
+      "pageNumber": 267
+    },
+    {
+      "name": "Sygnestveit",
+      "pageNumber": 277
+    },
+    {
+      "name": "Osa",
+      "pageNumber": 285
+    },
+    {
+      "name": "Osa-Finse",
+      "pageNumber": 314
+    },
+    {
+      "name": "Sævartveit",
+      "pageNumber": 316
+    },
+    {
+      "name": "Rondestveit",
+      "pageNumber": 329
+    },
+    {
+      "name": "Vattatveit",
+      "pageNumber": 341
+    },
+    {
+      "name": "Viknes",
+      "pageNumber": 346
+    },
+    {
+      "name": "Hjeltnes",
+      "pageNumber": 364
+    },
+    {
+      "name": "Holmen",
+      "pageNumber": 386
+    },
+    {
+      "name": "Kvåle",
+      "pageNumber": 392
+    },
+    {
+      "name": "Håheim",
+      "pageNumber": 406
+    },
+    {
+      "name": "Øydvin",
+      "pageNumber": 435
+    },
+    {
+      "name": "Torblå",
+      "pageNumber": 454
+    },
+    {
+      "name": "Nedre Lekve",
+      "pageNumber": 484
+    },
+    {
+      "name": "Øvre Lekve",
+      "pageNumber": 509
+    }
+  ]
+}
