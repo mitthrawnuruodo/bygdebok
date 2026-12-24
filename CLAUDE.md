@@ -333,12 +333,19 @@ It edits the files in `data/`; publishing is still a git commit and push by hand
 
 **Now: Vercel.** Import the GitHub repo; Vercel builds on every push to `main`. Build command
 `npm run build`, output `dist`. No environment variables. `vercel.json`, so that reloading
-`/bok/os-3` works:
+`/bok/os-3` works, and so that browsers keep the files in `assets/`, whose names change with their
+content. A missing file there must give 404, not `index.html`, or browsers would keep the wrong answer:
 
 ```json
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+  "rewrites": [{ "source": "/((?!assets/).*)", "destination": "/index.html" }],
+  "headers": [
+    {
+      "source": "/assets/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+    }
+  ]
 }
 ```
 
