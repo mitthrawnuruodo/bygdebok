@@ -1,8 +1,9 @@
-import { useEffect, useMemo, useRef } from 'react';
+import { Fragment, useEffect, useMemo, useRef } from 'react';
 import { Link, useLocation, useNavigate, useSearchParams } from 'react-router';
 import { type BookResult, exactFirst, searchBooks } from '../../shared/results.ts';
 import { aliasSpellings } from '../../shared/search.ts';
 import { comparePeriods, compareTitles } from '../../shared/sorting.ts';
+import { suggestNames } from '../../shared/suggestions.ts';
 import { AccessNote } from '../components/AccessNote.tsx';
 import { FarmRow } from '../components/FarmRow.tsx';
 import { type Option, OptionLinks } from '../components/OptionLinks.tsx';
@@ -31,6 +32,11 @@ export function SearchPage() {
     .filter(({ book }) => inPeriod(book, period))
     .sort(exactFirst(compare));
   const hits = results.reduce((sum, { matches }) => sum + matches.length, 0);
+  // Only when the search itself finds nothing, not when the period filter hides the hits
+  const suggestions = useMemo(
+    () => (allResults.length === 0 ? suggestNames(query, index.farms) : []),
+    [allResults, query, index],
+  );
   const spellings = aliasSpellings(query, index.aliasGroups);
   useTitle(query ? `Søk: ${query}` : 'Søk');
 
@@ -47,6 +53,7 @@ export function SearchPage() {
       <div className="count" aria-live="polite">
         {!query && <p>Skriv inn et gårdsnavn for å søke.</p>}
         {query && hits === 0 && <p>Ingen treff.</p>}
+        {suggestions.length > 0 && <Suggestions names={suggestions} />}
         {hits > 0 && <p>{countHits(hits)} i {countBooks(results.length)}</p>}
         {query && spellings.length > 0 && <p>Søket tar også med {spellings.join(', ')}.</p>}
       </div>
@@ -55,6 +62,21 @@ export function SearchPage() {
       )}
       <ResultGroups results={results} query={query} />
     </>
+  );
+}
+
+/** "Mente du Østhus, Østhusneset eller Østhusvik?", each name linking to its own search. */
+function Suggestions({ names }: { names: string[] }) {
+  return (
+    <p>
+      Mente du{' '}
+      {names.map((name, i) => (
+        <Fragment key={name}>
+          {i > 0 && (i === names.length - 1 ? ' eller ' : ', ')}
+          <Link className="action-link" to={searchPath(name)}>{name}</Link>
+        </Fragment>
+      ))}?
+    </p>
   );
 }
 

@@ -147,6 +147,7 @@ Books are scanned with extra pages, so printed and web page numbers differ:
 - Sort with `new Intl.Collator('nb')`, never plain `.sort()`. This gives Z, Æ, Ø, Å and also
   sorts "Aa" as "Å", so Aarvik is listed under Å.
 - æ, ø and å are separate letters: never fold them to a and o. "Ostby" must not find Østby.
+  It may only suggest it, see "Suggestions" under Search.
 - "aa" and "å" are equal in search. Normalise to NFC, since pasted text may hold å as two
   code points. Folding is for comparison only; always display the original spelling.
 
@@ -200,6 +201,12 @@ whole words only, are labelled like an alias, and do not need to be listed in `a
   the sort order. Within a book, names that are just what was typed go before those that hold it.
 - Highlight the whole matching word. Do not map character positions from folded text back to
   the original, because folding changes the length.
+- **Suggestions:** only when a search finds nothing at all, compare once more with ø, ö, oe and o
+  as equal, æ, ä and ae as equal to both a and e, and å, aa and a as equal, in both the query and
+  the names. This does not make a and e equal to each other. Never show these as hits. Suggest up
+  to five names, "Mente du Østhus?", each linking to an ordinary search: whole words first, then
+  the most common names. This is in `shared/suggestions.ts`, and nothing is added to
+  `aliases.json` for it.
 
 ## Pages
 
@@ -220,7 +227,7 @@ whole words only, are labelled like an alias, and do not need to be listed in `a
 - **Search results:** "23 treff i 9 bøker" and the spellings included through aliases. Group
   by book; each group header has title, area, period and number of hits. Each row has farm
   name, label, `about`, "s. 687" and "Åpne på nb.no". Sort groups by title or period. Show 10 books,
-  then "Vis flere bøker". This must stay readable for a name found in most of 100 books.
+  then "Vis flere bøker". No hits may give suggestions. This must stay readable for a name found in most of 100 books.
 - **Letters:** A to Å, 29 letters; letters without farms are disabled. Each name appears
   once, with its alias spellings and number of books, linking to its search results. Use the
   collator to compare first letters, so that "Aa" belongs under Å.
