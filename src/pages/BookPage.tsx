@@ -3,7 +3,7 @@ import { useParams, useSearchParams } from 'react-router';
 import { regionOf } from '../../shared/areas.ts';
 import { bookLink, indexLink } from '../../shared/links.ts';
 import { formatPeriod } from '../../shared/periods.ts';
-import { type FarmMatch, searchFarms } from '../../shared/search.ts';
+import { type FarmMatch, placesOf, searchFarms } from '../../shared/search.ts';
 import { compareNames, comparePages } from '../../shared/sorting.ts';
 import type { Farm, IndexBook, Section } from '../../shared/types.ts';
 import { AccessNote } from '../components/AccessNote.tsx';
@@ -107,7 +107,7 @@ function Farms({ book, farms }: { book: IndexBook; farms: Farm[] }) {
   const { aliasGroups } = useIndex();
   const [params] = useSearchParams();
   const filter = params.get('filter')?.trim() ?? '';
-  const searchable = farms.map((farm) => ({ ...farm, ryghForms: farm.rygh?.forms }));
+  const searchable = farms.map((farm) => ({ ...farm, ryghForms: farm.rygh?.forms, places: placesOf(farm) }));
 
   const matches: Omit<FarmMatch<Farm>, 'exact'>[] = filter
     ? searchFarms(filter, searchable, aliasGroups)
@@ -128,8 +128,8 @@ function Farms({ book, farms }: { book: IndexBook; farms: Farm[] }) {
       <p className="count" aria-live="polite">{count}</p>
       {matches.length > 0 && (
         <ul className="card">
-          {matches.map(({ farm, kind, form }, i) => (
-            <FarmRow key={i} book={book} farm={farm} query={filter} match={{ kind, form }}>
+          {matches.map(({ farm, kind, form, places }, i) => (
+            <FarmRow key={i} book={book} farm={farm} query={filter} match={{ kind, form, places }}>
               {farm.otherNames && farm.otherNames.length > 0 && (
                 <p className="other-names">Også skrevet <i>{farm.otherNames.join(', ')}</i></p>
               )}

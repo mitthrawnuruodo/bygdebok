@@ -422,7 +422,7 @@ section > .label {
 }
 
 .card li + li,
-.result ul {
+.result > ul {
   border-top: 1px solid var(--border);
 }
 
@@ -604,6 +604,15 @@ p.farm-name {
   justify-content: space-between;
   gap: 0.75rem;
   min-height: 2.75rem;
+}
+
+.card .farm-places li {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-height: 2.75rem;
+  padding: 0;
+  border: 0;
 }
 
 .about {

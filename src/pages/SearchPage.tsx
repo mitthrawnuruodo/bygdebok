@@ -133,8 +133,8 @@ function ResultGroup({ book, matches, query }: BookResult & { query: string }) {
         <span className="meta">{countHits(matches.length)}</span>
       </header>
       <ul>
-        {matches.map(({ farm, kind, form }, i) => (
-          <FarmRow key={i} book={book} farm={farm} query={query} match={{ kind, form }} />
+        {matches.map(({ farm, kind, form, places }, i) => (
+          <FarmRow key={i} book={book} farm={farm} query={query} match={{ kind, form, places }} />
         ))}
       </ul>
     </section>

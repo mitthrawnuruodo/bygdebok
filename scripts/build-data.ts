@@ -2,6 +2,7 @@ import { mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'nod
 import { basename, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { lettersInUse } from '../shared/letters.ts';
+import { placesOf } from '../shared/search.ts';
 import type { Aliases, Book, IndexBook, IndexFarm, Site, SiteIndex } from '../shared/types.ts';
 import { validateAliases, validateBook, validateSite } from './validate.ts';
 
@@ -52,6 +53,7 @@ function toIndexFarms(book: Book): IndexFarm[] {
     otherNames: farm.otherNames,
     about: farm.about,
     ryghForms: farm.rygh?.forms,
+    places: placesOf(farm),
     pageNumber: farm.pageNumber,
     pageOffsetOverride: farm.pageOffsetOverride,
   }));

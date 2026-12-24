@@ -22,7 +22,7 @@ export interface Farm {
   about?: string;
   pageNumber?: number;
   pageOffsetOverride?: number;
-  /** Shown on the book page only. */
+  /** Shown folded on the book page. Those with a place name are also found by search. */
   parts?: FarmPart[];
   rygh?: Rygh;
 }
@@ -89,6 +89,8 @@ export interface IndexFarm {
   otherNames?: string[];
   about?: string;
   ryghForms?: RyghForm[];
+  /** The parts that are named places, see placesOf. */
+  places?: FarmPart[];
   pageNumber?: number;
   pageOffsetOverride?: number;
 }

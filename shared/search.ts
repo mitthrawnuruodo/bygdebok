@@ -1,5 +1,5 @@
 import { compareNames } from './sorting.ts';
-import type { AliasGroups, IndexFarm } from './types.ts';
+import type { AliasGroups, Farm, FarmPart, IndexFarm } from './types.ts';
 
 /** For comparison only. Always display the original spelling. */
 export const fold = (s: string): string =>
@@ -83,28 +83,41 @@ export function aliasSpellings(query: string, groups: AliasGroups): string[] {
     !typed.some((word) => fold(spelling).startsWith(word)));
 }
 
-export type MatchKind = 'name' | 'other' | 'alias' | 'rygh';
+/** Labels that say what a part is about, and are not names of places. */
+const GENERIC_LABEL =
+  /^(bnr\.|brukere|eiere|husmenn|husmannsplassar|oppsitjarar|også omtalt|personlege kapellanar|skulehuset|sokneprestar|tilsette)(?=\s|$)/i;
+
+/** The parts of a farm that search can find: named places, but not "Husmenn" or "Bnr. 1". */
+export function placesOf({ parts }: Pick<Farm, 'parts'>): FarmPart[] | undefined {
+  const places = parts?.filter(({ label }) => !GENERIC_LABEL.test(label));
+  return places?.length ? places : undefined;
+}
+
+export type MatchKind = 'name' | 'other' | 'alias' | 'rygh' | 'place';
 
 export const matchLabels: Record<MatchKind, string | null> = {
   name: null,
   other: 'Annen navneform',
   alias: 'Lignende skrivemåte',
   rygh: 'Historisk form (Rygh)',
+  place: 'Sted under gården',
 };
 
-type SearchableFarm = Pick<IndexFarm, 'name' | 'otherNames' | 'ryghForms'>;
+type SearchableFarm = Pick<IndexFarm, 'name' | 'otherNames' | 'ryghForms' | 'places'>;
 
 export interface FarmMatch<T> {
   farm: T;
   kind: MatchKind;
   /** The spelling that matched, which may differ from the farm's name. */
   form: string;
-  /** The words typed are whole words in one of the farm's names, as Hauge is in Nedre Hauge. */
+  /** All the places that matched, only where nothing about the farm itself did. */
+  places?: FarmPart[];
+  /** The words typed are whole words in one of the names, as Hauge is in Nedre Hauge. */
   exact: boolean;
 }
 
 /**
- * Tests the name, then other names, then Rygh forms. The first match counts, but a name that
+ * Tests the name, then other names, Rygh forms and places. The first match counts, but a name that
  * holds what was typed goes before one found through an alias. An alias is a spelling shared by
  * all books, and says nothing about how this farm was written, so it has a label of its own.
  */
@@ -120,12 +133,15 @@ function matchFarm<T extends SearchableFarm>(
   const alias = [farm.name, ...others].find(matches);
   if (alias !== undefined) return { farm, kind: 'alias', form: alias };
   const rygh = farm.ryghForms?.find(({ form }) => matches(form));
-  return rygh ? { farm, kind: 'rygh', form: rygh.form } : null;
+  if (rygh) return { farm, kind: 'rygh', form: rygh.form };
+  const places = farm.places?.filter(({ label }) => matches(label)) ?? [];
+  return places.length > 0 ? { farm, kind: 'place', form: places[0].label, places } : null;
 }
 
 /**
  * Matching farms, each listed once: first the names that are just what was typed, then those that
- * hold it as whole words, then the rest. Each part is sorted by name.
+ * hold it as whole words, then the rest. Each part is sorted by name, with farms found only by a
+ * place last.
  */
 export function searchFarms<T extends SearchableFarm>(
   query: string,
@@ -140,10 +156,13 @@ export function searchFarms<T extends SearchableFarm>(
   return farms
     .flatMap((farm) => {
       const match = matchFarm(farm, matchesDirectly, matches);
-      return match ? [{ ...match, exact: [farm.name, ...farm.otherNames ?? []].some(holdsWords) }] : [];
+      if (!match) return [];
+      const places = match.places?.map(({ label }) => label) ?? [];
+      return [{ ...match, exact: [farm.name, ...farm.otherNames ?? [], ...places].some(holdsWords) }];
     })
     .sort((a, b) =>
       different(a.farm) - different(b.farm)
       || Number(b.exact) - Number(a.exact)
+      || Number(a.kind === 'place') - Number(b.kind === 'place')
       || compareNames(a.farm.name, b.farm.name));
 }

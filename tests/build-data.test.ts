@@ -111,12 +111,15 @@ test('a restricted book is marked in the index', () => {
   expect(readJson(join(out, 'index.json')).books[0].restricted).toBe(true);
 });
 
-test('parts of a farm are in the book, but not in the index', () => {
-  const parts = [{ label: 'Bnr. 1', pageNumber: 12 }];
+test('all parts of a farm are in the book, but only named places in the index', () => {
+  const place = { label: 'Haugsneset', pageNumber: 14 };
+  const parts = [{ label: 'Bnr. 1', pageNumber: 12 }, place];
   change(bookA, { farms: [{ name: 'Hauge', pageNumber: 10, parts }] });
   buildData(data, out);
   expect(readJson(join(out, bookA)).farms[0].parts).toEqual(parts);
-  expect(readJson(join(out, 'index.json')).farms[0]).not.toHaveProperty('parts');
+  const [farm] = readJson(join(out, 'index.json')).farms;
+  expect(farm).not.toHaveProperty('parts');
+  expect(farm.places).toEqual([place]);
 });
 
 test('sections are in the book, but not in the index or among the farms', () => {

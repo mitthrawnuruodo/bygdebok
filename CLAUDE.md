@@ -46,6 +46,7 @@ vercel.json
 
 - `public/generated/index.json`: site settings, alias groups, letters in use, all book metadata except
   `about` and `sections`, and for each farm its book id, `name`, `otherNames`, `about`, Rygh forms and page data.
+  Named places among the `parts` are there too, as `places`.
   This is everything search results need, including what it takes to build links.
 - `public/generated/books/<id>.json`: the full book, fetched only when that book is opened.
 
@@ -87,7 +88,7 @@ Farm. Only `name` is required.
 | `about` | string | Our own text |
 | `pageNumber` | integer | Printed page number, not the web page number |
 | `pageOffsetOverride` | integer | Only where the book's offset does not apply |
-| `parts` | array | Optional: `[{ "label": "Bnr. 1", "pageNumber": 229 }]`, places inside a long chapter. May have `pageOffsetOverride`. Shown folded on the book page only, never in search |
+| `parts` | array | Optional: `[{ "label": "Bnr. 1", "pageNumber": 229 }]`, places inside a long chapter. May have `pageOffsetOverride`. Shown folded on the book page. Named places are found by search, but not labels such as "Husmenn" and "Bnr. 1" |
 | `rygh` | object | Optional: `ref`, `url`, `forms: [{ "form": string, "year"?: integer }]` |
 
 First real book (these are the only confirmed facts):
@@ -217,10 +218,12 @@ whole words only, are labelled like an alias, and do not need to be listed in `a
 | Å | Å, Aa, Åse | |
 | empty or spaces | nothing | |
 
-- Test each farm's `name`, then `otherNames`, then Rygh forms. A farm appears once, labelled
+- Test each farm's `name`, then `otherNames`, then Rygh forms, then named places in `parts`. A farm appears once, labelled
   by the first that matched: no label for a direct name match, "Annen navneform" for
   another name in the book, "Lignende skrivemåte" for an alias, "Historisk form (Rygh)" for a
-  Rygh form.
+  Rygh form, "Sted under gården" for places, each listed with a link to its own page. Labels that
+  are not place names are left out by `placesOf` in `shared/search.ts`; add new ones there. Places
+  are not farms: they are not counted as such, and not in the letter pages or suggestions.
 - Allow one-letter queries, since farms called Å exist. Exact matches come
   first: books where a name holds what was typed as whole words go before the other books, whatever
   the sort order. Within a book, names that are just what was typed go before those that hold it.

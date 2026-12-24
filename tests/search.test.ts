@@ -1,7 +1,7 @@
 import { expect, test } from 'vitest';
 import aliases from '../data/aliases.json';
 import {
-  aliasSpellings, matchesName, matchLabels, searchFarms, splitMatches,
+  aliasSpellings, matchesName, matchLabels, placesOf, searchFarms, splitMatches,
 } from '../shared/search.ts';
 
 const { groups } = aliases;
@@ -56,6 +56,7 @@ test('label texts', () => {
     other: 'Annen navneform',
     alias: 'Lignende skrivemåte',
     rygh: 'Historisk form (Rygh)',
+    place: 'Sted under gården',
   });
 });
 
@@ -104,4 +105,30 @@ test('lists the spellings included through aliases', () => {
 test('a comma does not get in the way', () => {
   expect(matchesName('Haugland, Indre', 'Indre Haugland', groups)).toBe(true);
   expect(matchesName('Hauge', 'Haug, Øvre', groups)).toBe(true);
+});
+
+test('places are parts with a name of their own', () => {
+  const labels = ['Bnr. 1', 'Bnr. 22-462, eierliste', 'Eiere', 'Brukere før 1700', 'Husmenn',
+    'Husmannsplassar', 'Også omtalt', 'Husbakken', 'Brukarhaugen'];
+  const parts = labels.map((label) => ({ label, pageNumber: 1 }));
+  expect(placesOf({ parts })?.map(({ label }) => label)).toEqual(['Husbakken', 'Brukarhaugen']);
+  expect(placesOf({ parts: parts.slice(0, 3) })).toBeUndefined();
+  expect(placesOf({})).toBeUndefined();
+});
+
+test('a farm is found by its places only when nothing else about it matches', () => {
+  const place = (label: string) => ({ label, pageNumber: 5 });
+  const farms = [
+    { name: 'Berg', places: [place('Indre Hagen'), place('Neset'), place('Ytre Hagen')] },
+    { name: 'Hagen', places: [place('Hagen')] },
+    { name: 'Nedre Hagen' },
+    { name: 'Dal', places: [place('Hagenes')] },
+  ];
+  expect(searchFarms('Hagen', farms, []).map(({ farm, kind, places, exact }) =>
+    [farm.name, kind, places?.map(({ label }) => label), exact])).toEqual([
+    ['Hagen', 'name', undefined, true],
+    ['Nedre Hagen', 'name', undefined, true],
+    ['Berg', 'place', ['Indre Hagen', 'Ytre Hagen'], true],
+    ['Dal', 'place', ['Hagenes'], false],
+  ]);
 });
