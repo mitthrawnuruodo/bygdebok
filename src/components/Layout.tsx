@@ -2,6 +2,7 @@ import { useEffect, useRef } from 'react';
 import {
   Link, NavLink, Outlet, ScrollRestoration, useLocation, useNavigationType,
 } from 'react-router';
+import { siteName } from '../../data/site.json';
 import { useStore } from '../store.ts';
 import { ERROR_SUBJECT, mailLink } from '../text.ts';
 import { ExternalLink } from './ExternalLink.tsx';
@@ -38,7 +39,8 @@ export function Layout() {
       <a className="skip-link" href="#innhold">Hopp til innholdet</a>
       <header className="site-header">
         <div className="column">
-          <Link className="site-name" to="/">{data?.site.siteName ?? 'Forside'}</Link>
+          {/* Known from the start, since a name that arrives later would move the page */}
+          <Link className="site-name" to="/">{siteName}</Link>
           <nav aria-label="Hovedmeny">
             <NavLink to="/om">Om</NavLink>
             <Link
@@ -53,7 +55,7 @@ export function Layout() {
       </header>
       <main id="innhold" className="column" ref={main} tabIndex={-1}>
         {data && <Outlet />}
-        {index?.status === 'loading' && <Loading />}
+        {(!index || index.status === 'loading') && <Loading />}
         {index?.status === 'error' && <LoadError onRetry={loadIndex} />}
       </main>
       <footer className="site-footer">

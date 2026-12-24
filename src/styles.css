@@ -444,6 +444,11 @@ section > .label {
   padding-left: 1.5rem;
 }
 
+/* Keeps the footer below the screen, so that it does not jump when the content arrives */
+.loading {
+  min-height: 100vh;
+}
+
 /* Where the region links lead */
 h2[id] {
   scroll-margin-top: 1rem;
