@@ -1,5 +1,5 @@
 import { expect, test } from 'vitest';
-import { describeBook } from '../src/text.ts';
+import { countRegionBooks, describeBook } from '../src/text.ts';
 
 const book = { id: 'a', title: 'Testbok A', nbUrl: 'https://www.nb.no/items/TEST-A' };
 
@@ -12,4 +12,8 @@ test('describes a book by title, area, period and number of farms', () => {
 
 test('leaves out what is missing', () => {
   expect(describeBook(book, 0)).toBe('Testbok A.');
+});
+
+test('a region without books says that they are coming', () => {
+  expect([0, 1, 2].map(countRegionBooks)).toEqual(['Kommer', '1 bok', '2 bøker']);
 });

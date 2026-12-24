@@ -3,7 +3,7 @@ import { bookCount, groupByRegion, regionAnchor } from '../../shared/areas.ts';
 import { LetterStrip } from '../components/LetterStrip.tsx';
 import { SearchForm } from '../components/SearchForm.tsx';
 import { useIndex } from '../store.ts';
-import { countBooks } from '../text.ts';
+import { countRegionBooks } from '../text.ts';
 import { usePageMeta } from '../usePageMeta.ts';
 
 export function HomePage() {
@@ -36,7 +36,7 @@ function RegionList() {
             <Link className="book-title" to={name ? `/boker#${regionAnchor(name)}` : '/boker'}>
               {name ?? 'Område ikke registrert'}
             </Link>
-            <span className="meta">{countBooks(bookCount(group))}</span>
+            <span className="meta">{countRegionBooks(bookCount(group))}</span>
           </li>
         );
       })}

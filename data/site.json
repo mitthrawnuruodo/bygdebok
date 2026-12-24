@@ -121,10 +121,15 @@
       ]
     },
     {
-      "name": "Rogaland",
+      "name": "Haugalandet",
       "areas": [
-        "Hjelmeland",
         "Karmøy"
+      ]
+    },
+    {
+      "name": "Ryfylke",
+      "areas": [
+        "Hjelmeland"
       ]
     }
   ]

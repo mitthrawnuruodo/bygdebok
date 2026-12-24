@@ -16,6 +16,9 @@ export const mailLink = (email: string, subject: string) =>
 
 export const countHits = (n: number) => `${n} treff`;
 export const countBooks = (n: number) => `${n} ${n === 1 ? 'bok' : 'bøker'}`;
+
+/** A region may be listed before it has any books. */
+export const countRegionBooks = (n: number) => (n === 0 ? 'Kommer' : countBooks(n));
 export const countFarms = (n: number) => `${n} ${n === 1 ? 'gård' : 'gårder'}`;
 export const countNames = (n: number) => `${n} navn`;
 

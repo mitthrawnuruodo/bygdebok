@@ -6,7 +6,7 @@ import { compareTitles } from '../../shared/sorting.ts';
 import { BookList } from '../components/BookList.tsx';
 import { type Option, OptionLinks } from '../components/OptionLinks.tsx';
 import { useIndex } from '../store.ts';
-import { countBooks } from '../text.ts';
+import { countBooks, countRegionBooks } from '../text.ts';
 import { useHeadingInAddress } from '../useHeadingInAddress.ts';
 import { usePageMeta } from '../usePageMeta.ts';
 
@@ -55,7 +55,7 @@ function Region({ group }: { group: RegionGroup }) {
     <section className="region">
       <header>
         <h2 id={id} tabIndex={-1}>{name}</h2>
-        <span className="count">{countBooks(bookCount(group))}</span>
+        <span className="count">{countRegionBooks(bookCount(group))}</span>
       </header>
       {areas.map((area) => <Area key={area.area ?? ''} group={area} heading="h3" />)}
     </section>
