@@ -71,6 +71,8 @@ test.each([
   ['alias in two groups', 'aliases.json', { groups: [['Haaland', 'Holand'], ['Håland', 'Haland']] }, 'groups[1][0]: "Håland" is already in groups[0]'],
   ['alias with two words', 'aliases.json', { groups: [['Nedre Hauge', 'Hauge']] }, 'groups[0][0]: must match pattern'],
   ['invalid tree link', 'site.json', { treeUrl: 'example.com' }, 'treeUrl: must match pattern'],
+  ['invalid e-mail address', 'site.json', { email: 'example.com' }, 'email: must match pattern'],
+  ['missing e-mail address', 'site.json', { email: undefined }, 'email: is required'],
   ['unknown region', bookA, { region: 'Nordbygd' }, 'region: "Nordbygd" is not in site.json'],
   ['area in two regions', 'site.json', { regions: [{ name: 'A', areas: ['Vik'] }, { name: 'B', areas: ['Os', 'Vik'] }] }, 'regions[1].areas[1]: "Vik" is already in A'],
 ])('fails on %s, naming file and field', (_name, file, changes, message) => {

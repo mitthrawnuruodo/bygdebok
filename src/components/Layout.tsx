@@ -5,7 +5,7 @@ import {
 import { letters, lettersInUse } from '../../shared/letters.ts';
 import type { SiteIndex } from '../../shared/types.ts';
 import { useStore } from '../store.ts';
-import { ISSUES_URL } from '../text.ts';
+import { ERROR_SUBJECT, mailLink } from '../text.ts';
 import { ExternalLink } from './ExternalLink.tsx';
 import { LoadError, Loading } from './Status.tsx';
 import { ThemeSwitch } from './ThemeSwitch.tsx';
@@ -68,7 +68,11 @@ export function Layout() {
         <div className="column">
           <p>Lenker går til skannede sider hos Nasjonalbiblioteket.</p>
           {data?.site.treeUrl && <ExternalLink href={data.site.treeUrl}>Slektstre</ExternalLink>}
-          <ExternalLink href={ISSUES_URL}>Meld fra om feil</ExternalLink>
+          {data && (
+            <a className="action-link" href={mailLink(data.site.email, ERROR_SUBJECT)}>
+              Meld fra om feil
+            </a>
+          )}
           <ThemeSwitch />
         </div>
       </footer>

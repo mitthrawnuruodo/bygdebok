@@ -1,8 +1,16 @@
+import { Link } from 'react-router';
 import { ExternalLink } from '../components/ExternalLink.tsx';
 import { useIndex } from '../store.ts';
-import { ACCESS_URL, countBooks, countFarms, ISSUES_URL } from '../text.ts';
+import {
+  ACCESS_URL, BOOK_SUBJECT, countBooks, countFarms, ERROR_SUBJECT, ISSUES_URL, mailLink,
+} from '../text.ts';
 import { useHeadingInAddress } from '../useHeadingInAddress.ts';
 import { useTitle } from '../useTitle.ts';
+
+/** The address is the link text, so that it can also be read and copied. */
+function MailLink({ email, subject }: { email: string; subject: string }) {
+  return <a className="in-text" href={mailLink(email, subject)}>{email}</a>;
+}
 
 export function AboutPage() {
   const { site, books, farms } = useIndex();
@@ -26,10 +34,26 @@ export function AboutPage() {
           er {countFarms(farms.length)} fra {countBooks(books.length)} lagt inn.
         </p>
         <p>
-          Det kan være feil i navn og sidetall. Meld gjerne fra hvis du finner noe. Det gjøres på
-          GitHub og krever en konto der.
+          Det kan være feil i navn og sidetall. Finner du noe, send meg gjerne en e-post
+          på <MailLink email={site.email} subject={ERROR_SUBJECT} />. Skriv hvilken bok og gård det
+          gjelder.
         </p>
-        <p><ExternalLink href={ISSUES_URL}>Meld fra om feil</ExternalLink></p>
+        <p><ExternalLink href={ISSUES_URL}>Meld fra på GitHub i stedet (krever konto)</ExternalLink></p>
+      </section>
+      <section className="prose" aria-labelledby="mangler">
+        <h2 id="mangler">Mangler det en bok?</h2>
+        <p>
+          Se først om boka står under <Link className="in-text" to="/boker">Alle bøker</Link>. Gjør
+          den ikke det, send meg gjerne et tips
+          på <MailLink email={site.email} subject={BOOK_SUBJECT} />, med tittel og område.
+        </p>
+        <p>Fint om du tar med den varige lenken til boka hos Nasjonalbiblioteket:</p>
+        <ol>
+          <li>Åpne boka på nb.no.</li>
+          <li>Trykk på "Opplysninger" øverst til høyre.</li>
+          <li>Kopier adressen under "Varig lenke", nesten nederst.</li>
+        </ol>
+        <p>Finner du den ikke, er det nok med tittelen eller en vanlig lenke.</p>
       </section>
       <section className="prose" aria-labelledby="tilgang">
         <h2 id="tilgang" tabIndex={-1}>Tilgang til bøkene</h2>
@@ -40,6 +64,17 @@ export function AboutPage() {
         </p>
         <p>Andre bøker kan være begrenset til lesing i Norge.</p>
         <p><ExternalLink href={ACCESS_URL}>Les om tilgang hos nb.no</ExternalLink></p>
+      </section>
+      <section className="prose" aria-labelledby="hvem">
+        <h2 id="hvem">Hvem står bak?</h2>
+        <p>
+          Jeg heter Lasse Hægland, bor i Bergen og driver med slektsforskning på fritiden. Registeret
+          begynte med bygdeboka for Os, der gården Heggland står, som jeg har etternavnet mitt fra.
+          Siden har det vokst litt.
+        </p>
+        <p>
+          Jeg har ingen tilknytning til Nasjonalbiblioteket eller til dem som har gitt ut bøkene.
+        </p>
       </section>
     </>
   );

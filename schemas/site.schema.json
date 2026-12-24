@@ -3,13 +3,18 @@
   "title": "Site settings",
   "type": "object",
   "additionalProperties": false,
-  "required": ["siteName", "treeUrl"],
+  "required": ["siteName", "treeUrl", "email"],
   "properties": {
     "siteName": { "type": "string", "pattern": "\\S" },
     "treeUrl": {
       "description": "Family tree link in the footer. Null hides it",
       "type": ["string", "null"],
       "pattern": "^https?://\\S+$"
+    },
+    "email": {
+      "description": "Address for reporting errors and suggesting books, shown on the site",
+      "type": "string",
+      "pattern": "^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$"
     },
     "regions": {
       "description": "Larger districts used as main headings in the book list. Areas are spelled as in the books. Areas not listed here stand on their own",

@@ -4,6 +4,12 @@ import type { IndexBook } from '../shared/types.ts';
 export const ISSUES_URL = 'https://github.com/mitthrawnuruodo/bygdebok/issues/new';
 export const ACCESS_URL = 'https://www.nb.no/tilgang/forskning-og-dokumentasjon/';
 
+export const ERROR_SUBJECT = 'Feil i registeret';
+export const BOOK_SUBJECT = 'Forslag til bok';
+
+export const mailLink = (email: string, subject: string) =>
+  `mailto:${email}?subject=${encodeURIComponent(subject)}`;
+
 export const countHits = (n: number) => `${n} treff`;
 export const countBooks = (n: number) => `${n} ${n === 1 ? 'bok' : 'bøker'}`;
 export const countFarms = (n: number) => `${n} ${n === 1 ? 'gård' : 'gårder'}`;

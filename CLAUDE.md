@@ -102,8 +102,8 @@ First real book (these are the only confirmed facts):
 
 `data/aliases.json`: `{ "groups": [["Tvedt", "Tveit"], ["Hauge", "Haug", "Hauga"]] }`
 
-`data/site.json`: `{ "siteName": "Gardsregister", "treeUrl": null }`. The name is a
-placeholder. While `treeUrl` is null, the footer shows no tree link. It will later be an
+`data/site.json`: `{ "siteName": "Gardsregister", "treeUrl": null, "email": "..." }`. The name is a
+placeholder. `email` is the project's own address, and is kept only there. While `treeUrl` is null, the footer shows no tree link. It will later be an
 `http://` address; do not rewrite it to https.
 
 `data/site.json` may also have `regions`: `[{ "name": "Sunnfjord", "areas": ["Askvoll", "Fjaler"] }]`.
@@ -236,12 +236,12 @@ whole words only, are labelled like an alias, and do not need to be listed in `a
 | `/bokstav/:letter` | Farm names starting with a letter |
 | `/boker?visning=` | All books, grouped by region and area with links to each region (default), or alphabetical |
 | `/bok/:id` | One book and its farms |
-| `/om` | About the project, and access to books at nb.no |
+| `/om` | About the project, reporting errors, suggesting books, access to books at nb.no, and who is behind it |
 | anything else | "Fant ikke siden", with a link home |
 
 - **All pages:** header with site name, "Om", "Bla gjennom" and "Alle bøker". Footer: "Lenker går
-  til skannede sider hos Nasjonalbiblioteket.", the tree link, if set, a link for reporting
-  errors as GitHub issues, and a choice of colours (Auto, Lys, Mørk). Search, filter and
+  til skannede sider hos Nasjonalbiblioteket.", the tree link, if set, an e-mail link for
+  reporting errors, and a choice of colours (Auto, Lys, Mørk). Search, filter and
   sort live in the URL, so results can be shared and the back button works.
 - **Search results:** "23 treff i 9 bøker" and the spellings included through aliases. Group
   by book; each group header has title, area, period and number of hits. Each row has farm

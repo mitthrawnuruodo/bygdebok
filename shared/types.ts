@@ -67,6 +67,8 @@ export interface Region {
 export interface Site {
   siteName: string;
   treeUrl: string | null;
+  /** Where readers report errors and suggest books. */
+  email: string;
   regions?: Region[];
 }
 
