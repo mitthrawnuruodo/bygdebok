@@ -1,0 +1,149 @@
+{
+  "id": "eidfjord-1992",
+  "title": "Gards- og ættesoge for Eidfjord",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2014070905002",
+  "area": "Eidfjord",
+  "author": "Tobias og Agnes Lægreid",
+  "about": "Redaktør var Einar Richter Hanssen. Et register over brukere og eiere står på s. 575. Ytre Bu står i Kinsarvik-bøkene.",
+  "yearReleased": 1992,
+  "coverageFrom": 1600,
+  "coverageTo": 1990,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 1,
+  "indexPage": 3,
+  "farms": [
+    {
+      "name": "Indre Bu",
+      "pageNumber": 21
+    },
+    {
+      "name": "Brimnes",
+      "pageNumber": 49
+    },
+    {
+      "name": "Erdal",
+      "pageNumber": 57
+    },
+    {
+      "name": "Vik",
+      "pageNumber": 77
+    },
+    {
+      "name": "Lægreid",
+      "pageNumber": 105
+    },
+    {
+      "name": "Kvammen",
+      "pageNumber": 161
+    },
+    {
+      "name": "Kvamsdal",
+      "pageNumber": 173
+    },
+    {
+      "name": "Sæbø",
+      "pageNumber": 181
+    },
+    {
+      "name": "Varberg",
+      "pageNumber": 211
+    },
+    {
+      "name": "Myklatun",
+      "pageNumber": 235
+    },
+    {
+      "name": "Litlatun",
+      "pageNumber": 253
+    },
+    {
+      "name": "Garatun",
+      "pageNumber": 265
+    },
+    {
+      "name": "Røyso",
+      "pageNumber": 277
+    },
+    {
+      "name": "Hjølmo",
+      "pageNumber": 291
+    },
+    {
+      "name": "Viveli",
+      "pageNumber": 305
+    },
+    {
+      "name": "Sandvadet",
+      "pageNumber": 317
+    },
+    {
+      "name": "Maurset",
+      "pageNumber": 319
+    },
+    {
+      "name": "Sysendalen",
+      "otherNames": [
+        "Garen"
+      ],
+      "pageNumber": 337
+    },
+    {
+      "name": "Fet",
+      "pageNumber": 353
+    },
+    {
+      "name": "Høl",
+      "pageNumber": 361
+    },
+    {
+      "name": "Åstestølen",
+      "pageNumber": 371
+    },
+    {
+      "name": "Måbø",
+      "pageNumber": 393
+    },
+    {
+      "name": "Tveito",
+      "pageNumber": 403
+    },
+    {
+      "name": "Lund",
+      "pageNumber": 413
+    },
+    {
+      "name": "Hereid",
+      "pageNumber": 423
+    },
+    {
+      "name": "Tveit",
+      "pageNumber": 483
+    },
+    {
+      "name": "Medhus",
+      "pageNumber": 505
+    },
+    {
+      "name": "Sæ",
+      "otherNames": [
+        "Sæd"
+      ],
+      "pageNumber": 519
+    },
+    {
+      "name": "Kjeåsen",
+      "otherNames": [
+        "Åsen"
+      ],
+      "pageNumber": 541
+    },
+    {
+      "name": "Hotle",
+      "pageNumber": 549
+    },
+    {
+      "name": "Skår",
+      "pageNumber": 557
+    }
+  ]
+}
