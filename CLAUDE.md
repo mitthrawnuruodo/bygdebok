@@ -150,8 +150,8 @@ Books are scanned with extra pages, so printed and web page numbers differ:
 
 The maintainer sends an nb.no link or a citation, and usually screenshots of the farm index.
 
-1. Check that the book is not there already. Two books may share one scan, as `ulvik-1944` and
-   `ullensvang-1936` do; then say so in `about`.
+1. Check that the book is not there already. Two books may share one scan; then
+   say so in `about`, or use a scan of its own if there is one.
 2. Use a short id from area and volume number (`fana-4`), and the full title with the volume
    number, which citations often leave out.
 3. Choose the `area` and region that fit best, as in `data/site.json`, and mention the choice. A new

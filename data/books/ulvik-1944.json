@@ -1,12 +1,15 @@
 {
   "id": "ulvik-1944",
   "title": "Ættar-bok for Ulvik",
-  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2016092948076",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018110848516",
   "area": "Ulvik",
   "author": "Aam. K. Bu",
-  "about": "Slektstavler for hver gård, i alfabetisk rekkefølge. Bare de to første gårdene er registrert her foreløpig. Boka er skannet sammen med Ættar-bok for Udlesvang og begynner omtrent midt i skanningen, så bruk lenken til Aosheim for å komme rett dit.",
+  "about": "Slektstavler for hver gård, i alfabetisk rekkefølge. De nyere bøkene Ulvik 1 og 2 bygger i hovedsak på denne.",
   "yearReleased": 1944,
-  "pageOffset": 355,
+  "coverageFrom": 1600,
+  "coverageTo": 1920,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 3,
   "farms": [
     {
       "name": "Aosheim",
@@ -15,6 +18,189 @@
     {
       "name": "Augnalond",
       "pageNumber": 3
+    },
+    {
+      "name": "Aurdal",
+      "pageNumber": 7
+    },
+    {
+      "name": "Bagne",
+      "pageNumber": 11
+    },
+    {
+      "name": "Bergo",
+      "pageNumber": 18
+    },
+    {
+      "name": "Birje",
+      "pageNumber": 25
+    },
+    {
+      "name": "Bolstad",
+      "pageNumber": 27
+    },
+    {
+      "name": "Brakanes",
+      "pageNumber": 31
+    },
+    {
+      "name": "Byrsæ",
+      "pageNumber": 37
+    },
+    {
+      "name": "Frystæ",
+      "pageNumber": 43
+    },
+    {
+      "name": "Håheim",
+      "pageNumber": 49
+    },
+    {
+      "name": "Hadlanger",
+      "pageNumber": 60
+    },
+    {
+      "name": "Hakasta",
+      "pageNumber": 69
+    },
+    {
+      "name": "Haugen",
+      "pageNumber": 84
+    },
+    {
+      "name": "Hetlenes",
+      "pageNumber": 86
+    },
+    {
+      "name": "Hjelmavoll",
+      "pageNumber": 88
+    },
+    {
+      "name": "Hjeltnes",
+      "pageNumber": 93
+    },
+    {
+      "name": "Holkasvikjæ",
+      "pageNumber": 100
+    },
+    {
+      "name": "Holmen",
+      "pageNumber": 104
+    },
+    {
+      "name": "Hydlæ",
+      "pageNumber": 106
+    },
+    {
+      "name": "Kvaole",
+      "pageNumber": 111
+    },
+    {
+      "name": "Kvammen",
+      "pageNumber": 115
+    },
+    {
+      "name": "Lindebrekke",
+      "pageNumber": 117
+    },
+    {
+      "name": "Lisebrekke",
+      "pageNumber": 121
+    },
+    {
+      "name": "Ljono",
+      "pageNumber": 123
+    },
+    {
+      "name": "Løkve",
+      "pageNumber": 131
+    },
+    {
+      "name": "Nesheim",
+      "pageNumber": 147
+    },
+    {
+      "name": "Orshaug",
+      "pageNumber": 151
+    },
+    {
+      "name": "Osa",
+      "pageNumber": 152
+    },
+    {
+      "name": "Rondistveit",
+      "pageNumber": 163
+    },
+    {
+      "name": "Skeie",
+      "pageNumber": 167
+    },
+    {
+      "name": "Spaonheim",
+      "pageNumber": 173
+    },
+    {
+      "name": "Solbjørgo",
+      "pageNumber": 183
+    },
+    {
+      "name": "Solheim",
+      "pageNumber": 185
+    },
+    {
+      "name": "Sygnistveit",
+      "pageNumber": 186
+    },
+    {
+      "name": "Sysæ",
+      "pageNumber": 190
+    },
+    {
+      "name": "Sævartveit",
+      "pageNumber": 197
+    },
+    {
+      "name": "Torblao",
+      "pageNumber": 201
+    },
+    {
+      "name": "Tveito",
+      "pageNumber": 213
+    },
+    {
+      "name": "Uppheim",
+      "pageNumber": 219
+    },
+    {
+      "name": "Vadlavik",
+      "otherNames": [
+        "Vadlavikjæ"
+      ],
+      "pageNumber": 225
+    },
+    {
+      "name": "Vambheim",
+      "pageNumber": 228
+    },
+    {
+      "name": "Vangen",
+      "pageNumber": 236
+    },
+    {
+      "name": "Vattatveit",
+      "pageNumber": 238
+    },
+    {
+      "name": "Vestrheim",
+      "pageNumber": 240
+    },
+    {
+      "name": "Viknes",
+      "pageNumber": 245
+    },
+    {
+      "name": "Øydvæ",
+      "pageNumber": 249
     }
   ]
 }
