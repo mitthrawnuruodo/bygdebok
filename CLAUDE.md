@@ -75,7 +75,7 @@ Book. Required: `id`, `title`, `nbUrl`, `pageOffset`, `farms`. Everything else i
 | `indexPageOffsetOverride` | integer | Only where the book's offset does not apply to the farm index |
 | `pageOffset` | integer | Differs from book to book, so it has no default. May be 0 or negative |
 | `available` | boolean | Default true. False: not readable online, so show no scan links |
-| `restricted` | boolean | Default false. True: readers must log in and be granted access by nb.no. Marked "Krever tilgang hos nb.no", links are kept |
+| `restricted` | boolean | Default false. True: readers must log in and be granted access by nb.no. Marked "Krever tilgang hos nb.no" and with a light red background in lists, links are kept |
 | `kind` | string | Only for books that are not about farms: `history` for a general history or a biography, `family` for a book about one family. Lists leave out the period and the number of farms. A family book without an `area` is listed under "Slektsbøker", after the regions |
 | `sections` | array | Only for books not divided by farms, such as the branches of a family: `[{ "name": "Finnesgreini", "pageNumber": 11, "parts": [...] }]`, with `about`, `pageOffsetOverride` and `parts` as for a farm. Shown on the book page only, never counted or searched as farms |
 
@@ -283,6 +283,7 @@ shadows, one column up to 864px, generous space. Mobile first. Contrast has been
 :root {
   --bg: #f0f0e3;
   --surface: #f8f7ef;   /* cards */
+  --restricted: #f7e2dc; /* books that need access; small text on it uses --link */
   --border: #e4c7b9;    /* dividers and card edges */
   --text: #56453f;
   --muted: #8b645b;     /* on --surface only; too weak on --bg */
@@ -296,6 +297,7 @@ shadows, one column up to 864px, generous space. Mobile first. Contrast has been
   :root {
     --bg: #2a211e;
     --surface: #362b27;
+    --restricted: #472a27;
     --border: #56453f;
     --text: #f0f0e3;
     --muted: #bbaa93;

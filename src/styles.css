@@ -3,6 +3,7 @@
   color-scheme: light dark;
   --bg: light-dark(#f0f0e3, #2a211e);
   --surface: light-dark(#f8f7ef, #362b27); /* cards */
+  --restricted: light-dark(#f7e2dc, #472a27); /* books that need access; use --link, not --muted, on it */
   --border: light-dark(#e4c7b9, #56453f); /* dividers and card edges */
   --text: light-dark(#56453f, #f0f0e3);
   --muted: light-dark(#8b645b, #bbaa93); /* on --surface only; too weak on --bg */
@@ -419,6 +420,16 @@ section > .label {
 
 .card li {
   padding: 1rem;
+}
+
+.card.restricted,
+.card .restricted {
+  background: var(--restricted);
+}
+
+.card.restricted .meta,
+.card .restricted .meta {
+  color: var(--link);
 }
 
 .card li + li,

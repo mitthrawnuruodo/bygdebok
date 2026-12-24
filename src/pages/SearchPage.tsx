@@ -122,7 +122,7 @@ function ResultGroups({ results, query }: { results: BookResult[]; query: string
 
 function ResultGroup({ book, matches, query }: BookResult & { query: string }) {
   return (
-    <section className="card result">
+    <section className={book.restricted ? 'card result restricted' : 'card result'}>
       <header>
         <div>
           <h2><Link className="book-title" to={`/bok/${book.id}`}>{book.title}</Link></h2>

@@ -24,7 +24,7 @@ export function BookList({ books, hideArea = false }: Props) {
   return (
     <ul className="card book-list">
       {books.map((book) => (
-        <li key={book.id}>
+        <li key={book.id} className={book.restricted ? 'restricted' : undefined}>
           <Link className="book-title" to={`/bok/${book.id}`}>{book.title}</Link>
           <BookMeta book={book} farmCount={farmCounts.get(book.id) ?? 0} hideArea={hideArea} />
           <AccessNote book={book} />
