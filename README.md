@@ -81,3 +81,10 @@ with the file and field named, and the published site stays as it was.
 2. Check that the build command is `npm run build` and the output directory is `dist`. No
    environment variables are needed.
 3. Deploy, then open `/bok/os-3` directly to check that addresses inside the site work.
+
+## Licence
+
+- The code is under the [MIT licence](LICENSE).
+- The register in `data/` is under [CC BY 4.0](data/LICENSE.md): use it freely, but give credit.
+
+Neither covers the books or the scanned pages at Nasjonalbiblioteket.
