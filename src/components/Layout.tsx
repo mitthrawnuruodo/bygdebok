@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react';
 import {
-  Link, NavLink, Outlet, ScrollRestoration, useLocation, useNavigationType,
+  Link, type Location, NavLink, Outlet, ScrollRestoration, useLocation, useNavigationType,
 } from 'react-router';
 import { siteName } from '../../data/site.json';
 import { useStore } from '../store.ts';
@@ -8,6 +8,7 @@ import { ERROR_SUBJECT, mailLink } from '../text.ts';
 import { ExternalLink } from './ExternalLink.tsx';
 import { LoadError, Loading } from './Status.tsx';
 import { ThemeSwitch } from './ThemeSwitch.tsx';
+import { ToTop } from './ToTop.tsx';
 
 /** After following a link, continue from the new page's content. */
 function useFocusOnNavigation() {
@@ -24,6 +25,11 @@ function useFocusOnNavigation() {
   }, [pathname, hash, navigationType]);
   return main;
 }
+
+/** Every page opened directly in a tab has the key "default". Without the address, one such page
+ * would open at the place where the reader left another. */
+const scrollKey = ({ key, pathname, search, hash }: Location) =>
+  key === 'default' ? pathname + search + hash : key;
 
 export function Layout() {
   const index = useStore((state) => state.index);
@@ -58,6 +64,7 @@ export function Layout() {
         {(!index || index.status === 'loading') && <Loading />}
         {index?.status === 'error' && <LoadError onRetry={loadIndex} />}
       </main>
+      <ToTop />
       <footer className="site-footer">
         <div className="column">
           <p>Lenker går til skannede sider hos Nasjonalbiblioteket.</p>
@@ -70,7 +77,8 @@ export function Layout() {
           <ThemeSwitch />
         </div>
       </footer>
-      <ScrollRestoration />
+      {/* Not before the content is there, since the loading page is too short to scroll back in */}
+      {data && <ScrollRestoration getKey={scrollKey} />}
     </>
   );
 }

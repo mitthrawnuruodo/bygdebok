@@ -12,7 +12,8 @@ maintainer. Starts with one book; may grow to about 100 books with about 100 far
   Leave unknown values out. Test data belongs in `tests/fixtures/`, never in `data/`.
 - Use current stable versions. Ask before adding a dependency not named here.
 - Code: TypeScript, small functions, few abstractions.
-- Code comments and docs: British English. UI text: Norwegian bokmål.
+- Code comments and docs: British English. UI text: Norwegian bokmål,
+  with "gård", never "gard". Names and titles keep the book's own spelling.
 - No emojis or icons. Use " - ", never an em dash. No curly quotes or other Unicode that
   VS Code flags. The letters æ, ø and å are required and must be written correctly.
 
@@ -157,9 +158,13 @@ The maintainer sends an nb.no link or a citation, and usually screenshots of the
    area in a region we have is added there. Ask only if it is totally new and fits no region.
 4. Enter the farms as printed. Never guess a name, page number or year: list what is uncertain.
    Add spelling variants of names in other books to `data/aliases.json`, oldest first.
+   Tell farms with the same name in one book apart by place in `about`, written "på Varaldsøy" or
+   "i Mauranger": small first letter and no full stop, since it follows the name on the same line.
 5. Find `pageOffset` (Norwegian: "forskyvning"), and have the maintainer confirm it at the first and
    the last farm. If the last one is off, test in between to find where it shifts, often at
-   unnumbered picture pages, and set `pageOffsetOverride` from there on.
+   unnumbered picture pages, and set `pageOffsetOverride` from there on, also on `parts`. Colour
+   sheets often shift it in pairs, 16 pages apart: in Hjelmeland 1 it grows by 2 after printed
+   pages 32 and 48, 96 and 112, and so on. One known break then gives the next.
 6. Run the tests and the build, and give the links to try. Commit and push only when told to.
 
 ## Norwegian text
@@ -245,7 +250,8 @@ whole words only, are labelled like an alias, and do not need to be listed in `a
 - **All pages:** header with site name, "Om", "Bla gjennom" and "Alle bøker". Footer: "Lenker går
   til skannede sider hos Nasjonalbiblioteket.", the tree link, if set, an e-mail link for
   reporting errors, and a choice of colours (Auto, Lys, Mørk). Search, filter and
-  sort live in the URL, so results can be shared and the back button works.
+  sort live in the URL, so results can be shared and the back button works. "Til toppen" appears in
+  the bottom right corner after scrolling down two screens.
 - **Search results:** "23 treff i 9 bøker" and the spellings included through aliases. Group
   by book; each group header has title, area, period and number of hits. Each row has farm
   name, label, `about`, "s. 687" and "Åpne på nb.no". Sort groups by title or period. Show 10 books,

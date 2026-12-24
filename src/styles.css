@@ -302,6 +302,21 @@ button:hover {
   text-underline-offset: 0.2em;
 }
 
+/* Follows the screen, and comes to rest in the empty space below the content, above the footer. The
+   margins cancel its height, so that nothing moves when it appears. Beside the column where there is room. */
+.to-top {
+  position: sticky;
+  bottom: 1rem;
+  z-index: 1;
+  align-self: flex-end;
+  height: 2.75rem;
+  margin: -3.25rem max(1rem, 50% - 34rem) 0.5rem 0;
+  padding: 0 1rem;
+  border-color: var(--accent);
+  background: var(--surface);
+  color: var(--link);
+}
+
 .search,
 .filter {
   display: flex;
