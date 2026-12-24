@@ -1,0 +1,194 @@
+{
+  "id": "granvin-aett",
+  "title": "Ættarbok for Granvin",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2017112448019",
+  "area": "Granvin",
+  "author": "Henrik Meyer Kvalem",
+  "about": "Andre utgave, oppdatert ved redaktør Einar Richter Hanssen. Første utgave kom i 1975.",
+  "yearReleased": 1995,
+  "coverageFrom": 1600,
+  "coverageTo": 1995,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Beggevik",
+      "pageNumber": 12
+    },
+    {
+      "name": "Bilden",
+      "pageNumber": 14
+    },
+    {
+      "name": "Brekke",
+      "pageNumber": 18
+    },
+    {
+      "name": "Dale",
+      "pageNumber": 25
+    },
+    {
+      "name": "Eide og Kongstun",
+      "pageNumber": 32
+    },
+    {
+      "name": "Espeland",
+      "pageNumber": 65
+    },
+    {
+      "name": "Folkedal",
+      "pageNumber": 74
+    },
+    {
+      "name": "Hamre",
+      "pageNumber": 111
+    },
+    {
+      "name": "Haugen",
+      "pageNumber": 120
+    },
+    {
+      "name": "Haugse",
+      "pageNumber": 127
+    },
+    {
+      "name": "Haugsnes",
+      "pageNumber": 134
+    },
+    {
+      "name": "Haukanes",
+      "pageNumber": 141
+    },
+    {
+      "name": "Havås",
+      "pageNumber": 145
+    },
+    {
+      "name": "Holven",
+      "pageNumber": 149
+    },
+    {
+      "name": "Håstabø",
+      "otherNames": [
+        "Håstabba"
+      ],
+      "pageNumber": 161
+    },
+    {
+      "name": "Jørdre",
+      "pageNumber": 163
+    },
+    {
+      "name": "Kjerland",
+      "pageNumber": 173
+    },
+    {
+      "name": "Klyve",
+      "pageNumber": 192
+    },
+    {
+      "name": "Kollanes",
+      "pageNumber": 196
+    },
+    {
+      "name": "Kolskår",
+      "pageNumber": 200
+    },
+    {
+      "name": "Kvanndal",
+      "pageNumber": 204
+    },
+    {
+      "name": "Kyrkjeteigen",
+      "pageNumber": 215
+    },
+    {
+      "name": "Lillegraven",
+      "pageNumber": 217
+    },
+    {
+      "name": "Lussand",
+      "pageNumber": 226
+    },
+    {
+      "name": "Medås",
+      "pageNumber": 236
+    },
+    {
+      "name": "Mo",
+      "pageNumber": 242
+    },
+    {
+      "name": "Naustvik",
+      "pageNumber": 249
+    },
+    {
+      "name": "Nesbø",
+      "pageNumber": 252
+    },
+    {
+      "name": "Nesheim",
+      "pageNumber": 257
+    },
+    {
+      "name": "Nestås",
+      "pageNumber": 284
+    },
+    {
+      "name": "Røynstrand",
+      "pageNumber": 288
+    },
+    {
+      "name": "Seim",
+      "pageNumber": 315
+    },
+    {
+      "name": "Selland",
+      "pageNumber": 341
+    },
+    {
+      "name": "Skaftedal",
+      "pageNumber": 348
+    },
+    {
+      "name": "Skår",
+      "pageNumber": 353
+    },
+    {
+      "name": "Spildo",
+      "pageNumber": 359
+    },
+    {
+      "name": "Storegraven",
+      "pageNumber": 384
+    },
+    {
+      "name": "Såkvitne",
+      "pageNumber": 393
+    },
+    {
+      "name": "Taskjelle",
+      "pageNumber": 402
+    },
+    {
+      "name": "Trå",
+      "pageNumber": 406
+    },
+    {
+      "name": "Tveito",
+      "pageNumber": 412
+    },
+    {
+      "name": "Velken",
+      "pageNumber": 418
+    },
+    {
+      "name": "Vindal",
+      "pageNumber": 425
+    },
+    {
+      "name": "Ystås",
+      "pageNumber": 435
+    }
+  ]
+}

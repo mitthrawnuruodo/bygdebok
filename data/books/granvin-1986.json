@@ -1,0 +1,29 @@
+{
+  "id": "granvin-1986",
+  "title": "Granvin, Ulvik og Eidfjord i gamal og ny tid 3: Bygdebok for Granvin",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2012011908063",
+  "area": "Granvin",
+  "author": "Henrik M. Kvalem",
+  "about": "Mest allmenn bygdehistorie, blant annet referat fra Granvin heradsstyre 1891-1984. Ættebokdelen først i boken gjelder bare gårdene Beggevik, Kvanndal, Lussand og Naustvik, som også står i Kinsarvik-bøkene og i Ættarbok for Granvin.",
+  "yearReleased": 1986,
+  "pageOffset": 3,
+  "kind": "history",
+  "farms": [
+    {
+      "name": "Beggevik",
+      "pageNumber": 11
+    },
+    {
+      "name": "Kvanndal",
+      "pageNumber": 16
+    },
+    {
+      "name": "Lussand",
+      "pageNumber": 36
+    },
+    {
+      "name": "Naustvik",
+      "pageNumber": 53
+    }
+  ]
+}
