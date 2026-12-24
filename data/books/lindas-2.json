@@ -4,7 +4,7 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2016070508028",
   "area": "Lindås",
   "author": "Olav Ones",
-  "about": "Dekker Hundvin sokn, Lygra sokn og fire gårder i Lindås sokn (Dragøy, Risøy, Brakøy og Spjotøy). For Nordre Titland viser boken til Bygdebok for Alenfit 1 for tiden før 1814.",
+  "about": "Dekker Hundvin sokn, Lygra sokn og fire gårder i Lindås sokn (Dragøy, Risøy, Brakøy og Spjotøy). For Nordre og Søre Titland viser boken til Bygdebok for Alenfit 1 for tiden før 1814.",
   "yearReleased": 2000,
   "coverageFrom": 1600,
   "coverageTo": 2000,
@@ -129,7 +129,7 @@
       "pageNumber": 455
     },
     {
-      "name": "Søre Titland",
+      "name": "Søre Titland med Nappane",
       "pageNumber": 461
     }
   ]
