@@ -164,6 +164,20 @@ main.column {
   min-height: 2.75rem;
 }
 
+/* As wide as the word, so that no gap opens before a comma. Only the touch area is wider. */
+.in-sentence {
+  position: relative;
+  min-width: 0;
+}
+
+.in-sentence::after {
+  content: '';
+  position: absolute;
+  inset: 0 auto 0 50%;
+  width: max(100%, 2.75rem);
+  transform: translateX(-50%);
+}
+
 /* Header and footer */
 
 .site-header {

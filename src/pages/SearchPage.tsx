@@ -3,7 +3,7 @@ import { Link, useLocation, useNavigate, useSearchParams } from 'react-router';
 import { type BookResult, exactFirst, searchBooks } from '../../shared/results.ts';
 import { aliasSpellings } from '../../shared/search.ts';
 import { comparePeriods, compareTitles } from '../../shared/sorting.ts';
-import { suggestNames } from '../../shared/suggestions.ts';
+import { suggestForSearch } from '../../shared/suggestions.ts';
 import { AccessNote } from '../components/AccessNote.tsx';
 import { FarmRow } from '../components/FarmRow.tsx';
 import { type Option, OptionLinks } from '../components/OptionLinks.tsx';
@@ -32,9 +32,9 @@ export function SearchPage() {
     .filter(({ book }) => inPeriod(book, period))
     .sort(exactFirst(compare));
   const hits = results.reduce((sum, { matches }) => sum + matches.length, 0);
-  // Only when the search itself finds nothing, not when the period filter hides the hits
+  // From all the hits, so that the period filter makes no difference
   const suggestions = useMemo(
-    () => (allResults.length === 0 ? suggestNames(query, index.farms) : []),
+    () => suggestForSearch(query, allResults.flatMap(({ matches }) => matches), index.farms),
     [allResults, query, index],
   );
   const spellings = aliasSpellings(query, index.aliasGroups);
@@ -53,8 +53,8 @@ export function SearchPage() {
       <div className="count" aria-live="polite">
         {!query && <p>Skriv inn et gårdsnavn for å søke.</p>}
         {query && hits === 0 && <p>Ingen treff.</p>}
-        {suggestions.length > 0 && <Suggestions names={suggestions} />}
         {hits > 0 && <p>{countHits(hits)} i {countBooks(results.length)}</p>}
+        {suggestions.length > 0 && <Suggestions names={suggestions} />}
         {query && spellings.length > 0 && <p>Søket tar også med {spellings.join(', ')}.</p>}
       </div>
       {hits === 0 && allResults.length > 0 && (
@@ -73,7 +73,7 @@ function Suggestions({ names }: { names: string[] }) {
       {names.map((name, i) => (
         <Fragment key={name}>
           {i > 0 && (i === names.length - 1 ? ' eller ' : ', ')}
-          <Link className="action-link" to={searchPath(name)}>{name}</Link>
+          <Link className="action-link in-sentence" to={searchPath(name)}>{name}</Link>
         </Fragment>
       ))}?
     </p>

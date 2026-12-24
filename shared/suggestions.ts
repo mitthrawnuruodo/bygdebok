@@ -1,4 +1,4 @@
-import { fold } from './search.ts';
+import { fold, type FarmMatch } from './search.ts';
 import { compareNames } from './sorting.ts';
 import type { IndexFarm } from './types.ts';
 
@@ -48,19 +48,33 @@ function matchWords(typed: string[], name: string): Match | null {
 }
 
 /**
- * Names to suggest when a search finds nothing, as Østhus for Osthus. Whole words come first, then
+ * Names to suggest for a search, given all its hits. With no hits, any name that fits will do. With
+ * hits, but none that holds the words typed, only names that fit exactly, as Bø for Bo.
+ */
+export function suggestForSearch(
+  query: string,
+  matches: Pick<FarmMatch<unknown>, 'exact'>[],
+  farms: Pick<IndexFarm, 'name' | 'otherNames'>[],
+): string[] {
+  if (matches.some(({ exact }) => exact)) return [];
+  return suggestNames(query, farms, matches.length > 0);
+}
+
+/**
+ * Names that fit when the letters are simplified, as Østhus for Osthus. Whole words come first, then
  * the most common names. Names that are equal in search, such as Haaland and Håland, count as one.
  */
 export function suggestNames(
   query: string,
   farms: Pick<IndexFarm, 'name' | 'otherNames'>[],
+  wholeOnly = false,
 ): string[] {
   const typed = split(query).map(simplify);
   if (typed.length === 0) return [];
   const found = new Map<string, Match & { spellings: Map<string, number>; count: number }>();
   for (const name of farms.flatMap((farm) => [farm.name, ...farm.otherNames ?? []])) {
     const match = matchWords(typed, name);
-    if (!match) continue;
+    if (!match || (wholeOnly && !match.whole)) continue;
     const key = fold(match.text);
     const entry = found.get(key) ?? { ...match, spellings: new Map(), count: 0 };
     entry.count += 1;
