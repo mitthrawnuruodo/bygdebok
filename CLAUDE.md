@@ -142,6 +142,23 @@ Books are scanned with extra pages, so printed and web page numbers differ:
   always find each other. `rygh` holds forms from O. Rygh, "Norske Gaardnavne", for one
   specific farm; never copy them into `aliases.json`. Do not copy Rygh's commentary.
 
+## Adding a book
+
+The maintainer sends an nb.no link or a citation, and usually screenshots of the farm index.
+
+1. Check that the book is not there already. Two books may share one scan, as `ulvik-1944` and
+   `ullensvang-1936` do; then say so in `about`.
+2. Use a short id from area and volume number (`fana-4`), and the full title with the volume
+   number, which citations often leave out.
+3. Choose the `area` and region that fit best, as in `data/site.json`, and mention the choice. A new
+   area in a region we have is added there. Ask only if it is totally new and fits no region.
+4. Enter the farms as printed. Never guess a name, page number or year: list what is uncertain.
+   Add spelling variants of names in other books to `data/aliases.json`, oldest first.
+5. Find `pageOffset` (Norwegian: "forskyvning"), and have the maintainer confirm it at the first and
+   the last farm. If the last one is off, test in between to find where it shifts, often at
+   unnumbered picture pages, and set `pageOffsetOverride` from there on.
+6. Run the tests and the build, and give the links to try. Commit and push only when told to.
+
 ## Norwegian text
 
 - Sort with `new Intl.Collator('nb')`, never plain `.sort()`. This gives Z, Æ, Ø, Å and also
