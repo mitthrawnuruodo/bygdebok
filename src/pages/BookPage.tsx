@@ -1,4 +1,4 @@
-import { type ReactNode, useEffect, useRef } from 'react';
+import { type ReactNode, useEffect } from 'react';
 import { useParams, useSearchParams } from 'react-router';
 import { regionOf } from '../../shared/areas.ts';
 import { bookLink, indexLink } from '../../shared/links.ts';
@@ -10,6 +10,7 @@ import { AccessNote } from '../components/AccessNote.tsx';
 import { ExternalLink } from '../components/ExternalLink.tsx';
 import { FarmParts } from '../components/FarmParts.tsx';
 import { FarmRow } from '../components/FarmRow.tsx';
+import { FilterField } from '../components/FilterField.tsx';
 import { type Option, OptionLinks } from '../components/OptionLinks.tsx';
 import { LoadError, Loading } from '../components/Status.tsx';
 import { useIndex, useStore } from '../store.ts';
@@ -104,7 +105,7 @@ function Farms({ book, farms }: { book: IndexBook; farms: Farm[] }) {
   return (
     <section className="farms" aria-label="Gårder">
       <div className="toolbar">
-        <FarmFilter />
+        <FilterField label="Finn gård i boka" />
         <OptionLinks label="Sorter" param="sorter" options={sortOptions} />
       </div>
       <p className="count" aria-live="polite">{count}</p>
@@ -121,40 +122,5 @@ function Farms({ book, farms }: { book: IndexBook; farms: Farm[] }) {
         </ul>
       )}
     </section>
-  );
-}
-
-/** Uncontrolled, so that updating the URL never disturbs what is being typed. */
-function FarmFilter() {
-  const [params, setParams] = useSearchParams();
-  const input = useRef<HTMLInputElement>(null);
-  const filter = params.get('filter') ?? '';
-
-  useEffect(() => {
-    const field = input.current;
-    if (field && field !== document.activeElement) field.value = filter;
-  }, [filter]);
-
-  const update = (value: string) => {
-    const next = new URLSearchParams(params);
-    if (value.trim()) next.set('filter', value);
-    else next.delete('filter');
-    setParams(next, { replace: true, preventScrollReset: true });
-  };
-
-  return (
-    <div className="filter">
-      <label className="label" htmlFor="filter">Finn gård i boka</label>
-      <input
-        id="filter"
-        ref={input}
-        type="search"
-        defaultValue={filter}
-        onChange={(event) => update(event.target.value)}
-        autoComplete="off"
-        autoCorrect="off"
-        spellCheck={false}
-      />
-    </div>
   );
 }

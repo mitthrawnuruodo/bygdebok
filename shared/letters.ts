@@ -1,4 +1,4 @@
-import { fold, words } from './search.ts';
+import { fold, nameTest, words } from './search.ts';
 import { compareNames } from './sorting.ts';
 import type { AliasGroups, IndexFarm } from './types.ts';
 
@@ -79,8 +79,17 @@ interface NameGroup {
   books: Set<string>;
 }
 
-const aliasGroupOf = (word: string, groups: AliasGroups) =>
-  groups.find((group) => group.some((alias) => fold(alias) === word));
+/** Alias groups by folded spelling. Kept between calls, since every farm name is looked up. */
+const groupIndexes = new WeakMap<AliasGroups, Map<string, string[]>>();
+
+function aliasGroupOf(word: string, groups: AliasGroups): string[] | undefined {
+  let index = groupIndexes.get(groups);
+  if (!index) {
+    index = new Map(groups.flatMap((group) => group.map((alias) => [fold(alias), group] as const)));
+    groupIndexes.set(groups, index);
+  }
+  return index.get(word);
+}
 
 /** The same for all spellings of a name, so that Klyva and Klyve share one line. */
 const keyOf = (name: string, groups: AliasGroups): string =>
@@ -137,4 +146,14 @@ export function namesUnder(
       };
     })
     .sort((a, b) => compareNames(a.name, b.name));
+}
+
+/** The lines where the name or another spelling matches, as in search. Keeps the order. */
+export function filterNames<T extends Pick<LetterEntry, 'name' | 'spellings'>>(
+  filter: string,
+  entries: T[],
+  groups: AliasGroups,
+): T[] {
+  const matches = nameTest(filter, groups);
+  return entries.filter(({ name, spellings }) => [name, ...spellings].some(matches));
 }

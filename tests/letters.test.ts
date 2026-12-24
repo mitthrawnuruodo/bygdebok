@@ -1,5 +1,5 @@
 import { expect, test } from 'vitest';
-import { letterOf, letters, lettersInUse, listedNames, namesUnder } from '../shared/letters.ts';
+import { filterNames, letterOf, letters, lettersInUse, listedNames, namesUnder } from '../shared/letters.ts';
 
 test('there are 29 letters', () => expect(letters).toHaveLength(29));
 
@@ -97,4 +97,20 @@ test('paired spellings share a line, led by the first in the alias group', () =>
   ]);
   expect(lines('G')).toEqual([['Gjemdal', ['Hjemdal'], 'Gjemdal', 2]]);
   expect(lines('H')).toEqual([['Hjemdal', ['Gjemdal'], 'Hjemdal', 2]]);
+});
+
+test.each([
+  ['hauge', ['Hauge', 'Hauge, Nedre']],
+  ['nedre', ['Hauge, Nedre']],
+  ['Houge', ['Hauge', 'Hauge, Nedre']],
+  ['haa', ['Håland']],
+  ['Hjemdal', ['Hjemdal']],
+  ['gjem', ['Hjemdal']],
+  ['Haland', []],
+])('filtering the names on H by "%s" gives %j', (filter, expected) => {
+  const farms = ['Hauge', 'Nedre Hauge', 'Haugland', 'Håland', 'Hjemdal', 'Berg']
+    .map((name) => ({ bookId: 'a', name }));
+  const groups = [['Gjemdal', 'Hjemdal']];
+  const names = namesUnder('H', farms, groups);
+  expect(filterNames(filter, names, groups).map(({ name }) => name)).toEqual(expected);
 });

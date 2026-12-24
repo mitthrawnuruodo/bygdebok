@@ -1,9 +1,10 @@
 import { useMemo } from 'react';
-import { Link, useParams } from 'react-router';
-import { letters, namesUnder } from '../../shared/letters.ts';
+import { Link, useParams, useSearchParams } from 'react-router';
+import { filterNames, letters, namesUnder } from '../../shared/letters.ts';
+import { FilterField } from '../components/FilterField.tsx';
 import { LetterStrip } from '../components/LetterStrip.tsx';
 import { useIndex } from '../store.ts';
-import { countBooks, searchPath } from '../text.ts';
+import { countBooks, countNames, searchPath } from '../text.ts';
 import { useTitle } from '../useTitle.ts';
 import { NotFoundPage } from './NotFoundPage.tsx';
 
@@ -18,6 +19,8 @@ function LetterNames({ letter }: { letter: string }) {
     () => namesUnder(letter, farms, aliasGroups),
     [letter, farms, aliasGroups],
   );
+  const filter = useSearchParams()[0].get('filter')?.trim() ?? '';
+  const shown = filter ? filterNames(filter, names, aliasGroups) : names;
   useTitle(`Gårdsnavn på ${letter}`);
   return (
     <>
@@ -26,17 +29,27 @@ function LetterNames({ letter }: { letter: string }) {
       {names.length === 0 ? (
         <p className="status">Ingen gårdsnavn på {letter}.</p>
       ) : (
-        <ul className="card name-list">
-          {names.map(({ name, query, spellings, mainNames, bookCount }) => (
-            <li key={name}>
-              <div>
-                <Link className="farm-name" to={searchPath(query)}>{name}</Link>
-                <Spellings spellings={spellings} mainNames={mainNames} />
-              </div>
-              <span className="meta">{countBooks(bookCount)}</span>
-            </li>
-          ))}
-        </ul>
+        <section className="farms" aria-label="Gårdsnavn">
+          <div className="toolbar">
+            <FilterField key={letter} label={`Finn navn på ${letter}`} />
+          </div>
+          <p className="count" aria-live="polite">
+            {filter ? `${shown.length} av ${countNames(names.length)}` : countNames(names.length)}
+          </p>
+          {shown.length > 0 && (
+            <ul className="card name-list">
+              {shown.map(({ name, query, spellings, mainNames, bookCount }) => (
+                <li key={name}>
+                  <div>
+                    <Link className="farm-name" to={searchPath(query)}>{name}</Link>
+                    <Spellings spellings={spellings} mainNames={mainNames} />
+                  </div>
+                  <span className="meta">{countBooks(bookCount)}</span>
+                </li>
+              ))}
+            </ul>
+          )}
+        </section>
       )}
     </>
   );

@@ -7,6 +7,7 @@ export const ACCESS_URL = 'https://www.nb.no/tilgang/forskning-og-dokumentasjon/
 export const countHits = (n: number) => `${n} treff`;
 export const countBooks = (n: number) => `${n} ${n === 1 ? 'bok' : 'bøker'}`;
 export const countFarms = (n: number) => `${n} ${n === 1 ? 'gård' : 'gårder'}`;
+export const countNames = (n: number) => `${n} navn`;
 
 export const searchPath = (query: string) => `/sok?${new URLSearchParams({ q: query })}`;
 

@@ -51,9 +51,12 @@ function nameMatcher(tests: ((word: string) => boolean)[]): (name: string) => bo
   };
 }
 
-export function matchesName(query: string, name: string, groups: AliasGroups): boolean {
-  return nameMatcher(wordTests(query, groups))(name);
-}
+/** The same test as matchesName, prepared once for the query, for use on many names. */
+export const nameTest = (query: string, groups: AliasGroups): ((name: string) => boolean) =>
+  nameMatcher(wordTests(query, groups));
+
+export const matchesName = (query: string, name: string, groups: AliasGroups): boolean =>
+  nameTest(query, groups)(name);
 
 export interface NamePart {
   text: string;

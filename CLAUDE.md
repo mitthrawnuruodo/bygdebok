@@ -234,6 +234,7 @@ whole words only, are labelled like an alias, and do not need to be listed in `a
 - **Letters:** A to Å, 29 letters; letters without farms are disabled. Each name appears
   once, with its alias spellings and number of books, linking to its search results. Use the
   collator to compare first letters, so that "Aa" belongs under Å.
+  A filter field narrows the names on the page, in the same way as on the book page.
 - **Book:** metadata, link to the scan, link to the index page if known, a filter field, sort
   by name or page. `about` and other names show under the farm when present.
 - **States:** loading, load failure with "Prøv igjen", no hits, and unknown book id. The SPA
