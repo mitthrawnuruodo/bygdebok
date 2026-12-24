@@ -31,6 +31,7 @@ test('writes the index and one file per book', () => {
   const index = readJson(join(out, 'index.json'));
   expect(index.site.siteName).toBe('Testregister');
   expect(index.aliasGroups).toHaveLength(2);
+  expect(index.letters.length).toBeGreaterThan(0);
   expect(index.books.map((book: { id: string }) => book.id)).toEqual(['test-a', 'test-b']);
   expect(index.books[0]).not.toHaveProperty('about');
   expect(index.books[0]).not.toHaveProperty('farms');

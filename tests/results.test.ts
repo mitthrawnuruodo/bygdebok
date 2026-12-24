@@ -7,6 +7,7 @@ test('groups hits by book without merging farms', () => {
   const index = {
     site: { siteName: 'Test', treeUrl: null, email: 'test@example.com' },
     aliasGroups: [],
+    letters: [],
     books: ['a', 'b', 'c'].map((id) => ({ ...book, id, title: id })),
     farms: [
       { bookId: 'a', name: 'Haugen' },
@@ -26,6 +27,7 @@ test('books with an exact match come first, and each part keeps the sort order',
   const results = searchBooks('vik', {
     site: { siteName: 'Test', treeUrl: null, email: 'test@example.com' },
     aliasGroups: [],
+    letters: [],
     books: Object.keys(names).map((id) => ({ ...book, id, title: id })),
     farms: Object.entries(names).map(([bookId, name]) => ({ bookId, name })),
   });

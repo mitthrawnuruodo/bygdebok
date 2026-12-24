@@ -86,5 +86,6 @@ with the file and field named, and the published site stays as it was.
 
 - The code is under the [MIT licence](LICENSE).
 - The register in `data/` is under [CC BY 4.0](data/LICENSE.md): use it freely, but give credit.
+- The fonts in `src/fonts/` are under the SIL Open Font License, with a licence file for each.
 
 Neither covers the books or the scanned pages at Nasjonalbiblioteket.

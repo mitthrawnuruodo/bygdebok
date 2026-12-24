@@ -89,6 +89,8 @@ export interface IndexFarm {
 export interface SiteIndex {
   site: Site;
   aliasGroups: AliasGroups;
+  /** The letters that have at least one farm. */
+  letters: string[];
   books: IndexBook[];
   farms: IndexFarm[];
 }

@@ -2,19 +2,11 @@ import { useEffect, useRef } from 'react';
 import {
   Link, NavLink, Outlet, ScrollRestoration, useLocation, useNavigationType,
 } from 'react-router';
-import { letters, lettersInUse } from '../../shared/letters.ts';
-import type { SiteIndex } from '../../shared/types.ts';
 import { useStore } from '../store.ts';
 import { ERROR_SUBJECT, mailLink } from '../text.ts';
 import { ExternalLink } from './ExternalLink.tsx';
 import { LoadError, Loading } from './Status.tsx';
 import { ThemeSwitch } from './ThemeSwitch.tsx';
-
-/** "Bla gjennom" opens the first letter that has any farms. */
-function firstLetter(index?: SiteIndex): string {
-  const used = lettersInUse(index?.farms ?? [], index?.aliasGroups ?? []);
-  return letters.find((letter) => used.has(letter)) ?? 'A';
-}
 
 /** After following a link, continue from the new page's content. */
 function useFocusOnNavigation() {
@@ -50,7 +42,7 @@ export function Layout() {
           <nav aria-label="Hovedmeny">
             <NavLink to="/om">Om</NavLink>
             <Link
-              to={`/bokstav/${firstLetter(data)}`}
+              to={`/bokstav/${data?.letters[0] ?? 'A'}`}
               aria-current={browsing ? 'true' : undefined}
             >
               Bla gjennom

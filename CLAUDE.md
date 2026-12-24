@@ -43,7 +43,7 @@ vercel.json
 
 `build-data` writes:
 
-- `public/generated/index.json`: site settings, alias groups, all book metadata except
+- `public/generated/index.json`: site settings, alias groups, letters in use, all book metadata except
   `about`, and for each farm its book id, `name`, `otherNames`, `about`, Rygh forms and page data.
   This is everything search results need, including what it takes to build links.
 - `public/generated/books/<id>.json`: the full book, fetched only when that book is opened.
@@ -294,7 +294,7 @@ shadows, one column up to 864px, generous space. Mobile first. Contrast has been
 }
 ```
 
-Fonts, from Google Fonts with `display=swap`:
+Fonts, kept in `src/fonts/` with `font-display: swap`, so that readers' browsers never contact Google:
 
 - **Bodoni Moda** 500: site name and page titles only, never below 28px. Fallback
   `Didot, 'Times New Roman', serif`.

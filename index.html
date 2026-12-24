@@ -11,11 +11,13 @@
       } catch {}
     </script>
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500;600&display=swap"
+    <link rel="preload" href="/generated/index.json" as="fetch" crossorigin />
+    <link rel="preload" href="/src/fonts/bodoni-moda-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/src/fonts/eb-garamond-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/src/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <meta
+      name="description"
+      content="Søk etter gårdsnavn i bygdebøker fra Vestlandet, og gå rett til siden i den skannede boka hos Nasjonalbiblioteket."
     />
     <title>%SITE_NAME%</title>
   </head>

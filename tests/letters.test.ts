@@ -37,7 +37,7 @@ test.each([
 test('a name with a qualifier is found under both letters', () => {
   const farms = [{ bookId: 'a', name: 'Øvre Rød' }];
   const entry = { query: 'Øvre Rød', spellings: [], mainNames: [], bookCount: 1 };
-  expect([...lettersInUse(farms, [])]).toEqual(['Ø', 'R']);
+  expect(lettersInUse(farms, [])).toEqual(['R', 'Ø']);
   expect(namesUnder('Ø', farms, [])).toEqual([{ name: 'Øvre Rød', ...entry }]);
   expect(namesUnder('R', farms, [])).toEqual([{ name: 'Rød, Øvre', ...entry }]);
 });
@@ -47,7 +47,7 @@ test('another name is listed under its own letter and points to the main name', 
     { bookId: 'a', name: 'Heggeland', otherNames: ['Spansteigen'] },
     { bookId: 'b', name: 'Haaland', otherNames: ['Håland'] },
   ];
-  expect([...lettersInUse(farms, [])]).toEqual(['H', 'S']);
+  expect(lettersInUse(farms, [])).toEqual(['H', 'S']);
   expect(namesUnder('S', farms, [])).toEqual([
     { name: 'Spansteigen', query: 'Spansteigen', spellings: [], mainNames: ['Heggeland'], bookCount: 1 },
   ]);
@@ -63,7 +63,7 @@ test('another name that is only a spelling variant gets no line of its own', () 
     { bookId: 'a', name: 'Tvedt', otherNames: ['Tveit', 'Lien'] },
     { bookId: 'a', name: 'Indre Gjemdal', otherNames: ['Indre Hjemdal'] },
   ];
-  expect([...lettersInUse(farms, groups)]).toEqual(['T', 'L', 'I', 'G']);
+  expect(lettersInUse(farms, groups)).toEqual(['G', 'I', 'L', 'T']);
   expect(namesUnder('T', farms, groups).map(({ name }) => name)).toEqual(['Tvedt']);
   expect(namesUnder('L', farms, groups).map(({ mainNames }) => mainNames)).toEqual([['Tvedt']]);
   expect(namesUnder('H', farms, groups)).toEqual([]);

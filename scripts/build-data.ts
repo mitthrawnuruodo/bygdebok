@@ -1,6 +1,7 @@
 import { mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { basename, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { lettersInUse } from '../shared/letters.ts';
 import type { Aliases, Book, IndexBook, IndexFarm, Site, SiteIndex } from '../shared/types.ts';
 import { validateAliases, validateBook, validateSite } from './validate.ts';
 
@@ -69,11 +70,13 @@ export function buildData(dataDir: string, outDir: string): SiteIndex {
   }
   if (!site || !aliases || errors.length > 0) throw new Error(errors.join('\n'));
 
+  const farms = books.flatMap(toIndexFarms);
   const index: SiteIndex = {
     site,
     aliasGroups: aliases.groups,
+    letters: lettersInUse(farms, aliases.groups),
     books: books.map(toIndexBook),
-    farms: books.flatMap(toIndexFarms),
+    farms,
   };
   rmSync(outDir, { recursive: true, force: true });
   mkdirSync(join(outDir, 'books'), { recursive: true });

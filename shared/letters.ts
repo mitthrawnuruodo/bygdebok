@@ -56,9 +56,10 @@ const browsableNames = ({ name, otherNames = [] }: NamedFarm, groups: AliasGroup
 ];
 
 /** The letters that have at least one farm. */
-export function lettersInUse(farms: NamedFarm[], groups: AliasGroups): Set<string | undefined> {
+export function lettersInUse(farms: NamedFarm[], groups: AliasGroups): string[] {
   const names = farms.flatMap((farm) => browsableNames(farm, groups));
-  return new Set(names.flatMap(listedNames).map(letterOf));
+  const used = new Set(names.flatMap(listedNames).map(letterOf));
+  return letters.filter((letter) => used.has(letter));
 }
 
 export interface LetterEntry {

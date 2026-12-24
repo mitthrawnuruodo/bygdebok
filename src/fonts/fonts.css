@@ -1,0 +1,32 @@
+/*
+ * Variable fonts from Google Fonts, taken from the Fontsource packages (5.3). They are kept here
+ * so that readers' browsers never contact Google. Only the Latin subset, which has æ, ø and å.
+ */
+@font-face {
+  font-family: 'Bodoni Moda';
+  font-weight: 400 900;
+  font-display: swap;
+  src: url('./bodoni-moda-latin-opsz-normal.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'EB Garamond';
+  font-weight: 400 800;
+  font-display: swap;
+  src: url('./eb-garamond-latin-wght-normal.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'EB Garamond';
+  font-style: italic;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url('./eb-garamond-latin-wght-italic.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: Inter;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('./inter-latin-wght-normal.woff2') format('woff2');
+}
