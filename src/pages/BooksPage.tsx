@@ -1,5 +1,4 @@
-import { useEffect } from 'react';
-import { Link, useLocation, useNavigationType, useSearchParams } from 'react-router';
+import { Link, useSearchParams } from 'react-router';
 import {
   type AreaGroup, bookCount, groupByRegion, regionAnchor, type RegionGroup,
 } from '../../shared/areas.ts';
@@ -8,25 +7,13 @@ import { BookList } from '../components/BookList.tsx';
 import { type Option, OptionLinks } from '../components/OptionLinks.tsx';
 import { useIndex } from '../store.ts';
 import { countBooks } from '../text.ts';
+import { useHeadingInAddress } from '../useHeadingInAddress.ts';
 import { useTitle } from '../useTitle.ts';
 
 const viewOptions: Option[] = [
   { value: '', label: 'Etter region' },
   { value: 'alfabetisk', label: 'Alfabetisk' },
 ];
-
-/** Moves the keyboard to the heading in the address, and scrolls there when the page is opened
- * directly, since the headings are not there until the data has loaded. */
-function useHeadingInAddress() {
-  const { hash, key } = useLocation();
-  const navigationType = useNavigationType();
-  useEffect(() => {
-    const heading = document.getElementById(hash.slice(1));
-    if (!heading) return;
-    if (navigationType !== 'POP') heading.focus({ preventScroll: true });
-    else if (window.scrollY === 0) heading.scrollIntoView();
-  }, [hash, key, navigationType]);
-}
 
 export function BooksPage() {
   const [params] = useSearchParams();

@@ -57,8 +57,9 @@ dd {
   padding: 0;
 }
 
+/* Not "none", which makes Safari stop telling screen readers that this is a list */
 ul {
-  list-style: none;
+  list-style-type: '';
 }
 
 h1 {
@@ -159,6 +160,7 @@ main.column {
 .action-link {
   display: inline-flex;
   align-items: center;
+  min-width: 2.75rem;
   min-height: 2.75rem;
 }
 
@@ -384,6 +386,7 @@ section > .label {
 .book-title {
   display: inline-flex;
   align-items: center;
+  min-width: 2.75rem;
   min-height: 2.75rem;
   font: 500 1.375rem/1.3 var(--serif);
 }
@@ -441,6 +444,7 @@ h2[id] {
 .name-list .farm-name {
   display: inline-flex;
   align-items: center;
+  min-width: 2.75rem;
   min-height: 2.75rem;
   margin-right: 0.75rem;
 }

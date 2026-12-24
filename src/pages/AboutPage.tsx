@@ -1,11 +1,13 @@
 import { ExternalLink } from '../components/ExternalLink.tsx';
 import { useIndex } from '../store.ts';
 import { ACCESS_URL, countBooks, countFarms, ISSUES_URL } from '../text.ts';
+import { useHeadingInAddress } from '../useHeadingInAddress.ts';
 import { useTitle } from '../useTitle.ts';
 
 export function AboutPage() {
   const { site, books, farms } = useIndex();
   useTitle('Om');
+  useHeadingInAddress();
   return (
     <>
       <h1>Om registeret</h1>
@@ -30,7 +32,7 @@ export function AboutPage() {
         <p><ExternalLink href={ISSUES_URL}>Meld fra om feil</ExternalLink></p>
       </section>
       <section className="prose" aria-labelledby="tilgang">
-        <h2 id="tilgang">Tilgang til bøkene</h2>
+        <h2 id="tilgang" tabIndex={-1}>Tilgang til bøkene</h2>
         <p>
           Noen bøker er bare åpne for forskning og dokumentasjon. For å lese dem må du logge inn hos
           Nasjonalbiblioteket og ha fått innvilget tilgang. Slike bøker er merket
