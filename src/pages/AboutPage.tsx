@@ -38,7 +38,11 @@ export function AboutPage() {
           på <MailLink email={site.email} subject={ERROR_SUBJECT} />. Skriv hvilken bok og gård det
           gjelder.
         </p>
-        <p><ExternalLink href={ISSUES_URL}>Meld fra på GitHub i stedet (krever konto)</ExternalLink></p>
+        <p>
+          Er det en teknisk feil, for eksempel en side som ikke virker som den skal, kan du også{' '}
+          <ExternalLink href={ISSUES_URL} inText>melde fra på GitHub</ExternalLink>. Det krever en
+          konto der.
+        </p>
       </section>
       <section className="prose" aria-labelledby="mangler">
         <h2 id="mangler">Mangler det en bok?</h2>
