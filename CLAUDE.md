@@ -57,7 +57,7 @@ than one alias group.
 ## Data model
 
 Book. Required: `id`, `title`, `nbUrl`, `pageOffset`, `farms`. Everything else is optional.
-`pageOffset` may be left out while `farms` is empty and there are no `sections`, for a book that cannot be opened yet.
+`pageOffset` may be left out while no farm has a `pageNumber` or `parts` and there are no `sections`, for a book that cannot be opened yet.
 
 | Field | Type | Meaning |
 |---|---|---|

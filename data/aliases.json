@@ -762,7 +762,8 @@
     ],
     [
       "Leirvåg",
-      "Leiravåg"
+      "Leiravåg",
+      "Leirvågen"
     ],
     [
       "Eike",
@@ -882,7 +883,8 @@
     ],
     [
       "Kleiva",
-      "Kleive"
+      "Kleive",
+      "Kleiven"
     ],
     [
       "Tveita",
@@ -1266,7 +1268,8 @@
     ],
     [
       "Bersvik",
-      "Bergsvik"
+      "Bergsvik",
+      "Bergsvika"
     ],
     [
       "Lauvik",
@@ -1426,7 +1429,8 @@
     [
       "Langøy",
       "Langøya",
-      "Longøyo"
+      "Longøyo",
+      "Langøyna"
     ],
     [
       "Sørvik",
@@ -1539,7 +1543,8 @@
     ],
     [
       "Kvalvåg",
-      "Kvalavåg"
+      "Kvalavåg",
+      "Kvalvågen"
     ],
     [
       "Sandtorv",
@@ -1663,6 +1668,54 @@
     [
       "Kirketeig",
       "Kyrkjeteigen"
+    ],
+    [
+      "Ulvøy",
+      "Ulvøya",
+      "Ulvøyna"
+    ],
+    [
+      "Lerøy",
+      "Lerøya",
+      "Lerøyna"
+    ],
+    [
+      "Krossøy",
+      "Krossøya",
+      "Krossøyna"
+    ],
+    [
+      "Sævrøy",
+      "Sævrøya",
+      "Sævrøyna"
+    ],
+    [
+      "Dyrnes",
+      "Dyrneset"
+    ],
+    [
+      "Øksnes",
+      "Øksneset"
+    ],
+    [
+      "Myking",
+      "Mykjing"
+    ],
+    [
+      "Øvrås",
+      "Øvreås"
+    ],
+    [
+      "Toft",
+      "Tuft"
+    ],
+    [
+      "Myr",
+      "Myhr"
+    ],
+    [
+      "Åsgård",
+      "Aasgard"
     ]
   ]
 }

@@ -1,0 +1,179 @@
+{
+  "id": "austrheim-1",
+  "title": "Austrheim i fortid og notid 1: Gards- og ættesoge gnr 128 - gnr 141",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2011080408014",
+  "area": "Austrheim",
+  "author": "Arvid Skogseth",
+  "about": "Register over etternavn står på s. 731.",
+  "yearReleased": 2004,
+  "coverageFrom": 1600,
+  "coverageTo": 2004,
+  "coverageNote": "omtrentlig",
+  "indexPage": 7,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Leirvågen",
+      "pageNumber": 13,
+      "parts": [
+        {
+          "label": "Dyrøyna",
+          "pageNumber": 60
+        }
+      ]
+    },
+    {
+      "name": "Litlås",
+      "pageNumber": 89,
+      "parts": [
+        {
+          "label": "Ikornås",
+          "pageNumber": 89
+        },
+        {
+          "label": "Åsheim",
+          "pageNumber": 112
+        }
+      ]
+    },
+    {
+      "name": "Kaland",
+      "pageNumber": 124,
+      "parts": [
+        {
+          "label": "Solhaug",
+          "pageNumber": 170
+        }
+      ]
+    },
+    {
+      "name": "Fonnes",
+      "pageNumber": 199,
+      "parts": [
+        {
+          "label": "Akselvoll",
+          "pageNumber": 201
+        },
+        {
+          "label": "Torvneset",
+          "pageNumber": 279
+        }
+      ]
+    },
+    {
+      "name": "Utkilen",
+      "pageNumber": 319,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 319
+        }
+      ]
+    },
+    {
+      "name": "Synnevågen",
+      "pageNumber": 364,
+      "parts": [
+        {
+          "label": "Lamholmen",
+          "pageNumber": 385
+        },
+        {
+          "label": "Valhammaren",
+          "pageNumber": 416
+        },
+        {
+          "label": "Kastholmen",
+          "pageNumber": 419
+        }
+      ]
+    },
+    {
+      "name": "Straumstad",
+      "pageNumber": 429,
+      "parts": [
+        {
+          "label": "Kolhaugen",
+          "pageNumber": 429
+        }
+      ]
+    },
+    {
+      "name": "Bakka",
+      "pageNumber": 442,
+      "parts": [
+        {
+          "label": "Eikhaugen",
+          "pageNumber": 456
+        },
+        {
+          "label": "Rasket",
+          "pageNumber": 456
+        }
+      ]
+    },
+    {
+      "name": "Monslaupen",
+      "pageNumber": 467
+    },
+    {
+      "name": "Søre Njøta",
+      "pageNumber": 494,
+      "parts": [
+        {
+          "label": "Njøtøyna",
+          "pageNumber": 518
+        },
+        {
+          "label": "Rossøyna",
+          "pageNumber": 518
+        }
+      ]
+    },
+    {
+      "name": "Nordre Njøta",
+      "otherNames": [
+        "Litle Hopland"
+      ],
+      "pageNumber": 545,
+      "parts": [
+        {
+          "label": "Børo",
+          "pageNumber": 568
+        },
+        {
+          "label": "Nyhavn",
+          "pageNumber": 568
+        }
+      ]
+    },
+    {
+      "name": "Solend",
+      "pageNumber": 576,
+      "parts": [
+        {
+          "label": "Rabben",
+          "pageNumber": 618
+        },
+        {
+          "label": "Soleneset",
+          "pageNumber": 631
+        }
+      ]
+    },
+    {
+      "name": "Leikvoll",
+      "pageNumber": 649,
+      "parts": [
+        {
+          "label": "Gassevågen",
+          "pageNumber": 660
+        }
+      ]
+    },
+    {
+      "name": "Vikane",
+      "pageNumber": 689
+    }
+  ]
+}

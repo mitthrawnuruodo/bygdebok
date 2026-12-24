@@ -5,10 +5,20 @@
   "additionalProperties": false,
   "required": ["id", "title", "nbUrl", "farms"],
   "if": {
-    "properties": { "farms": { "type": "array", "maxItems": 0 } },
-    "not": { "required": ["sections"] }
+    "anyOf": [
+      { "required": ["sections"] },
+      {
+        "required": ["farms"],
+        "properties": {
+          "farms": {
+            "type": "array",
+            "contains": { "anyOf": [{ "required": ["pageNumber"] }, { "required": ["parts"] }] }
+          }
+        }
+      }
+    ]
   },
-  "else": { "required": ["pageOffset"] },
+  "then": { "required": ["pageOffset"] },
   "properties": {
     "id": {
       "description": "Lowercase ASCII slug, same as the filename without .json",

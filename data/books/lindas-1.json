@@ -1,0 +1,212 @@
+{
+  "id": "lindas-1",
+  "title": "Bygdebok for Lindås 1: Myking sokn. Gards- og ættesoge",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2017100548033",
+  "area": "Lindås",
+  "author": "Martin Toft",
+  "about": "Dekker Myking sokn, gårdsnummer 1-49. Einestrand, Eikebotn og Kikall ble flyttet til Masfjorden i 1964, og står også i Masfjordboka 2.",
+  "yearReleased": 1981,
+  "coverageFrom": 1600,
+  "coverageTo": 1980,
+  "coverageNote": "omtrentlig",
+  "indexPage": 5,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Einestrand",
+      "pageNumber": 59
+    },
+    {
+      "name": "Eikebotn",
+      "pageNumber": 67
+    },
+    {
+      "name": "Kikall",
+      "pageNumber": 71
+    },
+    {
+      "name": "Skår",
+      "pageNumber": 78
+    },
+    {
+      "name": "Dyrdal",
+      "pageNumber": 84
+    },
+    {
+      "name": "Andås",
+      "pageNumber": 94
+    },
+    {
+      "name": "Stall",
+      "pageNumber": 99
+    },
+    {
+      "name": "Nesbø",
+      "pageNumber": 104
+    },
+    {
+      "name": "Gjelsvik",
+      "pageNumber": 115
+    },
+    {
+      "name": "Rødland",
+      "pageNumber": 135
+    },
+    {
+      "name": "Hølleland",
+      "pageNumber": 156
+    },
+    {
+      "name": "Veland",
+      "pageNumber": 184
+    },
+    {
+      "name": "Øvreås",
+      "pageNumber": 220
+    },
+    {
+      "name": "Nedreås",
+      "pageNumber": 231
+    },
+    {
+      "name": "Rød",
+      "pageNumber": 244
+    },
+    {
+      "name": "Nore Askeland",
+      "pageNumber": 256
+    },
+    {
+      "name": "Søre Askeland",
+      "pageNumber": 272
+    },
+    {
+      "name": "Toft",
+      "pageNumber": 291
+    },
+    {
+      "name": "Kvammen",
+      "pageNumber": 314
+    },
+    {
+      "name": "Indre Hindenes",
+      "pageNumber": 324
+    },
+    {
+      "name": "Ytre Hindenes",
+      "pageNumber": 336
+    },
+    {
+      "name": "Aasgard",
+      "pageNumber": 354
+    },
+    {
+      "name": "Svindal",
+      "pageNumber": 365
+    },
+    {
+      "name": "Famestad",
+      "pageNumber": 377
+    },
+    {
+      "name": "Nedretveit",
+      "pageNumber": 404
+    },
+    {
+      "name": "Grov",
+      "pageNumber": 426
+    },
+    {
+      "name": "Øvretveit",
+      "pageNumber": 434
+    },
+    {
+      "name": "Reikerås",
+      "pageNumber": 456
+    },
+    {
+      "name": "Hauge",
+      "pageNumber": 464
+    },
+    {
+      "name": "Myhr",
+      "pageNumber": 486
+    },
+    {
+      "name": "Lid",
+      "pageNumber": 499
+    },
+    {
+      "name": "Kleiven",
+      "pageNumber": 513
+    },
+    {
+      "name": "Jordal",
+      "pageNumber": 523
+    },
+    {
+      "name": "Bjørnevoll",
+      "pageNumber": 540
+    },
+    {
+      "name": "Nævdal",
+      "pageNumber": 549
+    },
+    {
+      "name": "Smørdal",
+      "pageNumber": 561
+    },
+    {
+      "name": "Myking",
+      "pageNumber": 573
+    },
+    {
+      "name": "Hodne",
+      "pageNumber": 594
+    },
+    {
+      "name": "Hodnekvam",
+      "pageNumber": 627
+    },
+    {
+      "name": "Hodneland",
+      "pageNumber": 647
+    },
+    {
+      "name": "Ringås",
+      "pageNumber": 665
+    },
+    {
+      "name": "Sævrås",
+      "pageNumber": 669
+    },
+    {
+      "name": "Natås",
+      "pageNumber": 681
+    },
+    {
+      "name": "Skauge",
+      "pageNumber": 697
+    },
+    {
+      "name": "Sletten",
+      "pageNumber": 724
+    },
+    {
+      "name": "Tveiten",
+      "pageNumber": 735
+    },
+    {
+      "name": "Vefjell",
+      "pageNumber": 747
+    },
+    {
+      "name": "Nore Fjellsbø",
+      "pageNumber": 757
+    },
+    {
+      "name": "Søre Fjellsbø",
+      "pageNumber": 763
+    }
+  ]
+}

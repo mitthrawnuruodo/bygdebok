@@ -1,0 +1,204 @@
+{
+  "id": "austrheim-2",
+  "title": "Austrheim i fortid og notid 2: Gards- og ættesoge gnr 142 - gnr 155",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2013101106024",
+  "area": "Austrheim",
+  "author": "Arvid Skogseth",
+  "about": "Gårdsnummer 153 Fesøyna og 154 Straume er ikke med, siden de har hørt til Radøy kommune fra 1964. Register over etternavn står på s. 679.",
+  "yearReleased": 2005,
+  "coverageFrom": 1600,
+  "coverageTo": 2005,
+  "coverageNote": "omtrentlig",
+  "indexPage": 7,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Sætre",
+      "pageNumber": 13,
+      "parts": [
+        {
+          "label": "Mastrevikane",
+          "pageNumber": 63
+        },
+        {
+          "label": "Myrane",
+          "pageNumber": 69
+        }
+      ]
+    },
+    {
+      "name": "Budalen",
+      "pageNumber": 116,
+      "parts": [
+        {
+          "label": "Kansardalen",
+          "pageNumber": 127
+        },
+        {
+          "label": "Lyngtræet",
+          "pageNumber": 128
+        }
+      ]
+    },
+    {
+      "name": "Kilstraumen",
+      "pageNumber": 139
+    },
+    {
+      "name": "Ulvøyna",
+      "pageNumber": 164
+    },
+    {
+      "name": "Skorholmen",
+      "pageNumber": 199
+    },
+    {
+      "name": "Kvalvågen",
+      "otherNames": [
+        "Toftegård"
+      ],
+      "pageNumber": 206,
+      "parts": [
+        {
+          "label": "Stavesundsholmen",
+          "pageNumber": 247
+        },
+        {
+          "label": "Staveneset",
+          "pageNumber": 252
+        },
+        {
+          "label": "Store Stonga",
+          "pageNumber": 252
+        },
+        {
+          "label": "Ryggjeneset",
+          "pageNumber": 254
+        },
+        {
+          "label": "Træet",
+          "pageNumber": 257
+        },
+        {
+          "label": "Stølen",
+          "pageNumber": 260
+        },
+        {
+          "label": "Rykhaugen",
+          "pageNumber": 263
+        },
+        {
+          "label": "Haugen",
+          "pageNumber": 266
+        },
+        {
+          "label": "Kalvetræet",
+          "pageNumber": 268
+        }
+      ]
+    },
+    {
+      "name": "Åråsvågen",
+      "pageNumber": 313,
+      "parts": [
+        {
+          "label": "Blodvika",
+          "pageNumber": 328
+        },
+        {
+          "label": "Gullsmedneset",
+          "pageNumber": 338
+        }
+      ]
+    },
+    {
+      "name": "Årås",
+      "pageNumber": 350,
+      "parts": [
+        {
+          "label": "Nordlia",
+          "pageNumber": 374
+        },
+        {
+          "label": "Furuly",
+          "pageNumber": 386
+        },
+        {
+          "label": "Høgeberget",
+          "pageNumber": 387
+        }
+      ]
+    },
+    {
+      "name": "Hjertås",
+      "pageNumber": 411,
+      "parts": [
+        {
+          "label": "Stølen",
+          "pageNumber": 438
+        }
+      ]
+    },
+    {
+      "name": "Førland",
+      "pageNumber": 444,
+      "parts": [
+        {
+          "label": "Moshaugen",
+          "pageNumber": 476
+        }
+      ]
+    },
+    {
+      "name": "Litlelindås",
+      "pageNumber": 483,
+      "parts": [
+        {
+          "label": "Snekkevika",
+          "pageNumber": 528
+        }
+      ]
+    },
+    {
+      "name": "Hopland",
+      "otherNames": [
+        "Store Hopland"
+      ],
+      "pageNumber": 540,
+      "parts": [
+        {
+          "label": "Råka",
+          "pageNumber": 561
+        },
+        {
+          "label": "Stølen",
+          "pageNumber": 588
+        },
+        {
+          "label": "Marka",
+          "pageNumber": 596
+        },
+        {
+          "label": "Husbakken",
+          "pageNumber": 608
+        },
+        {
+          "label": "Garden",
+          "pageNumber": 615
+        },
+        {
+          "label": "Fredheim",
+          "pageNumber": 643
+        },
+        {
+          "label": "Skitnemyra",
+          "pageNumber": 646
+        },
+        {
+          "label": "Midtstykket",
+          "pageNumber": 651
+        }
+      ]
+    }
+  ]
+}

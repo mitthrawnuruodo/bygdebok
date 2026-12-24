@@ -1,0 +1,45 @@
+{
+  "id": "austrheim-3",
+  "title": "Austrheim i fortid og notid 3: Gards- og ættesoge gnr 156 - gnr 166",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2014112507508",
+  "area": "Austrheim",
+  "author": "Arvid Skogseth",
+  "about": "Dekker gårdsnummer 156-166. Gårdene er hentet fra oversikten i bind 2, og sidetallene mangler, fordi boken krever tilgang hos nb.no.",
+  "yearReleased": 2006,
+  "restricted": true,
+  "farms": [
+    {
+      "name": "Austrheim"
+    },
+    {
+      "name": "Bergsvika"
+    },
+    {
+      "name": "Lerøyna"
+    },
+    {
+      "name": "Dyrneset"
+    },
+    {
+      "name": "Rebnor"
+    },
+    {
+      "name": "Øksneset"
+    },
+    {
+      "name": "Børilden"
+    },
+    {
+      "name": "Langøyna"
+    },
+    {
+      "name": "Krossøyna"
+    },
+    {
+      "name": "Rongeværet"
+    },
+    {
+      "name": "Sævrøyna"
+    }
+  ]
+}

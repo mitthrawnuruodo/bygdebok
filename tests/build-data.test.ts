@@ -85,8 +85,11 @@ test.each([
   expect(existsSync(out)).toBe(false);
 });
 
-test('a book without farms may lack a page offset', () => {
-  change(bookA, { farms: [], pageOffset: undefined });
+test.each([
+  ['without farms', []],
+  ['where no farm has a page number', [{ name: 'Hauge' }]],
+])('a book %s may lack a page offset', (_name, farms) => {
+  change(bookA, { farms, pageOffset: undefined });
   expect(() => buildData(data, out)).not.toThrow();
 });
 
