@@ -1,6 +1,6 @@
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import {
-  Link, type Location, NavLink, Outlet, ScrollRestoration, useLocation, useNavigationType,
+  Link, type Location, NavLink, Outlet, ScrollRestoration, useLocation, useMatch, useNavigationType,
 } from 'react-router';
 import { siteName } from '../../data/site.json';
 import { useStore } from '../store.ts';
@@ -31,11 +31,26 @@ function useFocusOnNavigation() {
 const scrollKey = ({ key, pathname, search, hash }: Location) =>
   key === 'default' ? pathname + search + hash : key;
 
+/** Whether the first page has all its content, including the farms of a book. It is too short to
+ * scroll back in until then. Later pages do not change the answer. */
+function useFirstPageReady() {
+  const id = useMatch('/bok/:id')?.params.id ?? '';
+  const waiting = useStore(({ index, books }) => {
+    if (index?.status !== 'ready') return true;
+    const isKnown = index.data.books.some((book) => book.id === id);
+    return isKnown && (!books[id] || books[id].status === 'loading');
+  });
+  const [ready, setReady] = useState(false);
+  if (!waiting && !ready) setReady(true);
+  return ready;
+}
+
 export function Layout() {
   const index = useStore((state) => state.index);
   const loadIndex = useStore((state) => state.loadIndex);
   const { pathname } = useLocation();
   const main = useFocusOnNavigation();
+  const firstPageReady = useFirstPageReady();
   useEffect(() => void loadIndex(), [loadIndex]);
 
   const data = index?.status === 'ready' ? index.data : undefined;
@@ -77,8 +92,7 @@ export function Layout() {
           <ThemeSwitch />
         </div>
       </footer>
-      {/* Not before the content is there, since the loading page is too short to scroll back in */}
-      {data && <ScrollRestoration getKey={scrollKey} />}
+      {firstPageReady && <ScrollRestoration getKey={scrollKey} />}
     </>
   );
 }
