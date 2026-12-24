@@ -102,8 +102,8 @@ First real book (these are the only confirmed facts):
 
 `data/aliases.json`: `{ "groups": [["Tvedt", "Tveit"], ["Hauge", "Haug", "Hauga"]] }`
 
-`data/site.json`: `{ "siteName": "Gardsregister", "treeUrl": null, "email": "..." }`. The name is a
-placeholder. `email` is the project's own address, and is kept only there. While `treeUrl` is null, the footer shows no tree link. It will later be an
+`data/site.json`: `{ "siteName": "Gardsregister", "siteUrl": "https://...", "treeUrl": null, "email": "..." }`. The name is a
+placeholder. `siteUrl` is where the site is published, used wherever a full address is needed. `email` is the project's own address, and is kept only there. While `treeUrl` is null, the footer shows no tree link. It will later be an
 `http://` address; do not rewrite it to https.
 
 `data/site.json` may also have `regions`: `[{ "name": "Sunnfjord", "areas": ["Askvoll", "Fjaler"] }]`.
@@ -257,7 +257,9 @@ whole words only, are labelled like an alias, and do not need to be listed in `a
 - **States:** loading, load failure with "Prøv igjen", no hits, and unknown book id. The SPA
   fallback can answer a missing JSON file with `index.html` and status 200, so check the
   content type before parsing, and check the id against the index first.
-- Set `lang="nb"` and a page title per route. External links open in a new tab with
+- Set `lang="nb"`, and a page title and meta description per route. Link previews use the fixed tags in
+  `index.html`, the same for every page, with `public/og-image.png`. The build writes `sitemap.xml` and
+  `robots.txt`. External links open in a new tab with
   `rel="noopener"`.
 
 ## Design
@@ -349,7 +351,8 @@ content. A missing file there must give 404, not `index.html`, or browsers would
 }
 ```
 
-**Later: a subdomain of geek.no** (name not decided). Do not build for this yet. Two options:
+**Later: a subdomain of geek.no** (name not decided). Do not build for this yet. When it happens, change
+`siteUrl` in `data/site.json` and the address in `data/LICENSE.md`. Two options:
 
 1. Keep Vercel, add the subdomain there and create the CNAME record it asks for at the DNS
    provider. No code changes.

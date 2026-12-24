@@ -49,7 +49,7 @@ function makeBook(n: number): Book {
 mkdirSync(join(root, 'books'), { recursive: true });
 const write = (file: string, data: unknown) =>
   writeFileSync(join(root, file), `${JSON.stringify(data, null, 2)}\n`);
-write('site.json', { siteName: 'Testregister', treeUrl: 'http://example.com/', email: 'test@example.com' });
+write('site.json', { siteName: 'Testregister', siteUrl: 'https://example.com', treeUrl: 'http://example.com/', email: 'test@example.com' });
 write('aliases.json', { groups: [['Tvedt', 'Tveit'], ['Hauge', 'Haug', 'Hauga']] });
 for (let n = 1; n <= 100; n++) {
   const book = makeBook(n);

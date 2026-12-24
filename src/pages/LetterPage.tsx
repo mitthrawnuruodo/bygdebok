@@ -5,7 +5,7 @@ import { FilterField } from '../components/FilterField.tsx';
 import { LetterStrip } from '../components/LetterStrip.tsx';
 import { useIndex } from '../store.ts';
 import { countBooks, countNames, searchPath } from '../text.ts';
-import { useTitle } from '../useTitle.ts';
+import { usePageMeta } from '../usePageMeta.ts';
 import { NotFoundPage } from './NotFoundPage.tsx';
 
 export function LetterPage() {
@@ -21,7 +21,10 @@ function LetterNames({ letter }: { letter: string }) {
   );
   const filter = useSearchParams()[0].get('filter')?.trim() ?? '';
   const shown = filter ? filterNames(filter, names, aliasGroups) : names;
-  useTitle(`Gårdsnavn på ${letter}`);
+  usePageMeta(
+    `Gårdsnavn på ${letter}`,
+    `${countNames(names.length)} på ${letter} i bygdebøker fra Vestlandet, med andre skrivemåter og antall bøker.`,
+  );
   return (
     <>
       <h1>Gårdsnavn på {letter}</h1>

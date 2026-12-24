@@ -8,7 +8,7 @@ import { type Option, OptionLinks } from '../components/OptionLinks.tsx';
 import { useIndex } from '../store.ts';
 import { countBooks } from '../text.ts';
 import { useHeadingInAddress } from '../useHeadingInAddress.ts';
-import { useTitle } from '../useTitle.ts';
+import { usePageMeta } from '../usePageMeta.ts';
 
 const viewOptions: Option[] = [
   { value: '', label: 'Etter region' },
@@ -20,7 +20,7 @@ export function BooksPage() {
   const { books, site } = useIndex();
   const alphabetical = params.get('visning') === 'alfabetisk';
   const groups = alphabetical ? [] : groupByRegion(books, site.regions);
-  useTitle('Alle bøker');
+  usePageMeta('Alle bøker', `Alle ${countBooks(books.length)} i registeret, etter region eller alfabetisk, med område, periode og antall gårder.`);
   useHeadingInAddress();
   return (
     <>

@@ -66,6 +66,8 @@ export interface Region {
 
 export interface Site {
   siteName: string;
+  /** Full address of the front page, without a slash at the end. */
+  siteUrl: string;
   treeUrl: string | null;
   /** Where readers report errors and suggest books. */
   email: string;

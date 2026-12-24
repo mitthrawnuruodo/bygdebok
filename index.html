@@ -15,10 +15,22 @@
     <link rel="preload" href="/src/fonts/bodoni-moda-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/src/fonts/eb-garamond-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/src/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
-    <meta
-      name="description"
-      content="Søk etter gårdsnavn i bygdebøker fra Vestlandet, og gå rett til siden i den skannede boka hos Nasjonalbiblioteket."
-    />
+    <meta name="description" content="%DESCRIPTION%" />
+    <!-- Link previews. No og:url, since these tags are the same on every page and it would
+         make a shared book page count as the front page. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="%SITE_NAME%" />
+    <meta property="og:title" content="%SITE_NAME%" />
+    <meta property="og:description" content="%DESCRIPTION%" />
+    <meta property="og:locale" content="nb_NO" />
+    <meta property="og:image" content="%SITE_URL%/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="%SITE_NAME%" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="%SITE_NAME%" />
+    <meta name="twitter:description" content="%DESCRIPTION%" />
+    <meta name="twitter:image" content="%SITE_URL%/og-image.png" />
     <title>%SITE_NAME%</title>
   </head>
   <body>

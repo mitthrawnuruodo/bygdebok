@@ -14,8 +14,8 @@ import { FilterField } from '../components/FilterField.tsx';
 import { type Option, OptionLinks } from '../components/OptionLinks.tsx';
 import { LoadError, Loading } from '../components/Status.tsx';
 import { useIndex, useStore } from '../store.ts';
-import { countFarms } from '../text.ts';
-import { useTitle } from '../useTitle.ts';
+import { countFarms, describeBook } from '../text.ts';
+import { usePageMeta } from '../usePageMeta.ts';
 import { NotFoundPage } from './NotFoundPage.tsx';
 
 const sortOptions: Option[] = [
@@ -33,8 +33,9 @@ function BookDetails({ book }: { book: IndexBook }) {
   const full = useStore((state) => state.books[book.id]);
   const loadBook = useStore((state) => state.loadBook);
   useEffect(() => void loadBook(book.id), [loadBook, book.id]);
-  useTitle(book.title);
-  const region = regionOf(useIndex().site.regions ?? [], book);
+  const { site, farms } = useIndex();
+  usePageMeta(book.title, describeBook(book, farms.filter(({ bookId }) => bookId === book.id).length));
+  const region = regionOf(site.regions ?? [], book);
   const hidePeriod = book.kind && book.coverageFrom == null && book.coverageTo == null && !book.coverageNote;
 
   return (

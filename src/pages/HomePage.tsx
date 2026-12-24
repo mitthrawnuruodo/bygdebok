@@ -4,10 +4,10 @@ import { LetterStrip } from '../components/LetterStrip.tsx';
 import { SearchForm } from '../components/SearchForm.tsx';
 import { useIndex } from '../store.ts';
 import { countBooks } from '../text.ts';
-import { useTitle } from '../useTitle.ts';
+import { usePageMeta } from '../usePageMeta.ts';
 
 export function HomePage() {
-  useTitle();
+  usePageMeta();
   return (
     <>
       <h1>Finn gårder i bygdebøker</h1>

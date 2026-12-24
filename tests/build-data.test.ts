@@ -71,6 +71,7 @@ test.each([
   ['reversed period', bookA, { coverageFrom: 1900, coverageTo: 1800 }, 'coverageFrom: 1900 is later than'],
   ['alias in two groups', 'aliases.json', { groups: [['Haaland', 'Holand'], ['Håland', 'Haland']] }, 'groups[1][0]: "Håland" is already in groups[0]'],
   ['alias with two words', 'aliases.json', { groups: [['Nedre Hauge', 'Hauge']] }, 'groups[0][0]: must match pattern'],
+  ['site address with a slash at the end', 'site.json', { siteUrl: 'https://example.com/' }, 'siteUrl: must match pattern'],
   ['invalid tree link', 'site.json', { treeUrl: 'example.com' }, 'treeUrl: must match pattern'],
   ['invalid e-mail address', 'site.json', { email: 'example.com' }, 'email: must match pattern'],
   ['missing e-mail address', 'site.json', { email: undefined }, 'email: is required'],

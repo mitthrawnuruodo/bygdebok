@@ -11,7 +11,7 @@ import { SearchForm } from '../components/SearchForm.tsx';
 import { inPeriod, periodOptions } from '../periodFilter.ts';
 import { useIndex } from '../store.ts';
 import { areaAndPeriod, countBooks, countHits, searchPath } from '../text.ts';
-import { useTitle } from '../useTitle.ts';
+import { usePageMeta } from '../usePageMeta.ts';
 
 const PAGE_SIZE = 10;
 
@@ -38,7 +38,10 @@ export function SearchPage() {
     [allResults, query, index],
   );
   const spellings = aliasSpellings(query, index.aliasGroups);
-  useTitle(query ? `Søk: ${query}` : 'Søk');
+  usePageMeta(
+    query ? `Søk: ${query}` : 'Søk',
+    query ? `Gårder som heter ${query} i bygdebøker fra Vestlandet, med lenker til de skannede sidene.` : undefined,
+  );
 
   return (
     <>

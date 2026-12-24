@@ -3,9 +3,14 @@
   "title": "Site settings",
   "type": "object",
   "additionalProperties": false,
-  "required": ["siteName", "treeUrl", "email"],
+  "required": ["siteName", "siteUrl", "treeUrl", "email"],
   "properties": {
     "siteName": { "type": "string", "pattern": "\\S" },
+    "siteUrl": {
+      "description": "Where the site is published, without a slash at the end. Used in link previews, sitemap.xml and robots.txt",
+      "type": "string",
+      "pattern": "^https?://[a-z0-9.-]+$"
+    },
     "treeUrl": {
       "description": "Family tree link in the footer. Null hides it",
       "type": ["string", "null"],

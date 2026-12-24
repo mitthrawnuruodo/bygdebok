@@ -1,8 +1,8 @@
 import { Link } from 'react-router';
-import { useTitle } from '../useTitle.ts';
+import { usePageMeta } from '../usePageMeta.ts';
 
 export function NotFoundPage({ title = 'Fant ikke siden' }: { title?: string }) {
-  useTitle(title);
+  usePageMeta(title);
   return (
     <>
       <h1>{title}</h1>

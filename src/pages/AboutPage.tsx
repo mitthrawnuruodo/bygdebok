@@ -5,7 +5,7 @@ import {
   ACCESS_URL, BOOK_SUBJECT, countBooks, countFarms, ERROR_SUBJECT, ISSUES_URL, mailLink,
 } from '../text.ts';
 import { useHeadingInAddress } from '../useHeadingInAddress.ts';
-import { useTitle } from '../useTitle.ts';
+import { usePageMeta } from '../usePageMeta.ts';
 
 /** The address is the link text, so that it can also be read and copied. */
 function MailLink({ email, subject }: { email: string; subject: string }) {
@@ -14,7 +14,7 @@ function MailLink({ email, subject }: { email: string; subject: string }) {
 
 export function AboutPage() {
   const { site, books, farms } = useIndex();
-  useTitle('Om');
+  usePageMeta('Om', 'Om registeret over gårder i bygdebøker fra Vestlandet: feil og forslag til bøker, tilgang hos Nasjonalbiblioteket og hvem som står bak.');
   useHeadingInAddress();
   return (
     <>
