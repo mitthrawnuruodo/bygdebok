@@ -1,0 +1,506 @@
+{
+  "id": "fedje-1997",
+  "title": "Fedje og folket: Gards- og ættesoge for Fedje",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2010051003029",
+  "area": "Fedje",
+  "author": "Arvid Skogseth",
+  "about": "Boken er ordnet etter navngitte bruk og steder på Fedje. Navneregister står på s. 549, og register over gårds- og bruksnummer på s. 568.",
+  "yearReleased": 1997,
+  "coverageFrom": 1600,
+  "coverageTo": 1997,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Rognsvågen",
+      "otherNames": [
+        "Varden"
+      ],
+      "pageNumber": 29
+    },
+    {
+      "name": "Kopper",
+      "pageNumber": 41,
+      "parts": [
+        {
+          "label": "Husmenn",
+          "pageNumber": 70
+        }
+      ]
+    },
+    {
+      "name": "Garshaugen",
+      "pageNumber": 70
+    },
+    {
+      "name": "Skarvøyna",
+      "pageNumber": 91
+    },
+    {
+      "name": "Husa",
+      "pageNumber": 93,
+      "parts": [
+        {
+          "label": "Husmenn",
+          "pageNumber": 135
+        }
+      ]
+    },
+    {
+      "name": "Lamhaugen",
+      "pageNumber": 100
+    },
+    {
+      "name": "Strengen",
+      "pageNumber": 112
+    },
+    {
+      "name": "Nøstebakken",
+      "pageNumber": 116
+    },
+    {
+      "name": "Purko",
+      "pageNumber": 128
+    },
+    {
+      "name": "Mathaugen",
+      "pageNumber": 135
+    },
+    {
+      "name": "Kroko",
+      "pageNumber": 138
+    },
+    {
+      "name": "Klubben",
+      "pageNumber": 142
+    },
+    {
+      "name": "Nedrelandet",
+      "pageNumber": 151
+    },
+    {
+      "name": "Haugen",
+      "pageNumber": 152
+    },
+    {
+      "name": "Opphaugen",
+      "pageNumber": 152,
+      "parts": [
+        {
+          "label": "Husmenn",
+          "pageNumber": 159
+        }
+      ]
+    },
+    {
+      "name": "Uthaugen",
+      "pageNumber": 161
+    },
+    {
+      "name": "Smiholmen",
+      "pageNumber": 173
+    },
+    {
+      "name": "Eide",
+      "pageNumber": 176
+    },
+    {
+      "name": "Grendaberget",
+      "pageNumber": 184
+    },
+    {
+      "name": "Blåstokken",
+      "pageNumber": 186,
+      "parts": [
+        {
+          "label": "Husmenn",
+          "pageNumber": 188
+        }
+      ]
+    },
+    {
+      "name": "Brotet",
+      "pageNumber": 189,
+      "parts": [
+        {
+          "label": "Husmenn",
+          "pageNumber": 194
+        }
+      ]
+    },
+    {
+      "name": "Humpen",
+      "pageNumber": 189,
+      "parts": [
+        {
+          "label": "Også omtalt",
+          "pageNumber": 194
+        }
+      ]
+    },
+    {
+      "name": "Sturen",
+      "pageNumber": 189
+    },
+    {
+      "name": "Kristiansplass",
+      "pageNumber": 196
+    },
+    {
+      "name": "Grenda",
+      "pageNumber": 197
+    },
+    {
+      "name": "Mulen",
+      "about": "i Grenda",
+      "pageNumber": 197
+    },
+    {
+      "name": "Soleng",
+      "pageNumber": 202
+    },
+    {
+      "name": "Veien",
+      "pageNumber": 202
+    },
+    {
+      "name": "Muren",
+      "pageNumber": 208,
+      "parts": [
+        {
+          "label": "Husmenn",
+          "pageNumber": 213
+        },
+        {
+          "label": "Skulehuset",
+          "pageNumber": 214
+        }
+      ]
+    },
+    {
+      "name": "Steinborg",
+      "pageNumber": 216,
+      "parts": [
+        {
+          "label": "Også omtalt",
+          "pageNumber": 302
+        }
+      ]
+    },
+    {
+      "name": "Øvre Stuberg",
+      "pageNumber": 229,
+      "parts": [
+        {
+          "label": "Husmenn",
+          "pageNumber": 231
+        }
+      ]
+    },
+    {
+      "name": "Nedre Stuberg",
+      "pageNumber": 232
+    },
+    {
+      "name": "Berge",
+      "pageNumber": 243,
+      "parts": [
+        {
+          "label": "Husmenn",
+          "pageNumber": 249
+        }
+      ]
+    },
+    {
+      "name": "Ingeborgplassen",
+      "pageNumber": 243
+    },
+    {
+      "name": "Børen",
+      "pageNumber": 252,
+      "parts": [
+        {
+          "label": "Husmenn",
+          "pageNumber": 255
+        }
+      ]
+    },
+    {
+      "name": "Byttestykket",
+      "pageNumber": 258
+    },
+    {
+      "name": "Børhaugen",
+      "pageNumber": 260
+    },
+    {
+      "name": "Nord-Tangen",
+      "otherNames": [
+        "Nordre Tangen"
+      ],
+      "pageNumber": 268
+    },
+    {
+      "name": "Tangane",
+      "pageNumber": 268,
+      "parts": [
+        {
+          "label": "Også omtalt",
+          "pageNumber": 291
+        }
+      ]
+    },
+    {
+      "name": "Midt-Tangen",
+      "otherNames": [
+        "Midtre Tangen"
+      ],
+      "pageNumber": 277,
+      "parts": [
+        {
+          "label": "Husmenn",
+          "pageNumber": 282
+        }
+      ]
+    },
+    {
+      "name": "Nedst-Tangen",
+      "otherNames": [
+        "Indre Tangen"
+      ],
+      "pageNumber": 283
+    },
+    {
+      "name": "Vika",
+      "pageNumber": 293
+    },
+    {
+      "name": "Vestkanten",
+      "pageNumber": 306
+    },
+    {
+      "name": "Holmen",
+      "pageNumber": 307,
+      "parts": [
+        {
+          "label": "Også omtalt",
+          "pageNumber": 330
+        }
+      ]
+    },
+    {
+      "name": "Ertsholmen",
+      "pageNumber": 312
+    },
+    {
+      "name": "Vågen",
+      "pageNumber": 312,
+      "parts": [
+        {
+          "label": "Også omtalt",
+          "pageNumber": 405
+        }
+      ]
+    },
+    {
+      "name": "Kremmarholmen",
+      "pageNumber": 316
+    },
+    {
+      "name": "Prestestova",
+      "pageNumber": 322
+    },
+    {
+      "name": "Sulo",
+      "pageNumber": 337
+    },
+    {
+      "name": "Nakken",
+      "pageNumber": 338,
+      "parts": [
+        {
+          "label": "Også omtalt",
+          "pageNumber": 345
+        },
+        {
+          "label": "Også omtalt",
+          "pageNumber": 354
+        }
+      ]
+    },
+    {
+      "name": "Fjæra",
+      "pageNumber": 340
+    },
+    {
+      "name": "Kleiva",
+      "pageNumber": 355
+    },
+    {
+      "name": "Kahrsneset",
+      "pageNumber": 357
+    },
+    {
+      "name": "Neset",
+      "pageNumber": 358
+    },
+    {
+      "name": "Hesteneset",
+      "pageNumber": 363
+    },
+    {
+      "name": "Hesthaugen",
+      "pageNumber": 367
+    },
+    {
+      "name": "Langedalen",
+      "pageNumber": 373
+    },
+    {
+      "name": "Vinappen",
+      "pageNumber": 380,
+      "parts": [
+        {
+          "label": "Også omtalt",
+          "pageNumber": 436
+        }
+      ]
+    },
+    {
+      "name": "Mulen",
+      "pageNumber": 381
+    },
+    {
+      "name": "Muleide",
+      "pageNumber": 391
+    },
+    {
+      "name": "Kongestølen",
+      "pageNumber": 393
+    },
+    {
+      "name": "Smineset",
+      "pageNumber": 399
+    },
+    {
+      "name": "Holmengrå",
+      "pageNumber": 402
+    },
+    {
+      "name": "Skotholmen",
+      "pageNumber": 405,
+      "parts": [
+        {
+          "label": "Husmenn",
+          "pageNumber": 410
+        }
+      ]
+    },
+    {
+      "name": "Stefholmen",
+      "pageNumber": 405
+    },
+    {
+      "name": "Moldøyna",
+      "pageNumber": 412,
+      "parts": [
+        {
+          "label": "Husmenn",
+          "pageNumber": 431
+        }
+      ]
+    },
+    {
+      "name": "Søre Moldøyna",
+      "pageNumber": 412,
+      "parts": [
+        {
+          "label": "Også omtalt",
+          "pageNumber": 417
+        }
+      ]
+    },
+    {
+      "name": "Nordre Moldøyna",
+      "pageNumber": 423,
+      "parts": [
+        {
+          "label": "Også omtalt",
+          "pageNumber": 428
+        }
+      ]
+    },
+    {
+      "name": "Uren",
+      "pageNumber": 428
+    },
+    {
+      "name": "Træsneset",
+      "pageNumber": 438,
+      "parts": [
+        {
+          "label": "Husmenn",
+          "pageNumber": 441
+        }
+      ]
+    },
+    {
+      "name": "Husøyna",
+      "pageNumber": 444,
+      "parts": [
+        {
+          "label": "Også omtalt",
+          "pageNumber": 459
+        }
+      ]
+    },
+    {
+      "name": "Svena",
+      "pageNumber": 444,
+      "parts": [
+        {
+          "label": "Også omtalt",
+          "pageNumber": 445
+        }
+      ]
+    },
+    {
+      "name": "Stormark",
+      "pageNumber": 472
+    },
+    {
+      "name": "Fjellheim",
+      "pageNumber": 474,
+      "parts": [
+        {
+          "label": "Også omtalt",
+          "pageNumber": 495
+        }
+      ]
+    },
+    {
+      "name": "Nygård",
+      "pageNumber": 518,
+      "parts": [
+        {
+          "label": "Også omtalt",
+          "pageNumber": 524
+        }
+      ]
+    },
+    {
+      "name": "Vågane",
+      "pageNumber": 518,
+      "parts": [
+        {
+          "label": "Også omtalt",
+          "pageNumber": 519
+        }
+      ]
+    },
+    {
+      "name": "Hellisøy",
+      "pageNumber": 533
+    }
+  ]
+}
