@@ -1,0 +1,136 @@
+{
+  "id": "lindas-2",
+  "title": "Bygdebok for Lindås 2: Lygra og Hundvin sokner. Gards- og personhistorie",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2016070508028",
+  "area": "Lindås",
+  "author": "Olav Ones",
+  "about": "Dekker Hundvin sokn, Lygra sokn og fire gårder i Lindås sokn (Dragøy, Risøy, Brakøy og Spjotøy). For Nordre Titland viser boken til Bygdebok for Alenfit 1 for tiden før 1814.",
+  "yearReleased": 2000,
+  "coverageFrom": 1600,
+  "coverageTo": 2000,
+  "coverageNote": "omtrentlig",
+  "indexPage": 9,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Vik",
+      "pageNumber": 17
+    },
+    {
+      "name": "Seli",
+      "pageNumber": 35
+    },
+    {
+      "name": "Berge",
+      "pageNumber": 47
+    },
+    {
+      "name": "Grimstad",
+      "pageNumber": 63
+    },
+    {
+      "name": "Konglevoll",
+      "pageNumber": 89
+    },
+    {
+      "name": "Bruvoll",
+      "pageNumber": 103
+    },
+    {
+      "name": "Hundvin",
+      "pageNumber": 117
+    },
+    {
+      "name": "Kvalvågnes",
+      "pageNumber": 157
+    },
+    {
+      "name": "Kvalvåg",
+      "pageNumber": 181
+    },
+    {
+      "name": "Ones",
+      "pageNumber": 205
+    },
+    {
+      "name": "Dragøy",
+      "pageNumber": 227
+    },
+    {
+      "name": "Risøy",
+      "pageNumber": 233
+    },
+    {
+      "name": "Brakøy",
+      "pageNumber": 245
+    },
+    {
+      "name": "Spjotøy",
+      "pageNumber": 253
+    },
+    {
+      "name": "Ytre Lygra",
+      "pageNumber": 267
+    },
+    {
+      "name": "Indre Lygra",
+      "pageNumber": 289
+    },
+    {
+      "name": "Bergfjord",
+      "pageNumber": 335
+    },
+    {
+      "name": "Langenes",
+      "pageNumber": 345
+    },
+    {
+      "name": "Skotsund",
+      "pageNumber": 353
+    },
+    {
+      "name": "Tofting",
+      "pageNumber": 363
+    },
+    {
+      "name": "Bergås",
+      "pageNumber": 371
+    },
+    {
+      "name": "Øvre Myksvoll",
+      "pageNumber": 383
+    },
+    {
+      "name": "Nedre Myksvoll",
+      "pageNumber": 397
+    },
+    {
+      "name": "Smørdal",
+      "pageNumber": 409
+    },
+    {
+      "name": "Haukås",
+      "pageNumber": 417
+    },
+    {
+      "name": "Bruknappen",
+      "pageNumber": 423
+    },
+    {
+      "name": "Søre Feste",
+      "pageNumber": 431
+    },
+    {
+      "name": "Nordre Feste",
+      "pageNumber": 441
+    },
+    {
+      "name": "Nordre Titland",
+      "pageNumber": 455
+    },
+    {
+      "name": "Søre Titland",
+      "pageNumber": 461
+    }
+  ]
+}
