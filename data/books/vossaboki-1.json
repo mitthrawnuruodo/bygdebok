@@ -1,0 +1,159 @@
+{
+  "id": "vossaboki-1",
+  "title": "Vossaboki 1: Vossavangen",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2008041004003",
+  "area": "Voss",
+  "author": "Lars Kindem",
+  "about": "Mest om historien til Vossavangen, men også om gårdene rundt. Eiendommene på Gamle Vangen står fra s. 111. Vossaboka er en nyere serie.",
+  "yearReleased": 1933,
+  "kind": "history",
+  "indexPage": 7,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Voss prestegard",
+      "pageNumber": 139,
+      "parts": [
+        {
+          "label": "Husmannsplasser",
+          "pageNumber": 154
+        },
+        {
+          "label": "Preststølen",
+          "pageNumber": 157
+        },
+        {
+          "label": "Tufter og småbruk",
+          "pageNumber": 161
+        }
+      ]
+    },
+    {
+      "name": "Finne",
+      "pageNumber": 177,
+      "parts": [
+        {
+          "label": "Bruk",
+          "pageNumber": 190
+        },
+        {
+          "label": "Husmannsplasser",
+          "pageNumber": 195
+        },
+        {
+          "label": "Støler",
+          "pageNumber": 196
+        }
+      ]
+    },
+    {
+      "name": "Ullestad",
+      "pageNumber": 199,
+      "parts": [
+        {
+          "label": "Husmannsplasser",
+          "pageNumber": 217
+        },
+        {
+          "label": "Støler",
+          "pageNumber": 218
+        }
+      ]
+    },
+    {
+      "name": "Øvre Ullestad",
+      "pageNumber": 202,
+      "parts": [
+        {
+          "label": "Bruk",
+          "pageNumber": 203
+        }
+      ]
+    },
+    {
+      "name": "Nedre Ullestad",
+      "pageNumber": 209,
+      "parts": [
+        {
+          "label": "Bruk",
+          "pageNumber": 210
+        }
+      ]
+    },
+    {
+      "name": "Kapellansgarden",
+      "pageNumber": 219
+    },
+    {
+      "name": "Lekve",
+      "pageNumber": 223,
+      "parts": [
+        {
+          "label": "Bruk",
+          "pageNumber": 227
+        },
+        {
+          "label": "Husmannsplasser",
+          "pageNumber": 255
+        },
+        {
+          "label": "Støler",
+          "pageNumber": 255
+        }
+      ]
+    },
+    {
+      "name": "Rogne",
+      "pageNumber": 256,
+      "parts": [
+        {
+          "label": "Bruk",
+          "pageNumber": 261
+        },
+        {
+          "label": "Husmannsplasser",
+          "pageNumber": 276
+        },
+        {
+          "label": "Støler",
+          "pageNumber": 277
+        }
+      ]
+    },
+    {
+      "name": "Mølster",
+      "about": "bare kort omtale",
+      "pageNumber": 279
+    },
+    {
+      "name": "Ringheim",
+      "about": "bare kort omtale",
+      "pageNumber": 279
+    },
+    {
+      "name": "Tvilde",
+      "about": "bare kort omtale",
+      "pageNumber": 280
+    },
+    {
+      "name": "Bryn",
+      "about": "bare kort omtale",
+      "pageNumber": 281
+    },
+    {
+      "name": "Indre Haugo",
+      "about": "bare om tufter",
+      "pageNumber": 281
+    },
+    {
+      "name": "Ytre Haugo",
+      "about": "bare om tufter",
+      "pageNumber": 288
+    },
+    {
+      "name": "Nyre",
+      "about": "bare kort omtale",
+      "pageNumber": 292
+    }
+  ]
+}

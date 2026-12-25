@@ -1,0 +1,402 @@
+{
+  "id": "vossaboki-2",
+  "title": "Vossaboki 2: Gardssoga 1. Dyrvedals, Gullfjordungs og Borstrands åttungar",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2008041104008",
+  "area": "Voss",
+  "author": "Lars Kindem",
+  "about": "Dyrvedalen s. 21-197, Gullfjordungen s. 197-287 og Borstrondi s. 287-488. Bumerker står fra s. 489. Vossaboka er en nyere serie.",
+  "yearReleased": 1935,
+  "coverageFrom": 1600,
+  "coverageTo": 1935,
+  "coverageNote": "omtrentlig",
+  "indexPage": 7,
+  "pageOffset": 1,
+  "farms": [
+    {
+      "name": "Kolle",
+      "pageNumber": 21
+    },
+    {
+      "name": "Eide",
+      "pageNumber": 26
+    },
+    {
+      "name": "Uppheim",
+      "about": "i Vestbygdi",
+      "pageNumber": 36
+    },
+    {
+      "name": "Vestrheim",
+      "pageNumber": 44
+    },
+    {
+      "name": "Hovda",
+      "pageNumber": 51
+    },
+    {
+      "name": "Lisseim",
+      "pageNumber": 58
+    },
+    {
+      "name": "Berge",
+      "pageNumber": 63
+    },
+    {
+      "name": "Bergslidi",
+      "pageNumber": 74
+    },
+    {
+      "name": "Bergshaugen",
+      "pageNumber": 76
+    },
+    {
+      "name": "Væte",
+      "pageNumber": 77
+    },
+    {
+      "name": "Flògo",
+      "pageNumber": 87
+    },
+    {
+      "name": "Ytre Flògo",
+      "pageNumber": 90
+    },
+    {
+      "name": "Indre Flògo",
+      "pageNumber": 92
+    },
+    {
+      "name": "Haga",
+      "pageNumber": 98
+    },
+    {
+      "name": "Vassenden",
+      "pageNumber": 102
+    },
+    {
+      "name": "Bulken",
+      "pageNumber": 106
+    },
+    {
+      "name": "Rekve",
+      "pageNumber": 108
+    },
+    {
+      "name": "Øvre Rekve",
+      "pageNumber": 111
+    },
+    {
+      "name": "Millom Rekve",
+      "pageNumber": 115
+    },
+    {
+      "name": "Nedre Rekve",
+      "pageNumber": 119
+    },
+    {
+      "name": "Røte",
+      "pageNumber": 125
+    },
+    {
+      "name": "Store Røte",
+      "pageNumber": 129
+    },
+    {
+      "name": "Vetla Røte",
+      "pageNumber": 133
+    },
+    {
+      "name": "Seve",
+      "pageNumber": 138
+    },
+    {
+      "name": "Hæve",
+      "pageNumber": 144
+    },
+    {
+      "name": "Giljarhus",
+      "pageNumber": 149
+    },
+    {
+      "name": "Arhelleren",
+      "pageNumber": 155
+    },
+    {
+      "name": "Gjerstad",
+      "pageNumber": 157
+    },
+    {
+      "name": "Dolve",
+      "pageNumber": 168
+    },
+    {
+      "name": "Gjerme",
+      "pageNumber": 176
+    },
+    {
+      "name": "Veka",
+      "pageNumber": 184
+    },
+    {
+      "name": "Bø",
+      "about": "i Dyrvedalen",
+      "pageNumber": 190
+    },
+    {
+      "name": "Byrkjo",
+      "pageNumber": 197
+    },
+    {
+      "name": "Yksnabjørg",
+      "pageNumber": 204
+    },
+    {
+      "name": "Gjukastein",
+      "pageNumber": 207
+    },
+    {
+      "name": "Apaltun",
+      "pageNumber": 214
+    },
+    {
+      "name": "Hornve",
+      "pageNumber": 217
+    },
+    {
+      "name": "Vetla Hornve",
+      "pageNumber": 217
+    },
+    {
+      "name": "Store Hornve",
+      "pageNumber": 221
+    },
+    {
+      "name": "Hellesnes",
+      "pageNumber": 225
+    },
+    {
+      "name": "Kvåle",
+      "about": "i Gullfjordungen",
+      "pageNumber": 229
+    },
+    {
+      "name": "Lydvo",
+      "pageNumber": 241
+    },
+    {
+      "name": "Uppheim",
+      "about": "i Gullfjordungen",
+      "pageNumber": 251
+    },
+    {
+      "name": "Bauthus",
+      "pageNumber": 254
+    },
+    {
+      "name": "Brekku",
+      "about": "i Gullfjordungen",
+      "pageNumber": 256
+    },
+    {
+      "name": "Raustad",
+      "pageNumber": 264
+    },
+    {
+      "name": "Seim",
+      "about": "i Gullfjordungen",
+      "pageNumber": 269,
+      "parts": [
+        {
+          "label": "Voss folkehøgskule",
+          "pageNumber": 273
+        }
+      ]
+    },
+    {
+      "name": "Mølster",
+      "pageNumber": 275,
+      "parts": [
+        {
+          "label": "Voss folkemuseum",
+          "pageNumber": 284
+        }
+      ]
+    },
+    {
+      "name": "Ringheim",
+      "pageNumber": 287
+    },
+    {
+      "name": "Store Ringheim",
+      "pageNumber": 292
+    },
+    {
+      "name": "Nedre Ringheim",
+      "pageNumber": 297
+    },
+    {
+      "name": "Indre Ringheim",
+      "pageNumber": 302
+    },
+    {
+      "name": "Vetle Ringheim",
+      "pageNumber": 308
+    },
+    {
+      "name": "Gjerde",
+      "pageNumber": 315,
+      "parts": [
+        {
+          "label": "Voss heradsgard",
+          "pageNumber": 325
+        },
+        {
+          "label": "Voss barneheim",
+          "pageNumber": 326
+        }
+      ]
+    },
+    {
+      "name": "Tròdo",
+      "pageNumber": 329
+    },
+    {
+      "name": "Skjerpe",
+      "pageNumber": 334
+    },
+    {
+      "name": "Grevle",
+      "pageNumber": 337
+    },
+    {
+      "name": "Skulestad",
+      "pageNumber": 344
+    },
+    {
+      "name": "Fitjo",
+      "pageNumber": 349
+    },
+    {
+      "name": "Gjerdskvål",
+      "pageNumber": 352
+    },
+    {
+      "name": "Flatekvål",
+      "pageNumber": 360
+    },
+    {
+      "name": "En",
+      "pageNumber": 369
+    },
+    {
+      "name": "Norekvål",
+      "pageNumber": 377
+    },
+    {
+      "name": "Saude",
+      "about": "på Borstrondi",
+      "pageNumber": 383
+    },
+    {
+      "name": "Staup",
+      "pageNumber": 392
+    },
+    {
+      "name": "Løno",
+      "pageNumber": 395
+    },
+    {
+      "name": "Vestre Løno",
+      "pageNumber": 398
+    },
+    {
+      "name": "Austre Løno",
+      "pageNumber": 402
+    },
+    {
+      "name": "Høyland",
+      "pageNumber": 407
+    },
+    {
+      "name": "Bergo",
+      "pageNumber": 410
+    },
+    {
+      "name": "Hallsteinsberg",
+      "pageNumber": 410
+    },
+    {
+      "name": "Afdal",
+      "pageNumber": 412
+    },
+    {
+      "name": "Ytre Afdal",
+      "pageNumber": 412
+    },
+    {
+      "name": "Indre Afdal",
+      "pageNumber": 415
+    },
+    {
+      "name": "Tvinno",
+      "pageNumber": 419
+    },
+    {
+      "name": "Telland",
+      "pageNumber": 423
+    },
+    {
+      "name": "Gjøastein",
+      "pageNumber": 425
+    },
+    {
+      "name": "Hustveit",
+      "pageNumber": 432
+    },
+    {
+      "name": "Leiddal",
+      "pageNumber": 434
+    },
+    {
+      "name": "Øvre Leiddal",
+      "pageNumber": 436
+    },
+    {
+      "name": "Nedre Leiddal",
+      "pageNumber": 439
+    },
+    {
+      "name": "Hefte",
+      "pageNumber": 444
+    },
+    {
+      "name": "Fletre",
+      "pageNumber": 451
+    },
+    {
+      "name": "Grjotland",
+      "pageNumber": 457
+    },
+    {
+      "name": "Nesheim",
+      "pageNumber": 462
+    },
+    {
+      "name": "Ukvitno",
+      "about": "i Reppen",
+      "pageNumber": 467
+    },
+    {
+      "name": "Nedkvitno",
+      "pageNumber": 474
+    },
+    {
+      "name": "Hegle",
+      "pageNumber": 480
+    },
+    {
+      "name": "Alland",
+      "pageNumber": 485
+    }
+  ]
+}

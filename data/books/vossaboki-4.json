@@ -1,0 +1,429 @@
+{
+  "id": "vossaboki-4",
+  "title": "Vossaboki 4: Gardssoga 3. Kvitlar, Bordals og Vikjar åttungar",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2008041404068",
+  "area": "Voss",
+  "author": "Lars Kindem",
+  "about": "Kvitlar åttung fra s. 11, Bordals åttung fra s. 157 og Vikjar åttung fra s. 352. Bumerker står fra s. 603. Vossaboka er en nyere serie.",
+  "yearReleased": 1938,
+  "coverageFrom": 1600,
+  "coverageTo": 1938,
+  "coverageNote": "omtrentlig",
+  "indexPage": 7,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Grønlidi",
+      "pageNumber": 11
+    },
+    {
+      "name": "Bulko",
+      "pageNumber": 15
+    },
+    {
+      "name": "Flatlandsmoen",
+      "pageNumber": 20
+    },
+    {
+      "name": "Dale",
+      "pageNumber": 25
+    },
+    {
+      "name": "Istad",
+      "pageNumber": 30
+    },
+    {
+      "name": "Mala",
+      "pageNumber": 39
+    },
+    {
+      "name": "Bjørgo",
+      "pageNumber": 44
+    },
+    {
+      "name": "Grovu",
+      "about": "i Kvitli",
+      "pageNumber": 51
+    },
+    {
+      "name": "Skutle",
+      "pageNumber": 61
+    },
+    {
+      "name": "Nedre Skutle",
+      "pageNumber": 63
+    },
+    {
+      "name": "Midt Skutle",
+      "pageNumber": 67
+    },
+    {
+      "name": "Øvre Skutle",
+      "pageNumber": 73
+    },
+    {
+      "name": "Uppheim",
+      "about": "i Kvitli",
+      "pageNumber": 79
+    },
+    {
+      "name": "Vivås",
+      "pageNumber": 83
+    },
+    {
+      "name": "Auro",
+      "pageNumber": 87
+    },
+    {
+      "name": "Øvre Auro",
+      "pageNumber": 89
+    },
+    {
+      "name": "Nedre Auro",
+      "pageNumber": 90
+    },
+    {
+      "name": "Vike",
+      "pageNumber": 94
+    },
+    {
+      "name": "Takla",
+      "pageNumber": 100
+    },
+    {
+      "name": "Indre Takla",
+      "pageNumber": 101
+    },
+    {
+      "name": "Ytre Takla",
+      "pageNumber": 105
+    },
+    {
+      "name": "Kinne",
+      "pageNumber": 111
+    },
+    {
+      "name": "Rene",
+      "pageNumber": 121
+    },
+    {
+      "name": "Lid",
+      "about": "i Kvitli",
+      "pageNumber": 128
+    },
+    {
+      "name": "Øvre Lid",
+      "pageNumber": 130
+    },
+    {
+      "name": "Nedre Lid",
+      "pageNumber": 139
+    },
+    {
+      "name": "Palmafossen",
+      "pageNumber": 148
+    },
+    {
+      "name": "Bryn",
+      "pageNumber": 152
+    },
+    {
+      "name": "Haugo",
+      "pageNumber": 166
+    },
+    {
+      "name": "Indre Haugo",
+      "pageNumber": 168
+    },
+    {
+      "name": "Ytre Haugo",
+      "pageNumber": 173
+    },
+    {
+      "name": "Nyre",
+      "pageNumber": 179
+    },
+    {
+      "name": "Ytre Nyre",
+      "pageNumber": 181
+    },
+    {
+      "name": "Indre Nyre",
+      "pageNumber": 185
+    },
+    {
+      "name": "Jernes",
+      "pageNumber": 189
+    },
+    {
+      "name": "Ronve",
+      "pageNumber": 204
+    },
+    {
+      "name": "Sonve",
+      "pageNumber": 213
+    },
+    {
+      "name": "Rokne",
+      "pageNumber": 221
+    },
+    {
+      "name": "Vetla Rokne",
+      "pageNumber": 223
+    },
+    {
+      "name": "Stora Rokne",
+      "pageNumber": 230
+    },
+    {
+      "name": "Græe",
+      "pageNumber": 239
+    },
+    {
+      "name": "Himle",
+      "pageNumber": 248
+    },
+    {
+      "name": "Nedre Himle",
+      "pageNumber": 250
+    },
+    {
+      "name": "Øvre Himle",
+      "pageNumber": 258
+    },
+    {
+      "name": "Olde",
+      "pageNumber": 268
+    },
+    {
+      "name": "Vele",
+      "pageNumber": 275
+    },
+    {
+      "name": "Gjelland",
+      "pageNumber": 281
+    },
+    {
+      "name": "Herre",
+      "pageNumber": 287
+    },
+    {
+      "name": "Øvre Herre",
+      "pageNumber": 288
+    },
+    {
+      "name": "Nedre Herre",
+      "pageNumber": 290
+    },
+    {
+      "name": "Litlere",
+      "pageNumber": 295
+    },
+    {
+      "name": "Haug",
+      "pageNumber": 301
+    },
+    {
+      "name": "Helland",
+      "pageNumber": 306
+    },
+    {
+      "name": "Fære",
+      "pageNumber": 314
+    },
+    {
+      "name": "Kvitno",
+      "about": "i Bordalen",
+      "pageNumber": 319
+    },
+    {
+      "name": "Øvre Kvitno",
+      "pageNumber": 320
+    },
+    {
+      "name": "Nedre Kvitno",
+      "pageNumber": 325
+    },
+    {
+      "name": "Jerald",
+      "pageNumber": 329
+    },
+    {
+      "name": "Rong",
+      "pageNumber": 339
+    },
+    {
+      "name": "Øvre Rong",
+      "pageNumber": 340
+    },
+    {
+      "name": "Nedre Rong",
+      "pageNumber": 344
+    },
+    {
+      "name": "Jeraldstveiti",
+      "pageNumber": 352
+    },
+    {
+      "name": "Tesdal",
+      "pageNumber": 357
+    },
+    {
+      "name": "Rjodo",
+      "pageNumber": 362
+    },
+    {
+      "name": "Øvre Rjodo",
+      "pageNumber": 364
+    },
+    {
+      "name": "Nedre Rjodo",
+      "pageNumber": 368
+    },
+    {
+      "name": "Tillung",
+      "pageNumber": 376
+    },
+    {
+      "name": "Rue",
+      "about": "i Giljane",
+      "pageNumber": 382
+    },
+    {
+      "name": "Dymbe",
+      "pageNumber": 387
+    },
+    {
+      "name": "Tveito",
+      "pageNumber": 393
+    },
+    {
+      "name": "Gjelle",
+      "pageNumber": 397
+    },
+    {
+      "name": "Tungeteigen",
+      "pageNumber": 407
+    },
+    {
+      "name": "Mølsterteigen",
+      "pageNumber": 410
+    },
+    {
+      "name": "Tyrlingen",
+      "pageNumber": 414
+    },
+    {
+      "name": "Setre",
+      "pageNumber": 417
+    },
+    {
+      "name": "Glymme",
+      "pageNumber": 424
+    },
+    {
+      "name": "Finnesteigen",
+      "pageNumber": 434
+    },
+    {
+      "name": "Lydvateigen",
+      "pageNumber": 437
+    },
+    {
+      "name": "Ullestadteigen",
+      "pageNumber": 439
+    },
+    {
+      "name": "Nesthus",
+      "pageNumber": 441
+    },
+    {
+      "name": "Midtun",
+      "pageNumber": 448
+    },
+    {
+      "name": "Vinsand",
+      "pageNumber": 454
+    },
+    {
+      "name": "Rue",
+      "about": "i Viki",
+      "pageNumber": 462
+    },
+    {
+      "name": "Dagestad",
+      "pageNumber": 466
+    },
+    {
+      "name": "Eimstad",
+      "pageNumber": 479
+    },
+    {
+      "name": "Mosafinn",
+      "pageNumber": 486
+    },
+    {
+      "name": "Saude",
+      "about": "i Viki",
+      "pageNumber": 498
+    },
+    {
+      "name": "Vetla Saude",
+      "pageNumber": 500
+    },
+    {
+      "name": "Stora Saude",
+      "pageNumber": 506
+    },
+    {
+      "name": "Grimastad",
+      "pageNumber": 517
+    },
+    {
+      "name": "Lunde",
+      "pageNumber": 524
+    },
+    {
+      "name": "Skjelde",
+      "pageNumber": 533
+    },
+    {
+      "name": "Liland",
+      "pageNumber": 542
+    },
+    {
+      "name": "Seim",
+      "about": "i Viki",
+      "pageNumber": 549
+    },
+    {
+      "name": "Nestås",
+      "pageNumber": 561
+    },
+    {
+      "name": "Ukvitno",
+      "about": "i Viki",
+      "pageNumber": 566
+    },
+    {
+      "name": "Skjeldal",
+      "pageNumber": 572
+    },
+    {
+      "name": "Gilbakken",
+      "pageNumber": 581
+    },
+    {
+      "name": "Narheim",
+      "pageNumber": 583
+    },
+    {
+      "name": "Tren",
+      "pageNumber": 587
+    },
+    {
+      "name": "Skylje",
+      "pageNumber": 594
+    }
+  ]
+}

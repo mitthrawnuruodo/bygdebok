@@ -1,0 +1,437 @@
+{
+  "id": "vossaboki-3",
+  "title": "Vossaboki 3: Gardssoga 2. Vinjar og Bøjar åttungar",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2008041404099",
+  "area": "Voss",
+  "author": "Lars Kindem",
+  "about": "Vinjar åttung s. 11-168 og Bøjar åttung s. 168-562. Bumerker står fra s. 563. Vossaboka er en nyere serie.",
+  "yearReleased": 1936,
+  "coverageFrom": 1600,
+  "coverageTo": 1936,
+  "coverageNote": "omtrentlig",
+  "indexPage": 7,
+  "pageOffset": 1,
+  "farms": [
+    {
+      "name": "Dukstad",
+      "pageNumber": 11
+    },
+    {
+      "name": "Øvsthus",
+      "about": "i Dukstadgrendi",
+      "pageNumber": 25
+    },
+    {
+      "name": "Lofthus",
+      "pageNumber": 33
+    },
+    {
+      "name": "Lirhus",
+      "pageNumber": 38
+    },
+    {
+      "name": "Tvilde",
+      "pageNumber": 45,
+      "parts": [
+        {
+          "label": "Tvildesmoen eksisplass",
+          "pageNumber": 52
+        }
+      ]
+    },
+    {
+      "name": "Gjerdåk",
+      "pageNumber": 56
+    },
+    {
+      "name": "Rykke",
+      "pageNumber": 66
+    },
+    {
+      "name": "Øvre Rykke",
+      "pageNumber": 67
+    },
+    {
+      "name": "Nedre Rykke",
+      "pageNumber": 72
+    },
+    {
+      "name": "Bømoen",
+      "about": "eksisplass",
+      "pageNumber": 75
+    },
+    {
+      "name": "Endeve",
+      "pageNumber": 79
+    },
+    {
+      "name": "Melve",
+      "pageNumber": 85
+    },
+    {
+      "name": "Kvåle",
+      "about": "i Tjukkebygdi",
+      "pageNumber": 90
+    },
+    {
+      "name": "Helleve",
+      "pageNumber": 94
+    },
+    {
+      "name": "Øvre Vinjo",
+      "pageNumber": 98
+    },
+    {
+      "name": "Vinjo",
+      "pageNumber": 103
+    },
+    {
+      "name": "Nedre Vinjo",
+      "pageNumber": 105
+    },
+    {
+      "name": "Fjose",
+      "pageNumber": 114
+    },
+    {
+      "name": "Tøn",
+      "pageNumber": 121
+    },
+    {
+      "name": "Nedre Tøn",
+      "pageNumber": 123
+    },
+    {
+      "name": "Øvre Tøn",
+      "pageNumber": 125
+    },
+    {
+      "name": "Repål",
+      "pageNumber": 129
+    },
+    {
+      "name": "Kyte",
+      "pageNumber": 135
+    },
+    {
+      "name": "Nedre Kyte",
+      "pageNumber": 137
+    },
+    {
+      "name": "Øvre Kyte",
+      "pageNumber": 140
+    },
+    {
+      "name": "Norheim",
+      "pageNumber": 150
+    },
+    {
+      "name": "Lemme",
+      "pageNumber": 156
+    },
+    {
+      "name": "Øvre Lemme",
+      "pageNumber": 159
+    },
+    {
+      "name": "Nedre Lemme",
+      "pageNumber": 163
+    },
+    {
+      "name": "Bø",
+      "about": "i Tjukkebygdi",
+      "pageNumber": 168
+    },
+    {
+      "name": "Hylle",
+      "pageNumber": 184
+    },
+    {
+      "name": "Lae",
+      "pageNumber": 184
+    },
+    {
+      "name": "Bokkatun",
+      "pageNumber": 196
+    },
+    {
+      "name": "Ygre",
+      "pageNumber": 207
+    },
+    {
+      "name": "Osgjerd",
+      "pageNumber": 220
+    },
+    {
+      "name": "Graudo",
+      "pageNumber": 226
+    },
+    {
+      "name": "Øvre Graudo",
+      "pageNumber": 230
+    },
+    {
+      "name": "Nedre Graudo",
+      "pageNumber": 239
+    },
+    {
+      "name": "Tundal",
+      "pageNumber": 248
+    },
+    {
+      "name": "Kvarakvål",
+      "pageNumber": 253
+    },
+    {
+      "name": "Klyve",
+      "pageNumber": 262
+    },
+    {
+      "name": "Øvre Klyve",
+      "pageNumber": 263
+    },
+    {
+      "name": "Nedre Klyve",
+      "pageNumber": 268
+    },
+    {
+      "name": "Brattåker",
+      "pageNumber": 278
+    },
+    {
+      "name": "Røyrlidi",
+      "pageNumber": 282
+    },
+    {
+      "name": "Gilbòrdo",
+      "pageNumber": 285
+    },
+    {
+      "name": "Kvitno",
+      "about": "i Raundalen",
+      "pageNumber": 287
+    },
+    {
+      "name": "Fagnastølen",
+      "pageNumber": 291
+    },
+    {
+      "name": "Urdland",
+      "pageNumber": 297
+    },
+    {
+      "name": "Davidhaugen",
+      "pageNumber": 302
+    },
+    {
+      "name": "Lassahaugen",
+      "pageNumber": 306
+    },
+    {
+      "name": "Grovu",
+      "about": "i Raundalen",
+      "pageNumber": 311
+    },
+    {
+      "name": "Vetla Grovu",
+      "pageNumber": 312
+    },
+    {
+      "name": "Store Grovu",
+      "pageNumber": 315
+    },
+    {
+      "name": "Vålo",
+      "pageNumber": 319
+    },
+    {
+      "name": "Kolvidi",
+      "pageNumber": 324
+    },
+    {
+      "name": "Kolvu",
+      "pageNumber": 325
+    },
+    {
+      "name": "Bø",
+      "about": "i Raundalen",
+      "pageNumber": 333
+    },
+    {
+      "name": "Lid",
+      "about": "i Raundalen",
+      "pageNumber": 341
+    },
+    {
+      "name": "Kvåle",
+      "about": "i Raundalen",
+      "pageNumber": 350
+    },
+    {
+      "name": "Øyaflòten",
+      "pageNumber": 356
+    },
+    {
+      "name": "Berdesgardane",
+      "pageNumber": 360
+    },
+    {
+      "name": "Heimberde",
+      "pageNumber": 360
+    },
+    {
+      "name": "Midberde",
+      "pageNumber": 367
+    },
+    {
+      "name": "Sygnaberde",
+      "pageNumber": 372
+    },
+    {
+      "name": "Skiple",
+      "pageNumber": 375
+    },
+    {
+      "name": "Vetla Skiple",
+      "pageNumber": 375
+    },
+    {
+      "name": "Store Skiple",
+      "pageNumber": 378
+    },
+    {
+      "name": "Øvsthus",
+      "about": "i Raundalen",
+      "pageNumber": 389
+    },
+    {
+      "name": "Brekku",
+      "about": "i Raundalen",
+      "pageNumber": 395
+    },
+    {
+      "name": "Reime",
+      "pageNumber": 404
+    },
+    {
+      "name": "Hegg",
+      "pageNumber": 413
+    },
+    {
+      "name": "Store Hegg",
+      "pageNumber": 413
+    },
+    {
+      "name": "Vetla Hegg",
+      "pageNumber": 419
+    },
+    {
+      "name": "Voll",
+      "pageNumber": 423
+    },
+    {
+      "name": "Eggjareid",
+      "pageNumber": 428
+    },
+    {
+      "name": "Grytestølen",
+      "pageNumber": 434
+    },
+    {
+      "name": "Nygryten",
+      "pageNumber": 434
+    },
+    {
+      "name": "Almenningen",
+      "pageNumber": 437
+    },
+    {
+      "name": "Mjølfjell",
+      "pageNumber": 444
+    },
+    {
+      "name": "Hellene",
+      "pageNumber": 446
+    },
+    {
+      "name": "Kleivane",
+      "pageNumber": 449
+    },
+    {
+      "name": "Hagen",
+      "pageNumber": 453
+    },
+    {
+      "name": "Lindberg",
+      "pageNumber": 456
+    },
+    {
+      "name": "Mæringi",
+      "pageNumber": 460
+    },
+    {
+      "name": "Selheim",
+      "pageNumber": 465
+    },
+    {
+      "name": "Tverberg",
+      "pageNumber": 470
+    },
+    {
+      "name": "Skjerve",
+      "pageNumber": 476
+    },
+    {
+      "name": "Bjørku",
+      "pageNumber": 485
+    },
+    {
+      "name": "Møn",
+      "pageNumber": 497
+    },
+    {
+      "name": "Veiso",
+      "pageNumber": 509
+    },
+    {
+      "name": "Stuarjo",
+      "pageNumber": 514
+    },
+    {
+      "name": "Opeland",
+      "pageNumber": 518
+    },
+    {
+      "name": "Brurestølen",
+      "pageNumber": 527
+    },
+    {
+      "name": "Stølen",
+      "pageNumber": 527
+    },
+    {
+      "name": "Hildestveiti",
+      "pageNumber": 530
+    },
+    {
+      "name": "Tveiti",
+      "pageNumber": 534
+    },
+    {
+      "name": "Fenno",
+      "pageNumber": 539
+    },
+    {
+      "name": "Øvre Fenno",
+      "pageNumber": 540
+    },
+    {
+      "name": "Nedre Fenno",
+      "pageNumber": 546
+    },
+    {
+      "name": "Håtveiti",
+      "pageNumber": 559
+    }
+  ]
+}
