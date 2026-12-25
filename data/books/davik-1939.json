@@ -586,8 +586,18 @@
       "pageNumber": 363
     },
     {
-      "name": "Rimstad",
-      "about": "tre gårder, gnr. 112-114, i Rugsund sokn",
+      "name": "Ytre Rimstad",
+      "about": "i Rugsund sokn",
+      "pageNumber": 364
+    },
+    {
+      "name": "Midt-Rimstad",
+      "about": "i Rugsund sokn",
+      "pageNumber": 364
+    },
+    {
+      "name": "Indre Rimstad",
+      "about": "i Rugsund sokn",
       "pageNumber": 364
     },
     {
@@ -662,6 +672,9 @@
     },
     {
       "name": "Åsnes",
+      "otherNames": [
+        "Rørdal"
+      ],
       "about": "i Rugsund sokn",
       "pageNumber": 412
     }
