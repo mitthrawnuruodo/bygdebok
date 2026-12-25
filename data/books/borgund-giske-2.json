@@ -1,0 +1,260 @@
+{
+  "id": "borgund-giske-2",
+  "title": "Borgund og Giske 2: Gardssoge. Gardsnr. 1-51",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2017011148109",
+  "area": "Borgund og Giske",
+  "author": "Ragnar Øvrelid",
+  "about": "Om gårder i gamle Borgund kommune ved Ålesund, ikke Borgund i Lærdal.",
+  "yearReleased": 1962,
+  "coverageFrom": 1600,
+  "coverageTo": 1962,
+  "coverageNote": "omtrentlig",
+  "indexPage": 5,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Magerholm",
+      "pageNumber": 13
+    },
+    {
+      "name": "Magerholmvik",
+      "pageNumber": 22
+    },
+    {
+      "name": "Aksla",
+      "pageNumber": 28
+    },
+    {
+      "name": "Austremsreit",
+      "otherNames": [
+        "Reiten"
+      ],
+      "pageNumber": 28
+    },
+    {
+      "name": "Austrem",
+      "pageNumber": 41
+    },
+    {
+      "name": "Nedregota",
+      "pageNumber": 52
+    },
+    {
+      "name": "Emlem",
+      "pageNumber": 63
+    },
+    {
+      "name": "Emlemsvågen",
+      "pageNumber": 81
+    },
+    {
+      "name": "Røssevollen",
+      "pageNumber": 90
+    },
+    {
+      "name": "Eikenosa",
+      "pageNumber": 100
+    },
+    {
+      "name": "Hatlehol",
+      "pageNumber": 108
+    },
+    {
+      "name": "Eikenosvågen",
+      "pageNumber": 113
+    },
+    {
+      "name": "Eikenosøygarden",
+      "otherNames": [
+        "Øygarden"
+      ],
+      "pageNumber": 120
+    },
+    {
+      "name": "Flisneset",
+      "pageNumber": 127
+    },
+    {
+      "name": "Flisholmen",
+      "pageNumber": 134
+    },
+    {
+      "name": "Vegsund",
+      "pageNumber": 143
+    },
+    {
+      "name": "Vegsundrabben",
+      "otherNames": [
+        "Rabben"
+      ],
+      "pageNumber": 157
+    },
+    {
+      "name": "Blindheim",
+      "pageNumber": 162
+    },
+    {
+      "name": "Skyttarholmen",
+      "pageNumber": 176
+    },
+    {
+      "name": "Blindheimsneset",
+      "pageNumber": 180
+    },
+    {
+      "name": "Breivik",
+      "about": "på Blindheim",
+      "pageNumber": 187
+    },
+    {
+      "name": "Remvik",
+      "pageNumber": 200
+    },
+    {
+      "name": "Spjelkavikneset",
+      "pageNumber": 205
+    },
+    {
+      "name": "Spjelkavikgjerdet",
+      "pageNumber": 212
+    },
+    {
+      "name": "Spjelkavik",
+      "pageNumber": 220
+    },
+    {
+      "name": "Nedregarden",
+      "pageNumber": 238
+    },
+    {
+      "name": "Lillestølen",
+      "pageNumber": 249
+    },
+    {
+      "name": "Prestesetra",
+      "pageNumber": 251
+    },
+    {
+      "name": "Vasstranda",
+      "pageNumber": 254
+    },
+    {
+      "name": "Rødset-Reitane",
+      "pageNumber": 268
+    },
+    {
+      "name": "Rødset",
+      "pageNumber": 273
+    },
+    {
+      "name": "Rødset-Hatlen",
+      "pageNumber": 281
+    },
+    {
+      "name": "Rødset-Holen",
+      "pageNumber": 286,
+      "parts": [
+        {
+          "label": "Fremmerholen",
+          "pageNumber": 286
+        },
+        {
+          "label": "Ytterholen",
+          "pageNumber": 286
+        }
+      ]
+    },
+    {
+      "name": "Alvik",
+      "pageNumber": 298
+    },
+    {
+      "name": "Olsvik",
+      "pageNumber": 305
+    },
+    {
+      "name": "Olsvikfeta",
+      "otherNames": [
+        "Feta"
+      ],
+      "pageNumber": 314
+    },
+    {
+      "name": "Breivik",
+      "about": "på Olsvik",
+      "pageNumber": 319
+    },
+    {
+      "name": "Nakken",
+      "pageNumber": 335
+    },
+    {
+      "name": "Lerstad",
+      "pageNumber": 346
+    },
+    {
+      "name": "Gåseid",
+      "pageNumber": 355
+    },
+    {
+      "name": "Gåseidneset",
+      "pageNumber": 365
+    },
+    {
+      "name": "Skuggefeta",
+      "otherNames": [
+        "Feta"
+      ],
+      "pageNumber": 372
+    },
+    {
+      "name": "Skuggen",
+      "pageNumber": 376
+    },
+    {
+      "name": "Borgund",
+      "otherNames": [
+        "Prestegarden"
+      ],
+      "pageNumber": 381
+    },
+    {
+      "name": "Klokkarsund",
+      "pageNumber": 393
+    },
+    {
+      "name": "Ratvik",
+      "pageNumber": 397
+    },
+    {
+      "name": "Grønvik",
+      "pageNumber": 405
+    },
+    {
+      "name": "Hatlane",
+      "pageNumber": 408,
+      "parts": [
+        {
+          "label": "Ytre Hatlen",
+          "pageNumber": 408
+        },
+        {
+          "label": "Indre Hatlen",
+          "pageNumber": 408
+        },
+        {
+          "label": "Hatlevik",
+          "pageNumber": 408
+        }
+      ]
+    },
+    {
+      "name": "Åse",
+      "pageNumber": 423
+    },
+    {
+      "name": "Furmyr",
+      "pageNumber": 443
+    }
+  ]
+}

@@ -1,0 +1,388 @@
+{
+  "id": "borgund-giske-3",
+  "title": "Borgund og Giske 3: Gardssoge. Sula, Godøya, Giske og Valderøya",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2007032201055",
+  "area": "Borgund og Giske",
+  "author": "Ragnar Øvrelid",
+  "yearReleased": 1964,
+  "coverageFrom": 1600,
+  "coverageTo": 1964,
+  "coverageNote": "omtrentlig",
+  "indexPage": 5,
+  "pageOffset": 1,
+  "farms": [
+    {
+      "name": "Humla",
+      "pageNumber": 13
+    },
+    {
+      "name": "Humlekavelen",
+      "pageNumber": 26
+    },
+    {
+      "name": "Tørla",
+      "pageNumber": 30
+    },
+    {
+      "name": "Hanken",
+      "pageNumber": 41
+    },
+    {
+      "name": "Grua",
+      "pageNumber": 52
+    },
+    {
+      "name": "Kvassnes",
+      "pageNumber": 61
+    },
+    {
+      "name": "Kongshaugen",
+      "pageNumber": 68
+    },
+    {
+      "name": "Veibust",
+      "pageNumber": 71
+    },
+    {
+      "name": "Reitehaugen",
+      "pageNumber": 82
+    },
+    {
+      "name": "Solavågseidet",
+      "pageNumber": 95
+    },
+    {
+      "name": "Leirvåg",
+      "pageNumber": 104
+    },
+    {
+      "name": "Sunde",
+      "pageNumber": 109
+    },
+    {
+      "name": "Solavåg",
+      "pageNumber": 120
+    },
+    {
+      "name": "Bjørkavåg",
+      "pageNumber": 134
+    },
+    {
+      "name": "Furneset",
+      "pageNumber": 153
+    },
+    {
+      "name": "Mauseid",
+      "pageNumber": 159
+    },
+    {
+      "name": "Mauseidvåg",
+      "pageNumber": 167
+    },
+    {
+      "name": "Karlsbakken",
+      "pageNumber": 174
+    },
+    {
+      "name": "Eikrem",
+      "pageNumber": 178
+    },
+    {
+      "name": "Eikremsvikane",
+      "otherNames": [
+        "Vikane"
+      ],
+      "pageNumber": 190
+    },
+    {
+      "name": "Eikremshjellen",
+      "otherNames": [
+        "Hjellen"
+      ],
+      "pageNumber": 194
+    },
+    {
+      "name": "Båtneset",
+      "pageNumber": 198
+    },
+    {
+      "name": "Rørstad",
+      "pageNumber": 204
+    },
+    {
+      "name": "Korsneset",
+      "pageNumber": 214
+    },
+    {
+      "name": "Blomvik",
+      "pageNumber": 219
+    },
+    {
+      "name": "Valen",
+      "pageNumber": 226
+    },
+    {
+      "name": "Tranvåg",
+      "pageNumber": 229
+    },
+    {
+      "name": "Fiskarstranda",
+      "pageNumber": 234
+    },
+    {
+      "name": "Fiskergaarden",
+      "pageNumber": 240
+    },
+    {
+      "name": "Ingebrigtsgard",
+      "pageNumber": 243
+    },
+    {
+      "name": "Våtmyr",
+      "pageNumber": 245
+    },
+    {
+      "name": "Øvregarden",
+      "pageNumber": 246
+    },
+    {
+      "name": "Haugen",
+      "pageNumber": 247
+    },
+    {
+      "name": "Villemsgarden",
+      "pageNumber": 249
+    },
+    {
+      "name": "Davidsplassen",
+      "pageNumber": 250
+    },
+    {
+      "name": "Styrkåplassen",
+      "pageNumber": 252
+    },
+    {
+      "name": "Djupvik",
+      "pageNumber": 255
+    },
+    {
+      "name": "Vedde",
+      "pageNumber": 276
+    },
+    {
+      "name": "Veddegjerdet",
+      "pageNumber": 285
+    },
+    {
+      "name": "Vasset",
+      "pageNumber": 294
+    },
+    {
+      "name": "Bratthaugen",
+      "pageNumber": 300
+    },
+    {
+      "name": "Holen",
+      "otherNames": [
+        "Vågnesholen"
+      ],
+      "pageNumber": 305
+    },
+    {
+      "name": "Holsfeta",
+      "pageNumber": 316
+    },
+    {
+      "name": "Vågneset",
+      "pageNumber": 319
+    },
+    {
+      "name": "Djuphamna",
+      "pageNumber": 338
+    },
+    {
+      "name": "Salen",
+      "pageNumber": 342
+    },
+    {
+      "name": "Hamna",
+      "pageNumber": 345
+    },
+    {
+      "name": "Urvika",
+      "pageNumber": 352
+    },
+    {
+      "name": "Kråna",
+      "pageNumber": 356
+    },
+    {
+      "name": "Jyljebøen",
+      "pageNumber": 359
+    },
+    {
+      "name": "Kiperberg",
+      "pageNumber": 361
+    },
+    {
+      "name": "Kipervik",
+      "pageNumber": 361
+    },
+    {
+      "name": "Fyllingen",
+      "pageNumber": 381
+    },
+    {
+      "name": "Molvær",
+      "pageNumber": 393
+    },
+    {
+      "name": "Stadsnes",
+      "pageNumber": 407
+    },
+    {
+      "name": "Molværsmyr",
+      "pageNumber": 416
+    },
+    {
+      "name": "Sandvik",
+      "pageNumber": 420
+    },
+    {
+      "name": "Gåsholmen",
+      "pageNumber": 425
+    },
+    {
+      "name": "Kiperholm",
+      "pageNumber": 428
+    },
+    {
+      "name": "Hattholmen",
+      "pageNumber": 430
+    },
+    {
+      "name": "Storholmen",
+      "pageNumber": 431
+    },
+    {
+      "name": "Svinholmen",
+      "pageNumber": 433
+    },
+    {
+      "name": "Vassholmen",
+      "pageNumber": 433
+    },
+    {
+      "name": "Brannholmen",
+      "pageNumber": 434
+    },
+    {
+      "name": "Flatholmen",
+      "pageNumber": 434
+    },
+    {
+      "name": "Kjellingset",
+      "pageNumber": 440
+    },
+    {
+      "name": "Flesje",
+      "pageNumber": 443
+    },
+    {
+      "name": "Kalvestad",
+      "pageNumber": 447
+    },
+    {
+      "name": "Godøya",
+      "pageNumber": 451
+    },
+    {
+      "name": "Gøygaren",
+      "pageNumber": 463
+    },
+    {
+      "name": "Gjuv",
+      "otherNames": [
+        "Dyp"
+      ],
+      "pageNumber": 488
+    },
+    {
+      "name": "Alnes",
+      "pageNumber": 498
+    },
+    {
+      "name": "Giske",
+      "about": "hele øya",
+      "pageNumber": 517
+    },
+    {
+      "name": "Giske",
+      "about": "selve gården",
+      "pageNumber": 529
+    },
+    {
+      "name": "Furkenholmen",
+      "pageNumber": 552
+    },
+    {
+      "name": "Havsteinen",
+      "pageNumber": 552
+    },
+    {
+      "name": "Erkne",
+      "pageNumber": 555
+    },
+    {
+      "name": "Staurneset",
+      "pageNumber": 557
+    },
+    {
+      "name": "Giskeøygarden",
+      "otherNames": [
+        "Øygarden"
+      ],
+      "pageNumber": 559
+    },
+    {
+      "name": "Giskegjerdet",
+      "pageNumber": 572
+    },
+    {
+      "name": "Valderøya",
+      "pageNumber": 582
+    },
+    {
+      "name": "Valderhaug",
+      "pageNumber": 599
+    },
+    {
+      "name": "Valderhaugstranda",
+      "pageNumber": 621
+    },
+    {
+      "name": "Jangarden",
+      "pageNumber": 631
+    },
+    {
+      "name": "Oksebåsen",
+      "pageNumber": 635
+    },
+    {
+      "name": "Skjong",
+      "pageNumber": 639
+    },
+    {
+      "name": "Hustruhamna",
+      "pageNumber": 652
+    },
+    {
+      "name": "Ytreland",
+      "pageNumber": 655
+    },
+    {
+      "name": "Gjøsundsætra",
+      "pageNumber": 661
+    }
+  ]
+}
