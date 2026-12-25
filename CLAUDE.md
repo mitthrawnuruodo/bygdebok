@@ -52,7 +52,7 @@ vercel.json
 
 npm scripts: `dev` (build-data, then Vite), `build` (build-data, type check, Vite build),
 `test`, `admin`. The build must fail, naming the file and field, on a schema violation, a
-duplicate book id, an id that differs from its filename, or a spelling that appears in more
+duplicate book id, an id that differs from its filename, `offsetChanges` that are unsorted or repeat a page, or a spelling that appears in more
 than one alias group.
 
 ## Data model
@@ -74,6 +74,7 @@ Book. Required: `id`, `title`, `nbUrl`, `pageOffset`, `farms`. Everything else i
 | `indexPage` | integer | Printed page number of the book's farm index, or of the index of persons or family lines in a family book |
 | `indexPageOffsetOverride` | integer | Only where the book's offset does not apply to the farm index |
 | `pageOffset` | integer | Differs from book to book, so it has no default. May be 0 or negative |
+| `offsetChanges` | array | Only where the offset shifts inside the book: `[{ "fromPage": 209, "offset": 7 }]`, sorted by `fromPage`. Each offset is the whole offset from that printed page until the next change |
 | `available` | boolean | Default true. False: not readable online, so show no scan links |
 | `restricted` | boolean | Default false. True: readers must log in and be granted access by nb.no. Marked "Krever tilgang hos nb.no" and with a light red background in lists, links are kept |
 | `kind` | string | Only for books that are not about farms: `history` for a general history, a biography or a booklet of corrections, `family` for a book about one family. Lists leave out the period and the number of farms. A family book without an `area` is listed under "Slektsbøker", after the regions |
@@ -121,8 +122,12 @@ belong elsewhere name their own `region`.
 
 Books are scanned with extra pages, so printed and web page numbers differ:
 
-    web page = pageNumber + (pageOffsetOverride ?? pageOffset)
+    web page = pageNumber + offset
     link     = nbUrl + "?page=" + web page
+
+The offset is the first of these that is set: `pageOffsetOverride`, the last entry in `offsetChanges` with
+`fromPage` at or before the page, and the book's `pageOffset`. The same goes for `parts` and `sections`, and for
+`indexPage` with `indexPageOffsetOverride`. This is in `shared/links.ts`.
 
 - Check: in Os 3, Heggland is on printed page 687, so the link ends in `?page=690`. nb.no
   shows two-page spreads: 689 and 690 both open the spread with printed pages 686-687.
@@ -165,7 +170,8 @@ The maintainer sends an nb.no link or a citation, and usually screenshots of the
    "i Mauranger": small first letter and no full stop, since it follows the name on the same line.
 5. Find `pageOffset` (Norwegian: "forskyvning"), and have the maintainer confirm it at the first and
    the last farm. If the last one is off, test in between to find where it shifts, often at
-   unnumbered picture pages, and set `pageOffsetOverride` from there on, also on `parts`. Colour
+   unnumbered picture pages, and add it to `offsetChanges`. `pageOffsetOverride` is for single exceptions
+   (Hjelmeland 1-3 and Askvoll 3 are older, and use it throughout). Colour
    sheets often shift it in pairs, 16 pages apart: in Hjelmeland 1 it grows by 2 after printed
    pages 32 and 48, 96 and 112, and so on. One known break then gives the next.
 6. Run the tests and the build, and give the links to try. Commit and push only when told to.

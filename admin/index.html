@@ -34,6 +34,9 @@
           <small>Alt etter spørsmålstegnet blir fjernet.</small>
         </label>
         <label>Område <input name="area" autocomplete="off" /></label>
+        <label>Egen region <input name="region" autocomplete="off" />
+          <small>Bare hvis boka hører til en annen region enn området gjør. Må finnes i site.json.</small>
+        </label>
         <label>Type
           <select name="kind">
             <option value="">Gårdshistorie</option>
@@ -63,6 +66,13 @@
           <label>Trykt sidetall <input id="printed" type="number" step="1" min="1" /></label>
           <label>Tallet etter ?page= på nb.no <input id="web" type="number" step="1" min="1" /></label>
           <label>Forskyvning <input name="pageOffset" type="number" step="1" /></label>
+          <label>Egen forskyvning for gårdsregisteret
+            <input name="indexPageOffsetOverride" type="number" step="1" />
+            <small>Bare hvis bokas forskyvning ikke stemmer der.</small>
+          </label>
+          <label class="wide">Endringer inne i boka <textarea name="offsetChanges" rows="3" spellcheck="false"></textarea>
+            <small>En per linje: "Fra trykt side, ny forskyvning", for eksempel "209, 7". Ofte ved bildesider uten sidetall.</small>
+          </label>
           <p class="test-link"></p>
         </fieldset>
         <div class="wide actions">

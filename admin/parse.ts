@@ -1,5 +1,5 @@
 import { fold } from '../shared/search.ts';
-import type { Farm, RyghForm } from '../shared/types.ts';
+import type { Farm, OffsetChange, RyghForm } from '../shared/types.ts';
 
 /** Trims, and joins letters pasted as two code points, such as a + ring. */
 export const clean = (text: string): string => text.normalize('NFC').trim();
@@ -46,6 +46,15 @@ export function parseRyghForms(text: string): RyghForm[] {
     return parts.number === undefined
       ? { form: parts.text }
       : { form: parts.text, year: parts.number };
+  });
+}
+
+/** One "page, offset" per line. The offset may be 0 or negative. */
+export function parseOffsetChanges(text: string): OffsetChange[] {
+  return lines(text).map((line) => {
+    const [, fromPage, offset] = /^([1-9]\d*)\s*,\s*(-?\d+)$/.exec(line) ?? [];
+    if (!fromPage || !offset) throw new Error(`Ugyldig linje i endringene av forskyvning: "${line}"`);
+    return { fromPage: Number(fromPage), offset: Number(offset) };
   });
 }
 

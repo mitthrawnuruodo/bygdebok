@@ -12,13 +12,14 @@
         "properties": {
           "farms": {
             "type": "array",
-            "contains": { "anyOf": [{ "required": ["pageNumber"] }, { "required": ["parts"] }] }
+            "contains": { "type": "object", "anyOf": [{ "required": ["pageNumber"] }, { "required": ["parts"] }] }
           }
         }
       }
     ]
   },
   "then": { "required": ["pageOffset"] },
+  "dependencies": { "offsetChanges": ["pageOffset"] },
   "properties": {
     "id": {
       "description": "Lowercase ASCII slug, same as the filename without .json",
@@ -69,6 +70,20 @@
     "pageOffset": {
       "description": "Web page number minus printed page number. May be 0 or negative",
       "type": "integer"
+    },
+    "offsetChanges": {
+      "description": "Where the offset changes inside the book, often at unnumbered picture pages. Each offset applies from its printed page until the next change. Sorted by fromPage",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["fromPage", "offset"],
+        "properties": {
+          "fromPage": { "description": "First printed page with this offset", "type": "integer", "minimum": 1 },
+          "offset": { "description": "Web page number minus printed page number, not the difference from before", "type": "integer" }
+        }
+      }
     },
     "available": {
       "description": "False if the book cannot be read online. Default true",

@@ -30,6 +30,12 @@ export interface Farm {
 /** A main part of a book that is not divided by farms, such as one branch of a family. */
 export type Section = Pick<Farm, 'name' | 'about' | 'pageNumber' | 'pageOffsetOverride' | 'parts'>;
 
+/** From this printed page on, the book has another offset, often after a sheet of unnumbered pictures. */
+export interface OffsetChange {
+  fromPage: number;
+  offset: number;
+}
+
 export interface Book {
   id: string;
   title: string;
@@ -47,6 +53,8 @@ export interface Book {
   indexPageOffsetOverride?: number;
   /** Only missing while `farms` is empty and there are no `sections`. */
   pageOffset?: number;
+  /** Sorted by `fromPage`. */
+  offsetChanges?: OffsetChange[];
   available?: boolean;
   /** Readers must apply to nb.no for access. */
   restricted?: boolean;

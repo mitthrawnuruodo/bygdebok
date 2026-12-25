@@ -1,6 +1,6 @@
 import { pageLink } from '../shared/links.ts';
-import type { Aliases, Book, Farm, Rygh } from '../shared/types.ts';
-import { clean, lines, parseFarmLines, parseRyghForms, withFields } from './parse.ts';
+import type { Aliases, Book, Farm, OffsetChange, Rygh } from '../shared/types.ts';
+import { clean, lines, parseFarmLines, parseOffsetChanges, parseRyghForms, withFields } from './parse.ts';
 import type { AllData, Stored } from './storage.ts';
 
 type Field = HTMLInputElement | HTMLTextAreaElement;
@@ -41,8 +41,12 @@ const numberOf = (form: HTMLFormElement, name: string): number | undefined => {
 
 const listOf = <T>(items: T[]): T[] | undefined => (items.length > 0 ? items : undefined);
 
+/** Skips values that have no field in the form. They are kept when the form is saved. */
 function fill(form: HTMLFormElement, values: Record<string, string | number | null | undefined>) {
-  for (const [name, value] of Object.entries(values)) field(form, name).value = `${value ?? ''}`;
+  for (const [name, value] of Object.entries(values)) {
+    const input = form.elements.namedItem(name) as Field | null;
+    if (input) input.value = `${value ?? ''}`;
+  }
 }
 
 // Unsaved changes
@@ -117,6 +121,7 @@ function readBook(form: HTMLFormElement, original: Partial<Book>): Book {
     title: textOf(form, 'title'),
     nbUrl: textOf(form, 'nbUrl')?.split(/[?#]/)[0],
     area: textOf(form, 'area'),
+    region: textOf(form, 'region'),
     author: textOf(form, 'author'),
     about: textOf(form, 'about'),
     yearReleased: numberOf(form, 'yearReleased'),
@@ -124,7 +129,9 @@ function readBook(form: HTMLFormElement, original: Partial<Book>): Book {
     coverageTo: numberOf(form, 'coverageTo'),
     coverageNote: textOf(form, 'coverageNote'),
     indexPage: numberOf(form, 'indexPage'),
+    indexPageOffsetOverride: numberOf(form, 'indexPageOffsetOverride'),
     pageOffset: numberOf(form, 'pageOffset'),
+    offsetChanges: listOf(parseOffsetChanges(field(form, 'offsetChanges').value)),
     // The defaults are true and false, so a default is only kept if the file already says so
     available: available.checked ? original.available || undefined : false,
     restricted: restricted.checked || (original.restricted === false ? false : undefined),
@@ -139,17 +146,27 @@ function connectOffsetHelp(form: HTMLFormElement) {
   const web = find<HTMLInputElement>(form, '#web');
   const test = find(form, '.test-link');
 
+  const changes = (): OffsetChange[] | null => {
+    try {
+      return parseOffsetChanges(field(form, 'offsetChanges').value);
+    } catch {
+      return null;
+    }
+  };
+  // A page after a change says nothing about the book's first offset
   const calculate = () => {
-    if (printed.value && web.value) {
+    const first = changes()?.[0]?.fromPage ?? Infinity;
+    if (printed.value && web.value && Number(printed.value) < first) {
       field(form, 'pageOffset').value = `${Number(web.value) - Number(printed.value)}`;
     }
   };
   const showTestLink = () => {
     const nbUrl = textOf(form, 'nbUrl')?.split(/[?#]/)[0];
     const pageOffset = numberOf(form, 'pageOffset');
+    const offsetChanges = changes();
     test.replaceChildren();
-    if (!printed.value || !nbUrl?.startsWith('https://www.nb.no/') || pageOffset === undefined) return;
-    const href = pageLink({ nbUrl, pageOffset }, Number(printed.value))!;
+    if (!printed.value || !nbUrl?.startsWith('https://www.nb.no/') || pageOffset === undefined || !offsetChanges) return;
+    const href = pageLink({ nbUrl, pageOffset, offsetChanges }, Number(printed.value))!;
     test.append(el('a', { href, target: '_blank', rel: 'noopener' }, `Test trykt side ${printed.value} på nb.no`));
   };
   printed.addEventListener('input', calculate);
@@ -159,8 +176,11 @@ function connectOffsetHelp(form: HTMLFormElement) {
 
 function bookForm(original: Partial<Book>, save: (form: HTMLFormElement) => Promise<string>) {
   const form = formFrom('book-form');
-  const { farms: _farms, sections: _sections, available, restricted, ...values } = original;
-  fill(form, values);
+  const { farms: _farms, sections: _sections, offsetChanges, available, restricted, ...values } = original;
+  fill(form, {
+    ...values,
+    offsetChanges: offsetChanges?.map(({ fromPage, offset }) => `${fromPage}, ${offset}`).join('\n'),
+  });
   (field(form, 'available') as HTMLInputElement).checked = available !== false;
   (field(form, 'restricted') as HTMLInputElement).checked = restricted === true;
   (field(form, 'id') as HTMLInputElement).readOnly = original.id !== undefined;

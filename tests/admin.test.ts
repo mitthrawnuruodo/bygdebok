@@ -3,7 +3,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { afterEach, beforeEach, expect, test } from 'vitest';
-import { parseFarmLines, parseRyghForms, withFields } from '../admin/parse.ts';
+import { parseFarmLines, parseOffsetChanges, parseRyghForms, withFields } from '../admin/parse.ts';
 import { isLocalRequest } from '../admin/security.ts';
 import { readAll, saveAliases, saveBook } from '../admin/storage.ts';
 
@@ -95,6 +95,15 @@ test('parses farm lines', () => {
 test('parses Rygh forms', () => {
   expect(parseRyghForms('Haughe, 1500\nHoge')).toEqual([{ form: 'Haughe', year: 1500 }, { form: 'Hoge' }]);
   expect(() => parseRyghForms('Haughe, ca. 1500')).toThrow('Ugyldig linje');
+});
+
+test('parses offset changes', () => {
+  expect(parseOffsetChanges('209, 7\n\n225,0\n300, -2')).toEqual([
+    { fromPage: 209, offset: 7 }, { fromPage: 225, offset: 0 }, { fromPage: 300, offset: -2 },
+  ]);
+  for (const line of ['209', '0, 7', '209, ', 'side 209, 7']) {
+    expect(() => parseOffsetChanges(line)).toThrow('Ugyldig linje');
+  }
 });
 
 test('editing fields keeps the order and an existing null', () => {

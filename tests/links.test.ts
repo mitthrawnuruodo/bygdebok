@@ -33,3 +33,20 @@ test('the farm index may have its own offset', () => {
   expect(indexLink({ ...book, indexPage: 12 })).toBe(`${book.nbUrl}?page=15`);
   expect(indexLink({ ...book, indexPage: 12, indexPageOffsetOverride: 1 })).toBe(`${book.nbUrl}?page=13`);
 });
+
+const shifting = {
+  ...book,
+  offsetChanges: [{ fromPage: 209, offset: 7 }, { fromPage: 225, offset: 11 }],
+};
+
+test.each([
+  [1, 4], [208, 211], [209, 216], [210, 217], [224, 231], [225, 236], [226, 237], [400, 411],
+])('with offset changes, printed page %i opens web page %i', (pageNumber, webPage) => {
+  expect(farmLink(shifting, { pageNumber })).toBe(`${book.nbUrl}?page=${webPage}`);
+  expect(indexLink({ ...shifting, indexPage: pageNumber })).toBe(`${book.nbUrl}?page=${webPage}`);
+});
+
+test('an override goes before the offset changes, also when it is 0', () => {
+  expect(farmLink(shifting, { pageNumber: 230, pageOffsetOverride: 0 })).toBe(`${book.nbUrl}?page=230`);
+  expect(indexLink({ ...shifting, indexPage: 230, indexPageOffsetOverride: 1 })).toBe(`${book.nbUrl}?page=231`);
+});

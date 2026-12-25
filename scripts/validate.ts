@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { Ajv, type ErrorObject, type ValidateFunction } from 'ajv';
 import { fold } from '../shared/search.ts';
-import type { AliasGroups, Aliases, Book, Region, Site } from '../shared/types.ts';
+import type { AliasGroups, Aliases, Book, OffsetChange, Region, Site } from '../shared/types.ts';
 
 const ajv = new Ajv({ allErrors: true, allowUnionTypes: true });
 
@@ -35,15 +35,24 @@ function schemaErrors(validate: ValidateFunction, data: unknown): string[] {
   return (validate.errors ?? []).filter(({ keyword }) => keyword !== 'if').map(describe);
 }
 
+function unsortedChanges(changes: OffsetChange[]): string[] {
+  return changes.flatMap(({ fromPage }, i) => {
+    const previous = changes[i - 1]?.fromPage;
+    if (previous === undefined || fromPage > previous) return [];
+    return [`offsetChanges[${i}].fromPage: ${fromPage} must be higher than ${previous} before it`];
+  });
+}
+
 /** Each validator returns one "field: problem" message per error. */
 export function validateBook(data: unknown, expectedId: string): string[] {
   const errors = schemaErrors(bookSchema, data);
   if (errors.length > 0) return errors;
-  const { id, coverageFrom, coverageTo } = data as Book;
+  const { id, coverageFrom, coverageTo, offsetChanges = [] } = data as Book;
   if (id !== expectedId) errors.push(`id: "${id}" differs from the filename "${expectedId}"`);
   if (coverageFrom != null && coverageTo != null && coverageFrom > coverageTo) {
     errors.push(`coverageFrom: ${coverageFrom} is later than coverageTo ${coverageTo}`);
   }
+  errors.push(...unsortedChanges(offsetChanges));
   return errors;
 }
 
