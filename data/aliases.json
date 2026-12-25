@@ -60,7 +60,8 @@
     ],
     [
       "Birkeland",
-      "Byrkjeland"
+      "Byrkjeland",
+      "Børkjeland"
     ],
     [
       "Heldal",
@@ -1775,7 +1776,8 @@
     ],
     [
       "Åsebø",
-      "Åsbø"
+      "Åsbø",
+      "Åsebøen"
     ],
     [
       "Eikenes",
@@ -2137,6 +2139,10 @@
     [
       "Skram",
       "Skråm"
+    ],
+    [
+      "Raustad",
+      "Raudstad"
     ]
   ]
 }

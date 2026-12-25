@@ -4,8 +4,15 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2020112407627",
   "area": "Radøy",
   "author": "Anders Haugland",
-  "about": "Dekker gårdsnummer 89-103. Gårdene er ikke registrert her ennå, fordi boken krever tilgang hos nb.no.",
+  "about": "Dekker gårdsnummer 89-103. Foreløpig er bare de to gårdene i tittelen registrert her, fordi boken krever tilgang hos nb.no.",
   "yearReleased": 2014,
   "restricted": true,
-  "farms": []
+  "farms": [
+    {
+      "name": "Kvamme"
+    },
+    {
+      "name": "Rådmannsøy"
+    }
+  ]
 }

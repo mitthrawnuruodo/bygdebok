@@ -4,8 +4,15 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2014071106022",
   "area": "Radøy",
   "author": "Anders Haugland",
-  "about": "Dekker gårdsnummer 14-26. Gårdene er ikke registrert her ennå, fordi boken krever tilgang hos nb.no.",
+  "about": "Dekker gårdsnummer 14-26. Foreløpig er bare de to gårdene i tittelen registrert her, fordi boken krever tilgang hos nb.no.",
   "yearReleased": 2006,
   "restricted": true,
-  "farms": []
+  "farms": [
+    {
+      "name": "Soltveit"
+    },
+    {
+      "name": "Listveiten"
+    }
+  ]
 }

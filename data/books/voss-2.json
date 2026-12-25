@@ -4,8 +4,15 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2021110348543",
   "area": "Voss",
   "author": "Åsmund Ohnstad (red.)",
-  "about": "Gårdene er ikke registrert her ennå, fordi boken krever tilgang hos nb.no.",
+  "about": "Foreløpig er bare de to gårdene i tittelen registrert her, fordi boken krever tilgang hos nb.no.",
   "yearReleased": 2019,
   "restricted": true,
-  "farms": []
+  "farms": [
+    {
+      "name": "Seim"
+    },
+    {
+      "name": "Saue"
+    }
+  ]
 }
