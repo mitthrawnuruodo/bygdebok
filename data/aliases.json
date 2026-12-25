@@ -486,7 +486,8 @@
     ],
     [
       "Fitje",
-      "Fitjo"
+      "Fitjo",
+      "Fitja"
     ],
     [
       "Byrkjeflot",
@@ -1002,11 +1003,13 @@
     ],
     [
       "Bjørge",
-      "Bjørgo"
+      "Bjørgo",
+      "Bjørgjo"
     ],
     [
       "Fosse",
-      "Fosso"
+      "Fosso",
+      "Fossa"
     ],
     [
       "Hole",
@@ -1748,6 +1751,43 @@
     [
       "Reigstad",
       "Reistad"
+    ],
+    [
+      "Birkenes",
+      "Børkjenes",
+      "Byrkjenes"
+    ],
+    [
+      "Husetuft",
+      "Hustuft"
+    ],
+    [
+      "Lunde",
+      "Lunda"
+    ],
+    [
+      "Åsebø",
+      "Åsbø"
+    ],
+    [
+      "Eikenes",
+      "Eikanes"
+    ],
+    [
+      "Ve",
+      "Vee"
+    ],
+    [
+      "Matskår",
+      "Matskor"
+    ],
+    [
+      "Flåte",
+      "Flåto"
+    ],
+    [
+      "Silda",
+      "Silla"
     ]
   ]
 }

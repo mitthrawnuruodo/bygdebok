@@ -1,0 +1,162 @@
+{
+  "id": "etne-5",
+  "title": "Etne-soga 5: Folket. Grindheim sokn",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2015050548001",
+  "area": "Etne",
+  "author": "Ståle Dyrvik",
+  "about": "Har registre for bind 3-5: husmannsplasser på s. 389, utenbygds slektsnavn på s. 393 og personregister på s. 407. Brukerveiledningen står i bind 3.",
+  "yearReleased": 1995,
+  "coverageFrom": 1690,
+  "coverageTo": 1990,
+  "coverageNote": "omtrentlig",
+  "indexPage": 5,
+  "pageOffset": 3,
+  "offsetChanges": [
+    {
+      "fromPage": 289,
+      "offset": 5
+    },
+    {
+      "fromPage": 305,
+      "offset": 7
+    }
+  ],
+  "farms": [
+    {
+      "name": "Norheim",
+      "pageNumber": 7
+    },
+    {
+      "name": "Nernes",
+      "pageNumber": 19
+    },
+    {
+      "name": "Hustuft",
+      "pageNumber": 35
+    },
+    {
+      "name": "Ytre Håland",
+      "pageNumber": 39
+    },
+    {
+      "name": "Indre Håland",
+      "pageNumber": 51
+    },
+    {
+      "name": "Øvernes",
+      "pageNumber": 64
+    },
+    {
+      "name": "Lauareid",
+      "pageNumber": 74
+    },
+    {
+      "name": "Lussnes",
+      "pageNumber": 83
+    },
+    {
+      "name": "Lunda",
+      "pageNumber": 93
+    },
+    {
+      "name": "Bjørk",
+      "pageNumber": 103
+    },
+    {
+      "name": "Vinja",
+      "pageNumber": 108
+    },
+    {
+      "name": "Tveito",
+      "pageNumber": 120
+    },
+    {
+      "name": "Skjold",
+      "pageNumber": 127
+    },
+    {
+      "name": "Øyno",
+      "pageNumber": 140
+    },
+    {
+      "name": "Frette",
+      "pageNumber": 149
+    },
+    {
+      "name": "Rugtveit",
+      "pageNumber": 173
+    },
+    {
+      "name": "Flåte",
+      "pageNumber": 177
+    },
+    {
+      "name": "Hausnes",
+      "pageNumber": 189
+    },
+    {
+      "name": "Håheim",
+      "pageNumber": 196
+    },
+    {
+      "name": "Kvamen",
+      "pageNumber": 205
+    },
+    {
+      "name": "Flokatveit",
+      "pageNumber": 211
+    },
+    {
+      "name": "Sande",
+      "pageNumber": 222
+    },
+    {
+      "name": "Ekrheim",
+      "pageNumber": 231
+    },
+    {
+      "name": "Åsbø",
+      "pageNumber": 241
+    },
+    {
+      "name": "Rame",
+      "pageNumber": 249
+    },
+    {
+      "name": "Ramsvik",
+      "pageNumber": 266
+    },
+    {
+      "name": "Grindheim",
+      "pageNumber": 274
+    },
+    {
+      "name": "Berge",
+      "pageNumber": 330
+    },
+    {
+      "name": "Hallaland",
+      "pageNumber": 337
+    },
+    {
+      "name": "Aukland",
+      "pageNumber": 342
+    },
+    {
+      "name": "Gunnegjerd",
+      "pageNumber": 355
+    },
+    {
+      "name": "Onstein",
+      "pageNumber": 364
+    },
+    {
+      "name": "Hordland",
+      "pageNumber": 368
+    },
+    {
+      "name": "Litledalen",
+      "pageNumber": 376
+    }
+  ]
+}

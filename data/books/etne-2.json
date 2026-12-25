@@ -1,0 +1,322 @@
+{
+  "id": "etne-2",
+  "title": "Etne-soga 2: Bygde- og gardssoge 1660-1800",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2012021608002",
+  "area": "Etne",
+  "author": "Ståle Dyrvik",
+  "about": "Første del er bygdesoge, og gardssoga begynner på s. 255.",
+  "yearReleased": 1972,
+  "coverageFrom": 1660,
+  "coverageTo": 1800,
+  "indexPage": 5,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Børkjenes",
+      "otherNames": [
+        "Birkenes"
+      ],
+      "pageNumber": 255
+    },
+    {
+      "name": "Aksdal",
+      "pageNumber": 262
+    },
+    {
+      "name": "Rivåsen",
+      "pageNumber": 268
+    },
+    {
+      "name": "Brøllom",
+      "pageNumber": 271
+    },
+    {
+      "name": "Øvstebø",
+      "pageNumber": 276
+    },
+    {
+      "name": "Fjøsna",
+      "pageNumber": 278
+    },
+    {
+      "name": "Fitja",
+      "pageNumber": 286
+    },
+    {
+      "name": "Silda",
+      "pageNumber": 294
+    },
+    {
+      "name": "Kambe",
+      "pageNumber": 301
+    },
+    {
+      "name": "Prestegarden",
+      "pageNumber": 304
+    },
+    {
+      "name": "Stødle",
+      "pageNumber": 316
+    },
+    {
+      "name": "Sørheim",
+      "pageNumber": 328
+    },
+    {
+      "name": "Austrheim",
+      "pageNumber": 333
+    },
+    {
+      "name": "Vad",
+      "pageNumber": 341
+    },
+    {
+      "name": "Grønstad",
+      "pageNumber": 346
+    },
+    {
+      "name": "Hovland",
+      "pageNumber": 351
+    },
+    {
+      "name": "Skjeldal",
+      "pageNumber": 354
+    },
+    {
+      "name": "Kaldestadbakken",
+      "pageNumber": 359
+    },
+    {
+      "name": "Norheim",
+      "pageNumber": 361
+    },
+    {
+      "name": "Nernes",
+      "pageNumber": 368
+    },
+    {
+      "name": "Hustuft",
+      "pageNumber": 373
+    },
+    {
+      "name": "Ytre Håland",
+      "pageNumber": 375
+    },
+    {
+      "name": "Indre Håland",
+      "pageNumber": 381
+    },
+    {
+      "name": "Øvernes",
+      "pageNumber": 388
+    },
+    {
+      "name": "Lauareid",
+      "pageNumber": 391
+    },
+    {
+      "name": "Lussnes",
+      "pageNumber": 396
+    },
+    {
+      "name": "Lunda",
+      "pageNumber": 400
+    },
+    {
+      "name": "Bjørk",
+      "pageNumber": 404
+    },
+    {
+      "name": "Vinja",
+      "pageNumber": 407
+    },
+    {
+      "name": "Tveito",
+      "pageNumber": 414
+    },
+    {
+      "name": "Skjold",
+      "pageNumber": 417
+    },
+    {
+      "name": "Øyno",
+      "pageNumber": 422
+    },
+    {
+      "name": "Frette",
+      "pageNumber": 426
+    },
+    {
+      "name": "Rugtveit",
+      "pageNumber": 435
+    },
+    {
+      "name": "Flåte",
+      "pageNumber": 436
+    },
+    {
+      "name": "Håheim",
+      "pageNumber": 441
+    },
+    {
+      "name": "Hausnes",
+      "pageNumber": 445
+    },
+    {
+      "name": "Kvamen",
+      "pageNumber": 448
+    },
+    {
+      "name": "Flokatveit",
+      "pageNumber": 451
+    },
+    {
+      "name": "Sande",
+      "pageNumber": 455
+    },
+    {
+      "name": "Ekrheim",
+      "pageNumber": 457
+    },
+    {
+      "name": "Åsbø",
+      "pageNumber": 462
+    },
+    {
+      "name": "Rame",
+      "pageNumber": 466
+    },
+    {
+      "name": "Ramsvik",
+      "pageNumber": 478
+    },
+    {
+      "name": "Grindheim",
+      "pageNumber": 482
+    },
+    {
+      "name": "Steine",
+      "pageNumber": 504
+    },
+    {
+      "name": "Rygg",
+      "pageNumber": 510
+    },
+    {
+      "name": "Auastad",
+      "pageNumber": 518
+    },
+    {
+      "name": "Berge",
+      "pageNumber": 529
+    },
+    {
+      "name": "Hallaland",
+      "pageNumber": 538
+    },
+    {
+      "name": "Tesdal",
+      "pageNumber": 542
+    },
+    {
+      "name": "Aukland",
+      "pageNumber": 555
+    },
+    {
+      "name": "Gunnegjerd",
+      "pageNumber": 559
+    },
+    {
+      "name": "Onstein",
+      "pageNumber": 563
+    },
+    {
+      "name": "Hordland",
+      "pageNumber": 566
+    },
+    {
+      "name": "Litledalen",
+      "pageNumber": 570
+    },
+    {
+      "name": "Kaldheim",
+      "pageNumber": 575
+    },
+    {
+      "name": "Høyland",
+      "pageNumber": 587
+    },
+    {
+      "name": "Eikeland",
+      "pageNumber": 593
+    },
+    {
+      "name": "Fossa",
+      "pageNumber": 599
+    },
+    {
+      "name": "Mo",
+      "pageNumber": 608
+    },
+    {
+      "name": "Grallsete",
+      "pageNumber": 612
+    },
+    {
+      "name": "Gjerde",
+      "pageNumber": 618
+    },
+    {
+      "name": "Matskår",
+      "pageNumber": 658
+    },
+    {
+      "name": "Vågen",
+      "pageNumber": 661
+    },
+    {
+      "name": "Osnes",
+      "pageNumber": 664
+    },
+    {
+      "name": "Ingjelsgjerd",
+      "pageNumber": 668
+    },
+    {
+      "name": "Osvåg",
+      "pageNumber": 672
+    },
+    {
+      "name": "Eikanes",
+      "pageNumber": 678
+    },
+    {
+      "name": "Meland",
+      "pageNumber": 681
+    },
+    {
+      "name": "Ve",
+      "pageNumber": 687
+    },
+    {
+      "name": "Utstono",
+      "pageNumber": 696
+    },
+    {
+      "name": "Veste",
+      "pageNumber": 701
+    },
+    {
+      "name": "Bjørgjo",
+      "pageNumber": 707
+    },
+    {
+      "name": "Nervik",
+      "pageNumber": 711
+    },
+    {
+      "name": "Tveit",
+      "pageNumber": 716
+    }
+  ]
+}

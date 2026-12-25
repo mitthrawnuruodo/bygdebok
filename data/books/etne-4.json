@@ -1,0 +1,106 @@
+{
+  "id": "etne-4",
+  "title": "Etne-soga 4: Folket. Stødle sokn",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2015050548007",
+  "area": "Etne",
+  "author": "Ståle Dyrvik",
+  "about": "Brukerveiledningen for bind 3-5 står i bind 3. Personregister for alle tre bindene står i bind 5, sammen med registre over husmannsplasser og utenbygds slektsnavn.",
+  "yearReleased": 1995,
+  "coverageFrom": 1690,
+  "coverageTo": 1990,
+  "coverageNote": "omtrentlig",
+  "indexPage": 5,
+  "pageOffset": 3,
+  "offsetChanges": [
+    {
+      "fromPage": 209,
+      "offset": 7
+    },
+    {
+      "fromPage": 225,
+      "offset": 11
+    }
+  ],
+  "farms": [
+    {
+      "name": "Brøllom",
+      "pageNumber": 7
+    },
+    {
+      "name": "Fjøsna",
+      "pageNumber": 21
+    },
+    {
+      "name": "Fitja",
+      "pageNumber": 45
+    },
+    {
+      "name": "Enge",
+      "pageNumber": 70
+    },
+    {
+      "name": "Silla",
+      "pageNumber": 114
+    },
+    {
+      "name": "Kambe",
+      "pageNumber": 142
+    },
+    {
+      "name": "Stødle",
+      "pageNumber": 162
+    },
+    {
+      "name": "Sørheim",
+      "pageNumber": 192
+    },
+    {
+      "name": "Austrheim",
+      "pageNumber": 207
+    },
+    {
+      "name": "Vad",
+      "pageNumber": 233
+    },
+    {
+      "name": "Grønstad",
+      "pageNumber": 247
+    },
+    {
+      "name": "Hovland",
+      "pageNumber": 263
+    },
+    {
+      "name": "Skjeldal",
+      "pageNumber": 271
+    },
+    {
+      "name": "Kaldestadbakken",
+      "pageNumber": 280
+    },
+    {
+      "name": "Steine",
+      "pageNumber": 286
+    },
+    {
+      "name": "Rygg",
+      "pageNumber": 293
+    },
+    {
+      "name": "Auastad",
+      "pageNumber": 325
+    },
+    {
+      "name": "Tesdal",
+      "pageNumber": 354
+    },
+    {
+      "name": "Kaldheim",
+      "pageNumber": 383
+    },
+    {
+      "name": "Høyland",
+      "pageNumber": 406
+    }
+  ]
+}

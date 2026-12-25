@@ -1,0 +1,134 @@
+{
+  "id": "etne-3",
+  "title": "Etne-soga 3: Folket. Gjerde sokn",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2011010703034",
+  "area": "Etne",
+  "author": "Ståle Dyrvik",
+  "about": "Brukerveiledning for bind 3-5 står på s. 9. Personregister for alle tre bindene står i bind 5, sammen med registre over husmannsplasser og utenbygds slektsnavn.",
+  "yearReleased": 1995,
+  "coverageFrom": 1690,
+  "coverageTo": 1990,
+  "coverageNote": "omtrentlig",
+  "indexPage": 5,
+  "pageOffset": 3,
+  "offsetChanges": [
+    {
+      "fromPage": 241,
+      "offset": 7
+    }
+  ],
+  "farms": [
+    {
+      "name": "Eikeland",
+      "pageNumber": 17
+    },
+    {
+      "name": "Fossa",
+      "pageNumber": 23
+    },
+    {
+      "name": "Mo",
+      "pageNumber": 39
+    },
+    {
+      "name": "Grallsete",
+      "pageNumber": 51
+    },
+    {
+      "name": "Skjensvoll",
+      "pageNumber": 65
+    },
+    {
+      "name": "Dyngjebakken",
+      "pageNumber": 75
+    },
+    {
+      "name": "Flåto",
+      "pageNumber": 82
+    },
+    {
+      "name": "Gjerde",
+      "pageNumber": 90
+    },
+    {
+      "name": "Haugen",
+      "pageNumber": 169
+    },
+    {
+      "name": "Sæbø",
+      "pageNumber": 204
+    },
+    {
+      "name": "Matskor",
+      "pageNumber": 221
+    },
+    {
+      "name": "Vågen",
+      "pageNumber": 232
+    },
+    {
+      "name": "Osnes",
+      "pageNumber": 240
+    },
+    {
+      "name": "Ingjelsgjerd",
+      "pageNumber": 258
+    },
+    {
+      "name": "Osvåg",
+      "pageNumber": 265
+    },
+    {
+      "name": "Eikanes",
+      "pageNumber": 292
+    },
+    {
+      "name": "Meland",
+      "pageNumber": 297
+    },
+    {
+      "name": "Ve",
+      "pageNumber": 333
+    },
+    {
+      "name": "Utstono",
+      "pageNumber": 375
+    },
+    {
+      "name": "Veste",
+      "pageNumber": 397
+    },
+    {
+      "name": "Bjørgjo",
+      "pageNumber": 416
+    },
+    {
+      "name": "Nervik",
+      "pageNumber": 426
+    },
+    {
+      "name": "Tveit",
+      "pageNumber": 434
+    },
+    {
+      "name": "Helleland",
+      "pageNumber": 441
+    },
+    {
+      "name": "Børkjenes",
+      "pageNumber": 446
+    },
+    {
+      "name": "Aksdal",
+      "pageNumber": 471
+    },
+    {
+      "name": "Rivåsen",
+      "pageNumber": 482
+    },
+    {
+      "name": "Øvstebø",
+      "pageNumber": 485
+    }
+  ]
+}
