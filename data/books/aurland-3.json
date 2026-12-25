@@ -1,0 +1,52 @@
+{
+  "id": "aurland-3",
+  "title": "Gardssoga for Aurland 3: Ein del av Vangen sokn. Frå Loven til og med Frondalen",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2017081629005",
+  "area": "Aurland",
+  "author": "Anders Ohnstad",
+  "about": "Har også et kapittel om allmenning, fedl og teigblanding (s. 371). Rettledning til leseren står på s. 375.",
+  "yearReleased": 1996,
+  "coverageFrom": 1600,
+  "coverageTo": 1996,
+  "coverageNote": "omtrentlig",
+  "indexPage": 5,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Loven",
+      "otherNames": [
+        "Låvi",
+        "Laoi"
+      ],
+      "pageNumber": 12
+    },
+    {
+      "name": "Tokvam",
+      "pageNumber": 81
+    },
+    {
+      "name": "Onstad",
+      "pageNumber": 117
+    },
+    {
+      "name": "Li",
+      "pageNumber": 191
+    },
+    {
+      "name": "Kvitt",
+      "pageNumber": 252
+    },
+    {
+      "name": "Otternes",
+      "pageNumber": 262
+    },
+    {
+      "name": "Vikesland",
+      "pageNumber": 329
+    },
+    {
+      "name": "Frondalen",
+      "pageNumber": 356
+    }
+  ]
+}

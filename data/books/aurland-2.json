@@ -1,0 +1,70 @@
+{
+  "id": "aurland-2",
+  "title": "Gardssoga for Aurland 2: Ein del av Vangen sokn. Frå Skjerdal til og med Tero",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2016110148069",
+  "area": "Aurland",
+  "author": "Anders Ohnstad",
+  "about": "Har også en kort oversikt over Utbygdi (s. 14). De enkelte brukene i Skjerdal står fra s. 28. Rettledning til leseren står på s. 365.",
+  "yearReleased": 1994,
+  "coverageFrom": 1600,
+  "coverageTo": 1994,
+  "coverageNote": "omtrentlig",
+  "indexPage": 5,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Skjerdal",
+      "pageNumber": 16
+    },
+    {
+      "name": "Ty",
+      "pageNumber": 62
+    },
+    {
+      "name": "Høydalen",
+      "pageNumber": 62
+    },
+    {
+      "name": "Ås",
+      "pageNumber": 121
+    },
+    {
+      "name": "Kvam",
+      "pageNumber": 149
+    },
+    {
+      "name": "Gjerlao",
+      "pageNumber": 201
+    },
+    {
+      "name": "Vinjane",
+      "pageNumber": 212
+    },
+    {
+      "name": "Vangen",
+      "pageNumber": 246
+    },
+    {
+      "name": "Turli",
+      "pageNumber": 276
+    },
+    {
+      "name": "Aurdal",
+      "pageNumber": 294
+    },
+    {
+      "name": "Skaim",
+      "otherNames": [
+        "Skahjem"
+      ],
+      "pageNumber": 297
+    },
+    {
+      "name": "Tero",
+      "otherNames": [
+        "Terum"
+      ],
+      "pageNumber": 331
+    }
+  ]
+}

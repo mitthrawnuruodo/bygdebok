@@ -1,0 +1,52 @@
+{
+  "id": "aurland-1",
+  "title": "Gardssoga for Aurland 1: Vassbygdi og fjellgardane",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2013010906167",
+  "area": "Aurland",
+  "author": "Anders Ohnstad",
+  "about": "Mest om jordbruket og livet på gårdene. Har også en innledning om Vassbygdi (s. 9), en oversikt over fjellgårdene (s. 15) og et kapittel om den store tufta på Øyaselbøen (s. 78).",
+  "yearReleased": 1988,
+  "coverageFrom": 1600,
+  "coverageTo": 1988,
+  "coverageNote": "omtrentlig",
+  "indexPage": 4,
+  "pageOffset": 1,
+  "farms": [
+    {
+      "name": "Stondalen",
+      "pageNumber": 55
+    },
+    {
+      "name": "Stemmerdalen",
+      "pageNumber": 74
+    },
+    {
+      "name": "Steine",
+      "pageNumber": 82
+    },
+    {
+      "name": "Øyum",
+      "pageNumber": 95
+    },
+    {
+      "name": "Midje",
+      "pageNumber": 110
+    },
+    {
+      "name": "Veum",
+      "pageNumber": 128
+    },
+    {
+      "name": "Bedle",
+      "about": "med Skåri",
+      "pageNumber": 172
+    },
+    {
+      "name": "Sinjarheim",
+      "otherNames": [
+        "Sønnerheim"
+      ],
+      "pageNumber": 202
+    }
+  ]
+}
