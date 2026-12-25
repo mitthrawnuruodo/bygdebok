@@ -1,0 +1,21 @@
+{
+  "id": "vik-5",
+  "title": "Gards- og ættesoge for Vik i Sogn, hefte 5: Vangsnes sokn, med Juvik og Gotevik",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2014052605103",
+  "area": "Vik",
+  "author": "Gudmund Balvoll",
+  "about": "Bare gårdene i tittelen er registrert, og sidetallene mangler, fordi boken krever tilgang hos nb.no. Gårdene i Vangsnes sokn står også i Balestrand: Bygd og ætter fra 1934.",
+  "yearReleased": 2006,
+  "restricted": true,
+  "farms": [
+    {
+      "name": "Vangsnes"
+    },
+    {
+      "name": "Juvik"
+    },
+    {
+      "name": "Gotevik"
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "id": "vik-3",
+  "title": "Gards- og ættesoge for Vik i Sogn, hefte 3: Vikøyri, Vetleøyri, bustadområde og gardar frå Grov til Limmesand",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2011071906066",
+  "area": "Vik",
+  "author": "Gudmund Balvoll",
+  "about": "Vikøyri og Vetleøyri, det som ikke kom med av Flatbygdi i hefte 2, og strandgårdene fra Hamnen til Limmesand. Familier som bodde på Vikøyri og Vetleøyri før ca. 1910, står alfabetisk etter mannens fornavn fra s. 6 og s. 38. Resten er ordnet etter sted.",
+  "yearReleased": 2004,
+  "coverageFrom": 1600,
+  "coverageTo": 2004,
+  "coverageNote": "omtrentlig",
+  "indexPage": 4,
+  "pageOffset": 1,
+  "farms": [
+    {
+      "name": "Vikøyri",
+      "pageNumber": 45,
+      "parts": [
+        {
+          "label": "Alfabetisk system",
+          "pageNumber": 6
+        },
+        {
+          "label": "Lnr 1+4 Sæbø",
+          "pageNumber": 46
+        },
+        {
+          "label": "Gjestgiveriet",
+          "pageNumber": 47
+        },
+        {
+          "label": "Vikøyri-vest",
+          "pageNumber": 48
+        },
+        {
+          "label": "Vikøyri-Sæbø",
+          "pageNumber": 51
+        },
+        {
+          "label": "Vikøyri-Sjøtun",
+          "pageNumber": 56
+        },
+        {
+          "label": "Allmenningen",
+          "pageNumber": 60
+        },
+        {
+          "label": "Vikøyri-søraust",
+          "pageNumber": 61
+        },
+        {
+          "label": "Tomtebu",
+          "pageNumber": 62
+        }
+      ]
+    },
+    {
+      "name": "Vetleøyri",
+      "otherNames": [
+        "Seimsøyri"
+      ],
+      "pageNumber": 63,
+      "parts": [
+        {
+          "label": "Alfabetisk system",
+          "pageNumber": 38
+        }
+      ]
+    },
+    {
+      "name": "Hopperstadmarki",
+      "pageNumber": 68
+    },
+    {
+      "name": "Grov",
+      "pageNumber": 69,
+      "parts": [
+        {
+          "label": "Prestar i Vik",
+          "pageNumber": 70
+        },
+        {
+          "label": "Paktarar av Grov",
+          "pageNumber": 72
+        },
+        {
+          "label": "Prestegardstunet",
+          "pageNumber": 73
+        },
+        {
+          "label": "Galilea",
+          "pageNumber": 73
+        }
+      ]
+    },
+    {
+      "name": "Skulen-Grov",
+      "pageNumber": 73
+    },
+    {
+      "name": "Øyane",
+      "pageNumber": 75,
+      "parts": [
+        {
+          "label": "Øyane-Grov",
+          "pageNumber": 75
+        },
+        {
+          "label": "Øyane-Sjøtun",
+          "pageNumber": 75
+        }
+      ]
+    },
+    {
+      "name": "Prestberget",
+      "pageNumber": 76
+    },
+    {
+      "name": "Skulejordi-Sæbø",
+      "pageNumber": 78
+    },
+    {
+      "name": "Sjøtun",
+      "pageNumber": 79,
+      "parts": [
+        {
+          "label": "Klokkargarden",
+          "pageNumber": 79
+        },
+        {
+          "label": "Klokkarar i Vik",
+          "pageNumber": 79
+        },
+        {
+          "label": "Lnr 127 Sjøtun",
+          "pageNumber": 79
+        },
+        {
+          "label": "Villastrøket-Sjøtun",
+          "pageNumber": 80
+        },
+        {
+          "label": "Sjøtuntunet",
+          "pageNumber": 82
+        },
+        {
+          "label": "Sjøtunvegen",
+          "pageNumber": 83
+        }
+      ]
+    },
+    {
+      "name": "Hamnen",
+      "pageNumber": 84
+    },
+    {
+      "name": "Hovsviki",
+      "pageNumber": 85
+    },
+    {
+      "name": "Liktvorane",
+      "pageNumber": 86
+    },
+    {
+      "name": "Svardal",
+      "pageNumber": 87
+    },
+    {
+      "name": "Svolsvik",
+      "pageNumber": 88
+    },
+    {
+      "name": "Røyrvik",
+      "pageNumber": 89
+    },
+    {
+      "name": "Limmesand",
+      "pageNumber": 90
+    }
+  ]
+}

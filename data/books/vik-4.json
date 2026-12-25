@@ -1,0 +1,161 @@
+{
+  "id": "vik-4",
+  "title": "Gards- og ættesoge for Vik i Sogn, hefte 4: Arnafjord sokn",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2011060708026",
+  "area": "Vik",
+  "author": "Gudmund Balvoll",
+  "about": "Gårdene i Arnafjord sokn, unntatt Røyrvik og Limmesand, som står i hefte 3. Bygger på Bygdabok for Vik i Sogn III, og er ført fram til vår tid.",
+  "yearReleased": 2005,
+  "coverageFrom": 1600,
+  "coverageTo": 2005,
+  "coverageNote": "omtrentlig",
+  "indexPage": 3,
+  "pageOffset": 1,
+  "farms": [
+    {
+      "name": "Nissestad",
+      "otherNames": [
+        "Nistad"
+      ],
+      "pageNumber": 6
+    },
+    {
+      "name": "Bungum",
+      "otherNames": [
+        "Bungane"
+      ],
+      "pageNumber": 8
+    },
+    {
+      "name": "Hola",
+      "pageNumber": 10
+    },
+    {
+      "name": "Holane",
+      "pageNumber": 12
+    },
+    {
+      "name": "Flete",
+      "pageNumber": 18
+    },
+    {
+      "name": "Le",
+      "pageNumber": 20
+    },
+    {
+      "name": "Dale",
+      "pageNumber": 23
+    },
+    {
+      "name": "Sandbakken",
+      "pageNumber": 29
+    },
+    {
+      "name": "Hellane",
+      "pageNumber": 30
+    },
+    {
+      "name": "Dalsver",
+      "pageNumber": 31
+    },
+    {
+      "name": "Valsvik",
+      "pageNumber": 33
+    },
+    {
+      "name": "Ådlane",
+      "pageNumber": 40
+    },
+    {
+      "name": "Åse",
+      "pageNumber": 43
+    },
+    {
+      "name": "Åsberget",
+      "pageNumber": 46
+    },
+    {
+      "name": "Hallsete",
+      "pageNumber": 49
+    },
+    {
+      "name": "Kjelven",
+      "pageNumber": 51
+    },
+    {
+      "name": "Frettheim",
+      "pageNumber": 52
+    },
+    {
+      "name": "Tenne",
+      "pageNumber": 55
+    },
+    {
+      "name": "Morki",
+      "pageNumber": 55
+    },
+    {
+      "name": "Nese",
+      "pageNumber": 55,
+      "parts": [
+        {
+          "label": "Klubben",
+          "pageNumber": 66
+        }
+      ]
+    },
+    {
+      "name": "Otterskreda",
+      "pageNumber": 69
+    },
+    {
+      "name": "Geithus",
+      "pageNumber": 71,
+      "parts": [
+        {
+          "label": "Hustavenes",
+          "pageNumber": 73
+        }
+      ]
+    },
+    {
+      "name": "Finnen",
+      "pageNumber": 74
+    },
+    {
+      "name": "Finnabotnen",
+      "pageNumber": 79
+    },
+    {
+      "name": "Vollavik",
+      "pageNumber": 81
+    },
+    {
+      "name": "Kyrkjeteig",
+      "pageNumber": 83
+    },
+    {
+      "name": "Sylvarnes",
+      "pageNumber": 83
+    },
+    {
+      "name": "Hanekam",
+      "pageNumber": 86
+    },
+    {
+      "name": "Stavedal",
+      "pageNumber": 88
+    },
+    {
+      "name": "Vetlesand",
+      "otherNames": [
+        "Lillesand"
+      ],
+      "pageNumber": 89
+    },
+    {
+      "name": "Alrek",
+      "pageNumber": 91
+    }
+  ]
+}

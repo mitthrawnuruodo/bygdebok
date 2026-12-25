@@ -1,0 +1,45 @@
+{
+  "id": "fresvik-2",
+  "title": "Gardssoge for Fresvik, band II",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2021121748153",
+  "area": "Vik",
+  "author": "Anne Marie Bøtun Øyri",
+  "about": "Gårdene i Fresvik er hentet fra tittelen, og sidetallene mangler, fordi boken krever tilgang hos nb.no.",
+  "yearReleased": 2021,
+  "restricted": true,
+  "farms": [
+    {
+      "name": "Straumsnes"
+    },
+    {
+      "name": "Snytta"
+    },
+    {
+      "name": "Storfjordteigane"
+    },
+    {
+      "name": "Vigdal"
+    },
+    {
+      "name": "Kolåsen"
+    },
+    {
+      "name": "Djupevik"
+    },
+    {
+      "name": "Haukanes"
+    },
+    {
+      "name": "Øyri"
+    },
+    {
+      "name": "Hov"
+    },
+    {
+      "name": "Hatlelid"
+    },
+    {
+      "name": "Tretteteig"
+    }
+  ]
+}

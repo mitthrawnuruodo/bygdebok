@@ -1,0 +1,242 @@
+{
+  "id": "vik-1957",
+  "title": "Bygdabok for Vik i Sogn III, fyrste halvband",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2015111008118",
+  "area": "Vik",
+  "author": "Olav Hoprekstad (red.)",
+  "about": "Folket på gårdene i Kvamsøy sokn (fra s. 11) og Arnafjord sokn (fra s. 171). Husmenn i Arnafjord står fra s. 323. Kvamsøy sokn er senere tatt med i Balestrand, bind I.",
+  "yearReleased": 1957,
+  "coverageFrom": 1600,
+  "coverageTo": 1950,
+  "coverageNote": "omtrentlig",
+  "indexPage": 7,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Kollangsnes",
+      "otherNames": [
+        "Koldingsnes"
+      ],
+      "pageNumber": 11
+    },
+    {
+      "name": "Brekke",
+      "about": "i Lånefjorden",
+      "pageNumber": 16
+    },
+    {
+      "name": "Bolstad",
+      "pageNumber": 21
+    },
+    {
+      "name": "Lønne",
+      "otherNames": [
+        "Låne"
+      ],
+      "pageNumber": 26
+    },
+    {
+      "name": "Kvist",
+      "pageNumber": 38
+    },
+    {
+      "name": "Ytre Nesse",
+      "pageNumber": 43
+    },
+    {
+      "name": "Indre Nesse",
+      "pageNumber": 53
+    },
+    {
+      "name": "Nokken",
+      "pageNumber": 71
+    },
+    {
+      "name": "Ytre Tennefoss",
+      "pageNumber": 74
+    },
+    {
+      "name": "Indre Tennefoss",
+      "pageNumber": 82
+    },
+    {
+      "name": "Sagi",
+      "pageNumber": 85
+    },
+    {
+      "name": "Tusvik",
+      "pageNumber": 88
+    },
+    {
+      "name": "Sæle",
+      "pageNumber": 91
+    },
+    {
+      "name": "Linde",
+      "pageNumber": 96
+    },
+    {
+      "name": "Kvamme",
+      "pageNumber": 107
+    },
+    {
+      "name": "Kvamsøy",
+      "pageNumber": 124
+    },
+    {
+      "name": "Engum",
+      "pageNumber": 129
+    },
+    {
+      "name": "Naustvoll",
+      "otherNames": [
+        "Livden"
+      ],
+      "pageNumber": 133
+    },
+    {
+      "name": "Målsnes",
+      "pageNumber": 138
+    },
+    {
+      "name": "Kallestad",
+      "pageNumber": 138
+    },
+    {
+      "name": "Hanavik",
+      "pageNumber": 149
+    },
+    {
+      "name": "Stokkabø",
+      "pageNumber": 154
+    },
+    {
+      "name": "Røyrvik",
+      "pageNumber": 175
+    },
+    {
+      "name": "Limmesand",
+      "pageNumber": 180
+    },
+    {
+      "name": "Nistad",
+      "otherNames": [
+        "Nissestad"
+      ],
+      "pageNumber": 184
+    },
+    {
+      "name": "Bungum",
+      "pageNumber": 188
+    },
+    {
+      "name": "Holum",
+      "otherNames": [
+        "Hauglum"
+      ],
+      "pageNumber": 192
+    },
+    {
+      "name": "Ådlane",
+      "otherNames": [
+        "Årlaam"
+      ],
+      "pageNumber": 199
+    },
+    {
+      "name": "Flete",
+      "pageNumber": 202
+    },
+    {
+      "name": "Le",
+      "pageNumber": 206
+    },
+    {
+      "name": "Dalsvær",
+      "pageNumber": 212
+    },
+    {
+      "name": "Dale",
+      "pageNumber": 215
+    },
+    {
+      "name": "Sandbakken",
+      "pageNumber": 223
+    },
+    {
+      "name": "Hellen",
+      "pageNumber": 224
+    },
+    {
+      "name": "Åse",
+      "pageNumber": 237
+    },
+    {
+      "name": "Hallsete",
+      "pageNumber": 247
+    },
+    {
+      "name": "Kjelven",
+      "pageNumber": 252
+    },
+    {
+      "name": "Fretheim",
+      "pageNumber": 255
+    },
+    {
+      "name": "Nese",
+      "pageNumber": 261
+    },
+    {
+      "name": "Otterskred",
+      "pageNumber": 280
+    },
+    {
+      "name": "Geithus",
+      "pageNumber": 284
+    },
+    {
+      "name": "Finnabotn",
+      "pageNumber": 289
+    },
+    {
+      "name": "Finden",
+      "otherNames": [
+        "Finnen"
+      ],
+      "pageNumber": 292
+    },
+    {
+      "name": "Vollevik",
+      "pageNumber": 297
+    },
+    {
+      "name": "Kyrkjeteig",
+      "about": "i Vollevik",
+      "pageNumber": 300
+    },
+    {
+      "name": "Sylvarnes",
+      "pageNumber": 301
+    },
+    {
+      "name": "Hanekamb",
+      "pageNumber": 306
+    },
+    {
+      "name": "Stavedal",
+      "pageNumber": 309
+    },
+    {
+      "name": "Vetlesand",
+      "otherNames": [
+        "Lillesand"
+      ],
+      "pageNumber": 313
+    },
+    {
+      "name": "Alrek",
+      "pageNumber": 316
+    }
+  ]
+}

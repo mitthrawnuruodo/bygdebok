@@ -1,0 +1,142 @@
+{
+  "id": "vik-2",
+  "title": "Gards- og ættesoge for Vik i Sogn, hefte 2: Flatbygdi",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2011050208026",
+  "area": "Vik",
+  "author": "Gudmund Balvoll",
+  "about": "Det meste av Flatbygdi. Sjøtun, Hopperstadmarki og den nedre delen av Grov er ikke med her, men i hefte 3. Bygger på Bygdabok for Vik i Sogn III, og er ført fram til vår tid.",
+  "yearReleased": 2003,
+  "coverageFrom": 1600,
+  "coverageTo": 2003,
+  "coverageNote": "omtrentlig",
+  "indexPage": 3,
+  "pageOffset": 1,
+  "farms": [
+    {
+      "name": "Sæbø",
+      "pageNumber": 6,
+      "parts": [
+        {
+          "label": "Bustader aust for Vangsvegen",
+          "pageNumber": 9
+        },
+        {
+          "label": "Husmannsplassar utanom Røysane",
+          "pageNumber": 12
+        }
+      ]
+    },
+    {
+      "name": "Røysane-Sæbø",
+      "pageNumber": 13
+    },
+    {
+      "name": "Røysane-Vange",
+      "pageNumber": 18
+    },
+    {
+      "name": "Vange",
+      "pageNumber": 20,
+      "parts": [
+        {
+          "label": "Husmenn på Vange",
+          "pageNumber": 25
+        },
+        {
+          "label": "Vange-aust",
+          "pageNumber": 26
+        }
+      ]
+    },
+    {
+      "name": "Seim",
+      "pageNumber": 26
+    },
+    {
+      "name": "Tenål",
+      "pageNumber": 31,
+      "parts": [
+        {
+          "label": "Seljestokkane",
+          "pageNumber": 40
+        }
+      ]
+    },
+    {
+      "name": "Fyli",
+      "pageNumber": 41
+    },
+    {
+      "name": "Stadheim",
+      "pageNumber": 45
+    },
+    {
+      "name": "Åsen",
+      "pageNumber": 53
+    },
+    {
+      "name": "Hagen-Hove",
+      "pageNumber": 53
+    },
+    {
+      "name": "Hove",
+      "pageNumber": 54
+    },
+    {
+      "name": "Moane-Hove",
+      "pageNumber": 64
+    },
+    {
+      "name": "Voll",
+      "pageNumber": 66,
+      "parts": [
+        {
+          "label": "Vollareina",
+          "pageNumber": 68
+        }
+      ]
+    },
+    {
+      "name": "Hønsi",
+      "pageNumber": 69
+    },
+    {
+      "name": "Holstad",
+      "pageNumber": 72
+    },
+    {
+      "name": "Skjørvo",
+      "pageNumber": 74
+    },
+    {
+      "name": "Hatlekolo",
+      "pageNumber": 78
+    },
+    {
+      "name": "Hopperstad",
+      "pageNumber": 80
+    },
+    {
+      "name": "Kålhagen",
+      "pageNumber": 89
+    },
+    {
+      "name": "Heimdal",
+      "pageNumber": 89
+    },
+    {
+      "name": "Gildhus",
+      "pageNumber": 89,
+      "parts": [
+        {
+          "label": "Bustadfelt i Gildhus",
+          "pageNumber": 91
+        }
+      ]
+    },
+    {
+      "name": "Moane-Grov",
+      "pageNumber": 92
+    }
+  ]
+}

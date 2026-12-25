@@ -1,0 +1,224 @@
+{
+  "id": "vik-1958",
+  "title": "Bygdabok for Vik i Sogn III, andre halvband",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2014091106083",
+  "area": "Vik",
+  "author": "Olav Hoprekstad (red.)",
+  "about": "Folket på gårdene i Vik sokn. Husmenn står fra s. 710, og folk og ætter på Seimsøyri og Vikøyri fra s. 753.",
+  "yearReleased": 1958,
+  "coverageFrom": 1600,
+  "coverageTo": 1950,
+  "coverageNote": "omtrentlig",
+  "indexPage": 330,
+  "pageOffset": -323,
+  "farms": [
+    {
+      "name": "Sæbø",
+      "pageNumber": 333
+    },
+    {
+      "name": "Vange",
+      "pageNumber": 346
+    },
+    {
+      "name": "Seim",
+      "pageNumber": 357
+    },
+    {
+      "name": "Tenål",
+      "pageNumber": 370
+    },
+    {
+      "name": "Stadheim",
+      "pageNumber": 383
+    },
+    {
+      "name": "Fyli",
+      "pageNumber": 401
+    },
+    {
+      "name": "Fosse",
+      "pageNumber": 412
+    },
+    {
+      "name": "Store Nummedal",
+      "pageNumber": 420
+    },
+    {
+      "name": "Vetle Nummedal",
+      "pageNumber": 430
+    },
+    {
+      "name": "Seljestø",
+      "pageNumber": 434
+    },
+    {
+      "name": "Grønsberg",
+      "pageNumber": 437
+    },
+    {
+      "name": "Turvoll",
+      "pageNumber": 441
+    },
+    {
+      "name": "Øvstedal",
+      "pageNumber": 449
+    },
+    {
+      "name": "Myrkaskog",
+      "pageNumber": 454
+    },
+    {
+      "name": "Bruavoll",
+      "pageNumber": 457
+    },
+    {
+      "name": "Åse",
+      "pageNumber": 461
+    },
+    {
+      "name": "Orvedal",
+      "pageNumber": 472
+    },
+    {
+      "name": "Gulteig",
+      "pageNumber": 479
+    },
+    {
+      "name": "Rislåg",
+      "pageNumber": 481
+    },
+    {
+      "name": "Kinn",
+      "pageNumber": 487
+    },
+    {
+      "name": "Karevoll",
+      "pageNumber": 490
+    },
+    {
+      "name": "Refsdal",
+      "pageNumber": 492
+    },
+    {
+      "name": "Undi",
+      "pageNumber": 501
+    },
+    {
+      "name": "Stedje",
+      "pageNumber": 506
+    },
+    {
+      "name": "Hallrynjo",
+      "pageNumber": 509
+    },
+    {
+      "name": "Ovri",
+      "pageNumber": 514
+    },
+    {
+      "name": "Hove",
+      "pageNumber": 523
+    },
+    {
+      "name": "Voll",
+      "pageNumber": 551
+    },
+    {
+      "name": "Hønsi",
+      "pageNumber": 558
+    },
+    {
+      "name": "Holstad",
+      "pageNumber": 568
+    },
+    {
+      "name": "Brekke",
+      "pageNumber": 576
+    },
+    {
+      "name": "Tistel",
+      "pageNumber": 589
+    },
+    {
+      "name": "Espesete",
+      "pageNumber": 593
+    },
+    {
+      "name": "Rosheim",
+      "pageNumber": 597
+    },
+    {
+      "name": "Fjerestad",
+      "otherNames": [
+        "Fjerstad"
+      ],
+      "pageNumber": 602
+    },
+    {
+      "name": "Midlang",
+      "pageNumber": 612
+    },
+    {
+      "name": "Bø",
+      "pageNumber": 624
+    },
+    {
+      "name": "Tryti",
+      "pageNumber": 634
+    },
+    {
+      "name": "Skjørvo",
+      "otherNames": [
+        "Skjervum",
+        "Skjerven"
+      ],
+      "pageNumber": 652
+    },
+    {
+      "name": "Hoprekstad",
+      "otherNames": [
+        "Hoprestad",
+        "Hopperstad"
+      ],
+      "pageNumber": 665
+    },
+    {
+      "name": "Grov",
+      "about": "prestegården",
+      "pageNumber": 692
+    },
+    {
+      "name": "Sjøtun",
+      "pageNumber": 693
+    },
+    {
+      "name": "Djuvvik",
+      "pageNumber": 696
+    },
+    {
+      "name": "Gotevik",
+      "pageNumber": 701
+    },
+    {
+      "name": "Lyktvor",
+      "pageNumber": 703
+    },
+    {
+      "name": "Svardal",
+      "pageNumber": 705
+    },
+    {
+      "name": "Svolsvik",
+      "pageNumber": 708
+    },
+    {
+      "name": "Seimsøyri",
+      "pageNumber": 727
+    },
+    {
+      "name": "Vikøyri",
+      "pageNumber": 727
+    }
+  ]
+}

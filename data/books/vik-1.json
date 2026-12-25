@@ -1,0 +1,167 @@
+{
+  "id": "vik-1",
+  "title": "Gards- og ættesoge for Vik i Sogn, hefte 1: Seljadalen, Ovrisdalen, Bøadalen",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2009040204010",
+  "area": "Vik",
+  "author": "Gudmund Balvoll",
+  "about": "Seljadalen fra s. 8, Ovrisdalen fra s. 31 og Bøadalen fra s. 51. Bygger på Bygdabok for Vik i Sogn III, og er ført fram til vår tid. Den eldre boken har mer om barn som flyttet ut.",
+  "yearReleased": 2002,
+  "coverageFrom": 1600,
+  "coverageTo": 2002,
+  "coverageNote": "omtrentlig",
+  "indexPage": 3,
+  "pageOffset": 1,
+  "farms": [
+    {
+      "name": "Fosse",
+      "pageNumber": 8
+    },
+    {
+      "name": "Store Nummedal",
+      "pageNumber": 11
+    },
+    {
+      "name": "Vetle Nummedal",
+      "pageNumber": 15
+    },
+    {
+      "name": "Grønsberg",
+      "pageNumber": 16
+    },
+    {
+      "name": "Seljestø",
+      "pageNumber": 18
+    },
+    {
+      "name": "Turvoll",
+      "pageNumber": 19
+    },
+    {
+      "name": "Øvstedal",
+      "pageNumber": 21
+    },
+    {
+      "name": "Hola",
+      "about": "under Vange",
+      "pageNumber": 23
+    },
+    {
+      "name": "Myrkaskog",
+      "pageNumber": 24
+    },
+    {
+      "name": "Bruavoll",
+      "pageNumber": 26
+    },
+    {
+      "name": "Åse",
+      "pageNumber": 28
+    },
+    {
+      "name": "Orvedal",
+      "pageNumber": 31
+    },
+    {
+      "name": "Huglagjerde",
+      "pageNumber": 33
+    },
+    {
+      "name": "Teigum",
+      "pageNumber": 33
+    },
+    {
+      "name": "Gulteig",
+      "pageNumber": 35
+    },
+    {
+      "name": "Rislåg",
+      "pageNumber": 35
+    },
+    {
+      "name": "Kinni",
+      "pageNumber": 39
+    },
+    {
+      "name": "Karavoll",
+      "pageNumber": 39
+    },
+    {
+      "name": "Refsdal",
+      "pageNumber": 40
+    },
+    {
+      "name": "Undi",
+      "pageNumber": 43
+    },
+    {
+      "name": "Stedje",
+      "pageNumber": 44
+    },
+    {
+      "name": "Halrynjo",
+      "pageNumber": 45
+    },
+    {
+      "name": "Ovri",
+      "pageNumber": 47
+    },
+    {
+      "name": "Brekke",
+      "pageNumber": 51
+    },
+    {
+      "name": "Hagen",
+      "about": "på Bøadalen",
+      "pageNumber": 55
+    },
+    {
+      "name": "Tistel",
+      "pageNumber": 56
+    },
+    {
+      "name": "Espesete",
+      "pageNumber": 58
+    },
+    {
+      "name": "Rosheim",
+      "pageNumber": 60
+    },
+    {
+      "name": "Brennene",
+      "pageNumber": 61
+    },
+    {
+      "name": "Furehaug",
+      "pageNumber": 61
+    },
+    {
+      "name": "Fjærestad",
+      "pageNumber": 62
+    },
+    {
+      "name": "Midlang",
+      "pageNumber": 65
+    },
+    {
+      "name": "Prestteigen",
+      "about": "på Midlang",
+      "pageNumber": 69
+    },
+    {
+      "name": "Balvoll",
+      "pageNumber": 69
+    },
+    {
+      "name": "Bø",
+      "pageNumber": 71
+    },
+    {
+      "name": "Tryti",
+      "pageNumber": 75
+    },
+    {
+      "name": "Trytisøyna",
+      "pageNumber": 79
+    }
+  ]
+}

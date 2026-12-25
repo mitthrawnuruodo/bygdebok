@@ -414,7 +414,9 @@
     [
       "Djupvik",
       "Djuvik",
-      "Djupevika"
+      "Djupevika",
+      "Djuvvik",
+      "Juvik"
     ],
     [
       "Trengereide",
@@ -1685,7 +1687,8 @@
     [
       "Kirketeig",
       "Kyrkjeteigen",
-      "Kirketeigen"
+      "Kirketeigen",
+      "Kyrkjeteig"
     ],
     [
       "Ulvøy",
@@ -2379,7 +2382,8 @@
     ],
     [
       "Sveen",
-      "Svien"
+      "Svien",
+      "Svea"
     ],
     [
       "Skauv",
@@ -2437,6 +2441,76 @@
     [
       "Rommøren",
       "Romøyri"
+    ],
+    [
+      "Snytten",
+      "Snytta"
+    ],
+    [
+      "Sagi",
+      "Sagen"
+    ],
+    [
+      "Engum",
+      "Engjum"
+    ],
+    [
+      "Fjærestad",
+      "Fjerestad"
+    ],
+    [
+      "Kinn",
+      "Kinni"
+    ],
+    [
+      "Karevoll",
+      "Karavoll"
+    ],
+    [
+      "Hallrynjo",
+      "Halrynjo"
+    ],
+    [
+      "Hoprekstad",
+      "Hopperstad",
+      "Hoprestad"
+    ],
+    [
+      "Lyktvor",
+      "Liktvorane",
+      "Ligtvor"
+    ],
+    [
+      "Dalsvær",
+      "Dalsver"
+    ],
+    [
+      "Fretheim",
+      "Frettheim"
+    ],
+    [
+      "Hellen",
+      "Hellane"
+    ],
+    [
+      "Otterskred",
+      "Otterskreda"
+    ],
+    [
+      "Finden",
+      "Finnen"
+    ],
+    [
+      "Finnabotn",
+      "Finnabotnen"
+    ],
+    [
+      "Vollevik",
+      "Vollavik"
+    ],
+    [
+      "Hanekamb",
+      "Hanekam"
     ]
   ]
 }

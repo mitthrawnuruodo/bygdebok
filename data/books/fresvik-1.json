@@ -1,0 +1,36 @@
+{
+  "id": "fresvik-1",
+  "title": "Gardssoge for Fresvik, band I",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2020121148035",
+  "area": "Vik",
+  "author": "Anne Marie Bøtun Øyri",
+  "about": "Gårdene i Fresvik er hentet fra tittelen, og sidetallene mangler, fordi boken krever tilgang hos nb.no.",
+  "yearReleased": 2020,
+  "restricted": true,
+  "farms": [
+    {
+      "name": "Sjøarskråna"
+    },
+    {
+      "name": "Gyrje"
+    },
+    {
+      "name": "Holum"
+    },
+    {
+      "name": "Grundeland"
+    },
+    {
+      "name": "Skau"
+    },
+    {
+      "name": "Bjørnetun"
+    },
+    {
+      "name": "Ulriksborg"
+    },
+    {
+      "name": "Høgheim"
+    }
+  ]
+}
