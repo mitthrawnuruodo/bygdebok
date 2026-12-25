@@ -1,0 +1,322 @@
+{
+  "id": "leikanger-2",
+  "title": "Leikanger bygdebok: Ættesoga",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018030648506",
+  "area": "Leikanger",
+  "author": "Roald Lyngvær",
+  "about": "Om folket på gårdene, også i Fresvik og Feios. Egne oversikter over prestene i Leikanger (s. 194) og amtmennene på Nybø (s. 213). Innholdslisten står rett før s. 1. Mer om selve gårdene står i Gardssoga.",
+  "yearReleased": 1979,
+  "coverageFrom": 1600,
+  "coverageTo": 1979,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 15,
+  "farms": [
+    {
+      "name": "Suphammer",
+      "pageNumber": 1
+    },
+    {
+      "name": "Grinde",
+      "pageNumber": 11
+    },
+    {
+      "name": "Engesæter",
+      "pageNumber": 42
+    },
+    {
+      "name": "Holum",
+      "about": "på Systrond",
+      "pageNumber": 48
+    },
+    {
+      "name": "Huke",
+      "pageNumber": 56
+    },
+    {
+      "name": "Fosshage",
+      "pageNumber": 68
+    },
+    {
+      "name": "Fosse",
+      "pageNumber": 73
+    },
+    {
+      "name": "Eggum",
+      "pageNumber": 83
+    },
+    {
+      "name": "Hamre",
+      "pageNumber": 94
+    },
+    {
+      "name": "Ytre Hamre",
+      "pageNumber": 95
+    },
+    {
+      "name": "Indre Hamre",
+      "pageNumber": 101
+    },
+    {
+      "name": "Hanehaug",
+      "pageNumber": 120
+    },
+    {
+      "name": "Husabø",
+      "pageNumber": 126
+    },
+    {
+      "name": "Frekaland",
+      "pageNumber": 182
+    },
+    {
+      "name": "Leikanger",
+      "otherNames": [
+        "Prestegarden"
+      ],
+      "about": "prestegård",
+      "pageNumber": 187
+    },
+    {
+      "name": "Halland",
+      "pageNumber": 200
+    },
+    {
+      "name": "Nybø",
+      "pageNumber": 210
+    },
+    {
+      "name": "Henjum",
+      "pageNumber": 214
+    },
+    {
+      "name": "Røysum",
+      "pageNumber": 280
+    },
+    {
+      "name": "Holen",
+      "pageNumber": 297
+    },
+    {
+      "name": "Dalen",
+      "pageNumber": 300
+    },
+    {
+      "name": "Kvålen",
+      "pageNumber": 304
+    },
+    {
+      "name": "Njøs",
+      "about": "med Gjerde",
+      "pageNumber": 308
+    },
+    {
+      "name": "Indre Frønningen",
+      "pageNumber": 402
+    },
+    {
+      "name": "Lagmannsås",
+      "pageNumber": 407
+    },
+    {
+      "name": "Stølås",
+      "pageNumber": 417
+    },
+    {
+      "name": "Nyborg",
+      "pageNumber": 421
+    },
+    {
+      "name": "Ytre Frønningen",
+      "pageNumber": 424
+    },
+    {
+      "name": "Lagmannsvik",
+      "pageNumber": 434
+    },
+    {
+      "name": "Buene",
+      "pageNumber": 434
+    },
+    {
+      "name": "Tingestad",
+      "pageNumber": 441
+    },
+    {
+      "name": "Simlenes",
+      "pageNumber": 446
+    },
+    {
+      "name": "Svien",
+      "pageNumber": 452
+    },
+    {
+      "name": "Ulriksborg",
+      "pageNumber": 453
+    },
+    {
+      "name": "Holum",
+      "about": "i Fresvik",
+      "pageNumber": 455
+    },
+    {
+      "name": "Grundeland",
+      "pageNumber": 469
+    },
+    {
+      "name": "Skau",
+      "pageNumber": 475
+    },
+    {
+      "name": "Bjørnetun",
+      "pageNumber": 482
+    },
+    {
+      "name": "Bøtun",
+      "pageNumber": 491
+    },
+    {
+      "name": "Høgheim",
+      "pageNumber": 528
+    },
+    {
+      "name": "Flete",
+      "pageNumber": 544
+    },
+    {
+      "name": "Otrehjell",
+      "pageNumber": 550
+    },
+    {
+      "name": "Øvre Breili",
+      "pageNumber": 555
+    },
+    {
+      "name": "Nedre Breili",
+      "pageNumber": 558
+    },
+    {
+      "name": "Tretteteig",
+      "pageNumber": 565
+    },
+    {
+      "name": "Øvre Hatleli",
+      "pageNumber": 569
+    },
+    {
+      "name": "Nedre Hatleli",
+      "pageNumber": 574
+    },
+    {
+      "name": "Hov",
+      "pageNumber": 579
+    },
+    {
+      "name": "Øyri",
+      "pageNumber": 594
+    },
+    {
+      "name": "Haukanes",
+      "pageNumber": 600
+    },
+    {
+      "name": "Djupevik",
+      "pageNumber": 604
+    },
+    {
+      "name": "Kolåsen",
+      "pageNumber": 610
+    },
+    {
+      "name": "Vigdal",
+      "pageNumber": 612
+    },
+    {
+      "name": "Snytten",
+      "pageNumber": 617
+    },
+    {
+      "name": "Straumsnes",
+      "pageNumber": 618
+    },
+    {
+      "name": "Indre Borlaug",
+      "pageNumber": 621
+    },
+    {
+      "name": "Ytre Borlaug",
+      "pageNumber": 629
+    },
+    {
+      "name": "Feidje",
+      "pageNumber": 646
+    },
+    {
+      "name": "Rinde",
+      "pageNumber": 673
+    },
+    {
+      "name": "Tjønn",
+      "pageNumber": 689
+    },
+    {
+      "name": "Drege",
+      "pageNumber": 697
+    },
+    {
+      "name": "Tveiten",
+      "pageNumber": 705
+    },
+    {
+      "name": "Dale",
+      "pageNumber": 708
+    },
+    {
+      "name": "Lunde",
+      "pageNumber": 713
+    },
+    {
+      "name": "Sætre",
+      "pageNumber": 716
+    },
+    {
+      "name": "Sætrelien",
+      "pageNumber": 721
+    },
+    {
+      "name": "Grindedal",
+      "pageNumber": 725
+    },
+    {
+      "name": "Smidje",
+      "pageNumber": 729
+    },
+    {
+      "name": "Helland",
+      "pageNumber": 733
+    },
+    {
+      "name": "Åfet",
+      "pageNumber": 743
+    },
+    {
+      "name": "Bergheim",
+      "pageNumber": 756
+    },
+    {
+      "name": "Stjernegjerd",
+      "pageNumber": 760
+    },
+    {
+      "name": "Berdal",
+      "pageNumber": 766
+    },
+    {
+      "name": "Håum",
+      "pageNumber": 783
+    },
+    {
+      "name": "Osen",
+      "pageNumber": 794
+    }
+  ]
+}

@@ -1,0 +1,282 @@
+{
+  "id": "leikanger-1",
+  "title": "Leikanger bygdebok: Gardssoga",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018030648515",
+  "area": "Leikanger",
+  "author": "Per H. Bøthun",
+  "about": "Mest historie om gårdene, og mindre om folket, som står i Ættesoga. Fresvik står fra s. 27, Feios fra s. 202 og hovedsoknet i Leikanger, Systrond, fra s. 287. For Fresvik lenkes det til gårdsnavnene. Mer om gårdene der står på s. 51-155.",
+  "yearReleased": 1965,
+  "indexPage": 7,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Bøtun",
+      "pageNumber": 28
+    },
+    {
+      "name": "Bjørnetun",
+      "pageNumber": 33
+    },
+    {
+      "name": "Høgheim",
+      "pageNumber": 34
+    },
+    {
+      "name": "Skauv",
+      "pageNumber": 36
+    },
+    {
+      "name": "Holum",
+      "otherNames": [
+        "Hauglum"
+      ],
+      "about": "i Fresvik",
+      "pageNumber": 37
+    },
+    {
+      "name": "Grundeland",
+      "pageNumber": 39
+    },
+    {
+      "name": "Hov",
+      "pageNumber": 39
+    },
+    {
+      "name": "Hatlelid",
+      "pageNumber": 40
+    },
+    {
+      "name": "Tretteteig",
+      "pageNumber": 41
+    },
+    {
+      "name": "Nedre Breilid",
+      "pageNumber": 41
+    },
+    {
+      "name": "Øvre Breilid",
+      "pageNumber": 41
+    },
+    {
+      "name": "Otterhjell",
+      "pageNumber": 42
+    },
+    {
+      "name": "Simlenes",
+      "pageNumber": 42
+    },
+    {
+      "name": "Flete",
+      "pageNumber": 43
+    },
+    {
+      "name": "Sveen",
+      "pageNumber": 43
+    },
+    {
+      "name": "Haukenes",
+      "pageNumber": 43
+    },
+    {
+      "name": "Djupevik",
+      "pageNumber": 43
+    },
+    {
+      "name": "Vigdal",
+      "pageNumber": 44
+    },
+    {
+      "name": "Kolås",
+      "pageNumber": 45
+    },
+    {
+      "name": "Øyri",
+      "pageNumber": 45
+    },
+    {
+      "name": "Ulriksborg",
+      "pageNumber": 47
+    },
+    {
+      "name": "Tingestad",
+      "pageNumber": 161
+    },
+    {
+      "name": "Frønningan",
+      "pageNumber": 180
+    },
+    {
+      "name": "Fedje",
+      "pageNumber": 207
+    },
+    {
+      "name": "Rinde",
+      "pageNumber": 217
+    },
+    {
+      "name": "Tjønn",
+      "pageNumber": 219
+    },
+    {
+      "name": "Drege",
+      "pageNumber": 220
+    },
+    {
+      "name": "Tveit",
+      "pageNumber": 221
+    },
+    {
+      "name": "Dale",
+      "pageNumber": 224
+    },
+    {
+      "name": "Lunde",
+      "pageNumber": 227
+    },
+    {
+      "name": "Sætre",
+      "pageNumber": 228
+    },
+    {
+      "name": "Sæterli",
+      "pageNumber": 228
+    },
+    {
+      "name": "Grindedal",
+      "pageNumber": 233
+    },
+    {
+      "name": "Smidje",
+      "pageNumber": 241
+    },
+    {
+      "name": "Indre Bårlog",
+      "pageNumber": 242
+    },
+    {
+      "name": "Håum",
+      "pageNumber": 254
+    },
+    {
+      "name": "Berdal",
+      "pageNumber": 259
+    },
+    {
+      "name": "Stjernegjerd",
+      "pageNumber": 269
+    },
+    {
+      "name": "Åfet",
+      "pageNumber": 271
+    },
+    {
+      "name": "Bergheim",
+      "pageNumber": 273
+    },
+    {
+      "name": "Helleland",
+      "pageNumber": 276
+    },
+    {
+      "name": "Osen",
+      "pageNumber": 277
+    },
+    {
+      "name": "Njøs",
+      "about": "med Gjerde, Dalen og Kvålen",
+      "pageNumber": 292
+    },
+    {
+      "name": "Henjum",
+      "pageNumber": 307
+    },
+    {
+      "name": "Røysum",
+      "pageNumber": 322
+    },
+    {
+      "name": "Hola",
+      "pageNumber": 323
+    },
+    {
+      "name": "Nybø",
+      "pageNumber": 323
+    },
+    {
+      "name": "Husabø",
+      "pageNumber": 333
+    },
+    {
+      "name": "Leikanger prestegard",
+      "about": "med Halland",
+      "pageNumber": 365
+    },
+    {
+      "name": "Hanehaug",
+      "pageNumber": 416
+    },
+    {
+      "name": "Halland",
+      "pageNumber": 417
+    },
+    {
+      "name": "Frekaland",
+      "pageNumber": 435
+    },
+    {
+      "name": "Ytre Hamre",
+      "pageNumber": 437
+    },
+    {
+      "name": "Indre Hamre",
+      "about": "ved Fjærlandsfjorden",
+      "pageNumber": 441
+    },
+    {
+      "name": "Ramsnes",
+      "about": "ved Fjærlandsfjorden",
+      "pageNumber": 441
+    },
+    {
+      "name": "Eggum",
+      "pageNumber": 449
+    },
+    {
+      "name": "Fosse",
+      "pageNumber": 455
+    },
+    {
+      "name": "Fosshage",
+      "pageNumber": 458
+    },
+    {
+      "name": "Valbrekka",
+      "pageNumber": 461
+    },
+    {
+      "name": "Huke",
+      "pageNumber": 466
+    },
+    {
+      "name": "Holum",
+      "about": "på Systrond",
+      "pageNumber": 470
+    },
+    {
+      "name": "Grinde",
+      "pageNumber": 484
+    },
+    {
+      "name": "Engesæter",
+      "pageNumber": 490
+    },
+    {
+      "name": "Supphammar",
+      "pageNumber": 493
+    },
+    {
+      "name": "Eitorn",
+      "pageNumber": 497
+    }
+  ]
+}
