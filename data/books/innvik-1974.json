@@ -1,0 +1,394 @@
+{
+  "id": "innvik-1974",
+  "title": "Nordfjord frå gamle dagar til no: Dei einskilde bygder. Innvik - Stryn 2: Innvik",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2015102248018",
+  "area": "Innvik",
+  "author": "Jacob Aaland",
+  "about": "Ny utgave. Gårdene i Olden sokn står fra s. 3, i Innvik sokn fra s. 198 og i Utvik sokn fra s. 395. Loen, med Rake-grenda, står i bindet om Stryn.",
+  "yearReleased": 1974,
+  "coverageFrom": 1600,
+  "coverageTo": 1970,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 19,
+  "farms": [
+    {
+      "name": "Auflem",
+      "pageNumber": 3
+    },
+    {
+      "name": "Muri",
+      "pageNumber": 6
+    },
+    {
+      "name": "Oldøyra",
+      "pageNumber": 29
+    },
+    {
+      "name": "Brynestad",
+      "pageNumber": 36
+    },
+    {
+      "name": "Melheim",
+      "pageNumber": 51
+    },
+    {
+      "name": "Solheim",
+      "pageNumber": 58
+    },
+    {
+      "name": "Eide",
+      "pageNumber": 59
+    },
+    {
+      "name": "Sandnes",
+      "pageNumber": 71
+    },
+    {
+      "name": "Håheim",
+      "pageNumber": 73
+    },
+    {
+      "name": "Søre Strand",
+      "pageNumber": 76
+    },
+    {
+      "name": "Gjerde",
+      "pageNumber": 79
+    },
+    {
+      "name": "Sunde",
+      "pageNumber": 81
+    },
+    {
+      "name": "Kvamme",
+      "pageNumber": 88
+    },
+    {
+      "name": "Førde",
+      "pageNumber": 88
+    },
+    {
+      "name": "Åberg",
+      "pageNumber": 98
+    },
+    {
+      "name": "Tungøyane",
+      "pageNumber": 98
+    },
+    {
+      "name": "Åbrekk",
+      "pageNumber": 104
+    },
+    {
+      "name": "Brigsdal",
+      "pageNumber": 110
+    },
+    {
+      "name": "Melkevoll",
+      "pageNumber": 112
+    },
+    {
+      "name": "Myklebust",
+      "about": "i Olden",
+      "pageNumber": 114
+    },
+    {
+      "name": "Høgalmen",
+      "pageNumber": 121
+    },
+    {
+      "name": "Mykløen",
+      "pageNumber": 125
+    },
+    {
+      "name": "Rustøen",
+      "pageNumber": 128
+    },
+    {
+      "name": "Indre Yri",
+      "pageNumber": 134
+    },
+    {
+      "name": "Bak-Yri",
+      "pageNumber": 134
+    },
+    {
+      "name": "Gytri",
+      "pageNumber": 141
+    },
+    {
+      "name": "Flåten",
+      "pageNumber": 145
+    },
+    {
+      "name": "Mindresunde",
+      "pageNumber": 147
+    },
+    {
+      "name": "Beinnes",
+      "pageNumber": 151
+    },
+    {
+      "name": "Løken",
+      "pageNumber": 156
+    },
+    {
+      "name": "Bruvoll",
+      "pageNumber": 163
+    },
+    {
+      "name": "Indre Skarstein",
+      "pageNumber": 167
+    },
+    {
+      "name": "Ytre Skarstein",
+      "pageNumber": 167
+    },
+    {
+      "name": "Gildestad",
+      "pageNumber": 182
+    },
+    {
+      "name": "Heggestad",
+      "pageNumber": 185
+    },
+    {
+      "name": "Vanberg",
+      "pageNumber": 189
+    },
+    {
+      "name": "Agjeld",
+      "pageNumber": 194
+    },
+    {
+      "name": "Årholen",
+      "pageNumber": 198
+    },
+    {
+      "name": "Frøholm",
+      "pageNumber": 201
+    },
+    {
+      "name": "Hilde",
+      "pageNumber": 209
+    },
+    {
+      "name": "Reme",
+      "pageNumber": 235
+    },
+    {
+      "name": "Drageset",
+      "pageNumber": 239
+    },
+    {
+      "name": "Taraldset",
+      "pageNumber": 244
+    },
+    {
+      "name": "Prestegarden Langve",
+      "pageNumber": 246
+    },
+    {
+      "name": "Skåden",
+      "pageNumber": 264
+    },
+    {
+      "name": "Lyslo",
+      "pageNumber": 279
+    },
+    {
+      "name": "Heggdal",
+      "pageNumber": 289
+    },
+    {
+      "name": "Lid",
+      "pageNumber": 302
+    },
+    {
+      "name": "Ulvedal",
+      "pageNumber": 304
+    },
+    {
+      "name": "Roset",
+      "pageNumber": 314
+    },
+    {
+      "name": "Øyestad",
+      "pageNumber": 322
+    },
+    {
+      "name": "Blakset",
+      "pageNumber": 327
+    },
+    {
+      "name": "Hatleim",
+      "pageNumber": 332
+    },
+    {
+      "name": "Nygård",
+      "pageNumber": 334
+    },
+    {
+      "name": "Steinsåker",
+      "pageNumber": 336
+    },
+    {
+      "name": "Teigen",
+      "pageNumber": 340
+    },
+    {
+      "name": "Dokset",
+      "pageNumber": 343
+    },
+    {
+      "name": "Robjørgane",
+      "pageNumber": 348
+    },
+    {
+      "name": "Haugen",
+      "pageNumber": 354
+    },
+    {
+      "name": "Sætren",
+      "pageNumber": 356
+    },
+    {
+      "name": "Nybø",
+      "pageNumber": 358
+    },
+    {
+      "name": "Flore",
+      "pageNumber": 360
+    },
+    {
+      "name": "Sindre",
+      "pageNumber": 364
+    },
+    {
+      "name": "Indre Haugen",
+      "otherNames": [
+        "Åkehaugen"
+      ],
+      "pageNumber": 367
+    },
+    {
+      "name": "Maurhaugen",
+      "pageNumber": 369
+    },
+    {
+      "name": "Langeset",
+      "pageNumber": 371
+    },
+    {
+      "name": "Faleide",
+      "pageNumber": 375
+    },
+    {
+      "name": "Svarstad",
+      "pageNumber": 388
+    },
+    {
+      "name": "Hammer",
+      "about": "gnr. 72 i Utvik",
+      "pageNumber": 395
+    },
+    {
+      "name": "Kårstad",
+      "pageNumber": 398
+    },
+    {
+      "name": "Berge",
+      "pageNumber": 406
+    },
+    {
+      "name": "Myklebust",
+      "about": "i Utvik",
+      "pageNumber": 412
+    },
+    {
+      "name": "Hage",
+      "pageNumber": 418
+    },
+    {
+      "name": "Verlo",
+      "pageNumber": 422
+    },
+    {
+      "name": "Kirkevollen",
+      "pageNumber": 434
+    },
+    {
+      "name": "Valaker",
+      "pageNumber": 443
+    },
+    {
+      "name": "Bruland",
+      "pageNumber": 449
+    },
+    {
+      "name": "Djuv",
+      "pageNumber": 460
+    },
+    {
+      "name": "Frøyset",
+      "pageNumber": 463
+    },
+    {
+      "name": "Tisthamar",
+      "pageNumber": 469
+    },
+    {
+      "name": "Moldrheim",
+      "pageNumber": 479
+    },
+    {
+      "name": "Hopland",
+      "pageNumber": 482
+    },
+    {
+      "name": "Åland",
+      "pageNumber": 515
+    },
+    {
+      "name": "Rand",
+      "pageNumber": 528
+    },
+    {
+      "name": "Skrede",
+      "pageNumber": 544
+    },
+    {
+      "name": "Hammer",
+      "about": "gnr. 89 i Utvik",
+      "pageNumber": 551
+    },
+    {
+      "name": "Tvinnereim",
+      "pageNumber": 557
+    },
+    {
+      "name": "Nos",
+      "pageNumber": 566
+    },
+    {
+      "name": "Gald",
+      "pageNumber": 569
+    },
+    {
+      "name": "Fjellkårstad",
+      "pageNumber": 575
+    },
+    {
+      "name": "Jevnlid",
+      "pageNumber": 586
+    },
+    {
+      "name": "Sølvberg",
+      "pageNumber": 588
+    },
+    {
+      "name": "Bergset",
+      "pageNumber": 598
+    }
+  ]
+}

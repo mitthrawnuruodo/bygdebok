@@ -1,0 +1,364 @@
+{
+  "id": "stryn-1973",
+  "title": "Nordfjord frå gamle dagar til no: Dei einskilde bygder. Innvik - Stryn 1: Stryn",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2015102248017",
+  "area": "Stryn",
+  "author": "Jacob Aaland",
+  "about": "Ny utgave. Begynner med historie for Innvik og Stryn. Gårdene i Oppstryn står fra s. 227, i Nedstryn fra s. 387 og i Loen fra s. 579.",
+  "yearReleased": 1973,
+  "coverageFrom": 1600,
+  "coverageTo": 1970,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 11,
+  "farms": [
+    {
+      "name": "Eikenes",
+      "pageNumber": 227
+    },
+    {
+      "name": "Holmevik",
+      "otherNames": [
+        "Knartevika"
+      ],
+      "pageNumber": 227
+    },
+    {
+      "name": "Skår",
+      "about": "i Oppstryn",
+      "pageNumber": 229
+    },
+    {
+      "name": "Ljåstad",
+      "pageNumber": 231
+    },
+    {
+      "name": "Sollid",
+      "pageNumber": 232
+    },
+    {
+      "name": "Lindvik",
+      "pageNumber": 234
+    },
+    {
+      "name": "Fure",
+      "pageNumber": 237
+    },
+    {
+      "name": "Nedre Flo",
+      "pageNumber": 242
+    },
+    {
+      "name": "Øvre Flo",
+      "pageNumber": 242
+    },
+    {
+      "name": "Glomnes",
+      "pageNumber": 263
+    },
+    {
+      "name": "Sigdestad",
+      "pageNumber": 267
+    },
+    {
+      "name": "Valsnos",
+      "pageNumber": 270
+    },
+    {
+      "name": "Bolstad",
+      "pageNumber": 271
+    },
+    {
+      "name": "Grov",
+      "pageNumber": 278
+    },
+    {
+      "name": "Guddal",
+      "pageNumber": 287
+    },
+    {
+      "name": "Skåre",
+      "pageNumber": 294
+    },
+    {
+      "name": "Grasdal",
+      "pageNumber": 301
+    },
+    {
+      "name": "Folven",
+      "pageNumber": 301
+    },
+    {
+      "name": "Sundal",
+      "pageNumber": 307
+    },
+    {
+      "name": "Einebakk",
+      "pageNumber": 311
+    },
+    {
+      "name": "Hjelle",
+      "pageNumber": 312
+    },
+    {
+      "name": "Erdal",
+      "pageNumber": 321
+    },
+    {
+      "name": "Rygg",
+      "pageNumber": 330
+    },
+    {
+      "name": "Berge",
+      "pageNumber": 334
+    },
+    {
+      "name": "Tjellog",
+      "pageNumber": 338
+    },
+    {
+      "name": "Greidung",
+      "pageNumber": 341
+    },
+    {
+      "name": "Grønfur",
+      "pageNumber": 344
+    },
+    {
+      "name": "Mork",
+      "pageNumber": 347
+    },
+    {
+      "name": "Dårflot",
+      "pageNumber": 349
+    },
+    {
+      "name": "Fosnes",
+      "pageNumber": 351
+    },
+    {
+      "name": "Sandvik",
+      "pageNumber": 358
+    },
+    {
+      "name": "Nesje",
+      "pageNumber": 361
+    },
+    {
+      "name": "Åning",
+      "pageNumber": 368
+    },
+    {
+      "name": "Brekke",
+      "pageNumber": 371
+    },
+    {
+      "name": "Tunold",
+      "pageNumber": 374
+    },
+    {
+      "name": "Årnes",
+      "pageNumber": 378
+    },
+    {
+      "name": "Berstad",
+      "pageNumber": 380
+    },
+    {
+      "name": "Meland",
+      "pageNumber": 383
+    },
+    {
+      "name": "Dispen",
+      "pageNumber": 387
+    },
+    {
+      "name": "Mindresunde",
+      "pageNumber": 390
+    },
+    {
+      "name": "Indre Lunde",
+      "pageNumber": 395
+    },
+    {
+      "name": "Ytre Lunde",
+      "pageNumber": 395
+    },
+    {
+      "name": "Stauri",
+      "pageNumber": 405
+    },
+    {
+      "name": "Sætre",
+      "pageNumber": 413
+    },
+    {
+      "name": "Årheim",
+      "pageNumber": 419
+    },
+    {
+      "name": "Visnes",
+      "pageNumber": 429
+    },
+    {
+      "name": "Vik",
+      "pageNumber": 436
+    },
+    {
+      "name": "Vinsrygg",
+      "pageNumber": 445
+    },
+    {
+      "name": "Nedre Berg",
+      "pageNumber": 449
+    },
+    {
+      "name": "Lunde",
+      "pageNumber": 457
+    },
+    {
+      "name": "Øvre Berg",
+      "pageNumber": 449
+    },
+    {
+      "name": "Svingeset",
+      "pageNumber": 461
+    },
+    {
+      "name": "Djupvoll",
+      "pageNumber": 466
+    },
+    {
+      "name": "Fænn",
+      "pageNumber": 467
+    },
+    {
+      "name": "Dale",
+      "pageNumber": 470
+    },
+    {
+      "name": "Hatledal",
+      "pageNumber": 474
+    },
+    {
+      "name": "Maurset",
+      "pageNumber": 477
+    },
+    {
+      "name": "Tonning",
+      "pageNumber": 483
+    },
+    {
+      "name": "Lien",
+      "pageNumber": 506
+    },
+    {
+      "name": "Ytre Bø",
+      "pageNumber": 508
+    },
+    {
+      "name": "Indre Bø",
+      "pageNumber": 508
+    },
+    {
+      "name": "Rise",
+      "pageNumber": 522
+    },
+    {
+      "name": "Ytre Eide",
+      "pageNumber": 528
+    },
+    {
+      "name": "Kyrkjeeide",
+      "pageNumber": 544
+    },
+    {
+      "name": "Gjørven",
+      "pageNumber": 553
+    },
+    {
+      "name": "Øvre Eide",
+      "pageNumber": 559
+    },
+    {
+      "name": "Skår",
+      "about": "i Nedstryn",
+      "pageNumber": 563
+    },
+    {
+      "name": "Bakkelid",
+      "pageNumber": 566
+    },
+    {
+      "name": "Tenden",
+      "pageNumber": 568
+    },
+    {
+      "name": "Storesunde",
+      "pageNumber": 571
+    },
+    {
+      "name": "Loen",
+      "pageNumber": 579
+    },
+    {
+      "name": "Tjugen",
+      "pageNumber": 599
+    },
+    {
+      "name": "Haugen",
+      "pageNumber": 603
+    },
+    {
+      "name": "Sande",
+      "pageNumber": 605
+    },
+    {
+      "name": "Helset",
+      "pageNumber": 607
+    },
+    {
+      "name": "Hogrenning",
+      "pageNumber": 610
+    },
+    {
+      "name": "Raudi",
+      "pageNumber": 612
+    },
+    {
+      "name": "Bødal",
+      "pageNumber": 614
+    },
+    {
+      "name": "Indre Nesdal",
+      "pageNumber": 627
+    },
+    {
+      "name": "Ytre Nesdal",
+      "pageNumber": 627
+    },
+    {
+      "name": "Sæten",
+      "pageNumber": 645
+    },
+    {
+      "name": "Oppheim",
+      "pageNumber": 654
+    },
+    {
+      "name": "Rake",
+      "pageNumber": 659
+    },
+    {
+      "name": "Marså",
+      "pageNumber": 669
+    },
+    {
+      "name": "Nordre Strand",
+      "otherNames": [
+        "Garpestrand",
+        "Rakestrand"
+      ],
+      "pageNumber": 672
+    }
+  ]
+}
