@@ -1,0 +1,308 @@
+{
+  "id": "balestrand-1934",
+  "title": "Balestrand: Bygd og ætter",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2014061805039",
+  "area": "Balestrand",
+  "author": "Jon Laberg, med hjelp av Sjur Bøyum, Håkon Shetelig og A. Skåsheim m.fl.",
+  "about": "Bygdehistorie til s. 262, og deretter gårdene i Tjugum, Mundal (Fjærland) og Vangsnes sokner. Det meste av gårdsdelen er gitt ut på nytt, med rettelser, i bind I fra 1985. Vangsnes sokn og gårdene fra Hellen til Eitorn er ikke med der.",
+  "yearReleased": 1934,
+  "coverageFrom": 1600,
+  "coverageTo": 1900,
+  "coverageNote": "omtrentlig",
+  "indexPage": 6,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Tuftedal",
+      "pageNumber": 265
+    },
+    {
+      "name": "Flesje",
+      "pageNumber": 268
+    },
+    {
+      "name": "Tue",
+      "pageNumber": 275
+    },
+    {
+      "name": "Bruhjell",
+      "pageNumber": 286
+    },
+    {
+      "name": "Skåsheim",
+      "pageNumber": 292
+    },
+    {
+      "name": "Sande",
+      "pageNumber": 302
+    },
+    {
+      "name": "Fjærestad",
+      "pageNumber": 305
+    },
+    {
+      "name": "Sjøtun",
+      "pageNumber": 315
+    },
+    {
+      "name": "Bale",
+      "pageNumber": 319
+    },
+    {
+      "name": "Indre Ese",
+      "pageNumber": 334
+    },
+    {
+      "name": "Ytre Ese",
+      "pageNumber": 337
+    },
+    {
+      "name": "Kvalheim",
+      "pageNumber": 345
+    },
+    {
+      "name": "Skrenes",
+      "pageNumber": 349
+    },
+    {
+      "name": "Grøneng",
+      "pageNumber": 351
+    },
+    {
+      "name": "Gjerde",
+      "pageNumber": 356
+    },
+    {
+      "name": "Tjugum",
+      "pageNumber": 362
+    },
+    {
+      "name": "Lundsviki 1",
+      "pageNumber": 375
+    },
+    {
+      "name": "Lundsviki 2",
+      "pageNumber": 376
+    },
+    {
+      "name": "Lunde",
+      "pageNumber": 378
+    },
+    {
+      "name": "Farnes",
+      "pageNumber": 386
+    },
+    {
+      "name": "Ytre Farnes",
+      "pageNumber": 390
+    },
+    {
+      "name": "Indre Farnes",
+      "pageNumber": 394
+    },
+    {
+      "name": "Dale",
+      "pageNumber": 395
+    },
+    {
+      "name": "Sværen",
+      "pageNumber": 402
+    },
+    {
+      "name": "Torsnes",
+      "pageNumber": 412
+    },
+    {
+      "name": "Eiken",
+      "pageNumber": 424
+    },
+    {
+      "name": "Mæl",
+      "pageNumber": 431
+    },
+    {
+      "name": "Langeteig",
+      "pageNumber": 437
+    },
+    {
+      "name": "Rennedalen",
+      "pageNumber": 451
+    },
+    {
+      "name": "Mæland",
+      "pageNumber": 457
+    },
+    {
+      "name": "Feten",
+      "pageNumber": 465
+    },
+    {
+      "name": "Ulvestad",
+      "pageNumber": 472
+    },
+    {
+      "name": "Menes",
+      "pageNumber": 480
+    },
+    {
+      "name": "Nauteskreda",
+      "pageNumber": 487
+    },
+    {
+      "name": "Tenningåsen",
+      "pageNumber": 489
+    },
+    {
+      "name": "Tenningen",
+      "pageNumber": 491
+    },
+    {
+      "name": "Hellen",
+      "pageNumber": 494
+    },
+    {
+      "name": "Rud",
+      "pageNumber": 496
+    },
+    {
+      "name": "Vestreim",
+      "pageNumber": 499
+    },
+    {
+      "name": "Eitorngjerde",
+      "pageNumber": 502
+    },
+    {
+      "name": "Eitorn",
+      "pageNumber": 505
+    },
+    {
+      "name": "Hamarsnes",
+      "pageNumber": 514
+    },
+    {
+      "name": "Knurren",
+      "otherNames": [
+        "Teigen"
+      ],
+      "pageNumber": 517
+    },
+    {
+      "name": "Rauboten",
+      "pageNumber": 519
+    },
+    {
+      "name": "Jordal",
+      "pageNumber": 522
+    },
+    {
+      "name": "Distad",
+      "pageNumber": 528
+    },
+    {
+      "name": "Hatlestad",
+      "pageNumber": 533
+    },
+    {
+      "name": "Hamrum",
+      "pageNumber": 539
+    },
+    {
+      "name": "Nedre Mundal",
+      "pageNumber": 542
+    },
+    {
+      "name": "Øvre Mundal",
+      "pageNumber": 547
+    },
+    {
+      "name": "Bøyum",
+      "pageNumber": 561
+    },
+    {
+      "name": "Øyjordi",
+      "pageNumber": 584
+    },
+    {
+      "name": "Skeie",
+      "pageNumber": 587
+    },
+    {
+      "name": "Vårstølen",
+      "pageNumber": 591
+    },
+    {
+      "name": "Skarestad",
+      "pageNumber": 595
+    },
+    {
+      "name": "Rødsæter",
+      "otherNames": [
+        "Øygarden"
+      ],
+      "pageNumber": 602
+    },
+    {
+      "name": "Supphellen",
+      "pageNumber": 606
+    },
+    {
+      "name": "Våtevik",
+      "pageNumber": 612
+    },
+    {
+      "name": "Horpedal",
+      "pageNumber": 620
+    },
+    {
+      "name": "Stølen",
+      "pageNumber": 626
+    },
+    {
+      "name": "Berge",
+      "pageNumber": 630
+    },
+    {
+      "name": "Bjåstad",
+      "pageNumber": 637
+    },
+    {
+      "name": "Viki",
+      "otherNames": [
+        "Skitneviki"
+      ],
+      "pageNumber": 642
+    },
+    {
+      "name": "Lidal",
+      "pageNumber": 646
+    },
+    {
+      "name": "Ramsnes",
+      "pageNumber": 656
+    },
+    {
+      "name": "Rommøren",
+      "pageNumber": 657
+    },
+    {
+      "name": "Vangsnes",
+      "pageNumber": 661
+    },
+    {
+      "name": "Tveiten",
+      "otherNames": [
+        "Tveiti"
+      ],
+      "pageNumber": 699
+    },
+    {
+      "name": "Øksdal",
+      "pageNumber": 701
+    },
+    {
+      "name": "Hovland",
+      "pageNumber": 705
+    }
+  ]
+}

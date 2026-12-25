@@ -1,0 +1,348 @@
+{
+  "id": "balestrand-1",
+  "title": "Balestrand, bind I: Ættesoge",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2016062748127",
+  "area": "Balestrand",
+  "author": "Jon Laberg og Olav Hoprekstad, med tillegg av Olav Lunden og Gunnar Urtegaard",
+  "about": "Ny utgave av ættesogen i Jon Labergs bok om Balestrand, for Tjugum og Fjærland sokner, og av Olav Hoprekstads bok om Kvamsøy sokn (fra s. 379). Rettelser til Laberg står på s. 558.",
+  "yearReleased": 1985,
+  "coverageFrom": 1600,
+  "coverageTo": 1985,
+  "coverageNote": "Tjugum og Fjærland til ca. 1900, Kvamsøy til 1985",
+  "pageOffset": 23,
+  "farms": [
+    {
+      "name": "Tuftedal",
+      "pageNumber": 1
+    },
+    {
+      "name": "Flesje",
+      "pageNumber": 4
+    },
+    {
+      "name": "Tue",
+      "pageNumber": 11
+    },
+    {
+      "name": "Bruhjell",
+      "pageNumber": 22
+    },
+    {
+      "name": "Skåsheim",
+      "pageNumber": 28
+    },
+    {
+      "name": "Sande",
+      "pageNumber": 38
+    },
+    {
+      "name": "Fjærestad",
+      "pageNumber": 41
+    },
+    {
+      "name": "Askelund",
+      "pageNumber": 43
+    },
+    {
+      "name": "Langedalen",
+      "pageNumber": 44
+    },
+    {
+      "name": "Sjøtun",
+      "pageNumber": 51
+    },
+    {
+      "name": "Bale",
+      "pageNumber": 55
+    },
+    {
+      "name": "Indre Ese",
+      "pageNumber": 70
+    },
+    {
+      "name": "Ytre Ese",
+      "pageNumber": 73
+    },
+    {
+      "name": "Kvalheim",
+      "pageNumber": 81
+    },
+    {
+      "name": "Skrenes",
+      "pageNumber": 85
+    },
+    {
+      "name": "Grøneng",
+      "pageNumber": 87
+    },
+    {
+      "name": "Gjerde",
+      "pageNumber": 92
+    },
+    {
+      "name": "Tjugum",
+      "pageNumber": 98
+    },
+    {
+      "name": "Hjelseng",
+      "pageNumber": 108
+    },
+    {
+      "name": "Lunde",
+      "pageNumber": 114
+    },
+    {
+      "name": "Hanken",
+      "pageNumber": 121
+    },
+    {
+      "name": "Indre Farnes",
+      "pageNumber": 122
+    },
+    {
+      "name": "Ytre Farnes",
+      "pageNumber": 126
+    },
+    {
+      "name": "Dale",
+      "pageNumber": 131
+    },
+    {
+      "name": "Sværen",
+      "pageNumber": 138
+    },
+    {
+      "name": "Torsnes",
+      "pageNumber": 148
+    },
+    {
+      "name": "Eiken",
+      "pageNumber": 160
+    },
+    {
+      "name": "Mæl",
+      "pageNumber": 167
+    },
+    {
+      "name": "Langeteig",
+      "pageNumber": 173
+    },
+    {
+      "name": "Rennedal",
+      "pageNumber": 187
+    },
+    {
+      "name": "Mæland",
+      "pageNumber": 193
+    },
+    {
+      "name": "Feten",
+      "pageNumber": 201
+    },
+    {
+      "name": "Ulvestad",
+      "pageNumber": 208
+    },
+    {
+      "name": "Menes",
+      "pageNumber": 216
+    },
+    {
+      "name": "Nauteskreda",
+      "pageNumber": 223
+    },
+    {
+      "name": "Tenningåsen",
+      "pageNumber": 225
+    },
+    {
+      "name": "Tenningen",
+      "pageNumber": 227
+    },
+    {
+      "name": "Hammarsnes",
+      "pageNumber": 232
+    },
+    {
+      "name": "Knurren",
+      "otherNames": [
+        "Teigen"
+      ],
+      "pageNumber": 235
+    },
+    {
+      "name": "Rauboti",
+      "pageNumber": 237
+    },
+    {
+      "name": "Jordal",
+      "pageNumber": 240
+    },
+    {
+      "name": "Distad",
+      "pageNumber": 246
+    },
+    {
+      "name": "Hatlestad",
+      "pageNumber": 251
+    },
+    {
+      "name": "Hamrum",
+      "pageNumber": 256
+    },
+    {
+      "name": "Nedre Mundal",
+      "pageNumber": 260
+    },
+    {
+      "name": "Øvre Mundal",
+      "pageNumber": 265
+    },
+    {
+      "name": "Bøyum",
+      "pageNumber": 279
+    },
+    {
+      "name": "Øyjordi",
+      "pageNumber": 302
+    },
+    {
+      "name": "Skeie",
+      "pageNumber": 305
+    },
+    {
+      "name": "Skarestad",
+      "pageNumber": 313
+    },
+    {
+      "name": "Rødsæter",
+      "otherNames": [
+        "Øygarden"
+      ],
+      "pageNumber": 320
+    },
+    {
+      "name": "Supphellen",
+      "pageNumber": 324
+    },
+    {
+      "name": "Våtevik",
+      "pageNumber": 330
+    },
+    {
+      "name": "Horpedal",
+      "pageNumber": 338
+    },
+    {
+      "name": "Stølen",
+      "pageNumber": 344
+    },
+    {
+      "name": "Berge",
+      "pageNumber": 348
+    },
+    {
+      "name": "Bjåstad",
+      "pageNumber": 355
+    },
+    {
+      "name": "Viki",
+      "pageNumber": 360
+    },
+    {
+      "name": "Lidal",
+      "pageNumber": 364
+    },
+    {
+      "name": "Ramsnes",
+      "pageNumber": 374
+    },
+    {
+      "name": "Romøyri",
+      "pageNumber": 375
+    },
+    {
+      "name": "Kollangsnes",
+      "otherNames": [
+        "Koldingsnes"
+      ],
+      "pageNumber": 379
+    },
+    {
+      "name": "Brekke",
+      "pageNumber": 384
+    },
+    {
+      "name": "Bolstad",
+      "pageNumber": 390
+    },
+    {
+      "name": "Lønne",
+      "pageNumber": 397
+    },
+    {
+      "name": "Kvist",
+      "pageNumber": 411
+    },
+    {
+      "name": "Ytre Nesse",
+      "pageNumber": 417
+    },
+    {
+      "name": "Indre Nesse",
+      "pageNumber": 429
+    },
+    {
+      "name": "Nokken",
+      "pageNumber": 459
+    },
+    {
+      "name": "Ytre Tennefoss",
+      "pageNumber": 462
+    },
+    {
+      "name": "Indre Tennefoss",
+      "pageNumber": 470
+    },
+    {
+      "name": "Sagi",
+      "pageNumber": 473
+    },
+    {
+      "name": "Tusvik",
+      "pageNumber": 476
+    },
+    {
+      "name": "Sæle",
+      "pageNumber": 479
+    },
+    {
+      "name": "Linde",
+      "pageNumber": 485
+    },
+    {
+      "name": "Kvamme",
+      "pageNumber": 498
+    },
+    {
+      "name": "Kvamsøy",
+      "pageNumber": 517
+    },
+    {
+      "name": "Engum",
+      "pageNumber": 521
+    },
+    {
+      "name": "Målsnes",
+      "pageNumber": 534
+    },
+    {
+      "name": "Hanevik",
+      "pageNumber": 547
+    },
+    {
+      "name": "Stokkebø",
+      "pageNumber": 553
+    }
+  ]
+}

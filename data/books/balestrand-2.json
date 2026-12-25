@@ -1,0 +1,148 @@
+{
+  "id": "balestrand-2",
+  "title": "Balestrand, bind II: Gards- og ættesoge",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2007092504031",
+  "area": "Balestrand",
+  "author": "Gunnar Urtegaard",
+  "about": "Gnr. 1-34, uten 21 (Hanken). Fortsetter ættesogen i bind I.",
+  "yearReleased": 1991,
+  "coverageFrom": 1800,
+  "coverageTo": 1985,
+  "coverageNote": "gårdene 1800-1985, folket 1850-1985",
+  "indexPage": 5,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Tuftedal",
+      "pageNumber": 15
+    },
+    {
+      "name": "Flesje",
+      "pageNumber": 37
+    },
+    {
+      "name": "Tue",
+      "pageNumber": 57
+    },
+    {
+      "name": "Bruhjell",
+      "pageNumber": 105
+    },
+    {
+      "name": "Skåsheim",
+      "pageNumber": 137
+    },
+    {
+      "name": "Sande",
+      "pageNumber": 169
+    },
+    {
+      "name": "Askelund",
+      "pageNumber": 207
+    },
+    {
+      "name": "Fjærestad",
+      "pageNumber": 229
+    },
+    {
+      "name": "Sjøtun",
+      "pageNumber": 265
+    },
+    {
+      "name": "Bale",
+      "pageNumber": 299
+    },
+    {
+      "name": "Langedalen",
+      "pageNumber": 399
+    },
+    {
+      "name": "Ytre Ese",
+      "pageNumber": 417
+    },
+    {
+      "name": "Indre Ese",
+      "pageNumber": 451
+    },
+    {
+      "name": "Hjelseng",
+      "pageNumber": 479
+    },
+    {
+      "name": "Kvalheim",
+      "pageNumber": 487
+    },
+    {
+      "name": "Skrenes",
+      "pageNumber": 503
+    },
+    {
+      "name": "Grøneng",
+      "pageNumber": 517
+    },
+    {
+      "name": "Gjerde",
+      "pageNumber": 541
+    },
+    {
+      "name": "Tjugum",
+      "pageNumber": 559
+    },
+    {
+      "name": "Lunde",
+      "pageNumber": 597
+    },
+    {
+      "name": "Ytre Farnes",
+      "pageNumber": 607
+    },
+    {
+      "name": "Indre Farnes",
+      "pageNumber": 625
+    },
+    {
+      "name": "Dale",
+      "pageNumber": 647
+    },
+    {
+      "name": "Sværen",
+      "pageNumber": 677
+    },
+    {
+      "name": "Torsnes",
+      "pageNumber": 715
+    },
+    {
+      "name": "Eiki",
+      "pageNumber": 745
+    },
+    {
+      "name": "Mel",
+      "pageNumber": 767
+    },
+    {
+      "name": "Langeteig",
+      "pageNumber": 791
+    },
+    {
+      "name": "Rendedal",
+      "pageNumber": 825
+    },
+    {
+      "name": "Meland",
+      "pageNumber": 851
+    },
+    {
+      "name": "Feten",
+      "pageNumber": 879
+    },
+    {
+      "name": "Ulvestad",
+      "pageNumber": 907
+    },
+    {
+      "name": "Menes",
+      "pageNumber": 935
+    }
+  ]
+}
