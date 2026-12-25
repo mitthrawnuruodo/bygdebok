@@ -1,0 +1,219 @@
+{
+  "id": "gloppen-4",
+  "title": "Soga om Gloppen og Breim 4: Gardar og ætter. Vereide sokn",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2017011148084",
+  "area": "Gloppen",
+  "author": "Per Sandal",
+  "about": "Etter gårdene følger fisket i Gloppeelva (s. 653), bumerker (s. 690) og ordforklaringer (s. 692).",
+  "yearReleased": 1992,
+  "coverageFrom": 1600,
+  "coverageTo": 1990,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 13,
+  "farms": [
+    {
+      "name": "Devik",
+      "pageNumber": 1
+    },
+    {
+      "name": "Kvitenes",
+      "pageNumber": 12
+    },
+    {
+      "name": "Hestenes",
+      "pageNumber": 17
+    },
+    {
+      "name": "Eikenes",
+      "pageNumber": 39
+    },
+    {
+      "name": "Kleppenes",
+      "pageNumber": 55
+    },
+    {
+      "name": "Osmundnes",
+      "pageNumber": 61
+    },
+    {
+      "name": "Skjerdal",
+      "pageNumber": 70
+    },
+    {
+      "name": "Hyenes",
+      "pageNumber": 81
+    },
+    {
+      "name": "Skeistrand",
+      "pageNumber": 89
+    },
+    {
+      "name": "Årevik",
+      "pageNumber": 97
+    },
+    {
+      "name": "Hammaren",
+      "pageNumber": 97
+    },
+    {
+      "name": "Mettenes",
+      "pageNumber": 97
+    },
+    {
+      "name": "Årskog",
+      "pageNumber": 111
+    },
+    {
+      "name": "Lote",
+      "pageNumber": 118
+    },
+    {
+      "name": "Ytre Lotsberg",
+      "pageNumber": 141
+    },
+    {
+      "name": "Indre Lotsberg",
+      "pageNumber": 141
+    },
+    {
+      "name": "Lotsbergskòra",
+      "pageNumber": 157
+    },
+    {
+      "name": "Ytre Åse",
+      "pageNumber": 160
+    },
+    {
+      "name": "Indre Åse",
+      "pageNumber": 160
+    },
+    {
+      "name": "Ytre Henden",
+      "pageNumber": 169
+    },
+    {
+      "name": "Indre Henden",
+      "pageNumber": 188
+    },
+    {
+      "name": "Øvre Henden",
+      "pageNumber": 198
+    },
+    {
+      "name": "Ladehaug",
+      "pageNumber": 205
+    },
+    {
+      "name": "Hopland",
+      "pageNumber": 211
+    },
+    {
+      "name": "Rye",
+      "pageNumber": 212
+    },
+    {
+      "name": "Føleide",
+      "pageNumber": 224
+    },
+    {
+      "name": "Åsebø",
+      "pageNumber": 238
+    },
+    {
+      "name": "Hjelmeset",
+      "pageNumber": 243
+    },
+    {
+      "name": "Andenes",
+      "pageNumber": 254
+    },
+    {
+      "name": "Apalset",
+      "pageNumber": 270
+    },
+    {
+      "name": "Nybø",
+      "pageNumber": 282
+    },
+    {
+      "name": "Ytre Vereide",
+      "pageNumber": 290
+    },
+    {
+      "name": "Indre Vereide",
+      "pageNumber": 307
+    },
+    {
+      "name": "Skår",
+      "pageNumber": 340
+    },
+    {
+      "name": "Aske",
+      "pageNumber": 346
+    },
+    {
+      "name": "Alme",
+      "pageNumber": 354
+    },
+    {
+      "name": "Vambeset",
+      "pageNumber": 363
+    },
+    {
+      "name": "Tystad",
+      "pageNumber": 371
+    },
+    {
+      "name": "Slagstad",
+      "pageNumber": 389
+    },
+    {
+      "name": "Gloppestad",
+      "pageNumber": 400
+    },
+    {
+      "name": "Ytre Hauge",
+      "pageNumber": 417
+    },
+    {
+      "name": "Indre Hauge",
+      "pageNumber": 417
+    },
+    {
+      "name": "Austrheim",
+      "pageNumber": 441
+    },
+    {
+      "name": "Fjellestad",
+      "pageNumber": 490
+    },
+    {
+      "name": "Solheim",
+      "pageNumber": 503
+    },
+    {
+      "name": "Berge",
+      "pageNumber": 511
+    },
+    {
+      "name": "Engeset",
+      "pageNumber": 520
+    },
+    {
+      "name": "Holvik",
+      "pageNumber": 529
+    },
+    {
+      "name": "Sandane",
+      "pageNumber": 568
+    },
+    {
+      "name": "Eide",
+      "pageNumber": 583
+    },
+    {
+      "name": "Evebø",
+      "pageNumber": 629
+    }
+  ]
+}

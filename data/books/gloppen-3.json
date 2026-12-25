@@ -1,0 +1,127 @@
+{
+  "id": "gloppen-3",
+  "title": "Soga om Gloppen og Breim 3: Gardar og ætter. Gimmestad sokn og Hyen sokn",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018030648544",
+  "area": "Gloppen",
+  "author": "Per Sandal",
+  "about": "Gimmestad sokn fra s. 1 og Hyen sokn fra s. 172. Bumerker står på s. 339 og ordforklaringer på s. 341.",
+  "yearReleased": 1988,
+  "coverageFrom": 1600,
+  "coverageTo": 1985,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 15,
+  "farms": [
+    {
+      "name": "Ryssdal",
+      "pageNumber": 1
+    },
+    {
+      "name": "Søreide",
+      "pageNumber": 13
+    },
+    {
+      "name": "Mardal",
+      "pageNumber": 25
+    },
+    {
+      "name": "Elvebakken",
+      "pageNumber": 36
+    },
+    {
+      "name": "Indre Fitje",
+      "pageNumber": 38
+    },
+    {
+      "name": "Ytre Fitje",
+      "pageNumber": 38
+    },
+    {
+      "name": "Indre Arnestad",
+      "pageNumber": 61
+    },
+    {
+      "name": "Ytre Arnestad",
+      "pageNumber": 61
+    },
+    {
+      "name": "Gimmestad",
+      "pageNumber": 79
+    },
+    {
+      "name": "Moane",
+      "pageNumber": 96
+    },
+    {
+      "name": "Grov",
+      "pageNumber": 100
+    },
+    {
+      "name": "Rygg",
+      "pageNumber": 109
+    },
+    {
+      "name": "Ravnestad",
+      "pageNumber": 132
+    },
+    {
+      "name": "Rauset",
+      "pageNumber": 143
+    },
+    {
+      "name": "Sande",
+      "pageNumber": 150
+    },
+    {
+      "name": "Holme",
+      "pageNumber": 172
+    },
+    {
+      "name": "Aa",
+      "pageNumber": 185
+    },
+    {
+      "name": "Ommedal",
+      "pageNumber": 197
+    },
+    {
+      "name": "Gjengedal",
+      "pageNumber": 210
+    },
+    {
+      "name": "Mjellem",
+      "pageNumber": 228
+    },
+    {
+      "name": "Rongkleiv",
+      "pageNumber": 238
+    },
+    {
+      "name": "Røyrvik",
+      "pageNumber": 247
+    },
+    {
+      "name": "Heimseter",
+      "pageNumber": 258
+    },
+    {
+      "name": "Eimhjellen",
+      "pageNumber": 267
+    },
+    {
+      "name": "Solheim",
+      "pageNumber": 283
+    },
+    {
+      "name": "Hjorteset",
+      "pageNumber": 298
+    },
+    {
+      "name": "Hope",
+      "pageNumber": 307
+    },
+    {
+      "name": "Straume",
+      "pageNumber": 322
+    }
+  ]
+}

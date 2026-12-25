@@ -1,0 +1,222 @@
+{
+  "id": "gloppen-5",
+  "title": "Soga om Gloppen og Breim 5: Gardar og ætter. Breim sokn",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2008111300001",
+  "area": "Gloppen",
+  "author": "Per Sandal",
+  "about": "Skanningen hos nb.no slutter på s. 999. Kapittelet om Førde (s. 1000), listene over brukere (s. 1026) og rettelsene til de tidligere bindene (s. 1037) finnes bare i den trykte boken.",
+  "yearReleased": 2001,
+  "coverageFrom": 1600,
+  "coverageTo": 2000,
+  "coverageNote": "omtrentlig",
+  "indexPage": 9,
+  "pageOffset": 1,
+  "farms": [
+    {
+      "name": "Hunskår",
+      "pageNumber": 13
+    },
+    {
+      "name": "Dale",
+      "pageNumber": 29
+    },
+    {
+      "name": "Kåle",
+      "pageNumber": 43
+    },
+    {
+      "name": "Kvile",
+      "pageNumber": 61
+    },
+    {
+      "name": "Steinsåker",
+      "pageNumber": 79
+    },
+    {
+      "name": "Sårheim",
+      "pageNumber": 90
+    },
+    {
+      "name": "Skrøppa",
+      "pageNumber": 111
+    },
+    {
+      "name": "Skinlo",
+      "pageNumber": 125
+    },
+    {
+      "name": "Øvreset",
+      "pageNumber": 140
+    },
+    {
+      "name": "Sætre",
+      "pageNumber": 159
+    },
+    {
+      "name": "Hole",
+      "pageNumber": 173
+    },
+    {
+      "name": "Felde",
+      "pageNumber": 190
+    },
+    {
+      "name": "Moldestad",
+      "pageNumber": 209
+    },
+    {
+      "name": "Kleppe",
+      "pageNumber": 229
+    },
+    {
+      "name": "Støyva",
+      "pageNumber": 245
+    },
+    {
+      "name": "Bjørnarheim",
+      "pageNumber": 281
+    },
+    {
+      "name": "Torheim",
+      "pageNumber": 303
+    },
+    {
+      "name": "Sandal",
+      "pageNumber": 315
+    },
+    {
+      "name": "Fossheim",
+      "pageNumber": 343
+    },
+    {
+      "name": "Kapperstad",
+      "pageNumber": 361
+    },
+    {
+      "name": "Myklebust",
+      "pageNumber": 374
+    },
+    {
+      "name": "Hetle",
+      "pageNumber": 397
+    },
+    {
+      "name": "Re",
+      "pageNumber": 421
+    },
+    {
+      "name": "Jordanger",
+      "pageNumber": 466
+    },
+    {
+      "name": "Flølo",
+      "pageNumber": 483
+    },
+    {
+      "name": "Fløtre",
+      "pageNumber": 502
+    },
+    {
+      "name": "Bjørkelo",
+      "pageNumber": 539,
+      "parts": [
+        {
+          "label": "Tettstedet Byrkjelo",
+          "pageNumber": 527
+        }
+      ]
+    },
+    {
+      "name": "Bergheim",
+      "pageNumber": 566
+    },
+    {
+      "name": "Strand",
+      "pageNumber": 593
+    },
+    {
+      "name": "Gåsemyr",
+      "pageNumber": 605
+    },
+    {
+      "name": "Egge",
+      "pageNumber": 627
+    },
+    {
+      "name": "Hjelle",
+      "pageNumber": 666
+    },
+    {
+      "name": "Teita",
+      "pageNumber": 692
+    },
+    {
+      "name": "Stokke",
+      "pageNumber": 702
+    },
+    {
+      "name": "Høylo",
+      "pageNumber": 721
+    },
+    {
+      "name": "Bø",
+      "pageNumber": 735
+    },
+    {
+      "name": "Råd",
+      "pageNumber": 760
+    },
+    {
+      "name": "Seime",
+      "pageNumber": 786
+    },
+    {
+      "name": "Frøystad",
+      "pageNumber": 810
+    },
+    {
+      "name": "Bogstad",
+      "pageNumber": 832
+    },
+    {
+      "name": "Årdal",
+      "pageNumber": 848
+    },
+    {
+      "name": "Mykland",
+      "pageNumber": 886
+    },
+    {
+      "name": "Rygg",
+      "pageNumber": 900
+    },
+    {
+      "name": "Indre Kandal",
+      "pageNumber": 916
+    },
+    {
+      "name": "Midtre Kandal",
+      "pageNumber": 916
+    },
+    {
+      "name": "Ytre Kandal",
+      "pageNumber": 916
+    },
+    {
+      "name": "Skarstein",
+      "pageNumber": 953
+    },
+    {
+      "name": "Nes",
+      "pageNumber": 965
+    },
+    {
+      "name": "Almenningen",
+      "pageNumber": 994
+    },
+    {
+      "name": "Førde",
+      "about": "i Jølster, før i Breim, s. 1000 i den trykte boken, mangler i skanningen"
+    }
+  ]
+}
