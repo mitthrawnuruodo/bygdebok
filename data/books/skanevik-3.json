@@ -1,0 +1,99 @@
+{
+  "id": "skanevik-3",
+  "title": "Skåneviksoga 3: Gardar og ætter Sævareid - Skånevik",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2017060929001",
+  "area": "Skånevik",
+  "author": "Anders Haugland",
+  "about": "Lenkene går til delen om folket på hver gård. Historien om selve gården står på sidene rett foran. Kart står på s. 6. Personregister står i bind 4, fra s. 391.",
+  "yearReleased": 1988,
+  "coverageFrom": 1600,
+  "coverageTo": 1950,
+  "coverageNote": "omtrentlig",
+  "indexPage": 15,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Nedre Sævareid",
+      "pageNumber": 32
+    },
+    {
+      "name": "Øvre Sævareid",
+      "pageNumber": 55
+    },
+    {
+      "name": "Tjelmeland",
+      "pageNumber": 82
+    },
+    {
+      "name": "Sus",
+      "otherNames": [
+        "Sjøhus"
+      ],
+      "pageNumber": 102
+    },
+    {
+      "name": "Vatndal",
+      "pageNumber": 120
+    },
+    {
+      "name": "Tveito",
+      "pageNumber": 140
+    },
+    {
+      "name": "Indre Tungesvik",
+      "pageNumber": 160
+    },
+    {
+      "name": "Ytre Tungesvik",
+      "pageNumber": 190
+    },
+    {
+      "name": "Flesjo",
+      "pageNumber": 223
+    },
+    {
+      "name": "Indre Nes",
+      "pageNumber": 244
+    },
+    {
+      "name": "Indre Vannes",
+      "otherNames": [
+        "Midt-Vannes"
+      ],
+      "pageNumber": 269
+    },
+    {
+      "name": "Ytre Vannes",
+      "pageNumber": 275
+    },
+    {
+      "name": "Tjelflåt",
+      "pageNumber": 290
+    },
+    {
+      "name": "Ytre Nes",
+      "pageNumber": 309
+    },
+    {
+      "name": "Prestagarden",
+      "about": "med Berge, Nedrekyrkje og Oppheim",
+      "pageNumber": 350
+    },
+    {
+      "name": "Åsheim",
+      "pageNumber": 427
+    },
+    {
+      "name": "Valdra",
+      "pageNumber": 457
+    },
+    {
+      "name": "Milja",
+      "pageNumber": 482
+    },
+    {
+      "name": "Tjedla",
+      "pageNumber": 541
+    }
+  ]
+}

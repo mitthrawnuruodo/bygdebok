@@ -1,0 +1,88 @@
+{
+  "id": "skanevik-4",
+  "title": "Skåneviksoga 4: Gardar og ætter Skånevikstrondo",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2010102620007",
+  "area": "Skånevik",
+  "author": "Anders Haugland",
+  "about": "Lenkene går til delen om folket på hver gård. Historien om selve gården står på sidene rett foran. Personregisteret fra s. 391 og gårdsregisteret på s. 485 gjelder alle fire bindene. Rettelser og tillegg står fra s. 381. Kart står på s. 6.",
+  "yearReleased": 1990,
+  "coverageFrom": 1600,
+  "coverageTo": 1950,
+  "coverageNote": "omtrentlig",
+  "indexPage": 485,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Skålnes",
+      "otherNames": [
+        "Ytre Skålnes"
+      ],
+      "pageNumber": 26
+    },
+    {
+      "name": "Leknes",
+      "pageNumber": 50
+    },
+    {
+      "name": "Tendal",
+      "pageNumber": 95
+    },
+    {
+      "name": "Skoga",
+      "pageNumber": 119
+    },
+    {
+      "name": "Mortveit",
+      "pageNumber": 142
+    },
+    {
+      "name": "Molnes",
+      "pageNumber": 174
+    },
+    {
+      "name": "Taraldsøy",
+      "pageNumber": 199
+    },
+    {
+      "name": "Hjelmarvik",
+      "otherNames": [
+        "Gjelmarvik"
+      ],
+      "pageNumber": 219
+    },
+    {
+      "name": "Aksland",
+      "pageNumber": 241
+    },
+    {
+      "name": "Lauvvik",
+      "pageNumber": 259
+    },
+    {
+      "name": "Nord-Ebna",
+      "pageNumber": 297
+    },
+    {
+      "name": "Midt-Ebna",
+      "otherNames": [
+        "Nigarden"
+      ],
+      "pageNumber": 315
+    },
+    {
+      "name": "Sør-Ebna",
+      "otherNames": [
+        "Oppigarden"
+      ],
+      "pageNumber": 326
+    },
+    {
+      "name": "Nedre Sandvik",
+      "pageNumber": 353
+    },
+    {
+      "name": "Øvre Sandvik",
+      "pageNumber": 367
+    }
+  ]
+}

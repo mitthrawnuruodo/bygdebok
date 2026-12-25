@@ -1,0 +1,149 @@
+{
+  "id": "skanevik-1",
+  "title": "Skåneviksoga 1: Gardar og ætter i Holmedal",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2017060929003",
+  "area": "Skånevik",
+  "author": "Anders Haugland",
+  "about": "Lenkene går til delen om folket på hver gård. Historien om selve gården står på sidene rett foran. Kart står på s. 12 og 510. Personregister står i bind 4, fra s. 391.",
+  "yearReleased": 1981,
+  "coverageFrom": 1600,
+  "coverageTo": 1950,
+  "coverageNote": "omtrentlig",
+  "indexPage": 7,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Røo",
+      "pageNumber": 23
+    },
+    {
+      "name": "Bjørgjo",
+      "pageNumber": 36
+    },
+    {
+      "name": "Toftekalven",
+      "pageNumber": 44
+    },
+    {
+      "name": "Mjelkevik",
+      "pageNumber": 54
+    },
+    {
+      "name": "Tveito",
+      "pageNumber": 64
+    },
+    {
+      "name": "Berhaug",
+      "pageNumber": 76
+    },
+    {
+      "name": "Hauge",
+      "pageNumber": 87
+    },
+    {
+      "name": "Mehus",
+      "pageNumber": 104
+    },
+    {
+      "name": "Skato",
+      "pageNumber": 127
+    },
+    {
+      "name": "Sandvoll",
+      "pageNumber": 142
+    },
+    {
+      "name": "Skarvaland",
+      "pageNumber": 163
+    },
+    {
+      "name": "Ersland",
+      "pageNumber": 179
+    },
+    {
+      "name": "Leirvik",
+      "pageNumber": 200
+    },
+    {
+      "name": "Ølfernes",
+      "pageNumber": 210
+    },
+    {
+      "name": "Eikjenes",
+      "pageNumber": 226
+    },
+    {
+      "name": "Utåker",
+      "pageNumber": 238
+    },
+    {
+      "name": "Storhaug",
+      "pageNumber": 259
+    },
+    {
+      "name": "Tveit",
+      "pageNumber": 278
+    },
+    {
+      "name": "Holmedal",
+      "pageNumber": 298
+    },
+    {
+      "name": "Fjellandsbøle",
+      "about": "med Friheim",
+      "pageNumber": 324
+    },
+    {
+      "name": "Indre Matre",
+      "pageNumber": 337
+    },
+    {
+      "name": "Fjellhaugen",
+      "pageNumber": 353
+    },
+    {
+      "name": "Opstveit",
+      "pageNumber": 362
+    },
+    {
+      "name": "Vik",
+      "pageNumber": 376
+    },
+    {
+      "name": "Hegland",
+      "pageNumber": 389
+    },
+    {
+      "name": "Ytre Matre",
+      "pageNumber": 405
+    },
+    {
+      "name": "Materstveit",
+      "pageNumber": 428
+    },
+    {
+      "name": "Lio",
+      "pageNumber": 436
+    },
+    {
+      "name": "Sunde",
+      "pageNumber": 446
+    },
+    {
+      "name": "Ytre Færavik",
+      "pageNumber": 459
+    },
+    {
+      "name": "Baugstø",
+      "pageNumber": 468
+    },
+    {
+      "name": "Ytre Bauge",
+      "pageNumber": 485
+    },
+    {
+      "name": "Indre Bauge",
+      "pageNumber": 498
+    }
+  ]
+}

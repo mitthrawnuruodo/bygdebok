@@ -1,0 +1,225 @@
+{
+  "id": "skanevik-2",
+  "title": "Skåneviksoga 2: Gardar og ætter i Åkra",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2017060929002",
+  "area": "Skånevik",
+  "author": "Anders Haugland",
+  "about": "Lenkene går til delen om folket på hver gård. Historien om selve gården står på sidene rett foran. Bloteigen og Glømjo har ingen egen del om folket. Kart står på s. 8, og utskiftingskart på s. 202-205. Personregister står i bind 4, fra s. 391.",
+  "yearReleased": 1984,
+  "coverageFrom": 1600,
+  "coverageTo": 1950,
+  "coverageNote": "omtrentlig",
+  "indexPage": 13,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Slåkje",
+      "pageNumber": 27
+    },
+    {
+      "name": "Ytre Svelland",
+      "pageNumber": 45
+    },
+    {
+      "name": "Indre Svelland",
+      "pageNumber": 50
+    },
+    {
+      "name": "Furdal",
+      "pageNumber": 61
+    },
+    {
+      "name": "Amland",
+      "pageNumber": 76
+    },
+    {
+      "name": "Haugen",
+      "pageNumber": 84
+    },
+    {
+      "name": "Trondheim",
+      "pageNumber": 92
+    },
+    {
+      "name": "Indre Færavik",
+      "pageNumber": 100
+    },
+    {
+      "name": "Ølvestveit",
+      "pageNumber": 111
+    },
+    {
+      "name": "Haugstøl",
+      "pageNumber": 121
+    },
+    {
+      "name": "Ytre Skromme",
+      "pageNumber": 132
+    },
+    {
+      "name": "Fatland",
+      "pageNumber": 144
+    },
+    {
+      "name": "Alsåker",
+      "pageNumber": 158
+    },
+    {
+      "name": "Djuvik",
+      "pageNumber": 165
+    },
+    {
+      "name": "Hillesdal",
+      "pageNumber": 175
+    },
+    {
+      "name": "Brekke",
+      "pageNumber": 188
+    },
+    {
+      "name": "Vika",
+      "pageNumber": 213
+    },
+    {
+      "name": "Øvstebø",
+      "pageNumber": 252
+    },
+    {
+      "name": "Årtun",
+      "pageNumber": 275
+    },
+    {
+      "name": "Åkra",
+      "pageNumber": 300
+    },
+    {
+      "name": "Vågen",
+      "pageNumber": 326
+    },
+    {
+      "name": "Kalvik",
+      "pageNumber": 344
+    },
+    {
+      "name": "Kvandal",
+      "pageNumber": 359
+    },
+    {
+      "name": "Hammarsland",
+      "pageNumber": 370
+    },
+    {
+      "name": "Bjelland",
+      "pageNumber": 384
+    },
+    {
+      "name": "Eintveit",
+      "pageNumber": 398
+    },
+    {
+      "name": "Djuve",
+      "pageNumber": 409
+    },
+    {
+      "name": "Tøsseteigen",
+      "pageNumber": 419
+    },
+    {
+      "name": "Bakka",
+      "pageNumber": 426
+    },
+    {
+      "name": "Tøsse",
+      "pageNumber": 432
+    },
+    {
+      "name": "Eikjemo",
+      "pageNumber": 440
+    },
+    {
+      "name": "Bråskot",
+      "pageNumber": 454
+    },
+    {
+      "name": "Glåmo",
+      "pageNumber": 462
+    },
+    {
+      "name": "Mosdalen",
+      "about": "med Indra Mosnes og Hjortedalen",
+      "pageNumber": 472
+    },
+    {
+      "name": "Londalen",
+      "pageNumber": 486
+    },
+    {
+      "name": "Mosnes",
+      "pageNumber": 494
+    },
+    {
+      "name": "Fjæra",
+      "pageNumber": 504
+    },
+    {
+      "name": "Rullestad",
+      "pageNumber": 528
+    },
+    {
+      "name": "Indre Skromme",
+      "pageNumber": 543
+    },
+    {
+      "name": "Berstø",
+      "pageNumber": 552
+    },
+    {
+      "name": "Eljarvik",
+      "pageNumber": 558
+    },
+    {
+      "name": "Bjørkestrond",
+      "pageNumber": 567
+    },
+    {
+      "name": "Viskjer",
+      "pageNumber": 576
+    },
+    {
+      "name": "Glømjo",
+      "pageNumber": 581
+    },
+    {
+      "name": "Indre Skålnes",
+      "pageNumber": 590
+    },
+    {
+      "name": "Miljateigen",
+      "pageNumber": 600
+    },
+    {
+      "name": "Markhus",
+      "pageNumber": 612
+    },
+    {
+      "name": "Hetleflåt",
+      "pageNumber": 633
+    },
+    {
+      "name": "Teigland",
+      "pageNumber": 646
+    },
+    {
+      "name": "Nedre Rafdal",
+      "pageNumber": 666
+    },
+    {
+      "name": "Øvre Rafdal",
+      "pageNumber": 673
+    },
+    {
+      "name": "Bloteigen",
+      "pageNumber": 681
+    }
+  ]
+}
