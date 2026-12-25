@@ -1,0 +1,18 @@
+{
+  "id": "sogndal-2",
+  "title": "Sogndal bygdebok 2: Gardar og folk, Stedje sokn. Sogndalsfjøra - Notsete",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2020061948522",
+  "area": "Sogndal",
+  "author": "Jan Anders Timberlid",
+  "about": "Foreløpig er bare de to stedene i tittelen registrert her, fordi boken krever tilgang hos nb.no.",
+  "yearReleased": 2007,
+  "restricted": true,
+  "farms": [
+    {
+      "name": "Sogndalsfjøra"
+    },
+    {
+      "name": "Notsete"
+    }
+  ]
+}

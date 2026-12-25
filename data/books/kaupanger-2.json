@@ -1,0 +1,18 @@
+{
+  "id": "kaupanger-2",
+  "title": "Sogndal bygdebok 2: Gods, gardar og folk, Kaupanger sokn. Kaupanger - Tingastad",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2020042248095",
+  "area": "Sogndal",
+  "author": "Jan Anders Timberlid, med Berit Selseng",
+  "about": "Foreløpig er bare de to gårdene i tittelen registrert her, fordi boken krever tilgang hos nb.no.",
+  "yearReleased": 2012,
+  "restricted": true,
+  "farms": [
+    {
+      "name": "Kaupanger"
+    },
+    {
+      "name": "Tingastad"
+    }
+  ]
+}
