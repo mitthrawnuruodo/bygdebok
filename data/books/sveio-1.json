@@ -1,0 +1,206 @@
+{
+  "id": "sveio-1",
+  "title": "Gards- og ættesoge for Sveio 1: Gamle Valestrand kommune",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2015092329003",
+  "area": "Sveio",
+  "author": "Simon Steinsbø",
+  "about": "Dekker gårdsnummer 1-38 i gamle Valestrand kommune. Personregister står fra s. 348, og kart fra s. 374.",
+  "yearReleased": 1986,
+  "coverageFrom": 1600,
+  "coverageTo": 1986,
+  "coverageNote": "omtrentlig",
+  "indexPage": 5,
+  "pageOffset": 3,
+  "offsetChanges": [
+    {
+      "fromPage": 65,
+      "offset": 5
+    },
+    {
+      "fromPage": 81,
+      "offset": 7
+    },
+    {
+      "fromPage": 145,
+      "offset": 9
+    },
+    {
+      "fromPage": 161,
+      "offset": 11
+    },
+    {
+      "fromPage": 225,
+      "offset": 13
+    },
+    {
+      "fromPage": 241,
+      "offset": 15
+    }
+  ],
+  "farms": [
+    {
+      "name": "Haugsbø",
+      "pageNumber": 9
+    },
+    {
+      "name": "Bjørgjo",
+      "otherNames": [
+        "Ramnaberg"
+      ],
+      "pageNumber": 14
+    },
+    {
+      "name": "Eidsvåg",
+      "pageNumber": 20
+    },
+    {
+      "name": "Gramshaug",
+      "pageNumber": 37
+    },
+    {
+      "name": "Hauge",
+      "pageNumber": 51
+    },
+    {
+      "name": "Haugsgjerd",
+      "pageNumber": 57
+    },
+    {
+      "name": "Einstabøvoll",
+      "pageNumber": 68
+    },
+    {
+      "name": "Nedre Valo",
+      "pageNumber": 77
+    },
+    {
+      "name": "Øvre Valo",
+      "pageNumber": 87
+    },
+    {
+      "name": "Indre Økland",
+      "pageNumber": 105
+    },
+    {
+      "name": "Tveita",
+      "pageNumber": 118
+    },
+    {
+      "name": "Vassli",
+      "pageNumber": 126
+    },
+    {
+      "name": "Tråvås",
+      "pageNumber": 132
+    },
+    {
+      "name": "Ulvaråker",
+      "pageNumber": 138
+    },
+    {
+      "name": "Haugland",
+      "pageNumber": 154
+    },
+    {
+      "name": "Breistig",
+      "pageNumber": 163
+    },
+    {
+      "name": "Berge",
+      "pageNumber": 168
+    },
+    {
+      "name": "Øvre Vihovda",
+      "pageNumber": 174
+    },
+    {
+      "name": "Nedre Vihovda",
+      "pageNumber": 182
+    },
+    {
+      "name": "Rindo",
+      "pageNumber": 190
+    },
+    {
+      "name": "Ørevik",
+      "pageNumber": 193
+    },
+    {
+      "name": "Brokanes",
+      "pageNumber": 199
+    },
+    {
+      "name": "Straumøy",
+      "pageNumber": 204
+    },
+    {
+      "name": "Nordre Lier",
+      "pageNumber": 217
+    },
+    {
+      "name": "Flåtene",
+      "pageNumber": 226
+    },
+    {
+      "name": "Hope",
+      "pageNumber": 231
+    },
+    {
+      "name": "Lindås",
+      "pageNumber": 237
+    },
+    {
+      "name": "Vika",
+      "pageNumber": 245
+    },
+    {
+      "name": "Vikjo",
+      "otherNames": [
+        "Viken"
+      ],
+      "pageNumber": 251
+    },
+    {
+      "name": "Fagerland",
+      "pageNumber": 255
+    },
+    {
+      "name": "Vestviksætre",
+      "otherNames": [
+        "Sætre"
+      ],
+      "pageNumber": 267
+    },
+    {
+      "name": "Vestvik",
+      "pageNumber": 270
+    },
+    {
+      "name": "Nedre Eikeland",
+      "pageNumber": 281
+    },
+    {
+      "name": "Øvre Eikeland",
+      "pageNumber": 287
+    },
+    {
+      "name": "Mjånes",
+      "pageNumber": 295
+    },
+    {
+      "name": "Økland",
+      "otherNames": [
+        "Ytre Økland"
+      ],
+      "pageNumber": 302
+    },
+    {
+      "name": "Øklandsnes",
+      "pageNumber": 334
+    },
+    {
+      "name": "Lio",
+      "pageNumber": 340
+    }
+  ]
+}

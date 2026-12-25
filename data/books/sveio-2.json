@@ -1,0 +1,204 @@
+{
+  "id": "sveio-2",
+  "title": "Gards- og ættesoge for Sveio 2: Skulekrinsane Bua, Vikse, Vandaskog og Sveio",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2015092329002",
+  "area": "Sveio",
+  "author": "Simon Steinsbø",
+  "about": "Personregister står fra s. 379, og kart fra s. 410.",
+  "yearReleased": 1987,
+  "coverageFrom": 1600,
+  "coverageTo": 1987,
+  "coverageNote": "omtrentlig",
+  "indexPage": 5,
+  "pageOffset": 3,
+  "offsetChanges": [
+    {
+      "fromPage": 113,
+      "offset": 5
+    },
+    {
+      "fromPage": 129,
+      "offset": 7
+    },
+    {
+      "fromPage": 241,
+      "offset": 9
+    },
+    {
+      "fromPage": 257,
+      "offset": 11
+    },
+    {
+      "fromPage": 337,
+      "offset": 13
+    },
+    {
+      "fromPage": 353,
+      "offset": 15
+    }
+  ],
+  "farms": [
+    {
+      "name": "Sveio",
+      "pageNumber": 7
+    },
+    {
+      "name": "Åse",
+      "pageNumber": 39
+    },
+    {
+      "name": "Nordskog",
+      "pageNumber": 52
+    },
+    {
+      "name": "Færås",
+      "pageNumber": 65
+    },
+    {
+      "name": "Lauvås",
+      "pageNumber": 71
+    },
+    {
+      "name": "Kinn",
+      "pageNumber": 77
+    },
+    {
+      "name": "Emberland",
+      "pageNumber": 84
+    },
+    {
+      "name": "Åsbu",
+      "pageNumber": 94
+    },
+    {
+      "name": "Nordre Tjernagel",
+      "pageNumber": 99
+    },
+    {
+      "name": "Tjernagelsholmen",
+      "pageNumber": 106
+    },
+    {
+      "name": "Søre Tjernagel",
+      "pageNumber": 113
+    },
+    {
+      "name": "Lokna",
+      "pageNumber": 120
+    },
+    {
+      "name": "Bua",
+      "pageNumber": 129
+    },
+    {
+      "name": "Vestre Lier",
+      "pageNumber": 140
+    },
+    {
+      "name": "Grimstveit",
+      "pageNumber": 144
+    },
+    {
+      "name": "Ytre Hovda",
+      "pageNumber": 149
+    },
+    {
+      "name": "Eltravåg",
+      "pageNumber": 160
+    },
+    {
+      "name": "Lyngholm",
+      "pageNumber": 180
+    },
+    {
+      "name": "Rygmyr",
+      "otherNames": [
+        "Rødmyr"
+      ],
+      "pageNumber": 189
+    },
+    {
+      "name": "Vandaskog",
+      "pageNumber": 197
+    },
+    {
+      "name": "Nordre Mølstre",
+      "pageNumber": 203
+    },
+    {
+      "name": "Mølstrevåg",
+      "pageNumber": 219
+    },
+    {
+      "name": "Søre Mølstre",
+      "pageNumber": 225
+    },
+    {
+      "name": "Avløypet",
+      "pageNumber": 236
+    },
+    {
+      "name": "Neset",
+      "pageNumber": 240
+    },
+    {
+      "name": "Skålaskog",
+      "pageNumber": 244
+    },
+    {
+      "name": "Straumen",
+      "pageNumber": 252
+    },
+    {
+      "name": "Straumsvoll",
+      "pageNumber": 259
+    },
+    {
+      "name": "Tveitastøl",
+      "pageNumber": 265
+    },
+    {
+      "name": "Vestre Vikse",
+      "pageNumber": 268
+    },
+    {
+      "name": "Austre Vikse",
+      "pageNumber": 282
+    },
+    {
+      "name": "Nordre Våge",
+      "pageNumber": 295
+    },
+    {
+      "name": "Søre Våge",
+      "pageNumber": 309
+    },
+    {
+      "name": "Ekrene",
+      "pageNumber": 321
+    },
+    {
+      "name": "Børkjeland",
+      "pageNumber": 328
+    },
+    {
+      "name": "Ytre Tveit",
+      "pageNumber": 342
+    },
+    {
+      "name": "Gilje",
+      "otherNames": [
+        "Uro"
+      ],
+      "pageNumber": 356
+    },
+    {
+      "name": "Lindøy",
+      "pageNumber": 359
+    },
+    {
+      "name": "Bjelland",
+      "pageNumber": 364
+    }
+  ]
+}

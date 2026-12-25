@@ -1,0 +1,222 @@
+{
+  "id": "sveio-3",
+  "title": "Gards- og ættesoge for Sveio 3: Lid skulekrins og gamle Vestre Vikebygd",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2016090848078",
+  "area": "Sveio",
+  "author": "Simon Steinsbø",
+  "about": "Dekker den vestre delen av gamle Vikebygd kommune og noe av den østre delen av gamle Sveio kommune. Personregister står fra s. 347, og kart fra s. 371.",
+  "yearReleased": 1987,
+  "coverageFrom": 1600,
+  "coverageTo": 1987,
+  "coverageNote": "omtrentlig",
+  "indexPage": 5,
+  "pageOffset": 3,
+  "offsetChanges": [
+    {
+      "fromPage": 97,
+      "offset": 5
+    },
+    {
+      "fromPage": 113,
+      "offset": 7
+    },
+    {
+      "fromPage": 193,
+      "offset": 9
+    },
+    {
+      "fromPage": 209,
+      "offset": 11
+    },
+    {
+      "fromPage": 273,
+      "offset": 13
+    },
+    {
+      "fromPage": 289,
+      "offset": 15
+    }
+  ],
+  "farms": [
+    {
+      "name": "Tveitaskog",
+      "pageNumber": 7
+    },
+    {
+      "name": "Eilerås",
+      "pageNumber": 10
+    },
+    {
+      "name": "Fjon",
+      "pageNumber": 18
+    },
+    {
+      "name": "Dyngjo",
+      "pageNumber": 31
+    },
+    {
+      "name": "Kvalvåg",
+      "pageNumber": 35
+    },
+    {
+      "name": "Austre Våga",
+      "pageNumber": 53
+    },
+    {
+      "name": "Nese",
+      "pageNumber": 68
+    },
+    {
+      "name": "Mekjeland",
+      "pageNumber": 73
+    },
+    {
+      "name": "Krossgot",
+      "pageNumber": 80
+    },
+    {
+      "name": "Vestre Bråtveit",
+      "pageNumber": 84
+    },
+    {
+      "name": "Austre Bråtveit",
+      "pageNumber": 91
+    },
+    {
+      "name": "Nordre Apeland",
+      "pageNumber": 97
+    },
+    {
+      "name": "Søre Apeland",
+      "pageNumber": 104
+    },
+    {
+      "name": "Li",
+      "pageNumber": 107
+    },
+    {
+      "name": "Hinderli",
+      "pageNumber": 116
+    },
+    {
+      "name": "Tveitali",
+      "pageNumber": 120
+    },
+    {
+      "name": "Søre Tveita",
+      "pageNumber": 123
+    },
+    {
+      "name": "Haukås",
+      "pageNumber": 132
+    },
+    {
+      "name": "Moldbrekko",
+      "pageNumber": 146
+    },
+    {
+      "name": "Nonsli",
+      "pageNumber": 150
+    },
+    {
+      "name": "Nedre Lier",
+      "pageNumber": 154
+    },
+    {
+      "name": "Øvre Lier",
+      "pageNumber": 159
+    },
+    {
+      "name": "Drange",
+      "pageNumber": 162
+    },
+    {
+      "name": "Rød",
+      "pageNumber": 170
+    },
+    {
+      "name": "Indre Hovda",
+      "pageNumber": 179
+    },
+    {
+      "name": "Indre Tveit",
+      "pageNumber": 186
+    },
+    {
+      "name": "Erve",
+      "pageNumber": 192
+    },
+    {
+      "name": "Ervesvåg",
+      "pageNumber": 200
+    },
+    {
+      "name": "Oa",
+      "pageNumber": 206
+    },
+    {
+      "name": "Oaneset",
+      "pageNumber": 219
+    },
+    {
+      "name": "Framnes",
+      "pageNumber": 221
+    },
+    {
+      "name": "Selsås",
+      "pageNumber": 234
+    },
+    {
+      "name": "Røykenes",
+      "pageNumber": 241
+    },
+    {
+      "name": "Stualand",
+      "pageNumber": 249
+    },
+    {
+      "name": "Håvardsholm",
+      "pageNumber": 255
+    },
+    {
+      "name": "Brattestø",
+      "pageNumber": 261
+    },
+    {
+      "name": "Haugen",
+      "pageNumber": 266
+    },
+    {
+      "name": "Espenes",
+      "pageNumber": 268
+    },
+    {
+      "name": "Staupe",
+      "pageNumber": 272
+    },
+    {
+      "name": "Austvik",
+      "pageNumber": 279
+    },
+    {
+      "name": "Solheim",
+      "pageNumber": 285
+    },
+    {
+      "name": "Myklavoll",
+      "pageNumber": 292
+    },
+    {
+      "name": "Førde",
+      "pageNumber": 302
+    },
+    {
+      "name": "Flatnes",
+      "pageNumber": 332
+    },
+    {
+      "name": "Buavik",
+      "pageNumber": 341
+    }
+  ]
+}
