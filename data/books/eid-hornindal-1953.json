@@ -1,0 +1,751 @@
+{
+  "id": "eid-hornindal-1953",
+  "title": "Eid og Hornindal",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2012032024023",
+  "area": "Eid og Hornindal",
+  "author": "Edvard Os, etter Jacob Aaland",
+  "about": "Ny utgave av bind II/1 i Jacob Aaland, \"Nordfjord frå gamle dagar til no\". Gårdene i Eid sokn står fra s. 175, i Stårheim sokn fra s. 365 og i Hornindal fra s. 423. Boken har også bumerker (s. 548) og navneregister (s. 571).",
+  "yearReleased": 1953,
+  "coverageFrom": 1600,
+  "coverageTo": 1950,
+  "coverageNote": "omtrentlig",
+  "indexPage": 571,
+  "pageOffset": 11,
+  "farms": [
+    {
+      "name": "Skauset",
+      "about": "i Eid sokn",
+      "pageNumber": 175
+    },
+    {
+      "name": "Nes",
+      "about": "i Eid sokn",
+      "pageNumber": 177
+    },
+    {
+      "name": "Nesbakk",
+      "about": "i Eid sokn",
+      "pageNumber": 179
+    },
+    {
+      "name": "Nor",
+      "about": "i Eid sokn",
+      "pageNumber": 180
+    },
+    {
+      "name": "Kviene",
+      "about": "i Eid sokn",
+      "pageNumber": 183
+    },
+    {
+      "name": "Nordnes",
+      "about": "i Eid sokn",
+      "pageNumber": 183
+    },
+    {
+      "name": "Bjørlo",
+      "about": "i Eid sokn",
+      "pageNumber": 186
+    },
+    {
+      "name": "Roti",
+      "about": "i Eid sokn",
+      "pageNumber": 190
+    },
+    {
+      "name": "Rotihaug",
+      "about": "i Eid sokn",
+      "pageNumber": 198
+    },
+    {
+      "name": "Skipenes",
+      "about": "i Eid sokn",
+      "pageNumber": 200
+    },
+    {
+      "name": "Øvre Os",
+      "about": "i Eid sokn",
+      "pageNumber": 206
+    },
+    {
+      "name": "Nedre Os",
+      "about": "i Eid sokn",
+      "pageNumber": 212
+    },
+    {
+      "name": "Åshamar",
+      "about": "i Eid sokn",
+      "pageNumber": 215
+    },
+    {
+      "name": "Taklo",
+      "about": "i Eid sokn",
+      "pageNumber": 217
+    },
+    {
+      "name": "Taklostrand",
+      "about": "i Eid sokn",
+      "pageNumber": 220
+    },
+    {
+      "name": "Setre",
+      "about": "i Eid sokn",
+      "pageNumber": 220
+    },
+    {
+      "name": "Setrebakke",
+      "about": "i Eid sokn",
+      "pageNumber": 222
+    },
+    {
+      "name": "Hundeide",
+      "about": "i Eid sokn",
+      "pageNumber": 223
+    },
+    {
+      "name": "Hundvik",
+      "about": "i Eid sokn",
+      "pageNumber": 229
+    },
+    {
+      "name": "Løkja",
+      "about": "i Eid sokn",
+      "pageNumber": 231
+    },
+    {
+      "name": "Naustdal",
+      "about": "i Eid sokn",
+      "pageNumber": 237
+    },
+    {
+      "name": "Ryst",
+      "about": "i Eid sokn",
+      "pageNumber": 242
+    },
+    {
+      "name": "Hatlen",
+      "about": "i Eid sokn",
+      "pageNumber": 244
+    },
+    {
+      "name": "Grøthaug",
+      "about": "i Eid sokn",
+      "pageNumber": 244
+    },
+    {
+      "name": "Bjørhovde",
+      "about": "i Eid sokn",
+      "pageNumber": 245
+    },
+    {
+      "name": "Hjelmeland",
+      "about": "i Eid sokn",
+      "pageNumber": 250
+    },
+    {
+      "name": "Hjelmelandsbakke",
+      "about": "i Eid sokn",
+      "pageNumber": 254
+    },
+    {
+      "name": "Kjørstad",
+      "about": "i Eid sokn",
+      "pageNumber": 255
+    },
+    {
+      "name": "Nesbakke",
+      "about": "i Eid sokn",
+      "pageNumber": 257
+    },
+    {
+      "name": "Espe",
+      "about": "i Eid sokn",
+      "pageNumber": 258
+    },
+    {
+      "name": "Dalset",
+      "about": "i Eid sokn",
+      "pageNumber": 259
+    },
+    {
+      "name": "Smørdal",
+      "about": "i Eid sokn",
+      "pageNumber": 260
+    },
+    {
+      "name": "Engeland",
+      "about": "i Eid sokn",
+      "pageNumber": 262
+    },
+    {
+      "name": "Sevland",
+      "about": "i Eid sokn",
+      "pageNumber": 263
+    },
+    {
+      "name": "Balsnes",
+      "about": "i Eid sokn",
+      "pageNumber": 265
+    },
+    {
+      "name": "Hallsteinslid",
+      "about": "i Eid sokn",
+      "pageNumber": 266
+    },
+    {
+      "name": "Lidene",
+      "about": "i Eid sokn",
+      "pageNumber": 267
+    },
+    {
+      "name": "Haugen",
+      "about": "i Eid sokn",
+      "pageNumber": 270
+    },
+    {
+      "name": "Åsen",
+      "about": "i Eid sokn",
+      "pageNumber": 271
+    },
+    {
+      "name": "Haugland",
+      "about": "i Eid sokn",
+      "pageNumber": 272
+    },
+    {
+      "name": "Seljebakke",
+      "about": "i Eid sokn",
+      "pageNumber": 277
+    },
+    {
+      "name": "Øvrelid",
+      "about": "i Eid sokn",
+      "pageNumber": 278
+    },
+    {
+      "name": "Ytre Skårhaug",
+      "about": "i Eid sokn",
+      "pageNumber": 281
+    },
+    {
+      "name": "Innre Skårhaug",
+      "about": "i Eid sokn",
+      "pageNumber": 282
+    },
+    {
+      "name": "Mel",
+      "about": "i Eid sokn",
+      "pageNumber": 285
+    },
+    {
+      "name": "Myklebust",
+      "about": "i Eid sokn",
+      "pageNumber": 289
+    },
+    {
+      "name": "Gjerde",
+      "about": "i Eid sokn",
+      "pageNumber": 304
+    },
+    {
+      "name": "Osnes",
+      "about": "i Eid sokn",
+      "pageNumber": 314
+    },
+    {
+      "name": "Myroldhaug",
+      "about": "i Eid sokn",
+      "pageNumber": 324
+    },
+    {
+      "name": "Stokkenes",
+      "about": "i Eid sokn",
+      "pageNumber": 326
+    },
+    {
+      "name": "Langeland",
+      "about": "i Eid sokn",
+      "pageNumber": 328
+    },
+    {
+      "name": "Alsåker",
+      "about": "i Eid sokn",
+      "pageNumber": 331
+    },
+    {
+      "name": "Hildenes",
+      "about": "i Eid sokn",
+      "pageNumber": 335
+    },
+    {
+      "name": "Hjelle",
+      "about": "i Eid sokn",
+      "pageNumber": 336
+    },
+    {
+      "name": "Rindal",
+      "about": "i Eid sokn",
+      "pageNumber": 343
+    },
+    {
+      "name": "Reinene",
+      "about": "i Eid sokn",
+      "pageNumber": 344
+    },
+    {
+      "name": "Moen",
+      "about": "i Eid sokn",
+      "pageNumber": 345
+    },
+    {
+      "name": "Leivdal",
+      "about": "i Eid sokn",
+      "pageNumber": 345
+    },
+    {
+      "name": "Vedvik",
+      "about": "i Eid sokn",
+      "pageNumber": 354
+    },
+    {
+      "name": "Lindvik",
+      "about": "i Eid sokn",
+      "pageNumber": 358
+    },
+    {
+      "name": "Åsebøstø",
+      "about": "i Eid sokn",
+      "pageNumber": 360
+    },
+    {
+      "name": "Åsebø",
+      "about": "i Eid sokn",
+      "pageNumber": 361
+    },
+    {
+      "name": "Haugstad",
+      "about": "i Stårheim sokn",
+      "pageNumber": 365
+    },
+    {
+      "name": "Sørland",
+      "about": "i Stårheim sokn",
+      "pageNumber": 366
+    },
+    {
+      "name": "Skareide",
+      "about": "i Stårheim sokn",
+      "pageNumber": 369
+    },
+    {
+      "name": "Vevelset",
+      "about": "i Stårheim sokn",
+      "pageNumber": 370
+    },
+    {
+      "name": "Hamnnes",
+      "about": "i Stårheim sokn",
+      "pageNumber": 371
+    },
+    {
+      "name": "Lund",
+      "about": "i Stårheim sokn",
+      "pageNumber": 372
+    },
+    {
+      "name": "Øvre Høynes",
+      "about": "i Stårheim sokn",
+      "pageNumber": 373
+    },
+    {
+      "name": "Nedre Høynes",
+      "about": "i Stårheim sokn",
+      "pageNumber": 375
+    },
+    {
+      "name": "Botn",
+      "about": "i Stårheim sokn",
+      "pageNumber": 376
+    },
+    {
+      "name": "Ytre Rød",
+      "about": "i Stårheim sokn",
+      "pageNumber": 377
+    },
+    {
+      "name": "Orheimsbakke",
+      "about": "i Stårheim sokn",
+      "pageNumber": 378
+    },
+    {
+      "name": "Orheim",
+      "about": "i Stårheim sokn",
+      "pageNumber": 379
+    },
+    {
+      "name": "Rafshol",
+      "about": "i Stårheim sokn",
+      "pageNumber": 382
+    },
+    {
+      "name": "Stårheimsvik",
+      "about": "i Stårheim sokn",
+      "pageNumber": 384
+    },
+    {
+      "name": "Slettevoll",
+      "about": "i Stårheim sokn",
+      "pageNumber": 388
+    },
+    {
+      "name": "Heimdal",
+      "about": "i Stårheim sokn",
+      "pageNumber": 389
+    },
+    {
+      "name": "Berget",
+      "about": "i Stårheim sokn",
+      "pageNumber": 391
+    },
+    {
+      "name": "Stårheimsæter",
+      "about": "i Stårheim sokn",
+      "pageNumber": 392
+    },
+    {
+      "name": "Åre",
+      "about": "i Stårheim sokn",
+      "pageNumber": 394
+    },
+    {
+      "name": "Rygg",
+      "about": "i Stårheim sokn",
+      "pageNumber": 395
+    },
+    {
+      "name": "Stårheim",
+      "about": "i Stårheim sokn",
+      "pageNumber": 395
+    },
+    {
+      "name": "Myrold",
+      "about": "i Stårheim sokn",
+      "pageNumber": 401
+    },
+    {
+      "name": "Turrvik",
+      "about": "i Stårheim sokn",
+      "pageNumber": 405
+    },
+    {
+      "name": "Nygard",
+      "about": "i Stårheim sokn",
+      "pageNumber": 405
+    },
+    {
+      "name": "Reme",
+      "about": "i Stårheim sokn",
+      "pageNumber": 407
+    },
+    {
+      "name": "Myrstad",
+      "about": "i Stårheim sokn",
+      "pageNumber": 409
+    },
+    {
+      "name": "Hanebrekke",
+      "about": "i Stårheim sokn",
+      "pageNumber": 410
+    },
+    {
+      "name": "Mannset",
+      "about": "i Stårheim sokn",
+      "pageNumber": 413
+    },
+    {
+      "name": "Verås",
+      "about": "i Stårheim sokn",
+      "pageNumber": 415
+    },
+    {
+      "name": "Føllesdal",
+      "about": "i Stårheim sokn",
+      "pageNumber": 416
+    },
+    {
+      "name": "Havsås",
+      "about": "i Stårheim sokn",
+      "pageNumber": 417
+    },
+    {
+      "name": "Innre Rød",
+      "about": "i Stårheim sokn",
+      "pageNumber": 419
+    },
+    {
+      "name": "Kaldedal",
+      "about": "i Stårheim sokn",
+      "pageNumber": 421
+    },
+    {
+      "name": "Frislid",
+      "about": "i Hornindal",
+      "pageNumber": 423
+    },
+    {
+      "name": "Heggja",
+      "about": "i Hornindal",
+      "pageNumber": 426
+    },
+    {
+      "name": "Melheim",
+      "about": "i Hornindal",
+      "pageNumber": 430
+    },
+    {
+      "name": "Sandnes",
+      "about": "i Hornindal",
+      "pageNumber": 433
+    },
+    {
+      "name": "Hatlelid",
+      "about": "i Hornindal",
+      "pageNumber": 434
+    },
+    {
+      "name": "Grimslid",
+      "about": "i Hornindal",
+      "pageNumber": 435
+    },
+    {
+      "name": "Furefjerdingane",
+      "about": "i Hornindal",
+      "pageNumber": 436
+    },
+    {
+      "name": "Navelsaker",
+      "about": "i Hornindal",
+      "pageNumber": 438
+    },
+    {
+      "name": "Otredal",
+      "about": "i Hornindal",
+      "pageNumber": 442
+    },
+    {
+      "name": "Ytrehorn",
+      "about": "i Hornindal",
+      "pageNumber": 445
+    },
+    {
+      "name": "Vellene",
+      "about": "i Hornindal",
+      "pageNumber": 449
+    },
+    {
+      "name": "Litlestøyl",
+      "about": "i Hornindal",
+      "pageNumber": 450
+    },
+    {
+      "name": "Lødemel",
+      "about": "i Hornindal",
+      "pageNumber": 452
+    },
+    {
+      "name": "Gausemel",
+      "about": "i Hornindal",
+      "pageNumber": 456
+    },
+    {
+      "name": "Ytre Haugen",
+      "about": "i Hornindal",
+      "pageNumber": 460
+    },
+    {
+      "name": "Hjellbakke",
+      "about": "i Hornindal",
+      "pageNumber": 462
+    },
+    {
+      "name": "Fannemel",
+      "about": "i Hornindal",
+      "pageNumber": 463
+    },
+    {
+      "name": "Kroken",
+      "about": "i Hornindal",
+      "pageNumber": 464
+    },
+    {
+      "name": "Engene",
+      "about": "i Hornindal",
+      "pageNumber": 465
+    },
+    {
+      "name": "Espe",
+      "about": "i Hornindal",
+      "pageNumber": 466
+    },
+    {
+      "name": "Dobakk",
+      "about": "i Hornindal",
+      "pageNumber": 467
+    },
+    {
+      "name": "Rygg",
+      "about": "i Hornindal",
+      "pageNumber": 469
+    },
+    {
+      "name": "Bakke",
+      "about": "i Hornindal",
+      "pageNumber": 470
+    },
+    {
+      "name": "Solheim",
+      "about": "i Hornindal",
+      "pageNumber": 471
+    },
+    {
+      "name": "Brendefur",
+      "about": "i Hornindal",
+      "pageNumber": 474
+    },
+    {
+      "name": "Innre Haugen",
+      "about": "i Hornindal",
+      "pageNumber": 477
+    },
+    {
+      "name": "Ratevoll",
+      "about": "i Hornindal",
+      "pageNumber": 478
+    },
+    {
+      "name": "Støverstein",
+      "about": "i Hornindal",
+      "pageNumber": 479
+    },
+    {
+      "name": "Lyngvoll",
+      "about": "i Hornindal",
+      "pageNumber": 480
+    },
+    {
+      "name": "Moldsvor",
+      "about": "i Hornindal",
+      "pageNumber": 481
+    },
+    {
+      "name": "Nygard",
+      "about": "i Hornindal",
+      "pageNumber": 482
+    },
+    {
+      "name": "Seljeset",
+      "about": "i Hornindal",
+      "pageNumber": 483
+    },
+    {
+      "name": "Knutsdalen",
+      "about": "i Hornindal",
+      "pageNumber": 486
+    },
+    {
+      "name": "Taranset",
+      "about": "i Hornindal",
+      "pageNumber": 487
+    },
+    {
+      "name": "Sætra",
+      "about": "i Hornindal",
+      "pageNumber": 489
+    },
+    {
+      "name": "Raudemel",
+      "about": "i Hornindal",
+      "pageNumber": 490
+    },
+    {
+      "name": "Lødhorn",
+      "about": "i Hornindal",
+      "pageNumber": 493
+    },
+    {
+      "name": "Kirkhorn",
+      "about": "i Hornindal",
+      "pageNumber": 496
+    },
+    {
+      "name": "Grødis",
+      "about": "i Hornindal",
+      "pageNumber": 499
+    },
+    {
+      "name": "Grøthaug",
+      "about": "i Hornindal",
+      "pageNumber": 508
+    },
+    {
+      "name": "Olsbø",
+      "about": "i Hornindal",
+      "pageNumber": 509
+    },
+    {
+      "name": "Svor",
+      "about": "i Hornindal",
+      "pageNumber": 510
+    },
+    {
+      "name": "Kongsvik",
+      "about": "i Hornindal",
+      "pageNumber": 514
+    },
+    {
+      "name": "Kjøs",
+      "about": "i Hornindal",
+      "pageNumber": 514
+    },
+    {
+      "name": "Øyane",
+      "about": "i Hornindal",
+      "pageNumber": 517
+    },
+    {
+      "name": "Maurset",
+      "about": "i Hornindal",
+      "pageNumber": 518
+    },
+    {
+      "name": "Jutdal",
+      "about": "i Hornindal",
+      "pageNumber": 521
+    },
+    {
+      "name": "Holene",
+      "about": "i Hornindal",
+      "pageNumber": 523
+    },
+    {
+      "name": "Holmøyvik",
+      "about": "i Hornindal",
+      "pageNumber": 524
+    },
+    {
+      "name": "Holmøy",
+      "about": "i Hornindal",
+      "pageNumber": 526
+    },
+    {
+      "name": "Rognnes",
+      "about": "i Hornindal",
+      "pageNumber": 531
+    },
+    {
+      "name": "Skrede",
+      "about": "i Hornindal",
+      "pageNumber": 533
+    }
+  ]
+}

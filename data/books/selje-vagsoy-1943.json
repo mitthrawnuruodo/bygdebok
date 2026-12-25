@@ -1,0 +1,716 @@
+{
+  "id": "selje-vagsoy-1943",
+  "title": "Nordfjord frå gamle dagar til no: Dei einskilde bygder 5. Selje, Sør- og Nord-Vågsøy. Andre bolk: Gards- og ættesoga",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2017082248075",
+  "area": "Selje og Vågsøy",
+  "author": "Jacob Aaland",
+  "about": "Gårdene i Selje står fra s. 3 og i Sør- og Nord-Vågsøy fra s. 262. Bumerker står på s. 396.",
+  "yearReleased": 1943,
+  "coverageFrom": 1600,
+  "coverageTo": 1943,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 17,
+  "farms": [
+    {
+      "name": "Skorge",
+      "about": "i Selje",
+      "pageNumber": 3
+    },
+    {
+      "name": "Store Kjøde",
+      "about": "i Selje",
+      "pageNumber": 5
+    },
+    {
+      "name": "Teige",
+      "about": "i Selje",
+      "pageNumber": 10
+    },
+    {
+      "name": "Litle Kjøde",
+      "about": "i Selje",
+      "pageNumber": 12
+    },
+    {
+      "name": "Sneide",
+      "about": "i Selje",
+      "pageNumber": 16
+    },
+    {
+      "name": "Einehaugen",
+      "about": "i Selje",
+      "pageNumber": 18
+    },
+    {
+      "name": "Bakke",
+      "about": "i Selje",
+      "pageNumber": 20
+    },
+    {
+      "name": "Ottnes",
+      "about": "i Selje",
+      "pageNumber": 22
+    },
+    {
+      "name": "Kvamme",
+      "about": "i Selje",
+      "pageNumber": 24
+    },
+    {
+      "name": "Stokke",
+      "about": "i Selje",
+      "pageNumber": 26
+    },
+    {
+      "name": "Stokkevågen",
+      "about": "i Selje",
+      "pageNumber": 28
+    },
+    {
+      "name": "Sletteberg",
+      "about": "i Selje",
+      "pageNumber": 30
+    },
+    {
+      "name": "Årsheim",
+      "about": "i Selje",
+      "pageNumber": 31
+    },
+    {
+      "name": "Nordre Sandvik",
+      "about": "i Selje",
+      "pageNumber": 34
+    },
+    {
+      "name": "Sandviknes",
+      "about": "i Selje",
+      "pageNumber": 37
+    },
+    {
+      "name": "Otnheim",
+      "about": "i Selje",
+      "pageNumber": 38
+    },
+    {
+      "name": "Fløde",
+      "about": "i Selje",
+      "pageNumber": 40
+    },
+    {
+      "name": "Lundebrekke",
+      "about": "i Selje",
+      "pageNumber": 42
+    },
+    {
+      "name": "Apallset",
+      "about": "i Selje",
+      "pageNumber": 44
+    },
+    {
+      "name": "Sandnes",
+      "about": "i Selje",
+      "pageNumber": 46
+    },
+    {
+      "name": "Sande",
+      "about": "i Selje",
+      "pageNumber": 47
+    },
+    {
+      "name": "Øvre Skjåstad",
+      "about": "i Selje",
+      "pageNumber": 52
+    },
+    {
+      "name": "Nedre Skjåstad",
+      "about": "i Selje",
+      "pageNumber": 52
+    },
+    {
+      "name": "Leikanger",
+      "about": "i Selje",
+      "pageNumber": 56
+    },
+    {
+      "name": "Stave",
+      "about": "i Selje",
+      "pageNumber": 60
+    },
+    {
+      "name": "Beittveit",
+      "about": "i Selje",
+      "pageNumber": 62
+    },
+    {
+      "name": "Firkort",
+      "about": "i Selje",
+      "pageNumber": 63
+    },
+    {
+      "name": "Borgundvågen",
+      "about": "i Selje",
+      "pageNumber": 65
+    },
+    {
+      "name": "Borgund",
+      "about": "i Selje",
+      "pageNumber": 67
+    },
+    {
+      "name": "Tunevågen",
+      "about": "i Selje",
+      "pageNumber": 71
+    },
+    {
+      "name": "Eltvik",
+      "about": "i Selje",
+      "pageNumber": 73
+    },
+    {
+      "name": "Indre Honningsvåg",
+      "about": "i Selje",
+      "pageNumber": 78
+    },
+    {
+      "name": "Ytre Honningsvåg",
+      "about": "i Selje",
+      "pageNumber": 78
+    },
+    {
+      "name": "Stranden",
+      "about": "i Selje",
+      "pageNumber": 84
+    },
+    {
+      "name": "Årevik",
+      "about": "i Selje",
+      "pageNumber": 86
+    },
+    {
+      "name": "Ormeteig",
+      "about": "i Selje",
+      "pageNumber": 91
+    },
+    {
+      "name": "Dalsgård",
+      "otherNames": [
+        "Morken"
+      ],
+      "about": "i Selje",
+      "pageNumber": 92
+    },
+    {
+      "name": "Hanekamb",
+      "about": "i Selje",
+      "pageNumber": 94
+    },
+    {
+      "name": "Svartesæter",
+      "about": "i Selje",
+      "pageNumber": 96
+    },
+    {
+      "name": "Dalsbøen",
+      "about": "i Selje",
+      "pageNumber": 98
+    },
+    {
+      "name": "Svehaug",
+      "about": "i Selje",
+      "pageNumber": 99
+    },
+    {
+      "name": "Bellen",
+      "about": "i Selje",
+      "pageNumber": 101
+    },
+    {
+      "name": "Refsnes",
+      "about": "i Selje",
+      "pageNumber": 103
+    },
+    {
+      "name": "Ferstad",
+      "about": "i Selje",
+      "pageNumber": 105
+    },
+    {
+      "name": "Ervik",
+      "about": "i Selje",
+      "pageNumber": 110
+    },
+    {
+      "name": "Hovdevik",
+      "about": "i Selje",
+      "pageNumber": 119
+    },
+    {
+      "name": "Ytre Fure",
+      "about": "i Selje",
+      "pageNumber": 128
+    },
+    {
+      "name": "Indre Fure",
+      "about": "i Selje",
+      "pageNumber": 128
+    },
+    {
+      "name": "Ytre Drage",
+      "about": "i Selje",
+      "pageNumber": 134
+    },
+    {
+      "name": "Indre Drage",
+      "about": "i Selje",
+      "pageNumber": 134
+    },
+    {
+      "name": "Austmyr",
+      "about": "i Selje",
+      "pageNumber": 141
+    },
+    {
+      "name": "Årdal",
+      "about": "i Selje",
+      "pageNumber": 145
+    },
+    {
+      "name": "Skårbøen",
+      "about": "i Selje",
+      "pageNumber": 146
+    },
+    {
+      "name": "Lidasæter",
+      "about": "i Selje",
+      "pageNumber": 148
+    },
+    {
+      "name": "Storevik",
+      "otherNames": [
+        "Pelleberg"
+      ],
+      "about": "i Selje",
+      "pageNumber": 151
+    },
+    {
+      "name": "Gryting",
+      "about": "i Selje",
+      "pageNumber": 153
+    },
+    {
+      "name": "Hove",
+      "about": "i Selje",
+      "pageNumber": 156
+    },
+    {
+      "name": "Djupedalen",
+      "about": "i Selje",
+      "pageNumber": 156
+    },
+    {
+      "name": "Hamre",
+      "about": "i Selje",
+      "pageNumber": 159
+    },
+    {
+      "name": "Hammersvik",
+      "about": "i Selje",
+      "pageNumber": 162
+    },
+    {
+      "name": "Kråkereidet",
+      "about": "i Selje",
+      "pageNumber": 164
+    },
+    {
+      "name": "Bortnen",
+      "about": "i Selje",
+      "pageNumber": 165
+    },
+    {
+      "name": "Øvre Berge",
+      "about": "i Selje",
+      "pageNumber": 170
+    },
+    {
+      "name": "Nedre Berge",
+      "about": "i Selje",
+      "pageNumber": 170
+    },
+    {
+      "name": "Listo",
+      "about": "i Selje",
+      "pageNumber": 174
+    },
+    {
+      "name": "Eide",
+      "about": "i Selje",
+      "pageNumber": 178
+    },
+    {
+      "name": "Berstad",
+      "about": "i Selje",
+      "pageNumber": 182
+    },
+    {
+      "name": "Dyrstad",
+      "about": "i Selje",
+      "pageNumber": 186
+    },
+    {
+      "name": "Øyra",
+      "about": "i Selje",
+      "pageNumber": 188
+    },
+    {
+      "name": "Hatlenes",
+      "about": "i Selje",
+      "pageNumber": 189
+    },
+    {
+      "name": "Moldestad",
+      "about": "i Selje",
+      "pageNumber": 192
+    },
+    {
+      "name": "Lillesalt",
+      "about": "i Selje",
+      "pageNumber": 195
+    },
+    {
+      "name": "Salt",
+      "about": "i Selje",
+      "pageNumber": 195
+    },
+    {
+      "name": "Røysæter",
+      "about": "i Selje",
+      "pageNumber": 199
+    },
+    {
+      "name": "Myklebostad",
+      "about": "i Selje",
+      "pageNumber": 201
+    },
+    {
+      "name": "Svinevik",
+      "about": "i Selje",
+      "pageNumber": 204
+    },
+    {
+      "name": "Ytre Barmen",
+      "about": "i Selje",
+      "pageNumber": 206
+    },
+    {
+      "name": "Indre Barmen",
+      "about": "i Selje",
+      "pageNumber": 206
+    },
+    {
+      "name": "Runderheim",
+      "about": "i Selje",
+      "pageNumber": 211
+    },
+    {
+      "name": "Flister",
+      "about": "i Selje",
+      "pageNumber": 213
+    },
+    {
+      "name": "Søre Sandvik",
+      "about": "i Selje",
+      "pageNumber": 217
+    },
+    {
+      "name": "Venøyna",
+      "about": "i Selje",
+      "pageNumber": 219
+    },
+    {
+      "name": "Vetrhus",
+      "about": "i Selje",
+      "pageNumber": 222
+    },
+    {
+      "name": "Kvernevik",
+      "about": "i Selje",
+      "pageNumber": 225
+    },
+    {
+      "name": "Nordpollen",
+      "about": "i Selje",
+      "pageNumber": 227
+    },
+    {
+      "name": "Håvik",
+      "about": "i Selje",
+      "pageNumber": 230
+    },
+    {
+      "name": "Vengen",
+      "about": "i Selje",
+      "pageNumber": 231
+    },
+    {
+      "name": "Seljeneset",
+      "about": "i Selje",
+      "pageNumber": 232
+    },
+    {
+      "name": "Oresæter",
+      "about": "i Selje",
+      "pageNumber": 234
+    },
+    {
+      "name": "Flatrake",
+      "about": "i Selje",
+      "pageNumber": 235
+    },
+    {
+      "name": "Kupa",
+      "about": "i Selje",
+      "pageNumber": 240
+    },
+    {
+      "name": "Gangeskår",
+      "about": "i Selje",
+      "pageNumber": 242
+    },
+    {
+      "name": "Straumen",
+      "about": "i Selje",
+      "pageNumber": 244
+    },
+    {
+      "name": "Sørpollen",
+      "about": "i Selje",
+      "pageNumber": 246
+    },
+    {
+      "name": "Reina",
+      "about": "i Selje",
+      "pageNumber": 248
+    },
+    {
+      "name": "Osmundvåg",
+      "about": "i Selje",
+      "pageNumber": 249
+    },
+    {
+      "name": "Nordre Sild",
+      "about": "i Selje",
+      "pageNumber": 250
+    },
+    {
+      "name": "Søre Sild",
+      "about": "i Selje",
+      "pageNumber": 250
+    },
+    {
+      "name": "Hjartenes",
+      "about": "i Selje",
+      "pageNumber": 255
+    },
+    {
+      "name": "Ura",
+      "about": "i Selje",
+      "pageNumber": 257
+    },
+    {
+      "name": "Tvinesæter",
+      "about": "i Selje",
+      "pageNumber": 258
+    },
+    {
+      "name": "Hagevik",
+      "about": "i Selje",
+      "pageNumber": 259
+    },
+    {
+      "name": "Saltkjelen",
+      "about": "i Vågsøy",
+      "pageNumber": 262
+    },
+    {
+      "name": "Trollebønen",
+      "about": "i Vågsøy",
+      "pageNumber": 264
+    },
+    {
+      "name": "Deknepoll",
+      "about": "i Vågsøy",
+      "pageNumber": 267
+    },
+    {
+      "name": "Kulen",
+      "about": "i Vågsøy",
+      "pageNumber": 269
+    },
+    {
+      "name": "Måløyna",
+      "about": "i Vågsøy",
+      "pageNumber": 272
+    },
+    {
+      "name": "Blålid",
+      "about": "i Vågsøy",
+      "pageNumber": 273
+    },
+    {
+      "name": "Uksehòla",
+      "about": "i Vågsøy",
+      "pageNumber": 276
+    },
+    {
+      "name": "Tennebø",
+      "about": "i Vågsøy",
+      "pageNumber": 278
+    },
+    {
+      "name": "Nygård",
+      "about": "i Vågsøy",
+      "pageNumber": 280
+    },
+    {
+      "name": "Skavøypollen",
+      "about": "i Vågsøy",
+      "pageNumber": 282
+    },
+    {
+      "name": "Evja",
+      "about": "i Vågsøy",
+      "pageNumber": 287
+    },
+    {
+      "name": "Sætrenes",
+      "about": "i Vågsøy",
+      "pageNumber": 288
+    },
+    {
+      "name": "Øvre Skram",
+      "about": "i Vågsøy",
+      "pageNumber": 292
+    },
+    {
+      "name": "Nedre Skram",
+      "about": "i Vågsøy",
+      "pageNumber": 292
+    },
+    {
+      "name": "Midtgård",
+      "about": "i Vågsøy",
+      "pageNumber": 298
+    },
+    {
+      "name": "Gòteberg",
+      "about": "i Vågsøy",
+      "pageNumber": 306
+    },
+    {
+      "name": "Blesrøyr",
+      "about": "i Vågsøy",
+      "pageNumber": 310
+    },
+    {
+      "name": "Raudeberg",
+      "about": "i Vågsøy",
+      "pageNumber": 312
+    },
+    {
+      "name": "Røysa",
+      "about": "i Vågsøy",
+      "pageNumber": 318
+    },
+    {
+      "name": "Hals",
+      "about": "i Vågsøy",
+      "pageNumber": 323
+    },
+    {
+      "name": "Halsøyra",
+      "about": "i Vågsøy",
+      "pageNumber": 326
+    },
+    {
+      "name": "Kjerringdalen",
+      "about": "i Vågsøy",
+      "pageNumber": 328
+    },
+    {
+      "name": "Hovesæter",
+      "about": "i Vågsøy",
+      "pageNumber": 330
+    },
+    {
+      "name": "Langenes",
+      "about": "i Vågsøy",
+      "pageNumber": 332
+    },
+    {
+      "name": "Vedvik",
+      "about": "i Vågsøy",
+      "pageNumber": 333
+    },
+    {
+      "name": "Reviken",
+      "about": "i Vågsøy",
+      "pageNumber": 347
+    },
+    {
+      "name": "Kråkenes",
+      "about": "i Vågsøy",
+      "pageNumber": 357
+    },
+    {
+      "name": "Ytre Kvalheim",
+      "about": "i Vågsøy",
+      "pageNumber": 362
+    },
+    {
+      "name": "Indre Kvalheim",
+      "about": "i Vågsøy",
+      "pageNumber": 362
+    },
+    {
+      "name": "Myre",
+      "about": "i Vågsøy",
+      "pageNumber": 371
+    },
+    {
+      "name": "Nordre Oppedal",
+      "about": "i Vågsøy",
+      "pageNumber": 373
+    },
+    {
+      "name": "Søre Oppedal",
+      "about": "i Vågsøy",
+      "pageNumber": 373
+    },
+    {
+      "name": "Myrestrand",
+      "about": "i Vågsøy",
+      "pageNumber": 378
+    },
+    {
+      "name": "Færestrand",
+      "about": "i Vågsøy",
+      "pageNumber": 380
+    },
+    {
+      "name": "Våge",
+      "about": "i Vågsøy",
+      "pageNumber": 381
+    },
+    {
+      "name": "Vågsberg",
+      "about": "i Vågsøy",
+      "pageNumber": 392
+    },
+    {
+      "name": "Hòlevik",
+      "about": "i Vågsøy",
+      "pageNumber": 392
+    }
+  ]
+}

@@ -1,0 +1,669 @@
+{
+  "id": "davik-1939",
+  "title": "Nordfjord frå gamle dagar til no: Dei einskilde bygder 4. Davik",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2012032024010",
+  "area": "Davik",
+  "author": "Jacob Aaland",
+  "about": "Boken har to deler med hver sin sidenummerering. Sidetallene her gjelder del II, gårds- og ættesogen. Gårdene i Ålfot sokn står fra s. 3, i Davik sokn fra s. 57 og i Rugsund sokn fra s. 215. Bumerker står på s. 415. Rettelser og tillegg står foran i boken, etter innholdslisten.",
+  "yearReleased": 1939,
+  "coverageFrom": 1600,
+  "coverageTo": 1939,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 203,
+  "farms": [
+    {
+      "name": "Ytre Torheim",
+      "about": "i Ålfot sokn",
+      "pageNumber": 3
+    },
+    {
+      "name": "Indre Torheim",
+      "about": "i Ålfot sokn",
+      "pageNumber": 3
+    },
+    {
+      "name": "Metteneset",
+      "about": "i Ålfot sokn",
+      "pageNumber": 8
+    },
+    {
+      "name": "Fyrde",
+      "about": "i Ålfot sokn",
+      "pageNumber": 11
+    },
+    {
+      "name": "Sigdestad",
+      "about": "i Ålfot sokn",
+      "pageNumber": 15
+    },
+    {
+      "name": "Myklebust",
+      "about": "i Ålfot sokn",
+      "pageNumber": 19
+    },
+    {
+      "name": "Vik",
+      "about": "i Ålfot sokn",
+      "pageNumber": 31
+    },
+    {
+      "name": "Askevikja",
+      "about": "i Ålfot sokn",
+      "pageNumber": 38
+    },
+    {
+      "name": "Englestad",
+      "about": "i Ålfot sokn",
+      "pageNumber": 42
+    },
+    {
+      "name": "Isehaugen",
+      "about": "i Ålfot sokn",
+      "pageNumber": 44
+    },
+    {
+      "name": "Indre Isane",
+      "about": "i Ålfot sokn",
+      "pageNumber": 45
+    },
+    {
+      "name": "Midt-Isane",
+      "about": "i Ålfot sokn",
+      "pageNumber": 45
+    },
+    {
+      "name": "Ytre Isane",
+      "about": "i Ålfot sokn",
+      "pageNumber": 45
+    },
+    {
+      "name": "Dumbestein",
+      "about": "i Davik sokn",
+      "pageNumber": 57
+    },
+    {
+      "name": "Indre Davik",
+      "about": "i Davik sokn",
+      "pageNumber": 64
+    },
+    {
+      "name": "Davik Prestegard",
+      "about": "i Davik sokn",
+      "pageNumber": 76
+    },
+    {
+      "name": "Ytre Davik",
+      "about": "i Davik sokn",
+      "pageNumber": 79
+    },
+    {
+      "name": "Hamrane",
+      "about": "i Davik sokn",
+      "pageNumber": 88
+    },
+    {
+      "name": "Aasane",
+      "about": "i Davik sokn",
+      "pageNumber": 90
+    },
+    {
+      "name": "Lidi",
+      "about": "i Davik sokn",
+      "pageNumber": 93
+    },
+    {
+      "name": "Huslid",
+      "about": "i Davik sokn",
+      "pageNumber": 95
+    },
+    {
+      "name": "Ekornbakke",
+      "about": "i Davik sokn",
+      "pageNumber": 99
+    },
+    {
+      "name": "Davikneset",
+      "about": "i Davik sokn",
+      "pageNumber": 102
+    },
+    {
+      "name": "Askeland",
+      "about": "i Davik sokn",
+      "pageNumber": 109
+    },
+    {
+      "name": "Endal",
+      "about": "i Davik sokn",
+      "pageNumber": 112
+    },
+    {
+      "name": "Leivdalsneset",
+      "about": "i Davik sokn",
+      "pageNumber": 119
+    },
+    {
+      "name": "Leivdalsbakkane",
+      "about": "i Davik sokn",
+      "pageNumber": 120
+    },
+    {
+      "name": "Leivdalshjellen",
+      "about": "i Davik sokn",
+      "pageNumber": 124
+    },
+    {
+      "name": "Leivdal",
+      "about": "i Davik sokn",
+      "pageNumber": 126
+    },
+    {
+      "name": "Midtgjeld",
+      "about": "i Davik sokn",
+      "pageNumber": 132
+    },
+    {
+      "name": "Eitråna",
+      "about": "i Davik sokn",
+      "pageNumber": 140
+    },
+    {
+      "name": "Ramnefjell",
+      "about": "i Davik sokn",
+      "pageNumber": 142
+    },
+    {
+      "name": "Haus",
+      "about": "i Davik sokn",
+      "pageNumber": 144
+    },
+    {
+      "name": "Gillesdal",
+      "about": "i Davik sokn",
+      "pageNumber": 151
+    },
+    {
+      "name": "Ervik",
+      "about": "i Davik sokn",
+      "pageNumber": 152
+    },
+    {
+      "name": "Erviksætra",
+      "about": "i Davik sokn",
+      "pageNumber": 158
+    },
+    {
+      "name": "Hjellhamaren",
+      "about": "i Davik sokn",
+      "pageNumber": 159
+    },
+    {
+      "name": "Kjøllesdal",
+      "about": "i Davik sokn",
+      "pageNumber": 161
+    },
+    {
+      "name": "Berstad",
+      "about": "i Davik sokn",
+      "pageNumber": 173
+    },
+    {
+      "name": "Hatlegjerde",
+      "about": "i Davik sokn",
+      "pageNumber": 178
+    },
+    {
+      "name": "Eikåsen",
+      "about": "i Davik sokn",
+      "pageNumber": 180
+    },
+    {
+      "name": "Bugjerde",
+      "about": "i Davik sokn",
+      "pageNumber": 182
+    },
+    {
+      "name": "Sunndal",
+      "about": "i Davik sokn",
+      "pageNumber": 184
+    },
+    {
+      "name": "Hornet",
+      "about": "i Davik sokn",
+      "pageNumber": 190
+    },
+    {
+      "name": "Homborstad",
+      "about": "i Davik sokn",
+      "pageNumber": 192
+    },
+    {
+      "name": "Årdal",
+      "about": "i Davik sokn",
+      "pageNumber": 201
+    },
+    {
+      "name": "Timbrestøylen",
+      "about": "i Davik sokn",
+      "pageNumber": 205
+    },
+    {
+      "name": "Ytre Reksnes",
+      "about": "i Davik sokn",
+      "pageNumber": 209
+    },
+    {
+      "name": "Indre Reksnes",
+      "about": "i Davik sokn",
+      "pageNumber": 209
+    },
+    {
+      "name": "Otteren",
+      "about": "i Rugsund sokn",
+      "pageNumber": 215
+    },
+    {
+      "name": "Elde",
+      "about": "i Rugsund sokn",
+      "pageNumber": 216
+    },
+    {
+      "name": "Hesjevågen",
+      "about": "i Rugsund sokn",
+      "pageNumber": 221
+    },
+    {
+      "name": "Hesjevågbakken",
+      "about": "i Rugsund sokn",
+      "pageNumber": 223
+    },
+    {
+      "name": "Rugsund",
+      "about": "i Rugsund sokn",
+      "pageNumber": 225
+    },
+    {
+      "name": "Storøyna",
+      "about": "gnr. 55 i Rugsund sokn",
+      "pageNumber": 228
+    },
+    {
+      "name": "Litleøyna",
+      "about": "i Rugsund sokn",
+      "pageNumber": 228
+    },
+    {
+      "name": "Straumen",
+      "about": "i Rugsund sokn",
+      "pageNumber": 229
+    },
+    {
+      "name": "Olsbønen",
+      "about": "i Rugsund sokn",
+      "pageNumber": 231
+    },
+    {
+      "name": "Krakevikja",
+      "about": "i Rugsund sokn",
+      "pageNumber": 233
+    },
+    {
+      "name": "Kolset",
+      "about": "i Rugsund sokn",
+      "pageNumber": 234
+    },
+    {
+      "name": "Leirgulen",
+      "about": "i Rugsund sokn",
+      "pageNumber": 237
+    },
+    {
+      "name": "Blålid",
+      "about": "i Rugsund sokn",
+      "pageNumber": 239
+    },
+    {
+      "name": "Lauvnes",
+      "about": "i Rugsund sokn",
+      "pageNumber": 241
+    },
+    {
+      "name": "Mjånes",
+      "about": "i Rugsund sokn",
+      "pageNumber": 244
+    },
+    {
+      "name": "Borkne",
+      "about": "i Rugsund sokn",
+      "pageNumber": 245
+    },
+    {
+      "name": "Borkneskår",
+      "about": "i Rugsund sokn",
+      "pageNumber": 250
+    },
+    {
+      "name": "Marøyna",
+      "about": "i Rugsund sokn",
+      "pageNumber": 251
+    },
+    {
+      "name": "Vingen",
+      "about": "i Rugsund sokn",
+      "pageNumber": 252
+    },
+    {
+      "name": "Vingelva",
+      "about": "i Rugsund sokn",
+      "pageNumber": 252
+    },
+    {
+      "name": "Hennøyna",
+      "about": "i Rugsund sokn",
+      "pageNumber": 255
+    },
+    {
+      "name": "Skarstein",
+      "about": "i Rugsund sokn",
+      "pageNumber": 260
+    },
+    {
+      "name": "Ytre Hauge",
+      "about": "i Rugsund sokn",
+      "pageNumber": 263
+    },
+    {
+      "name": "Litle Hauge",
+      "about": "i Rugsund sokn",
+      "pageNumber": 266
+    },
+    {
+      "name": "Berle",
+      "about": "i Rugsund sokn",
+      "pageNumber": 268
+    },
+    {
+      "name": "Berle Øydegard",
+      "about": "i Rugsund sokn",
+      "pageNumber": 275
+    },
+    {
+      "name": "Indre Hauge",
+      "about": "i Rugsund sokn",
+      "pageNumber": 276
+    },
+    {
+      "name": "Liset",
+      "about": "i Rugsund sokn",
+      "pageNumber": 278
+    },
+    {
+      "name": "Murevik",
+      "about": "i Rugsund sokn",
+      "pageNumber": 281
+    },
+    {
+      "name": "Hestevikja",
+      "about": "i Rugsund sokn",
+      "pageNumber": 283
+    },
+    {
+      "name": "Haukedalen",
+      "about": "i Rugsund sokn",
+      "pageNumber": 285
+    },
+    {
+      "name": "Gloføyke",
+      "about": "i Rugsund sokn",
+      "pageNumber": 286
+    },
+    {
+      "name": "Nygård",
+      "about": "i Rugsund sokn",
+      "pageNumber": 288
+    },
+    {
+      "name": "Hamnen",
+      "about": "i Rugsund sokn",
+      "pageNumber": 290
+    },
+    {
+      "name": "Syrhellen",
+      "about": "i Rugsund sokn",
+      "pageNumber": 293
+    },
+    {
+      "name": "Skorpa",
+      "about": "i Rugsund sokn",
+      "pageNumber": 294
+    },
+    {
+      "name": "Honnskår",
+      "about": "i Rugsund sokn",
+      "pageNumber": 296
+    },
+    {
+      "name": "Klubben",
+      "about": "i Rugsund sokn",
+      "pageNumber": 299
+    },
+    {
+      "name": "Lågeide",
+      "about": "i Rugsund sokn",
+      "pageNumber": 301
+    },
+    {
+      "name": "Risøyna",
+      "about": "i Rugsund sokn",
+      "pageNumber": 302
+    },
+    {
+      "name": "Bjørnøyna",
+      "about": "i Rugsund sokn",
+      "pageNumber": 303
+    },
+    {
+      "name": "Gangsøyna",
+      "about": "i Rugsund sokn",
+      "pageNumber": 304
+    },
+    {
+      "name": "Grindøyna",
+      "about": "i Rugsund sokn",
+      "pageNumber": 306
+    },
+    {
+      "name": "Svora",
+      "about": "i Rugsund sokn",
+      "pageNumber": 308
+    },
+    {
+      "name": "Oldeide",
+      "about": "i Rugsund sokn",
+      "pageNumber": 310
+    },
+    {
+      "name": "Tytingvåg",
+      "about": "i Rugsund sokn",
+      "pageNumber": 313
+    },
+    {
+      "name": "Krabbestigen",
+      "about": "i Rugsund sokn",
+      "pageNumber": 317
+    },
+    {
+      "name": "Husevåg",
+      "about": "i Rugsund sokn",
+      "pageNumber": 319
+    },
+    {
+      "name": "Ramsevik",
+      "about": "i Rugsund sokn",
+      "pageNumber": 324
+    },
+    {
+      "name": "Vemmålsvikja",
+      "about": "i Rugsund sokn",
+      "pageNumber": 325
+    },
+    {
+      "name": "Angelshaug",
+      "about": "i Rugsund sokn",
+      "pageNumber": 327
+    },
+    {
+      "name": "Verpet",
+      "about": "i Rugsund sokn",
+      "pageNumber": 330
+    },
+    {
+      "name": "Falkarvikja",
+      "about": "i Rugsund sokn",
+      "pageNumber": 332
+    },
+    {
+      "name": "Eldevik",
+      "about": "i Rugsund sokn",
+      "pageNumber": 336
+    },
+    {
+      "name": "Almenning",
+      "about": "i Rugsund sokn",
+      "pageNumber": 338
+    },
+    {
+      "name": "Raudegg",
+      "about": "i Rugsund sokn",
+      "pageNumber": 341
+    },
+    {
+      "name": "Raudhjellane",
+      "otherNames": [
+        "Brunsvik"
+      ],
+      "about": "i Rugsund sokn",
+      "pageNumber": 345
+    },
+    {
+      "name": "Kroken",
+      "about": "i Rugsund sokn",
+      "pageNumber": 346
+    },
+    {
+      "name": "Ytre Totland",
+      "about": "i Rugsund sokn",
+      "pageNumber": 348
+    },
+    {
+      "name": "Indre Totland",
+      "about": "i Rugsund sokn",
+      "pageNumber": 348
+    },
+    {
+      "name": "Fagerlid",
+      "about": "i Rugsund sokn",
+      "pageNumber": 356
+    },
+    {
+      "name": "Berget",
+      "otherNames": [
+        "Solheim"
+      ],
+      "about": "i Rugsund sokn",
+      "pageNumber": 359
+    },
+    {
+      "name": "Hole",
+      "about": "i Rugsund sokn",
+      "pageNumber": 361
+    },
+    {
+      "name": "Øygard",
+      "otherNames": [
+        "Bergul"
+      ],
+      "about": "i Rugsund sokn",
+      "pageNumber": 363
+    },
+    {
+      "name": "Rimstad",
+      "about": "tre gårder, gnr. 112-114, i Rugsund sokn",
+      "pageNumber": 364
+    },
+    {
+      "name": "Nedre Myklebust",
+      "about": "i Rugsund sokn",
+      "pageNumber": 370
+    },
+    {
+      "name": "Øvre Myklebust",
+      "about": "i Rugsund sokn",
+      "pageNumber": 370
+    },
+    {
+      "name": "Geisdal",
+      "about": "i Rugsund sokn",
+      "pageNumber": 373
+    },
+    {
+      "name": "Runnshaug",
+      "about": "i Rugsund sokn",
+      "pageNumber": 375
+    },
+    {
+      "name": "Bryggja",
+      "about": "i Rugsund sokn",
+      "pageNumber": 377
+    },
+    {
+      "name": "Storøyna",
+      "about": "gnr. 119 i Rugsund sokn",
+      "pageNumber": 377
+    },
+    {
+      "name": "Hesjevik",
+      "about": "i Rugsund sokn",
+      "pageNumber": 378
+    },
+    {
+      "name": "Ytre Nore",
+      "about": "i Rugsund sokn",
+      "pageNumber": 383
+    },
+    {
+      "name": "Indre Nore",
+      "about": "i Rugsund sokn",
+      "pageNumber": 383
+    },
+    {
+      "name": "Heggedalen",
+      "about": "i Rugsund sokn",
+      "pageNumber": 388
+    },
+    {
+      "name": "Sollibakken",
+      "about": "i Rugsund sokn",
+      "pageNumber": 390
+    },
+    {
+      "name": "Brubakken",
+      "about": "i Rugsund sokn",
+      "pageNumber": 393
+    },
+    {
+      "name": "Nave",
+      "about": "i Rugsund sokn",
+      "pageNumber": 395
+    },
+    {
+      "name": "Maurstad",
+      "about": "i Rugsund sokn",
+      "pageNumber": 402
+    },
+    {
+      "name": "Åsnes",
+      "about": "i Rugsund sokn",
+      "pageNumber": 412
+    }
+  ]
+}

@@ -141,7 +141,8 @@
     [
       "Sætre",
       "Setre",
-      "Seter"
+      "Seter",
+      "Sætra"
     ],
     [
       "Landrøien",
@@ -624,7 +625,8 @@
     ],
     [
       "Myklebust",
-      "Myklebost"
+      "Myklebost",
+      "Myklebostad"
     ],
     [
       "Sandal",
@@ -1407,7 +1409,8 @@
     [
       "Risøy",
       "Risøya",
-      "Risøyo"
+      "Risøyo",
+      "Risøyna"
     ],
     [
       "Tverdarøy",
@@ -1822,7 +1825,8 @@
     ],
     [
       "Løken",
-      "Løkjo"
+      "Løkjo",
+      "Løkja"
     ],
     [
       "Egdetveit",
@@ -2064,6 +2068,75 @@
     [
       "Hatleim",
       "Hatlem"
+    ],
+    [
+      "Indre",
+      "Innre"
+    ],
+    [
+      "Mettenes",
+      "Metteneset"
+    ],
+    [
+      "Sundal",
+      "Sunndal"
+    ],
+    [
+      "Almenningen",
+      "Almenning"
+    ],
+    [
+      "Eikås",
+      "Eikåsen"
+    ],
+    [
+      "Ramsvik",
+      "Ramsevik"
+    ],
+    [
+      "Førde",
+      "Fyrde"
+    ],
+    [
+      "Apalset",
+      "Apallset"
+    ],
+    [
+      "Stokkevåg",
+      "Stokkevågen"
+    ],
+    [
+      "Hjartnes",
+      "Hjartenes"
+    ],
+    [
+      "Kupa",
+      "Kupo"
+    ],
+    [
+      "Røysa",
+      "Røyso"
+    ],
+    [
+      "Einehaug",
+      "Einehaugen"
+    ],
+    [
+      "Uksehòla",
+      "Uksehola"
+    ],
+    [
+      "Gòteberg",
+      "Goteberg"
+    ],
+    [
+      "Hòlevik",
+      "Holevik",
+      "Holvik"
+    ],
+    [
+      "Skram",
+      "Skråm"
     ]
   ]
 }
