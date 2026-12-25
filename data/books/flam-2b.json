@@ -1,0 +1,18 @@
+{
+  "id": "flam-2b",
+  "title": "Aurland bygdebok: Soga om Flåm 2B. Gard og ætt frå Dalsbotn til Upsete",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2013072208188",
+  "area": "Aurland",
+  "author": "Svein Indrelid",
+  "about": "Foreløpig er bare de to gårdene i tittelen registrert her, fordi boken krever tilgang hos nb.no.",
+  "yearReleased": 2009,
+  "restricted": true,
+  "farms": [
+    {
+      "name": "Dalsbotn"
+    },
+    {
+      "name": "Upsete"
+    }
+  ]
+}

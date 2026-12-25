@@ -1,0 +1,18 @@
+{
+  "id": "flam-2a",
+  "title": "Aurland bygdebok: Soga om Flåm 2A. Gard og ætt frå Fretheim til Geisme",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2014110407598",
+  "area": "Aurland",
+  "author": "Svein Indrelid",
+  "about": "Foreløpig er bare de to gårdene i tittelen registrert her, fordi boken krever tilgang hos nb.no.",
+  "yearReleased": 2007,
+  "restricted": true,
+  "farms": [
+    {
+      "name": "Fretheim"
+    },
+    {
+      "name": "Geisme"
+    }
+  ]
+}

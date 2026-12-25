@@ -1,0 +1,21 @@
+{
+  "id": "aurdal",
+  "title": "Aurdal, gnr. 12, Aurland i Sogn: Gardssoge",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2010120905100",
+  "area": "Aurland",
+  "author": "Anders Ohnstad",
+  "about": "Om én gård, den gamle storgården som ble prestegård og til slutt skolegård. Mest historie, og lite om slekter. Et utdrag står i Gardssoga for Aurland 2.",
+  "yearReleased": 1992,
+  "kind": "history",
+  "indexPage": 4,
+  "pageOffset": 1,
+  "farms": [
+    {
+      "name": "Aurdal",
+      "otherNames": [
+        "Urdal"
+      ],
+      "pageNumber": 9
+    }
+  ]
+}

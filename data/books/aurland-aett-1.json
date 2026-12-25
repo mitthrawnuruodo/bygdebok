@@ -1,0 +1,285 @@
+{
+  "id": "aurland-aett-1",
+  "title": "Ættebok for Aurland fram til om lag 1900",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2016011905008",
+  "area": "Aurland",
+  "author": "Anna Gjerløw og Anders Ohnstad",
+  "about": "Delt etter sokn: Vangen (s. 1), Flåm (s. 257), Undredal (s. 365) og Nærøy (s. 421). Gårdslisten på s. 2 gjelder Vangen og Flåm. Listene for Undredal og Nærøy står på s. 366 og 422. Et tillegg om Dalsbotn står på s. 527.",
+  "yearReleased": 1964,
+  "coverageFrom": 1600,
+  "coverageTo": 1900,
+  "coverageNote": "omtrentlig",
+  "indexPage": 2,
+  "pageOffset": 13,
+  "farms": [
+    {
+      "name": "Skjerdal",
+      "pageNumber": 3
+    },
+    {
+      "name": "Ty",
+      "pageNumber": 12
+    },
+    {
+      "name": "Høydalen",
+      "pageNumber": 19
+    },
+    {
+      "name": "Ås",
+      "pageNumber": 22
+    },
+    {
+      "name": "Kvam",
+      "pageNumber": 27
+    },
+    {
+      "name": "Gjerløv",
+      "pageNumber": 42
+    },
+    {
+      "name": "Vinjum",
+      "pageNumber": 47
+    },
+    {
+      "name": "Vangen",
+      "pageNumber": 61
+    },
+    {
+      "name": "Bjørgo",
+      "pageNumber": 80
+    },
+    {
+      "name": "Turli",
+      "pageNumber": 84
+    },
+    {
+      "name": "Aurdal",
+      "pageNumber": 86
+    },
+    {
+      "name": "Skaim",
+      "pageNumber": 94
+    },
+    {
+      "name": "Tero",
+      "otherNames": [
+        "Terum"
+      ],
+      "pageNumber": 104
+    },
+    {
+      "name": "Steine",
+      "pageNumber": 113
+    },
+    {
+      "name": "Øyo",
+      "pageNumber": 120
+    },
+    {
+      "name": "Midje",
+      "pageNumber": 123
+    },
+    {
+      "name": "Veum",
+      "pageNumber": 128
+    },
+    {
+      "name": "Bedle",
+      "pageNumber": 146
+    },
+    {
+      "name": "Almen",
+      "pageNumber": 158
+    },
+    {
+      "name": "Sinjareim",
+      "pageNumber": 160
+    },
+    {
+      "name": "Nesbø",
+      "pageNumber": 164
+    },
+    {
+      "name": "Aureviki",
+      "pageNumber": 167
+    },
+    {
+      "name": "Østerbø",
+      "pageNumber": 169
+    },
+    {
+      "name": "Vetla Berekvam",
+      "pageNumber": 174
+    },
+    {
+      "name": "Teigen",
+      "pageNumber": 175
+    },
+    {
+      "name": "Stondal",
+      "pageNumber": 176
+    },
+    {
+      "name": "Loven",
+      "pageNumber": 181
+    },
+    {
+      "name": "Tokvam",
+      "pageNumber": 201
+    },
+    {
+      "name": "Onstad",
+      "pageNumber": 208
+    },
+    {
+      "name": "Ytre Li",
+      "pageNumber": 226
+    },
+    {
+      "name": "Kvitt",
+      "pageNumber": 236
+    },
+    {
+      "name": "Otternes",
+      "pageNumber": 238
+    },
+    {
+      "name": "Vikesland",
+      "pageNumber": 249
+    },
+    {
+      "name": "Frondal",
+      "pageNumber": 252
+    },
+    {
+      "name": "Fretheim",
+      "pageNumber": 259
+    },
+    {
+      "name": "Flåm",
+      "pageNumber": 272
+    },
+    {
+      "name": "Indreli",
+      "pageNumber": 296
+    },
+    {
+      "name": "Ryum",
+      "otherNames": [
+        "Ryo"
+      ],
+      "pageNumber": 306
+    },
+    {
+      "name": "Holum",
+      "pageNumber": 310
+    },
+    {
+      "name": "Geisme",
+      "pageNumber": 317
+    },
+    {
+      "name": "Dalsbotn",
+      "pageNumber": 320
+    },
+    {
+      "name": "Tunshelle",
+      "pageNumber": 323
+    },
+    {
+      "name": "Kårdalen",
+      "pageNumber": 328
+    },
+    {
+      "name": "Melhus",
+      "pageNumber": 333
+    },
+    {
+      "name": "Berekvam",
+      "pageNumber": 338
+    },
+    {
+      "name": "Vidme",
+      "pageNumber": 343
+    },
+    {
+      "name": "Brekke",
+      "pageNumber": 348
+    },
+    {
+      "name": "Hjellum",
+      "otherNames": [
+        "Hjødlo"
+      ],
+      "pageNumber": 367
+    },
+    {
+      "name": "Undredal",
+      "pageNumber": 374
+    },
+    {
+      "name": "Stegen",
+      "pageNumber": 406
+    },
+    {
+      "name": "Kappadal",
+      "pageNumber": 411
+    },
+    {
+      "name": "Nedberge",
+      "pageNumber": 413
+    },
+    {
+      "name": "Horten",
+      "pageNumber": 416
+    },
+    {
+      "name": "Breisnes",
+      "pageNumber": 418
+    },
+    {
+      "name": "Styvi",
+      "pageNumber": 423
+    },
+    {
+      "name": "Ramsøy",
+      "pageNumber": 430
+    },
+    {
+      "name": "Skjerpi",
+      "pageNumber": 439
+    },
+    {
+      "name": "Hylland",
+      "pageNumber": 444
+    },
+    {
+      "name": "Hemri",
+      "pageNumber": 450
+    },
+    {
+      "name": "Gudvangen",
+      "pageNumber": 454
+    },
+    {
+      "name": "Bakka",
+      "pageNumber": 468
+    },
+    {
+      "name": "Tufto",
+      "pageNumber": 480
+    },
+    {
+      "name": "Dyrdal",
+      "pageNumber": 486
+    },
+    {
+      "name": "Arnehus",
+      "pageNumber": 503
+    },
+    {
+      "name": "Drego",
+      "pageNumber": 506
+    }
+  ]
+}
