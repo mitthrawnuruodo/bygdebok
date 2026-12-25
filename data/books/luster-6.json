@@ -1,0 +1,18 @@
+{
+  "id": "luster-6",
+  "title": "Gards- og ættesoge for Luster kommune 6: Eikum ytre - Høgi",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2011072208058",
+  "area": "Luster",
+  "author": "Lars E. Øyane og Terje Mikael Hasle Joranger",
+  "about": "Foreløpig er bare de to gårdene i tittelen registrert her, fordi boken krever tilgang hos nb.no.",
+  "yearReleased": 2006,
+  "restricted": true,
+  "farms": [
+    {
+      "name": "Ytre Eikum"
+    },
+    {
+      "name": "Høgi"
+    }
+  ]
+}

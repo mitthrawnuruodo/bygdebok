@@ -114,7 +114,8 @@
       "Prestegard",
       "Prestgaren",
       "Prestegarden",
-      "Prestagarden"
+      "Prestagarden",
+      "Prestgarden"
     ],
     [
       "Mjøvatne",
@@ -401,7 +402,8 @@
     [
       "Fòr",
       "For",
-      "Foer"
+      "Foer",
+      "Fuhr"
     ],
     [
       "Skòte",
@@ -473,7 +475,8 @@
     [
       "Kvåle",
       "Kvål",
-      "Kvaole"
+      "Kvaole",
+      "Kvale"
     ],
     [
       "Sæle",
@@ -625,7 +628,8 @@
     ],
     [
       "Dvergsdal",
-      "Dvergsdalen"
+      "Dvergsdalen",
+      "Dversdal"
     ],
     [
       "Myklebust",
@@ -1957,7 +1961,8 @@
     ],
     [
       "Saude",
-      "Saue"
+      "Saue",
+      "Søvde"
     ],
     [
       "Leiddal",
@@ -2287,7 +2292,8 @@
     ],
     [
       "Veim",
-      "Veum"
+      "Veum",
+      "Veo"
     ],
     [
       "Tæro",
@@ -2448,7 +2454,8 @@
     ],
     [
       "Sagi",
-      "Sagen"
+      "Sagen",
+      "Sage"
     ],
     [
       "Engum",
@@ -2515,6 +2522,240 @@
     [
       "Tingestad",
       "Tingastad"
+    ],
+    [
+      "Skåre",
+      "Skåri"
+    ],
+    [
+      "Fjøsna",
+      "Fjøsne"
+    ],
+    [
+      "Hengesteg",
+      "Hengestig"
+    ],
+    [
+      "Flahammar",
+      "Fladhammer"
+    ],
+    [
+      "Høyheim",
+      "Høyeim",
+      "Høyum"
+    ],
+    [
+      "Lerum",
+      "Leri"
+    ],
+    [
+      "Haganes",
+      "Hagenes"
+    ],
+    [
+      "Kjøtnes",
+      "Kjødnes"
+    ],
+    [
+      "Røneid",
+      "Rønnei"
+    ],
+    [
+      "Bergset",
+      "Bergseth"
+    ],
+    [
+      "Hellegård",
+      "Hellegard"
+    ],
+    [
+      "Kjervik",
+      "Kjærvik"
+    ],
+    [
+      "Skjerve",
+      "Skjervo",
+      "Skjerven"
+    ],
+    [
+      "Venjum",
+      "Venjo"
+    ],
+    [
+      "Baasaaker",
+      "Baasaako",
+      "Buskåker"
+    ],
+    [
+      "Ugulen",
+      "Ugulo"
+    ],
+    [
+      "Falkegjerde",
+      "Falkagjerde"
+    ],
+    [
+      "Morken",
+      "Morki"
+    ],
+    [
+      "Reseland",
+      "Resaland"
+    ],
+    [
+      "Elvetun",
+      "Elvatun"
+    ],
+    [
+      "Sviggum",
+      "Sviggo"
+    ],
+    [
+      "Sønnesyn",
+      "Sønnesønne"
+    ],
+    [
+      "Joranger",
+      "Jørongo"
+    ],
+    [
+      "Eikum",
+      "Eikjum",
+      "Eikjo"
+    ],
+    [
+      "Josvanger",
+      "Hjøsvang",
+      "Hjøsvongo"
+    ],
+    [
+      "Kinserdal",
+      "Kinsedal"
+    ],
+    [
+      "Valaker",
+      "Vollaaker"
+    ],
+    [
+      "Urnes",
+      "Ornes"
+    ],
+    [
+      "Kjørlaug",
+      "Kjørlog"
+    ],
+    [
+      "Marheim",
+      "Mareim"
+    ],
+    [
+      "Hundshammer",
+      "Hundshammar"
+    ],
+    [
+      "Råum",
+      "Røym"
+    ],
+    [
+      "Alfsteig",
+      "Alsteigen"
+    ],
+    [
+      "Notedal",
+      "Notedalen"
+    ],
+    [
+      "Opheimshaug",
+      "Opheimshaugen"
+    ],
+    [
+      "Eikeberg",
+      "Eikjaberg"
+    ],
+    [
+      "Lad",
+      "La"
+    ],
+    [
+      "Moe",
+      "Mo"
+    ],
+    [
+      "Holseter",
+      "Holsete"
+    ],
+    [
+      "Yngsdal",
+      "Yngsdalen"
+    ],
+    [
+      "Vedvik",
+      "Vedviki"
+    ],
+    [
+      "Drægni",
+      "Dregni"
+    ],
+    [
+      "Fuglesteg",
+      "Fuglestig"
+    ],
+    [
+      "Gjersegg",
+      "Hjerseggi",
+      "Gjerseggi"
+    ],
+    [
+      "Mørkrid",
+      "Mørkri"
+    ],
+    [
+      "Kvalsvik",
+      "Kvålsviki"
+    ],
+    [
+      "Dalsøren",
+      "Dalsøyri"
+    ],
+    [
+      "Hærum",
+      "Hæri"
+    ],
+    [
+      "Talle",
+      "Talla"
+    ],
+    [
+      "Loven",
+      "Låven"
+    ],
+    [
+      "Åberge",
+      "Åbyrge"
+    ],
+    [
+      "Tandle",
+      "Tandlå"
+    ],
+    [
+      "Svangstu",
+      "Svangstun"
+    ],
+    [
+      "Bollingberg",
+      "Bulungberg"
+    ],
+    [
+      "Leirdal",
+      "Leirdalen"
+    ],
+    [
+      "Yttri",
+      "Ytri"
+    ],
+    [
+      "Veitastrond",
+      "Veitestrand"
     ]
   ]
 }

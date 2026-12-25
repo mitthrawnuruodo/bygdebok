@@ -1,0 +1,100 @@
+{
+  "id": "luster-4",
+  "title": "Gards- og ættesoge for Luster kommune 4: Gaupne sokn",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2007092600022",
+  "area": "Luster",
+  "author": "Lars E. Øyane",
+  "about": "Gårdsnummer 73-92, og nr. 36, Vigdal, som tidligere hørte til Dale sokn. Hvert kapittel har et kort sammendrag på engelsk, og det er en liten norsk-engelsk ordliste på s. XX. Kartene står fra s. 1071, og fra s. 1098 er det en alfabetisk liste over alle gårdene i Luster kommune.",
+  "yearReleased": 1991,
+  "coverageFrom": 1600,
+  "coverageTo": 1991,
+  "coverageNote": "omtrentlig",
+  "indexPage": 1098,
+  "pageOffset": 29,
+  "farms": [
+    {
+      "name": "Råum",
+      "pageNumber": 1
+    },
+    {
+      "name": "Belgen",
+      "pageNumber": 44
+    },
+    {
+      "name": "Åberge",
+      "pageNumber": 50
+    },
+    {
+      "name": "Sandvik",
+      "pageNumber": 68
+    },
+    {
+      "name": "Tandle",
+      "pageNumber": 232
+    },
+    {
+      "name": "Lille Svangstu",
+      "pageNumber": 266
+    },
+    {
+      "name": "Prestegård",
+      "pageNumber": 278
+    },
+    {
+      "name": "Valde",
+      "pageNumber": 321
+    },
+    {
+      "name": "Flattun",
+      "pageNumber": 329
+    },
+    {
+      "name": "Øvrebø",
+      "pageNumber": 354
+    },
+    {
+      "name": "Bollingberg",
+      "pageNumber": 474
+    },
+    {
+      "name": "Nordre Drevdal",
+      "pageNumber": 545
+    },
+    {
+      "name": "Haugen",
+      "pageNumber": 576
+    },
+    {
+      "name": "Søndre Drevdal",
+      "pageNumber": 604
+    },
+    {
+      "name": "Svangstu",
+      "pageNumber": 622
+    },
+    {
+      "name": "Rønnei",
+      "pageNumber": 651
+    },
+    {
+      "name": "Kalhagen",
+      "pageNumber": 854
+    },
+    {
+      "name": "Leirmo",
+      "pageNumber": 888
+    },
+    {
+      "name": "Leirdal",
+      "pageNumber": 911
+    },
+    {
+      "name": "Alsmo",
+      "pageNumber": 970
+    },
+    {
+      "name": "Vigdal",
+      "pageNumber": 1003
+    }
+  ]
+}

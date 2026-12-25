@@ -1,0 +1,18 @@
+{
+  "id": "luster-7",
+  "title": "Gards- og ættesoge for Luster kommune 7: Dalen - Fevoll",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2011080508015",
+  "area": "Luster",
+  "author": "Lars E. Øyane og Terje Mikael Hasle Joranger",
+  "about": "Foreløpig er bare de to gårdene i tittelen registrert her, fordi boken krever tilgang hos nb.no.",
+  "yearReleased": 2007,
+  "restricted": true,
+  "farms": [
+    {
+      "name": "Dalen"
+    },
+    {
+      "name": "Fevoll"
+    }
+  ]
+}

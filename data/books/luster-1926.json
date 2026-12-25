@@ -1,0 +1,377 @@
+{
+  "id": "luster-1926",
+  "title": "Luster: Bygd og ætter",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2013062608035",
+  "area": "Luster",
+  "author": "Jon Laberg",
+  "about": "Dekker den gamle kommunen Luster. Bygdehistorie til s. 178, deretter gårdene i Fortun, Dale, Nes og Gaupne sokner, og handelsplasser fra s. 686. Bruksnumrene i boken er forfatterens egne, og ikke de samme som i matrikkelen.",
+  "yearReleased": 1926,
+  "coverageFrom": 1600,
+  "coverageTo": 1926,
+  "coverageNote": "omtrentlig",
+  "indexPage": 7,
+  "pageOffset": 5,
+  "farms": [
+    {
+      "name": "Ormelid",
+      "pageNumber": 181
+    },
+    {
+      "name": "Øyane",
+      "pageNumber": 184
+    },
+    {
+      "name": "Bjørk",
+      "pageNumber": 188
+    },
+    {
+      "name": "Svensøy",
+      "pageNumber": 195
+    },
+    {
+      "name": "Holmestad",
+      "pageNumber": 200
+    },
+    {
+      "name": "Steig",
+      "pageNumber": 202
+    },
+    {
+      "name": "Ytri",
+      "pageNumber": 206
+    },
+    {
+      "name": "Skagen",
+      "pageNumber": 214
+    },
+    {
+      "name": "Saude",
+      "about": "i Fortun",
+      "pageNumber": 220
+    },
+    {
+      "name": "Optun",
+      "pageNumber": 223
+    },
+    {
+      "name": "Berge",
+      "about": "i Fortun",
+      "pageNumber": 229
+    },
+    {
+      "name": "Fortun",
+      "pageNumber": 239
+    },
+    {
+      "name": "Dregni",
+      "pageNumber": 254
+    },
+    {
+      "name": "Fuglestig",
+      "pageNumber": 260
+    },
+    {
+      "name": "Furaasen",
+      "pageNumber": 263
+    },
+    {
+      "name": "Eide",
+      "pageNumber": 265
+    },
+    {
+      "name": "Hjerseggi",
+      "pageNumber": 270
+    },
+    {
+      "name": "Bolstad",
+      "pageNumber": 273
+    },
+    {
+      "name": "Heltne",
+      "about": "i Fortun",
+      "pageNumber": 299
+    },
+    {
+      "name": "Rebni",
+      "pageNumber": 303
+    },
+    {
+      "name": "Skaari",
+      "pageNumber": 308
+    },
+    {
+      "name": "Moen",
+      "pageNumber": 310
+    },
+    {
+      "name": "Mørkri",
+      "pageNumber": 312
+    },
+    {
+      "name": "Hauge",
+      "pageNumber": 318
+    },
+    {
+      "name": "Fjøsne",
+      "pageNumber": 330
+    },
+    {
+      "name": "Ottum",
+      "pageNumber": 340
+    },
+    {
+      "name": "Kvaalsviki",
+      "pageNumber": 353
+    },
+    {
+      "name": "Kvaale",
+      "pageNumber": 354
+    },
+    {
+      "name": "Berge",
+      "about": "i Dale sokn",
+      "pageNumber": 358
+    },
+    {
+      "name": "Flikki",
+      "pageNumber": 366
+    },
+    {
+      "name": "Kolstad",
+      "pageNumber": 372
+    },
+    {
+      "name": "Kilen",
+      "pageNumber": 375
+    },
+    {
+      "name": "Vigdal",
+      "pageNumber": 379
+    },
+    {
+      "name": "Aasen",
+      "pageNumber": 383
+    },
+    {
+      "name": "Øvre-Skaar",
+      "pageNumber": 385
+    },
+    {
+      "name": "Nedre-Skaar",
+      "pageNumber": 389
+    },
+    {
+      "name": "Bringe",
+      "pageNumber": 393
+    },
+    {
+      "name": "Dalsøyri",
+      "pageNumber": 406
+    },
+    {
+      "name": "Prestgarden",
+      "otherNames": [
+        "Dale"
+      ],
+      "pageNumber": 414
+    },
+    {
+      "name": "Heltne",
+      "about": "i Dale sokn",
+      "pageNumber": 415
+    },
+    {
+      "name": "Aarstun",
+      "otherNames": [
+        "Nygard"
+      ],
+      "pageNumber": 420
+    },
+    {
+      "name": "For",
+      "pageNumber": 423
+    },
+    {
+      "name": "Hæri",
+      "pageNumber": 431
+    },
+    {
+      "name": "Lavoll",
+      "pageNumber": 436
+    },
+    {
+      "name": "Hengestig",
+      "pageNumber": 441
+    },
+    {
+      "name": "Skildeim",
+      "pageNumber": 443
+    },
+    {
+      "name": "Saude",
+      "about": "i Dale sokn",
+      "pageNumber": 449
+    },
+    {
+      "name": "Flahammar",
+      "pageNumber": 461
+    },
+    {
+      "name": "Talla",
+      "pageNumber": 467
+    },
+    {
+      "name": "Havreberg",
+      "pageNumber": 477
+    },
+    {
+      "name": "Sørheim",
+      "pageNumber": 480
+    },
+    {
+      "name": "Leri",
+      "pageNumber": 491
+    },
+    {
+      "name": "Sande",
+      "pageNumber": 502
+    },
+    {
+      "name": "Kjøtnes",
+      "pageNumber": 506
+    },
+    {
+      "name": "Alme",
+      "pageNumber": 508
+    },
+    {
+      "name": "Øygarden",
+      "pageNumber": 511
+    },
+    {
+      "name": "Bergheim",
+      "pageNumber": 514
+    },
+    {
+      "name": "Feigum",
+      "pageNumber": 518
+    },
+    {
+      "name": "Feigum-sagi",
+      "pageNumber": 523
+    },
+    {
+      "name": "Hagenes",
+      "pageNumber": 525
+    },
+    {
+      "name": "Stokkenes",
+      "pageNumber": 530
+    },
+    {
+      "name": "Laaven",
+      "pageNumber": 533
+    },
+    {
+      "name": "Lingjerde",
+      "pageNumber": 535
+    },
+    {
+      "name": "Kroken",
+      "pageNumber": 540
+    },
+    {
+      "name": "Uri",
+      "pageNumber": 548
+    },
+    {
+      "name": "Høyeim",
+      "pageNumber": 550
+    },
+    {
+      "name": "Høyeimsviki",
+      "pageNumber": 553
+    },
+    {
+      "name": "Nes",
+      "pageNumber": 559
+    },
+    {
+      "name": "Raaum",
+      "pageNumber": 573
+    },
+    {
+      "name": "Belgen",
+      "pageNumber": 582
+    },
+    {
+      "name": "Aabyrge",
+      "pageNumber": 584
+    },
+    {
+      "name": "Sandvik",
+      "pageNumber": 589
+    },
+    {
+      "name": "Valle",
+      "pageNumber": 604
+    },
+    {
+      "name": "Tandlaa",
+      "pageNumber": 607
+    },
+    {
+      "name": "Svangstun",
+      "pageNumber": 612
+    },
+    {
+      "name": "Vetle-Svangstun",
+      "pageNumber": 617
+    },
+    {
+      "name": "Prestgarden",
+      "about": "i Gaupne",
+      "pageNumber": 618
+    },
+    {
+      "name": "Flattun",
+      "pageNumber": 623
+    },
+    {
+      "name": "Øvrebø",
+      "pageNumber": 627
+    },
+    {
+      "name": "Bulungberg",
+      "pageNumber": 638
+    },
+    {
+      "name": "Drevdal",
+      "pageNumber": 642
+    },
+    {
+      "name": "Haugen",
+      "pageNumber": 647
+    },
+    {
+      "name": "Rønnei",
+      "pageNumber": 651
+    },
+    {
+      "name": "Kalhagen",
+      "pageNumber": 670
+    },
+    {
+      "name": "Leirmo",
+      "pageNumber": 674
+    },
+    {
+      "name": "Leirdalen",
+      "pageNumber": 678
+    },
+    {
+      "name": "Alsmo",
+      "pageNumber": 683
+    }
+  ]
+}

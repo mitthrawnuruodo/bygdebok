@@ -1,0 +1,109 @@
+{
+  "id": "luster-3",
+  "title": "Gards- og ættesoge for Luster kommune 3: Dale 2 og Nes sokn",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2016062748136",
+  "area": "Luster",
+  "author": "Lars E. Øyane",
+  "about": "Andre del av Dale sokn, og Nes sokn, gårdsnummer 53-72. Hvert kapittel har et kort sammendrag på engelsk. Innholdslisten i boken har feil sidetall for Kroken, Høyeim og Nes. De er rettet her. Kartene står fra s. 881, og fra s. 916 er det en alfabetisk liste over alle gårdene i Luster kommune.",
+  "yearReleased": 1987,
+  "coverageFrom": 1600,
+  "coverageTo": 1987,
+  "coverageNote": "omtrentlig",
+  "indexPage": 916,
+  "pageOffset": 27,
+  "farms": [
+    {
+      "name": "Søvde",
+      "otherNames": [
+        "Saude"
+      ],
+      "pageNumber": 1
+    },
+    {
+      "name": "Fladhammer",
+      "pageNumber": 44
+    },
+    {
+      "name": "Talle",
+      "pageNumber": 124
+    },
+    {
+      "name": "Havreberg",
+      "pageNumber": 217
+    },
+    {
+      "name": "Sørheim",
+      "pageNumber": 233
+    },
+    {
+      "name": "Lerum",
+      "pageNumber": 305
+    },
+    {
+      "name": "Sande",
+      "pageNumber": 364
+    },
+    {
+      "name": "Kjødnes",
+      "pageNumber": 390
+    },
+    {
+      "name": "Alme",
+      "pageNumber": 400
+    },
+    {
+      "name": "Ødegård",
+      "pageNumber": 411
+    },
+    {
+      "name": "Bergheim",
+      "pageNumber": 420
+    },
+    {
+      "name": "Feigum",
+      "pageNumber": 440
+    },
+    {
+      "name": "Hagenes",
+      "pageNumber": 483
+    },
+    {
+      "name": "Stokkenes",
+      "pageNumber": 518
+    },
+    {
+      "name": "Loven",
+      "pageNumber": 536
+    },
+    {
+      "name": "Lingjerde",
+      "pageNumber": 550
+    },
+    {
+      "name": "Kroken",
+      "otherNames": [
+        "Indre Kroken"
+      ],
+      "pageNumber": 594
+    },
+    {
+      "name": "Uren",
+      "otherNames": [
+        "Uri"
+      ],
+      "pageNumber": 659
+    },
+    {
+      "name": "Høyeim",
+      "pageNumber": 668
+    },
+    {
+      "name": "Nes",
+      "pageNumber": 769
+    },
+    {
+      "name": "Luster Statsalmenning",
+      "pageNumber": 875
+    }
+  ]
+}

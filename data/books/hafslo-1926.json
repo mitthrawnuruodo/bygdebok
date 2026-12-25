@@ -1,0 +1,356 @@
+{
+  "id": "hafslo-1926",
+  "title": "Hafslo: Bygd og ætter",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2012092108109",
+  "area": "Luster",
+  "author": "Jon Laberg",
+  "about": "Dekker den gamle kommunen Hafslo. Bygdehistorie til s. 190, og deretter gårdene i Hafslo, Fet, Joranger og Solvorn sokner. Bruksnumrene i boken er forfatterens egne, og ikke de samme som i matrikkelen.",
+  "yearReleased": 1926,
+  "coverageFrom": 1600,
+  "coverageTo": 1926,
+  "coverageNote": "omtrentlig",
+  "indexPage": 7,
+  "pageOffset": 7,
+  "farms": [
+    {
+      "name": "Oklevik",
+      "pageNumber": 193
+    },
+    {
+      "name": "Yngsdalen",
+      "pageNumber": 195
+    },
+    {
+      "name": "Kjerringnes",
+      "pageNumber": 198
+    },
+    {
+      "name": "Neset",
+      "pageNumber": 200
+    },
+    {
+      "name": "Heggestad",
+      "pageNumber": 203
+    },
+    {
+      "name": "Hilleren",
+      "pageNumber": 212
+    },
+    {
+      "name": "Nes",
+      "pageNumber": 216
+    },
+    {
+      "name": "Kvam",
+      "pageNumber": 219
+    },
+    {
+      "name": "Ugulsvik",
+      "pageNumber": 227
+    },
+    {
+      "name": "Nedre Kvam",
+      "pageNumber": 229
+    },
+    {
+      "name": "Baasaaker",
+      "pageNumber": 237
+    },
+    {
+      "name": "Skjerve",
+      "pageNumber": 240
+    },
+    {
+      "name": "Venjum",
+      "pageNumber": 246
+    },
+    {
+      "name": "Alme",
+      "pageNumber": 258
+    },
+    {
+      "name": "Lomheim",
+      "pageNumber": 267
+    },
+    {
+      "name": "Holsete",
+      "pageNumber": 276
+    },
+    {
+      "name": "La",
+      "pageNumber": 279
+    },
+    {
+      "name": "Kalhagen",
+      "pageNumber": 288
+    },
+    {
+      "name": "Tang",
+      "pageNumber": 290
+    },
+    {
+      "name": "Mo",
+      "pageNumber": 294
+    },
+    {
+      "name": "Beim",
+      "pageNumber": 300
+    },
+    {
+      "name": "Sætre",
+      "pageNumber": 307
+    },
+    {
+      "name": "Hauge",
+      "pageNumber": 309
+    },
+    {
+      "name": "Solvi",
+      "pageNumber": 312
+    },
+    {
+      "name": "Sterri",
+      "pageNumber": 326
+    },
+    {
+      "name": "Hillestad",
+      "pageNumber": 332
+    },
+    {
+      "name": "Kjos",
+      "pageNumber": 348
+    },
+    {
+      "name": "Hjøsvang",
+      "pageNumber": 354
+    },
+    {
+      "name": "Fet",
+      "pageNumber": 357
+    },
+    {
+      "name": "Lunde",
+      "pageNumber": 366
+    },
+    {
+      "name": "Melheim",
+      "pageNumber": 372
+    },
+    {
+      "name": "Dalane",
+      "pageNumber": 384
+    },
+    {
+      "name": "Sønnesyn",
+      "pageNumber": 384
+    },
+    {
+      "name": "Ugulen",
+      "pageNumber": 390
+    },
+    {
+      "name": "Veum",
+      "pageNumber": 395
+    },
+    {
+      "name": "Falkegjerde",
+      "pageNumber": 400
+    },
+    {
+      "name": "Alsteigen",
+      "pageNumber": 403
+    },
+    {
+      "name": "Flaaten",
+      "pageNumber": 404
+    },
+    {
+      "name": "Morken",
+      "pageNumber": 406
+    },
+    {
+      "name": "Øvrelid",
+      "pageNumber": 410
+    },
+    {
+      "name": "Lid",
+      "otherNames": [
+        "Nedrelid"
+      ],
+      "pageNumber": 413
+    },
+    {
+      "name": "Ellingsete",
+      "pageNumber": 416
+    },
+    {
+      "name": "Opheimshaugen",
+      "pageNumber": 416
+    },
+    {
+      "name": "Baten",
+      "pageNumber": 420
+    },
+    {
+      "name": "Eikjaberg",
+      "pageNumber": 428
+    },
+    {
+      "name": "Indre La",
+      "pageNumber": 431
+    },
+    {
+      "name": "Nedre Joranger",
+      "pageNumber": 433
+    },
+    {
+      "name": "Øvre Jørongo",
+      "pageNumber": 449
+    },
+    {
+      "name": "Opheim",
+      "pageNumber": 458
+    },
+    {
+      "name": "Tørvi",
+      "pageNumber": 469
+    },
+    {
+      "name": "Høgi",
+      "pageNumber": 472
+    },
+    {
+      "name": "Kjørlog",
+      "pageNumber": 481
+    },
+    {
+      "name": "Sviggum",
+      "pageNumber": 485
+    },
+    {
+      "name": "Marheim",
+      "pageNumber": 492
+    },
+    {
+      "name": "Hundshammar",
+      "pageNumber": 497
+    },
+    {
+      "name": "Dvergsdalen",
+      "pageNumber": 501
+    },
+    {
+      "name": "Molland",
+      "pageNumber": 504
+    },
+    {
+      "name": "Røym",
+      "pageNumber": 510
+    },
+    {
+      "name": "Sie",
+      "pageNumber": 514
+    },
+    {
+      "name": "Øvre Bjørnetun",
+      "otherNames": [
+        "Øygarden"
+      ],
+      "pageNumber": 516
+    },
+    {
+      "name": "Reseland",
+      "pageNumber": 518
+    },
+    {
+      "name": "Lilleskog",
+      "otherNames": [
+        "Vetleskogo"
+      ],
+      "pageNumber": 520
+    },
+    {
+      "name": "Fevoll",
+      "otherNames": [
+        "Faivald"
+      ],
+      "pageNumber": 523
+    },
+    {
+      "name": "Kjeldedal",
+      "otherNames": [
+        "Kjelda"
+      ],
+      "pageNumber": 525
+    },
+    {
+      "name": "Øvrebø",
+      "pageNumber": 527
+    },
+    {
+      "name": "Bjørnetun",
+      "pageNumber": 538
+    },
+    {
+      "name": "Grov",
+      "pageNumber": 543
+    },
+    {
+      "name": "Brekken",
+      "otherNames": [
+        "Brekka"
+      ],
+      "pageNumber": 547
+    },
+    {
+      "name": "Elvetun",
+      "pageNumber": 549
+    },
+    {
+      "name": "Sjøtun",
+      "pageNumber": 553
+    },
+    {
+      "name": "Vollaaker",
+      "otherNames": [
+        "Vaadlaokradn"
+      ],
+      "pageNumber": 560
+    },
+    {
+      "name": "Ytre-Eikjum",
+      "pageNumber": 568
+    },
+    {
+      "name": "Vedviki",
+      "pageNumber": 571
+    },
+    {
+      "name": "Indre-Eikjum",
+      "pageNumber": 575
+    },
+    {
+      "name": "Notedalen",
+      "pageNumber": 581
+    },
+    {
+      "name": "Ytre Kroken",
+      "pageNumber": 584
+    },
+    {
+      "name": "Ornes",
+      "otherNames": [
+        "Odnes"
+      ],
+      "pageNumber": 596
+    },
+    {
+      "name": "Kinsedal",
+      "pageNumber": 616
+    },
+    {
+      "name": "Aasen",
+      "pageNumber": 619
+    }
+  ]
+}

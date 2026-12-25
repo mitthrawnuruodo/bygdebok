@@ -1,0 +1,126 @@
+{
+  "id": "luster-5",
+  "title": "Gards- og ættesoge for Luster kommune 5: Jostedal sokn",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2008020701034",
+  "area": "Luster",
+  "author": "Lars E. Øyane",
+  "about": "Gårdsnummer 186-211. Hvert kapittel har et kort sammendrag på engelsk, og det er en liten norsk-engelsk ordliste på s. XXII. Kartene står fra s. 916, og fra s. 958 er det en alfabetisk liste over alle gårdene i Luster kommune.",
+  "yearReleased": 1994,
+  "coverageFrom": 1600,
+  "coverageTo": 1994,
+  "coverageNote": "omtrentlig",
+  "indexPage": 958,
+  "pageOffset": 33,
+  "farms": [
+    {
+      "name": "Myklemyr",
+      "pageNumber": 1
+    },
+    {
+      "name": "Ormberg",
+      "pageNumber": 82
+    },
+    {
+      "name": "Fossen",
+      "pageNumber": 114
+    },
+    {
+      "name": "Sperle",
+      "pageNumber": 172
+    },
+    {
+      "name": "Åsen",
+      "pageNumber": 208
+    },
+    {
+      "name": "Nedrelid",
+      "pageNumber": 252
+    },
+    {
+      "name": "Bruheim",
+      "pageNumber": 275
+    },
+    {
+      "name": "Jostedal prestegård",
+      "otherNames": [
+        "Breum"
+      ],
+      "pageNumber": 323
+    },
+    {
+      "name": "Bakken",
+      "pageNumber": 371
+    },
+    {
+      "name": "Bjørk",
+      "pageNumber": 420
+    },
+    {
+      "name": "Vamberg",
+      "pageNumber": 458
+    },
+    {
+      "name": "Yttri",
+      "pageNumber": 471
+    },
+    {
+      "name": "Kjervik",
+      "pageNumber": 486
+    },
+    {
+      "name": "Kreken",
+      "otherNames": [
+        "Kjeppe"
+      ],
+      "pageNumber": 517
+    },
+    {
+      "name": "Espe",
+      "pageNumber": 540
+    },
+    {
+      "name": "Elvekrok",
+      "pageNumber": 569
+    },
+    {
+      "name": "Mjelvær",
+      "pageNumber": 592
+    },
+    {
+      "name": "Lien",
+      "pageNumber": 662
+    },
+    {
+      "name": "Nedre Fåberg",
+      "pageNumber": 686
+    },
+    {
+      "name": "Øvre Fåberg",
+      "pageNumber": 717
+    },
+    {
+      "name": "Haugen",
+      "pageNumber": 748
+    },
+    {
+      "name": "Hellegård",
+      "pageNumber": 781
+    },
+    {
+      "name": "Kronen",
+      "pageNumber": 818
+    },
+    {
+      "name": "Snøtun",
+      "pageNumber": 839
+    },
+    {
+      "name": "Grov",
+      "pageNumber": 862
+    },
+    {
+      "name": "Bergset",
+      "pageNumber": 888
+    }
+  ]
+}

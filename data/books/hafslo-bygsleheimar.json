@@ -1,0 +1,84 @@
+{
+  "id": "hafslo-bygsleheimar",
+  "title": "Bygsleheimar i Hafslo",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018101805020",
+  "area": "Luster",
+  "author": "Mons Bathen, for Hafslo Sogelag",
+  "about": "Om husmannsplasser og andre bygslede hjem i den gamle kommunen Hafslo, ordnet etter gårdene og grendene de hørte til. Innholdslisten står bakerst i boken.",
+  "yearReleased": 1975,
+  "coverageFrom": 1750,
+  "coverageTo": 1930,
+  "coverageNote": "omtrentlig",
+  "indexPage": 191,
+  "pageOffset": 1,
+  "farms": [
+    {
+      "name": "Ornes",
+      "pageNumber": 13
+    },
+    {
+      "name": "Kinsedal",
+      "pageNumber": 17
+    },
+    {
+      "name": "Kroken",
+      "pageNumber": 27
+    },
+    {
+      "name": "Indre Eikjo",
+      "pageNumber": 39
+    },
+    {
+      "name": "Ytre Eikjo",
+      "pageNumber": 39
+    },
+    {
+      "name": "Valaker",
+      "pageNumber": 42
+    },
+    {
+      "name": "Sjøtun",
+      "pageNumber": 61
+    },
+    {
+      "name": "Luster Statsalmenning",
+      "pageNumber": 73
+    },
+    {
+      "name": "Elvatun",
+      "pageNumber": 75
+    },
+    {
+      "name": "Bjørnetun",
+      "pageNumber": 76
+    },
+    {
+      "name": "Øvrebø",
+      "pageNumber": 77
+    },
+    {
+      "name": "Indre Hafslo",
+      "pageNumber": 78
+    },
+    {
+      "name": "Hafslo",
+      "pageNumber": 117
+    },
+    {
+      "name": "Moe",
+      "pageNumber": 122
+    },
+    {
+      "name": "Sten-garden",
+      "pageNumber": 148
+    },
+    {
+      "name": "Tang",
+      "pageNumber": 153
+    },
+    {
+      "name": "Veitestrand",
+      "pageNumber": 171
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "id": "luster-1",
+  "title": "Gards- og ættesoge for Luster kommune 1: Fortun sokn",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2017012529001",
+  "area": "Luster",
+  "author": "Lars E. Øyane",
+  "about": "Hvert kapittel har et kort sammendrag på engelsk, og det er en liten norsk-engelsk ordliste på s. XVII. Kartene står fra s. 824, og fra s. 861 er det en alfabetisk liste over alle gårdene i Luster kommune.",
+  "yearReleased": 1984,
+  "coverageFrom": 1600,
+  "coverageTo": 1984,
+  "coverageNote": "omtrentlig",
+  "indexPage": 861,
+  "pageOffset": 25,
+  "farms": [
+    {
+      "name": "Ormelid",
+      "otherNames": [
+        "Li"
+      ],
+      "pageNumber": 1
+    },
+    {
+      "name": "Øyene",
+      "pageNumber": 19
+    },
+    {
+      "name": "Bjørk",
+      "pageNumber": 33
+    },
+    {
+      "name": "Svensøy",
+      "pageNumber": 67
+    },
+    {
+      "name": "Holmestad",
+      "pageNumber": 100
+    },
+    {
+      "name": "Steig",
+      "pageNumber": 126
+    },
+    {
+      "name": "Eidsøy",
+      "pageNumber": 140
+    },
+    {
+      "name": "Yttri",
+      "pageNumber": 141
+    },
+    {
+      "name": "Skagen",
+      "pageNumber": 181
+    },
+    {
+      "name": "Søvde",
+      "pageNumber": 216
+    },
+    {
+      "name": "Optun",
+      "pageNumber": 230
+    },
+    {
+      "name": "Berge",
+      "pageNumber": 244
+    },
+    {
+      "name": "Fortun",
+      "pageNumber": 274
+    },
+    {
+      "name": "Drægni",
+      "pageNumber": 364
+    },
+    {
+      "name": "Fuglesteg",
+      "pageNumber": 398
+    },
+    {
+      "name": "Furåsen",
+      "pageNumber": 411
+    },
+    {
+      "name": "Eide",
+      "pageNumber": 418
+    },
+    {
+      "name": "Gjerseggi",
+      "pageNumber": 482
+    },
+    {
+      "name": "Skjolden",
+      "pageNumber": 492
+    },
+    {
+      "name": "Bolstad",
+      "pageNumber": 503
+    },
+    {
+      "name": "Heltne",
+      "pageNumber": 676
+    },
+    {
+      "name": "Rebni",
+      "pageNumber": 697
+    },
+    {
+      "name": "Skåri",
+      "pageNumber": 709
+    },
+    {
+      "name": "Moen",
+      "pageNumber": 717
+    },
+    {
+      "name": "Mørkrid",
+      "pageNumber": 729
+    },
+    {
+      "name": "Hauge",
+      "pageNumber": 764
+    }
+  ]
+}

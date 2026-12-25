@@ -1,0 +1,15 @@
+{
+  "id": "luster-8",
+  "title": "Gards- og ættesoge for Luster kommune 8: Veitastrond",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2015052748020",
+  "area": "Luster",
+  "author": "Terje Mikael Hasle Joranger og Lars E. Øyane",
+  "about": "Foreløpig er bare Veitastrond registrert her, og ikke de enkelte gårdene, fordi boken krever tilgang hos nb.no.",
+  "yearReleased": 2008,
+  "restricted": true,
+  "farms": [
+    {
+      "name": "Veitastrond"
+    }
+  ]
+}

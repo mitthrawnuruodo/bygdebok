@@ -1,0 +1,122 @@
+{
+  "id": "luster-2",
+  "title": "Gards- og ættesoge for Luster kommune 2: Dale 1 sokn",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2016042908115",
+  "area": "Luster",
+  "author": "Lars E. Øyane",
+  "about": "Første del av Dale sokn, gårdsnummer 27-52. Nr. 36, Vigdal, står i bind 4. Hvert kapittel har et kort sammendrag på engelsk. Kartene står fra s. 858, og fra s. 881 er det en alfabetisk liste over alle gårdene i Luster kommune.",
+  "yearReleased": 1986,
+  "coverageFrom": 1600,
+  "coverageTo": 1986,
+  "coverageNote": "omtrentlig",
+  "indexPage": 881,
+  "pageOffset": 25,
+  "farms": [
+    {
+      "name": "Fjøsne",
+      "pageNumber": 1
+    },
+    {
+      "name": "Ottum",
+      "pageNumber": 38
+    },
+    {
+      "name": "Kvalsvik",
+      "pageNumber": 90
+    },
+    {
+      "name": "Kvale",
+      "pageNumber": 102
+    },
+    {
+      "name": "Berge",
+      "pageNumber": 165
+    },
+    {
+      "name": "Flikki",
+      "pageNumber": 205
+    },
+    {
+      "name": "Kolstad",
+      "pageNumber": 229
+    },
+    {
+      "name": "Sage",
+      "pageNumber": 241
+    },
+    {
+      "name": "Kilen",
+      "pageNumber": 245
+    },
+    {
+      "name": "Åsen",
+      "pageNumber": 272
+    },
+    {
+      "name": "Dalen",
+      "pageNumber": 291
+    },
+    {
+      "name": "Åsmyrane",
+      "pageNumber": 295
+    },
+    {
+      "name": "Kyrkjeteigen",
+      "pageNumber": 298
+    },
+    {
+      "name": "Skår",
+      "pageNumber": 299
+    },
+    {
+      "name": "Bringe",
+      "pageNumber": 329
+    },
+    {
+      "name": "Dalsøren",
+      "pageNumber": 386
+    },
+    {
+      "name": "Dale",
+      "otherNames": [
+        "Luster Prestegard"
+      ],
+      "pageNumber": 467
+    },
+    {
+      "name": "Heltne",
+      "pageNumber": 551
+    },
+    {
+      "name": "Nygård",
+      "pageNumber": 603
+    },
+    {
+      "name": "Døsen",
+      "pageNumber": 631
+    },
+    {
+      "name": "Fuhr",
+      "pageNumber": 649
+    },
+    {
+      "name": "Hærum",
+      "otherNames": [
+        "Hæri"
+      ],
+      "pageNumber": 721
+    },
+    {
+      "name": "Lavoll",
+      "pageNumber": 757
+    },
+    {
+      "name": "Hengesteg",
+      "pageNumber": 783
+    },
+    {
+      "name": "Skildeim",
+      "pageNumber": 807
+    }
+  ]
+}
