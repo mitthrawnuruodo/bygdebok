@@ -1,0 +1,161 @@
+{
+  "id": "bomlo-2",
+  "title": "Bømlo bygdebok 2: Gards- og ættesoge for Bremnes sokn",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2012040408000",
+  "area": "Bømlo",
+  "author": "Simon Steinsbø",
+  "about": "Dekker gårdsnummer 108-142 i Bremnes sokn. Rettelser til bind 1 og 2 står fra s. 588.",
+  "yearReleased": 1973,
+  "coverageFrom": 1600,
+  "coverageTo": 1973,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 11,
+  "farms": [
+    {
+      "name": "Stavland",
+      "pageNumber": 1
+    },
+    {
+      "name": "Svortland",
+      "pageNumber": 19
+    },
+    {
+      "name": "Alvsvåg",
+      "pageNumber": 72
+    },
+    {
+      "name": "Nordre Meland",
+      "pageNumber": 110
+    },
+    {
+      "name": "Søre Meland",
+      "pageNumber": 136
+    },
+    {
+      "name": "Fylkesnes",
+      "pageNumber": 157
+    },
+    {
+      "name": "Gilje",
+      "pageNumber": 185
+    },
+    {
+      "name": "Ådnanes",
+      "pageNumber": 209
+    },
+    {
+      "name": "Setre",
+      "pageNumber": 228
+    },
+    {
+      "name": "Tormodsetre",
+      "pageNumber": 240
+    },
+    {
+      "name": "Ersland",
+      "pageNumber": 251
+    },
+    {
+      "name": "Stautland",
+      "pageNumber": 268
+    },
+    {
+      "name": "Lindøy",
+      "pageNumber": 280
+    },
+    {
+      "name": "Ytre Sakseid",
+      "pageNumber": 287
+    },
+    {
+      "name": "Kuleseid",
+      "pageNumber": 298
+    },
+    {
+      "name": "Våge",
+      "pageNumber": 316
+    },
+    {
+      "name": "Steinsvåg",
+      "pageNumber": 338
+    },
+    {
+      "name": "Vornes",
+      "pageNumber": 358
+    },
+    {
+      "name": "Selvåg",
+      "pageNumber": 378
+    },
+    {
+      "name": "Helvik",
+      "pageNumber": 381
+    },
+    {
+      "name": "Nedre Tverrborgvik",
+      "pageNumber": 387
+    },
+    {
+      "name": "Øvre Tverrborgvik",
+      "pageNumber": 398
+    },
+    {
+      "name": "Hiskholmen",
+      "pageNumber": 406
+    },
+    {
+      "name": "Hiskjo",
+      "pageNumber": 416
+    },
+    {
+      "name": "Geitung",
+      "pageNumber": 441
+    },
+    {
+      "name": "Nordre Løklingholmen",
+      "pageNumber": 462
+    },
+    {
+      "name": "Søre Løklingholmen",
+      "pageNumber": 466
+    },
+    {
+      "name": "Uren",
+      "pageNumber": 470
+    },
+    {
+      "name": "Løkling",
+      "pageNumber": 482
+    },
+    {
+      "name": "Norenes",
+      "otherNames": [
+        "Nordre Nese"
+      ],
+      "pageNumber": 513
+    },
+    {
+      "name": "Søre Sele",
+      "pageNumber": 523
+    },
+    {
+      "name": "Sørenes",
+      "otherNames": [
+        "Søre Nese"
+      ],
+      "pageNumber": 542
+    },
+    {
+      "name": "Stokkvik",
+      "pageNumber": 553
+    },
+    {
+      "name": "Grutle",
+      "pageNumber": 564
+    },
+    {
+      "name": "Hope",
+      "pageNumber": 580
+    }
+  ]
+}

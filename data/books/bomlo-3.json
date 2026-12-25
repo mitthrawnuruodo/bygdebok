@@ -1,0 +1,103 @@
+{
+  "id": "bomlo-3",
+  "title": "Bømlo bygdebok 3: Gards- og ættesoge for Bømlo sokn",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2012041608196",
+  "area": "Bømlo",
+  "author": "Kari Shetelig Hovland",
+  "about": "Dekker gårdsnummer 41-62 i Bømlo sokn. Tillegg og rettelser står fra s. 509, og et kart bakerst i boken.",
+  "yearReleased": 1972,
+  "coverageFrom": 1600,
+  "coverageTo": 1972,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 11,
+  "farms": [
+    {
+      "name": "Husa",
+      "pageNumber": 1
+    },
+    {
+      "name": "Holme",
+      "pageNumber": 15
+    },
+    {
+      "name": "Tjong",
+      "pageNumber": 47
+    },
+    {
+      "name": "Vika",
+      "pageNumber": 61
+    },
+    {
+      "name": "Skipavik",
+      "pageNumber": 83
+    },
+    {
+      "name": "Espevær",
+      "pageNumber": 91
+    },
+    {
+      "name": "Vestvik",
+      "pageNumber": 158
+    },
+    {
+      "name": "Kalavåg",
+      "pageNumber": 176
+    },
+    {
+      "name": "Løning",
+      "pageNumber": 210
+    },
+    {
+      "name": "Bømlahamn",
+      "pageNumber": 241
+    },
+    {
+      "name": "Løningsneset",
+      "pageNumber": 254
+    },
+    {
+      "name": "Luten",
+      "pageNumber": 259
+    },
+    {
+      "name": "Indre Hovland",
+      "pageNumber": 271
+    },
+    {
+      "name": "Midtre Hovland",
+      "pageNumber": 289
+    },
+    {
+      "name": "Voll",
+      "pageNumber": 316
+    },
+    {
+      "name": "Vespestad",
+      "pageNumber": 333
+    },
+    {
+      "name": "Eide",
+      "pageNumber": 373
+    },
+    {
+      "name": "Hillestveit",
+      "pageNumber": 410
+    },
+    {
+      "name": "Vorland",
+      "pageNumber": 423
+    },
+    {
+      "name": "Andal",
+      "pageNumber": 471
+    },
+    {
+      "name": "Berge",
+      "pageNumber": 485
+    },
+    {
+      "name": "Hjartnes",
+      "pageNumber": 502
+    }
+  ]
+}

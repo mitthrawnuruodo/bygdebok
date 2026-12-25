@@ -1,0 +1,181 @@
+{
+  "id": "bomlo-4",
+  "title": "Bømlo bygdebok 4: Gards- og ættesoge for Moster sokn",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018012329002",
+  "area": "Bømlo",
+  "author": "Simon Steinsbø",
+  "about": "Dekker gårdsnummer 1-40 i Moster sokn, og går fram til utgangen av 1975.",
+  "yearReleased": 1981,
+  "coverageFrom": 1600,
+  "coverageTo": 1975,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 11,
+  "farms": [
+    {
+      "name": "Straumøy",
+      "pageNumber": 1
+    },
+    {
+      "name": "Børøy",
+      "pageNumber": 8
+    },
+    {
+      "name": "Bjørnevik",
+      "pageNumber": 41
+    },
+    {
+      "name": "Hidle",
+      "pageNumber": 50
+    },
+    {
+      "name": "Indre Sakseid",
+      "pageNumber": 79
+    },
+    {
+      "name": "Finnås prestegard",
+      "pageNumber": 95
+    },
+    {
+      "name": "Oldereid",
+      "pageNumber": 128
+    },
+    {
+      "name": "Ytre Håvik",
+      "pageNumber": 138
+    },
+    {
+      "name": "Indre Håvik",
+      "pageNumber": 159
+    },
+    {
+      "name": "Anglevik",
+      "pageNumber": 190
+    },
+    {
+      "name": "Eikeland",
+      "pageNumber": 198
+    },
+    {
+      "name": "Espeland",
+      "pageNumber": 232
+    },
+    {
+      "name": "Totland",
+      "pageNumber": 239
+    },
+    {
+      "name": "Øvre Grindheim",
+      "pageNumber": 285
+    },
+    {
+      "name": "Nedre Grindheim",
+      "pageNumber": 325
+    },
+    {
+      "name": "Nedre Skimmeland",
+      "pageNumber": 348
+    },
+    {
+      "name": "Øvre Skimmeland",
+      "pageNumber": 370
+    },
+    {
+      "name": "Notland",
+      "pageNumber": 389
+    },
+    {
+      "name": "Grønås",
+      "pageNumber": 416
+    },
+    {
+      "name": "Teigland",
+      "pageNumber": 444
+    },
+    {
+      "name": "Vestre Mosterhamn",
+      "pageNumber": 474
+    },
+    {
+      "name": "Austre Mosterhamn",
+      "pageNumber": 494
+    },
+    {
+      "name": "Otterøy",
+      "pageNumber": 507
+    },
+    {
+      "name": "Spissøyhamn",
+      "otherNames": [
+        "Spissøens kremmerleie"
+      ],
+      "pageNumber": 524
+    },
+    {
+      "name": "Øvre Spissøy",
+      "pageNumber": 532
+    },
+    {
+      "name": "Nedre Spissøy",
+      "pageNumber": 548
+    },
+    {
+      "name": "Indre Røyksund",
+      "pageNumber": 563
+    },
+    {
+      "name": "Ytre Røyksund",
+      "pageNumber": 572
+    },
+    {
+      "name": "Vestre Stokka",
+      "pageNumber": 584
+    },
+    {
+      "name": "Siggjarvåg",
+      "pageNumber": 594
+    },
+    {
+      "name": "Kirketeigen",
+      "pageNumber": 604
+    },
+    {
+      "name": "Indre Sætre",
+      "pageNumber": 605
+    },
+    {
+      "name": "Ørevik",
+      "pageNumber": 616
+    },
+    {
+      "name": "Øvre Foldrøyholmen",
+      "pageNumber": 626
+    },
+    {
+      "name": "Øvre Follerøy",
+      "pageNumber": 634
+    },
+    {
+      "name": "Under-Flatnes",
+      "otherNames": [
+        "Foldrøyhamn"
+      ],
+      "pageNumber": 653
+    },
+    {
+      "name": "Esparøy",
+      "pageNumber": 668
+    },
+    {
+      "name": "Juskevik",
+      "pageNumber": 671
+    },
+    {
+      "name": "Tangene",
+      "pageNumber": 674
+    },
+    {
+      "name": "Sølvrusten",
+      "pageNumber": 677
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "id": "bomlo-1",
+  "title": "Bømlo bygdebok 1: Gards- og ættesoge for Bremnes sokn",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2012041208088",
+  "area": "Bømlo",
+  "author": "Simon Steinsbø",
+  "about": "Dekker gårdsnummer 63-107 i Bremnes sokn. Rettelser står i bind 2, s. 588.",
+  "yearReleased": 1973,
+  "coverageFrom": 1600,
+  "coverageTo": 1973,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 11,
+  "farms": [
+    {
+      "name": "Erevik",
+      "pageNumber": 1
+    },
+    {
+      "name": "Kruneneset",
+      "pageNumber": 13
+    },
+    {
+      "name": "Ånderå",
+      "pageNumber": 18
+    },
+    {
+      "name": "Klubbeplasset",
+      "pageNumber": 24
+    },
+    {
+      "name": "Pollen",
+      "pageNumber": 32
+    },
+    {
+      "name": "Skålevik",
+      "pageNumber": 37
+    },
+    {
+      "name": "Monseplasset",
+      "pageNumber": 43
+    },
+    {
+      "name": "Utslåttøy",
+      "pageNumber": 47
+    },
+    {
+      "name": "Skinnhueneset",
+      "pageNumber": 52
+    },
+    {
+      "name": "Seiavågen",
+      "pageNumber": 59
+    },
+    {
+      "name": "Kloven",
+      "pageNumber": 64
+    },
+    {
+      "name": "Katla",
+      "pageNumber": 71
+    },
+    {
+      "name": "Helgeplasset",
+      "pageNumber": 80
+    },
+    {
+      "name": "Rolvsnes",
+      "pageNumber": 84
+    },
+    {
+      "name": "Røyrøy",
+      "pageNumber": 104
+    },
+    {
+      "name": "Brakadalen",
+      "pageNumber": 107
+    },
+    {
+      "name": "Gjøsætre",
+      "pageNumber": 111
+    },
+    {
+      "name": "Klubben",
+      "pageNumber": 125
+    },
+    {
+      "name": "Stangervåg",
+      "pageNumber": 133
+    },
+    {
+      "name": "Langholmen",
+      "pageNumber": 140
+    },
+    {
+      "name": "Rubbestadneset",
+      "pageNumber": 145
+    },
+    {
+      "name": "Mækjebakken",
+      "pageNumber": 182
+    },
+    {
+      "name": "Ekornsæter",
+      "pageNumber": 204
+    },
+    {
+      "name": "Innvær",
+      "pageNumber": 211
+    },
+    {
+      "name": "Rubbestad",
+      "pageNumber": 229
+    },
+    {
+      "name": "Nordre Sele",
+      "pageNumber": 247
+    },
+    {
+      "name": "Hollund",
+      "pageNumber": 264
+    },
+    {
+      "name": "Særstein",
+      "pageNumber": 289
+    },
+    {
+      "name": "Urang",
+      "pageNumber": 302
+    },
+    {
+      "name": "Laurhammar",
+      "pageNumber": 334
+    },
+    {
+      "name": "Steinsbø",
+      "pageNumber": 351
+    },
+    {
+      "name": "Gåsland",
+      "pageNumber": 371
+    },
+    {
+      "name": "Nordre Habbastad",
+      "pageNumber": 407
+    },
+    {
+      "name": "Søre Habbastad",
+      "pageNumber": 428
+    },
+    {
+      "name": "Sjøvoll",
+      "pageNumber": 439
+    },
+    {
+      "name": "Sæverud",
+      "pageNumber": 459
+    },
+    {
+      "name": "Brekke",
+      "pageNumber": 478
+    },
+    {
+      "name": "Økland",
+      "pageNumber": 494,
+      "parts": [
+        {
+          "label": "Øyjoro",
+          "pageNumber": 498
+        }
+      ]
+    },
+    {
+      "name": "Meling",
+      "pageNumber": 533
+    },
+    {
+      "name": "Øvre Nese",
+      "pageNumber": 567
+    },
+    {
+      "name": "Nedre Nese",
+      "pageNumber": 592
+    },
+    {
+      "name": "Nordtun",
+      "pageNumber": 615
+    },
+    {
+      "name": "Mehus",
+      "pageNumber": 631
+    },
+    {
+      "name": "Sønstabø",
+      "pageNumber": 640
+    },
+    {
+      "name": "Hallaråker",
+      "pageNumber": 665
+    }
+  ]
+}

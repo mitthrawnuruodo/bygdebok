@@ -814,7 +814,8 @@
     ],
     [
       "Børøen",
-      "Børøy"
+      "Børøy",
+      "Bærøy"
     ],
     [
       "Hovde",
@@ -1679,7 +1680,8 @@
     ],
     [
       "Kirketeig",
-      "Kyrkjeteigen"
+      "Kyrkjeteigen",
+      "Kirketeigen"
     ],
     [
       "Ulvøy",
@@ -2109,7 +2111,8 @@
     ],
     [
       "Hjartnes",
-      "Hjartenes"
+      "Hjartenes",
+      "Hjertnes"
     ],
     [
       "Kupa",
@@ -2143,6 +2146,61 @@
     [
       "Raustad",
       "Raudstad"
+    ],
+    [
+      "Urang",
+      "Urong"
+    ],
+    [
+      "Erevik",
+      "Ærevik"
+    ],
+    [
+      "Tormodsætre",
+      "Tormodsetre"
+    ],
+    [
+      "Stavland",
+      "Staveland"
+    ],
+    [
+      "Sørenes",
+      "Søraneset"
+    ],
+    [
+      "Hope",
+      "Hopet"
+    ],
+    [
+      "Lønning",
+      "Løning",
+      "Løyning"
+    ],
+    [
+      "Tangene",
+      "Tangane"
+    ],
+    [
+      "Follerøy",
+      "Folderøy",
+      "Foldrøy"
+    ],
+    [
+      "Foldrøyholmen",
+      "Folderøyholmen",
+      "Follerøyholmen"
+    ],
+    [
+      "Foldrøyhamn",
+      "Folderøyhamn"
+    ],
+    [
+      "Esparøy",
+      "Øsparøy"
+    ],
+    [
+      "Sølvrusten",
+      "Sølvrusto"
     ]
   ]
 }
