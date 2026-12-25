@@ -1,0 +1,939 @@
+{
+  "id": "laerdal-3",
+  "title": "Lærdal bygdebok 3: Heim og ætt. Tønjum og Hauge sokn, Grøto - Hunderi",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2013022238184",
+  "area": "Lærdal",
+  "author": "Alfred Espe og Kåre Hovland",
+  "about": "Oversiktstabellene står på s. 619, og det alfabetiske registeret på s. 647.",
+  "yearReleased": 1994,
+  "coverageFrom": 1600,
+  "coverageTo": 1994,
+  "coverageNote": "omtrentlig",
+  "indexPage": 7,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Grøto",
+      "pageNumber": 17,
+      "parts": [
+        {
+          "label": "Husmannsplassar",
+          "pageNumber": 23
+        },
+        {
+          "label": "Kjodnes",
+          "pageNumber": 23
+        },
+        {
+          "label": "Fossen",
+          "pageNumber": 26
+        },
+        {
+          "label": "Øyane (Grøtøyane)",
+          "pageNumber": 29
+        },
+        {
+          "label": "Tuften",
+          "pageNumber": 31
+        },
+        {
+          "label": "Klanten",
+          "pageNumber": 32
+        },
+        {
+          "label": "Jorven",
+          "pageNumber": 34
+        },
+        {
+          "label": "Geili",
+          "pageNumber": 34
+        },
+        {
+          "label": "Sondo (Sanden)",
+          "pageNumber": 36
+        },
+        {
+          "label": "Nyborg",
+          "pageNumber": 38
+        },
+        {
+          "label": "Attistova",
+          "pageNumber": 41
+        },
+        {
+          "label": "Fossateigen",
+          "pageNumber": 46
+        },
+        {
+          "label": "Frammistova",
+          "pageNumber": 53
+        }
+      ]
+    },
+    {
+      "name": "Skogheim",
+      "pageNumber": 60
+    },
+    {
+      "name": "Mollstad",
+      "pageNumber": 62
+    },
+    {
+      "name": "Lund",
+      "pageNumber": 64
+    },
+    {
+      "name": "Grøttebø",
+      "pageNumber": 66
+    },
+    {
+      "name": "Sandstad",
+      "about": "i Grøttebø",
+      "pageNumber": 68
+    },
+    {
+      "name": "Elvøy",
+      "pageNumber": 70
+    },
+    {
+      "name": "Nordheim",
+      "about": "i Grøttebø",
+      "pageNumber": 72
+    },
+    {
+      "name": "Vestheim",
+      "about": "på Grøtøyane",
+      "pageNumber": 74
+    },
+    {
+      "name": "Voll",
+      "pageNumber": 76,
+      "parts": [
+        {
+          "label": "Husmannsplassar",
+          "pageNumber": 84
+        },
+        {
+          "label": "Haugo (Haugane)",
+          "pageNumber": 85
+        },
+        {
+          "label": "Granden (Brugranden)",
+          "pageNumber": 87
+        },
+        {
+          "label": "Midgota",
+          "pageNumber": 88
+        },
+        {
+          "label": "Hageland",
+          "pageNumber": 88
+        },
+        {
+          "label": "Øyane (Grøtøyane)",
+          "pageNumber": 90
+        },
+        {
+          "label": "Kjodnes",
+          "pageNumber": 91
+        },
+        {
+          "label": "Maristova",
+          "pageNumber": 92
+        },
+        {
+          "label": "Lunde",
+          "pageNumber": 92
+        },
+        {
+          "label": "Uppigarden",
+          "pageNumber": 95
+        },
+        {
+          "label": "Nigarden (Nedre Voll)",
+          "pageNumber": 111
+        }
+      ]
+    },
+    {
+      "name": "Midtvoll",
+      "pageNumber": 106
+    },
+    {
+      "name": "Grøneng",
+      "about": "på Grøtøyane",
+      "pageNumber": 118
+    },
+    {
+      "name": "Lunde",
+      "pageNumber": 120
+    },
+    {
+      "name": "Austvoll",
+      "pageNumber": 123
+    },
+    {
+      "name": "Bruvoll",
+      "pageNumber": 125
+    },
+    {
+      "name": "Haugvoll",
+      "about": "på Haugo",
+      "pageNumber": 127
+    },
+    {
+      "name": "Nyland",
+      "about": "i Grøttebø",
+      "pageNumber": 128
+    },
+    {
+      "name": "Pilstad",
+      "pageNumber": 129
+    },
+    {
+      "name": "Kjodnes",
+      "pageNumber": 130
+    },
+    {
+      "name": "Elvestad",
+      "pageNumber": 132
+    },
+    {
+      "name": "Sunray Lodge",
+      "otherNames": [
+        "Nedre Hjedl"
+      ],
+      "pageNumber": 134
+    },
+    {
+      "name": "Øvrevoll",
+      "otherNames": [
+        "Øvre Vold"
+      ],
+      "pageNumber": 135,
+      "parts": [
+        {
+          "label": "Husmannsplassar",
+          "pageNumber": 144
+        },
+        {
+          "label": "Lunde",
+          "pageNumber": 144
+        },
+        {
+          "label": "Kropp",
+          "pageNumber": 147
+        },
+        {
+          "label": "Halabrekka",
+          "pageNumber": 148
+        },
+        {
+          "label": "Haugen",
+          "pageNumber": 150
+        },
+        {
+          "label": "Hageland",
+          "pageNumber": 151
+        },
+        {
+          "label": "Bakken",
+          "pageNumber": 152
+        },
+        {
+          "label": "Haglandsbakken",
+          "pageNumber": 153
+        },
+        {
+          "label": "Stampen",
+          "pageNumber": 155
+        },
+        {
+          "label": "Kalvegjerdet",
+          "pageNumber": 155
+        },
+        {
+          "label": "Stampen (Nistova)",
+          "pageNumber": 157
+        },
+        {
+          "label": "Grøtøyane",
+          "pageNumber": 158
+        },
+        {
+          "label": "Døleplassen (Årdalsstova)",
+          "pageNumber": 159
+        }
+      ]
+    },
+    {
+      "name": "Grøtøyane",
+      "pageNumber": 160
+    },
+    {
+      "name": "Bruland",
+      "about": "på Grøtøyane",
+      "pageNumber": 162
+    },
+    {
+      "name": "Steinsvoll",
+      "about": "på Lunde",
+      "pageNumber": 164
+    },
+    {
+      "name": "Tynjo",
+      "otherNames": [
+        "Tønjum"
+      ],
+      "pageNumber": 166,
+      "parts": [
+        {
+          "label": "Husmannsplassar",
+          "pageNumber": 172
+        },
+        {
+          "label": "Rutle",
+          "pageNumber": 174
+        },
+        {
+          "label": "Rauno",
+          "pageNumber": 175
+        },
+        {
+          "label": "Haugen (Tore-stova)",
+          "pageNumber": 176
+        },
+        {
+          "label": "Kartane",
+          "pageNumber": 176
+        },
+        {
+          "label": "Kjeringgjelhaugen",
+          "pageNumber": 177
+        },
+        {
+          "label": "Furerhaugen",
+          "pageNumber": 177
+        },
+        {
+          "label": "Hagen (Tynjahagen/Knippehagen)",
+          "pageNumber": 178
+        },
+        {
+          "label": "Lykkja (Lykkjeplassen/Mattiaslykkja)",
+          "pageNumber": 179
+        },
+        {
+          "label": "Uri",
+          "pageNumber": 180
+        },
+        {
+          "label": "Holi",
+          "pageNumber": 181
+        },
+        {
+          "label": "Gjerde",
+          "pageNumber": 183
+        },
+        {
+          "label": "Brusegjerdet",
+          "pageNumber": 183
+        },
+        {
+          "label": "Haugen",
+          "pageNumber": 184
+        },
+        {
+          "label": "Gjertrudgjerdet (Gjertrudgeili)",
+          "pageNumber": 185
+        },
+        {
+          "label": "Geilane",
+          "pageNumber": 185
+        },
+        {
+          "label": "Midgarden",
+          "pageNumber": 189
+        },
+        {
+          "label": "Ingvardsgarden",
+          "pageNumber": 203
+        },
+        {
+          "label": "Frammigarden",
+          "pageNumber": 211
+        },
+        {
+          "label": "Tønjumgarden",
+          "pageNumber": 216
+        },
+        {
+          "label": "Attigarden",
+          "pageNumber": 221
+        }
+      ]
+    },
+    {
+      "name": "Hedleteigen",
+      "pageNumber": 197
+    },
+    {
+      "name": "Tingvoll",
+      "pageNumber": 198
+    },
+    {
+      "name": "Bøastova",
+      "pageNumber": 200
+    },
+    {
+      "name": "Tingheim",
+      "otherNames": [
+        "Buagarden"
+      ],
+      "pageNumber": 227
+    },
+    {
+      "name": "Vollheim",
+      "pageNumber": 229
+    },
+    {
+      "name": "Tingheim",
+      "otherNames": [
+        "Sjersantstova"
+      ],
+      "pageNumber": 231
+    },
+    {
+      "name": "Rutlehaugen",
+      "pageNumber": 234
+    },
+    {
+      "name": "Hagen",
+      "pageNumber": 236
+    },
+    {
+      "name": "Heimtun",
+      "pageNumber": 238
+    },
+    {
+      "name": "Hagen",
+      "otherNames": [
+        "Hagheim"
+      ],
+      "pageNumber": 240
+    },
+    {
+      "name": "Tingstad",
+      "pageNumber": 244
+    },
+    {
+      "name": "Brusgård",
+      "pageNumber": 246
+    },
+    {
+      "name": "Hagheim I",
+      "pageNumber": 248
+    },
+    {
+      "name": "Holehaugen",
+      "otherNames": [
+        "Grønsberg"
+      ],
+      "pageNumber": 250
+    },
+    {
+      "name": "Hagheim II",
+      "pageNumber": 252
+    },
+    {
+      "name": "Solvoll",
+      "pageNumber": 253
+    },
+    {
+      "name": "Huldrehaugen",
+      "pageNumber": 255
+    },
+    {
+      "name": "Haugabakken",
+      "about": "i Hagen",
+      "pageNumber": 257
+    },
+    {
+      "name": "Tinghaugen",
+      "pageNumber": 259
+    },
+    {
+      "name": "Øvregard",
+      "pageNumber": 260,
+      "parts": [
+        {
+          "label": "Bnr. 3",
+          "pageNumber": 266
+        },
+        {
+          "label": "Husmannsplassar",
+          "pageNumber": 269
+        },
+        {
+          "label": "Kanten",
+          "pageNumber": 269
+        },
+        {
+          "label": "Raunegjerdet",
+          "pageNumber": 272
+        }
+      ]
+    },
+    {
+      "name": "Prestegarden",
+      "pageNumber": 274,
+      "parts": [
+        {
+          "label": "Husmannsplassar",
+          "pageNumber": 294
+        },
+        {
+          "label": "Presthaugen (Haugen)",
+          "pageNumber": 294
+        },
+        {
+          "label": "Knuthaugen",
+          "pageNumber": 296
+        },
+        {
+          "label": "Magasinhaugen",
+          "pageNumber": 297
+        }
+      ]
+    },
+    {
+      "name": "Sanden",
+      "about": "på Kanten",
+      "pageNumber": 298
+    },
+    {
+      "name": "Haugen Pelsdyrgard",
+      "pageNumber": 304
+    },
+    {
+      "name": "Vårdal",
+      "about": "på Kanten",
+      "pageNumber": 305
+    },
+    {
+      "name": "Tuninjarmyr",
+      "otherNames": [
+        "Tynjamyri"
+      ],
+      "pageNumber": 306
+    },
+    {
+      "name": "Eri",
+      "about": "samlet omtale av Øvre og Nedre Eri",
+      "pageNumber": 307
+    },
+    {
+      "name": "Øvre Eri",
+      "pageNumber": 310,
+      "parts": [
+        {
+          "label": "Husmannsplassar",
+          "pageNumber": 310
+        },
+        {
+          "label": "Skorpeholene",
+          "pageNumber": 311
+        },
+        {
+          "label": "Håbakken",
+          "pageNumber": 315
+        },
+        {
+          "label": "Odden",
+          "pageNumber": 317
+        },
+        {
+          "label": "Havet",
+          "pageNumber": 319
+        },
+        {
+          "label": "Bjølleholi",
+          "pageNumber": 319
+        },
+        {
+          "label": "Lykkja",
+          "pageNumber": 321
+        },
+        {
+          "label": "Odden (bnr. 1 og 17)",
+          "pageNumber": 322
+        },
+        {
+          "label": "Småhaugane",
+          "pageNumber": 330
+        },
+        {
+          "label": "Bnr. 18 m.fl.",
+          "pageNumber": 336
+        }
+      ]
+    },
+    {
+      "name": "Håbakken",
+      "pageNumber": 334
+    },
+    {
+      "name": "Lerøy",
+      "otherNames": [
+        "Kanargarden"
+      ],
+      "pageNumber": 339
+    },
+    {
+      "name": "Håbakken",
+      "otherNames": [
+        "Øvre Lerøy"
+      ],
+      "pageNumber": 343
+    },
+    {
+      "name": "Steinheim",
+      "pageNumber": 344
+    },
+    {
+      "name": "Lerøy",
+      "pageNumber": 347
+    },
+    {
+      "name": "Vonly",
+      "about": "på Skorpeholene",
+      "pageNumber": 349
+    },
+    {
+      "name": "Lykkja",
+      "about": "på Steinheim",
+      "pageNumber": 350
+    },
+    {
+      "name": "Stakken",
+      "about": "på Steinheim",
+      "pageNumber": 351
+    },
+    {
+      "name": "Nedre Eri",
+      "pageNumber": 352,
+      "parts": [
+        {
+          "label": "Husmannsplassar",
+          "pageNumber": 367
+        },
+        {
+          "label": "Marki (Erismarki)",
+          "pageNumber": 367
+        },
+        {
+          "label": "Skålevollen",
+          "pageNumber": 368
+        },
+        {
+          "label": "Nybø",
+          "pageNumber": 371
+        },
+        {
+          "label": "Erishagen (Havrane)",
+          "pageNumber": 372
+        },
+        {
+          "label": "Pikagjerdet",
+          "pageNumber": 373
+        },
+        {
+          "label": "Erisbakken",
+          "pageNumber": 374
+        },
+        {
+          "label": "Skogen (Gamle Skogen)",
+          "pageNumber": 376
+        },
+        {
+          "label": "Andersgarden",
+          "pageNumber": 378
+        },
+        {
+          "label": "Bnr. 2",
+          "pageNumber": 383
+        },
+        {
+          "label": "Jesagarden",
+          "pageNumber": 387
+        },
+        {
+          "label": "Davegarden",
+          "pageNumber": 390
+        },
+        {
+          "label": "Bnr. 5",
+          "pageNumber": 396
+        },
+        {
+          "label": "Erisgarden",
+          "pageNumber": 414
+        }
+      ]
+    },
+    {
+      "name": "Skogen",
+      "about": "på Nedre Eri",
+      "pageNumber": 403
+    },
+    {
+      "name": "Midtre Eri",
+      "otherNames": [
+        "Storset"
+      ],
+      "pageNumber": 410
+    },
+    {
+      "name": "Heimtun",
+      "about": "på Storset",
+      "pageNumber": 412
+    },
+    {
+      "name": "Fjelltun",
+      "about": "på Nedre Eri",
+      "pageNumber": 422
+    },
+    {
+      "name": "Moldo",
+      "pageNumber": 424,
+      "parts": [
+        {
+          "label": "Husmannsplassar",
+          "pageNumber": 429
+        },
+        {
+          "label": "Mita",
+          "pageNumber": 429
+        },
+        {
+          "label": "Bakken",
+          "pageNumber": 431
+        },
+        {
+          "label": "Bnr. 1",
+          "pageNumber": 434
+        },
+        {
+          "label": "Bnr. 2",
+          "pageNumber": 440
+        }
+      ]
+    },
+    {
+      "name": "Færestad",
+      "pageNumber": 445,
+      "parts": [
+        {
+          "label": "Husmannsplassar",
+          "pageNumber": 451
+        },
+        {
+          "label": "Nedre Krossbakken",
+          "pageNumber": 451
+        },
+        {
+          "label": "Øvre Krossbakken",
+          "pageNumber": 452
+        },
+        {
+          "label": "Spjodnahaugen",
+          "pageNumber": 452
+        }
+      ]
+    },
+    {
+      "name": "Krossbu",
+      "about": "på Færestad",
+      "pageNumber": 454
+    },
+    {
+      "name": "Hauge",
+      "pageNumber": 455,
+      "parts": [
+        {
+          "label": "Husmannsplassar",
+          "pageNumber": 463
+        },
+        {
+          "label": "Haugshagen",
+          "pageNumber": 463
+        },
+        {
+          "label": "Haugsbakken",
+          "pageNumber": 471
+        },
+        {
+          "label": "Guro-Hallvard-gjerdet",
+          "pageNumber": 472
+        },
+        {
+          "label": "Pallane/Ombandsnes",
+          "pageNumber": 473
+        },
+        {
+          "label": "Bnr. 1",
+          "pageNumber": 474
+        },
+        {
+          "label": "Bnr. 2",
+          "pageNumber": 482
+        },
+        {
+          "label": "Bnr. 3",
+          "pageNumber": 492
+        },
+        {
+          "label": "Hauge Lille",
+          "pageNumber": 503
+        },
+        {
+          "label": "Bnr. 9",
+          "pageNumber": 510
+        }
+      ]
+    },
+    {
+      "name": "Haugshagen",
+      "pageNumber": 499
+    },
+    {
+      "name": "Haugsbo",
+      "pageNumber": 501
+    },
+    {
+      "name": "Hagen",
+      "otherNames": [
+        "Haugshagen"
+      ],
+      "pageNumber": 506
+    },
+    {
+      "name": "Haugsbø",
+      "pageNumber": 512
+    },
+    {
+      "name": "Heimtun",
+      "pageNumber": 514
+    },
+    {
+      "name": "Haugebu",
+      "pageNumber": 516
+    },
+    {
+      "name": "Skjær",
+      "pageNumber": 518,
+      "parts": [
+        {
+          "label": "Husmannsplassar",
+          "pageNumber": 522
+        },
+        {
+          "label": "Hagen",
+          "pageNumber": 522
+        },
+        {
+          "label": "Skorpa/Purkegjerdet",
+          "pageNumber": 523
+        },
+        {
+          "label": "Bnr. 1",
+          "pageNumber": 525
+        },
+        {
+          "label": "Bnr. 2",
+          "pageNumber": 533
+        }
+      ]
+    },
+    {
+      "name": "Skjærbu",
+      "pageNumber": 539
+    },
+    {
+      "name": "Stebole",
+      "pageNumber": 541
+    },
+    {
+      "name": "Hunderi",
+      "pageNumber": 546,
+      "parts": [
+        {
+          "label": "Husmannsplassar",
+          "pageNumber": 556
+        },
+        {
+          "label": "Roarsgjerdet",
+          "pageNumber": 557
+        },
+        {
+          "label": "Haghusane",
+          "pageNumber": 559
+        },
+        {
+          "label": "Hagen (Hundershagen)",
+          "pageNumber": 560
+        },
+        {
+          "label": "Lykkjeplassen (Hundershagen)",
+          "pageNumber": 561
+        },
+        {
+          "label": "Gjerdet (Hundershagen)",
+          "pageNumber": 562
+        },
+        {
+          "label": "Skorpa",
+          "pageNumber": 562
+        },
+        {
+          "label": "Attigarden",
+          "pageNumber": 566
+        },
+        {
+          "label": "Pittergarden",
+          "pageNumber": 572
+        },
+        {
+          "label": "Bnr. 5",
+          "pageNumber": 578
+        },
+        {
+          "label": "Bnr. 6",
+          "pageNumber": 581
+        },
+        {
+          "label": "Garvargarden eller Husumlinja",
+          "pageNumber": 586
+        },
+        {
+          "label": "Tomasgarden",
+          "pageNumber": 589
+        },
+        {
+          "label": "Olagarden",
+          "pageNumber": 595
+        }
+      ]
+    },
+    {
+      "name": "Haghusane",
+      "about": "på Hunderi",
+      "pageNumber": 587
+    },
+    {
+      "name": "Nyheim",
+      "about": "i Haghusane",
+      "pageNumber": 602
+    }
+  ]
+}

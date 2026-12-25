@@ -1,0 +1,1023 @@
+{
+  "id": "laerdal-1",
+  "title": "Lærdal bygdebok 1: Heim og ætt. Borgund sokn",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2014080406125",
+  "area": "Lærdal",
+  "author": "Alfred Espe, Ola Gram og Kåre Hovland",
+  "about": "Dekker Borgund, som var egen kommune fra 1864 til 1964. Oversikten over matrikulerte bruk står på s. 739, og det alfabetiske registeret på s. 747.",
+  "yearReleased": 1987,
+  "coverageFrom": 1600,
+  "coverageTo": 1987,
+  "coverageNote": "omtrentlig",
+  "indexPage": 5,
+  "pageOffset": 7,
+  "farms": [
+    {
+      "name": "Sjurhaugen",
+      "pageNumber": 23
+    },
+    {
+      "name": "Nedrehegg",
+      "pageNumber": 27,
+      "parts": [
+        {
+          "label": "Bruknappen",
+          "pageNumber": 35
+        },
+        {
+          "label": "Bruknappen 2 eller Skåri",
+          "pageNumber": 36
+        },
+        {
+          "label": "Helleren",
+          "pageNumber": 37
+        }
+      ]
+    },
+    {
+      "name": "Spangelo",
+      "pageNumber": 41,
+      "parts": [
+        {
+          "label": "Lofthus",
+          "pageNumber": 50
+        }
+      ]
+    },
+    {
+      "name": "Hagen",
+      "pageNumber": 51
+    },
+    {
+      "name": "Haugen",
+      "pageNumber": 57
+    },
+    {
+      "name": "Nedre Kvame",
+      "pageNumber": 63,
+      "parts": [
+        {
+          "label": "Øyni",
+          "pageNumber": 72
+        },
+        {
+          "label": "Storegjerdet",
+          "pageNumber": 75
+        },
+        {
+          "label": "Steine",
+          "pageNumber": 77
+        }
+      ]
+    },
+    {
+      "name": "Øynebu",
+      "pageNumber": 80
+    },
+    {
+      "name": "Åsheim",
+      "pageNumber": 81
+    },
+    {
+      "name": "Sletthagen",
+      "pageNumber": 82
+    },
+    {
+      "name": "Steingjerdet",
+      "pageNumber": 86
+    },
+    {
+      "name": "Huso",
+      "pageNumber": 90,
+      "parts": [
+        {
+          "label": "Hjodlane",
+          "pageNumber": 102
+        },
+        {
+          "label": "Bruvoll",
+          "pageNumber": 104
+        },
+        {
+          "label": "Bustadtomt",
+          "pageNumber": 110
+        }
+      ]
+    },
+    {
+      "name": "Borgund Kraftverk",
+      "about": "bustadtomt",
+      "pageNumber": 109
+    },
+    {
+      "name": "Lamheller",
+      "pageNumber": 112
+    },
+    {
+      "name": "Neshagen",
+      "pageNumber": 116
+    },
+    {
+      "name": "Grimsøyn",
+      "pageNumber": 120
+    },
+    {
+      "name": "Nese",
+      "pageNumber": 124,
+      "parts": [
+        {
+          "label": "Uppigarden",
+          "pageNumber": 129
+        },
+        {
+          "label": "Nigarden",
+          "pageNumber": 134
+        },
+        {
+          "label": "Tråni",
+          "pageNumber": 140
+        },
+        {
+          "label": "Granden (Nigarden)",
+          "pageNumber": 142
+        },
+        {
+          "label": "Nesgjerdet",
+          "pageNumber": 142
+        },
+        {
+          "label": "Træet",
+          "pageNumber": 144
+        },
+        {
+          "label": "Trångjerdet",
+          "pageNumber": 147
+        },
+        {
+          "label": "Granden (Uppigarden)",
+          "pageNumber": 148
+        },
+        {
+          "label": "Nesbakkane",
+          "pageNumber": 149
+        }
+      ]
+    },
+    {
+      "name": "Tråo",
+      "pageNumber": 155
+    },
+    {
+      "name": "Atti-Tråo",
+      "pageNumber": 156
+    },
+    {
+      "name": "Frammi-Tråo",
+      "pageNumber": 160,
+      "parts": [
+        {
+          "label": "Maurehaugen",
+          "pageNumber": 164
+        },
+        {
+          "label": "Bjøberghaugen",
+          "pageNumber": 165
+        },
+        {
+          "label": "Oppheim",
+          "pageNumber": 165
+        }
+      ]
+    },
+    {
+      "name": "Nevlo",
+      "pageNumber": 166,
+      "parts": [
+        {
+          "label": "Grønebakken",
+          "pageNumber": 172
+        }
+      ]
+    },
+    {
+      "name": "Solhaug",
+      "pageNumber": 174
+    },
+    {
+      "name": "Bergheim",
+      "pageNumber": 175
+    },
+    {
+      "name": "Hatleberg",
+      "pageNumber": 178,
+      "parts": [
+        {
+          "label": "Hamrane",
+          "pageNumber": 187
+        },
+        {
+          "label": "Fremsteåkeren",
+          "pageNumber": 188
+        },
+        {
+          "label": "Tjotten",
+          "pageNumber": 188
+        }
+      ]
+    },
+    {
+      "name": "Breivoll",
+      "pageNumber": 191
+    },
+    {
+      "name": "Brustad",
+      "pageNumber": 192
+    },
+    {
+      "name": "Kjørkjevoll",
+      "pageNumber": 193,
+      "parts": [
+        {
+          "label": "Kallevang",
+          "pageNumber": 202
+        },
+        {
+          "label": "Marken",
+          "pageNumber": 205
+        },
+        {
+          "label": "Gjesdalsstova",
+          "pageNumber": 206
+        }
+      ]
+    },
+    {
+      "name": "Kjørkjevollsbakken",
+      "pageNumber": 209
+    },
+    {
+      "name": "Vetlestølen",
+      "pageNumber": 213
+    },
+    {
+      "name": "Liøyni",
+      "pageNumber": 216
+    },
+    {
+      "name": "Li",
+      "pageNumber": 222
+    },
+    {
+      "name": "Silagjerdet",
+      "pageNumber": 229
+    },
+    {
+      "name": "Utsikten",
+      "pageNumber": 230
+    },
+    {
+      "name": "Borgund Kraftverk",
+      "about": "bustadfelt",
+      "pageNumber": 231
+    },
+    {
+      "name": "Loshaugen",
+      "pageNumber": 233
+    },
+    {
+      "name": "Lo",
+      "pageNumber": 236,
+      "parts": [
+        {
+          "label": "Labbetangen",
+          "pageNumber": 244
+        }
+      ]
+    },
+    {
+      "name": "Losøygarden",
+      "pageNumber": 245,
+      "parts": [
+        {
+          "label": "Bustadtomt",
+          "pageNumber": 249
+        }
+      ]
+    },
+    {
+      "name": "Hillestadstrondi",
+      "pageNumber": 250,
+      "parts": [
+        {
+          "label": "Flintesletti",
+          "pageNumber": 262
+        },
+        {
+          "label": "Huset",
+          "pageNumber": 262
+        },
+        {
+          "label": "Hovden",
+          "pageNumber": 263
+        },
+        {
+          "label": "Lyngenbakken",
+          "pageNumber": 263
+        },
+        {
+          "label": "Sevattuftedn",
+          "pageNumber": 263
+        }
+      ]
+    },
+    {
+      "name": "Røsgjerdet",
+      "pageNumber": 265
+    },
+    {
+      "name": "Fjellstad",
+      "pageNumber": 269
+    },
+    {
+      "name": "Hovdheim",
+      "pageNumber": 272
+    },
+    {
+      "name": "Smalateigen",
+      "pageNumber": 274
+    },
+    {
+      "name": "Myrstad",
+      "pageNumber": 275
+    },
+    {
+      "name": "Hillestad",
+      "pageNumber": 277
+    },
+    {
+      "name": "Milgarden",
+      "pageNumber": 280
+    },
+    {
+      "name": "Skogly",
+      "pageNumber": 286
+    },
+    {
+      "name": "Synhaug",
+      "pageNumber": 287
+    },
+    {
+      "name": "Flintegarden",
+      "pageNumber": 288
+    },
+    {
+      "name": "Midtun",
+      "pageNumber": 292
+    },
+    {
+      "name": "Nygard",
+      "pageNumber": 295
+    },
+    {
+      "name": "Liheim",
+      "pageNumber": 301
+    },
+    {
+      "name": "Voldo",
+      "pageNumber": 303,
+      "parts": [
+        {
+          "label": "Frammistova",
+          "pageNumber": 311
+        }
+      ]
+    },
+    {
+      "name": "Horge",
+      "pageNumber": 314,
+      "parts": [
+        {
+          "label": "Hammaren",
+          "pageNumber": 321
+        },
+        {
+          "label": "Brubakken",
+          "pageNumber": 322
+        },
+        {
+          "label": "Røysane",
+          "pageNumber": 324
+        }
+      ]
+    },
+    {
+      "name": "Horgheim",
+      "pageNumber": 327
+    },
+    {
+      "name": "Horgeskulehuset",
+      "pageNumber": 329
+    },
+    {
+      "name": "Dalheim",
+      "pageNumber": 330
+    },
+    {
+      "name": "Hellelo",
+      "pageNumber": 331
+    },
+    {
+      "name": "Nesheim",
+      "pageNumber": 334
+    },
+    {
+      "name": "Plassen",
+      "pageNumber": 336
+    },
+    {
+      "name": "Sletten",
+      "pageNumber": 339
+    },
+    {
+      "name": "Hjelle",
+      "pageNumber": 342
+    },
+    {
+      "name": "Berge",
+      "pageNumber": 344,
+      "parts": [
+        {
+          "label": "Skeidsvollen (Frammi-Plassen)",
+          "pageNumber": 352
+        },
+        {
+          "label": "Bergsuri",
+          "pageNumber": 354
+        },
+        {
+          "label": "Karenstova",
+          "pageNumber": 356
+        },
+        {
+          "label": "Bersbui",
+          "pageNumber": 356
+        }
+      ]
+    },
+    {
+      "name": "Fjellheim",
+      "pageNumber": 357
+    },
+    {
+      "name": "Heggheim",
+      "pageNumber": 360
+    },
+    {
+      "name": "Solvang",
+      "pageNumber": 361
+    },
+    {
+      "name": "Vangstein",
+      "pageNumber": 363
+    },
+    {
+      "name": "Nyheim",
+      "pageNumber": 364
+    },
+    {
+      "name": "Fredheim",
+      "pageNumber": 367
+    },
+    {
+      "name": "Eggjo",
+      "pageNumber": 370
+    },
+    {
+      "name": "Øvre Eggjo",
+      "pageNumber": 374
+    },
+    {
+      "name": "Nedre Eggjo",
+      "pageNumber": 380,
+      "parts": [
+        {
+          "label": "Nigarden",
+          "pageNumber": 387
+        },
+        {
+          "label": "Knuthus",
+          "pageNumber": 390
+        },
+        {
+          "label": "Huset",
+          "pageNumber": 392
+        },
+        {
+          "label": "Liholstova",
+          "pageNumber": 392
+        },
+        {
+          "label": "Kroken",
+          "pageNumber": 393
+        },
+        {
+          "label": "Målane",
+          "pageNumber": 394
+        },
+        {
+          "label": "Kjorrane (Holkehaugen)",
+          "pageNumber": 395
+        },
+        {
+          "label": "Larsgard",
+          "pageNumber": 396
+        },
+        {
+          "label": "Sundet",
+          "pageNumber": 397
+        },
+        {
+          "label": "Eggjestølen",
+          "pageNumber": 400
+        },
+        {
+          "label": "Svingen",
+          "pageNumber": 402
+        }
+      ]
+    },
+    {
+      "name": "Hovland",
+      "pageNumber": 405,
+      "parts": [
+        {
+          "label": "Træet",
+          "pageNumber": 413
+        },
+        {
+          "label": "Bjørkehaugen",
+          "pageNumber": 414
+        }
+      ]
+    },
+    {
+      "name": "Bergsøyni",
+      "pageNumber": 417
+    },
+    {
+      "name": "Øvre Kvame",
+      "pageNumber": 419,
+      "parts": [
+        {
+          "label": "Store Jorven",
+          "pageNumber": 428
+        },
+        {
+          "label": "Vetle Jorven",
+          "pageNumber": 429
+        },
+        {
+          "label": "Haugane",
+          "pageNumber": 429
+        },
+        {
+          "label": "Teigen",
+          "pageNumber": 431
+        },
+        {
+          "label": "Røysi",
+          "pageNumber": 432
+        },
+        {
+          "label": "Gata",
+          "pageNumber": 433
+        },
+        {
+          "label": "Steinarheim",
+          "pageNumber": 435
+        }
+      ]
+    },
+    {
+      "name": "Jorven",
+      "pageNumber": 437
+    },
+    {
+      "name": "Lunden",
+      "pageNumber": 439
+    },
+    {
+      "name": "Tofto",
+      "pageNumber": 441,
+      "parts": [
+        {
+          "label": "Fremre Vettei",
+          "pageNumber": 447
+        },
+        {
+          "label": "Kjorrane",
+          "pageNumber": 448
+        }
+      ]
+    },
+    {
+      "name": "Årheim",
+      "about": "Årheim Agentur",
+      "pageNumber": 450
+    },
+    {
+      "name": "Aarheim",
+      "pageNumber": 453
+    },
+    {
+      "name": "Margretejorven",
+      "pageNumber": 456
+    },
+    {
+      "name": "Nordby",
+      "pageNumber": 458
+    },
+    {
+      "name": "Bruheim",
+      "pageNumber": 459
+    },
+    {
+      "name": "Solby",
+      "pageNumber": 460
+    },
+    {
+      "name": "Karistova",
+      "pageNumber": 461
+    },
+    {
+      "name": "Skogen",
+      "pageNumber": 462
+    },
+    {
+      "name": "Uri",
+      "pageNumber": 463
+    },
+    {
+      "name": "Sprakehaugen",
+      "pageNumber": 465
+    },
+    {
+      "name": "Solstad",
+      "pageNumber": 471
+    },
+    {
+      "name": "Jonasgard",
+      "pageNumber": 472
+    },
+    {
+      "name": "Solum",
+      "pageNumber": 477
+    },
+    {
+      "name": "Vettei",
+      "pageNumber": 480
+    },
+    {
+      "name": "Kjellsrud",
+      "pageNumber": 483
+    },
+    {
+      "name": "Gyttetunet",
+      "pageNumber": 484
+    },
+    {
+      "name": "Olsrud",
+      "pageNumber": 485
+    },
+    {
+      "name": "Tufto",
+      "pageNumber": 489
+    },
+    {
+      "name": "Kronglehaugane",
+      "pageNumber": 494
+    },
+    {
+      "name": "Nordheim",
+      "pageNumber": 498
+    },
+    {
+      "name": "Oddheim",
+      "pageNumber": 499
+    },
+    {
+      "name": "Steinset",
+      "pageNumber": 501
+    },
+    {
+      "name": "Spenning",
+      "pageNumber": 502
+    },
+    {
+      "name": "Heggset",
+      "pageNumber": 504
+    },
+    {
+      "name": "Hegg",
+      "pageNumber": 506,
+      "parts": [
+        {
+          "label": "Dokki",
+          "pageNumber": 517
+        },
+        {
+          "label": "Odden",
+          "pageNumber": 518
+        },
+        {
+          "label": "Heggsuri",
+          "pageNumber": 519
+        },
+        {
+          "label": "Eithus",
+          "pageNumber": 519
+        }
+      ]
+    },
+    {
+      "name": "Låi",
+      "pageNumber": 523,
+      "parts": [
+        {
+          "label": "Sevatgard",
+          "pageNumber": 531
+        },
+        {
+          "label": "Låismarka",
+          "pageNumber": 531
+        }
+      ]
+    },
+    {
+      "name": "Haugen",
+      "pageNumber": 533
+    },
+    {
+      "name": "Trygstad",
+      "pageNumber": 540
+    },
+    {
+      "name": "Smeby",
+      "pageNumber": 542
+    },
+    {
+      "name": "Svalborg",
+      "pageNumber": 544
+    },
+    {
+      "name": "Langteigane",
+      "pageNumber": 545
+    },
+    {
+      "name": "Skårheim",
+      "pageNumber": 548,
+      "parts": [
+        {
+          "label": "Nistova",
+          "pageNumber": 550
+        },
+        {
+          "label": "Uppistova",
+          "pageNumber": 555
+        },
+        {
+          "label": "Leitet",
+          "pageNumber": 559
+        }
+      ]
+    },
+    {
+      "name": "Hodnebrekka",
+      "pageNumber": 562
+    },
+    {
+      "name": "Fosshaug",
+      "pageNumber": 563
+    },
+    {
+      "name": "Fossen",
+      "pageNumber": 564
+    },
+    {
+      "name": "Torstad",
+      "pageNumber": 566
+    },
+    {
+      "name": "Kruhaugen",
+      "pageNumber": 567
+    },
+    {
+      "name": "Høghammar",
+      "pageNumber": 571
+    },
+    {
+      "name": "Ingheim",
+      "pageNumber": 572
+    },
+    {
+      "name": "Haugly",
+      "pageNumber": 574
+    },
+    {
+      "name": "Brøyni",
+      "pageNumber": 575
+    },
+    {
+      "name": "Haugtun",
+      "pageNumber": 581
+    },
+    {
+      "name": "Teigo",
+      "pageNumber": 582
+    },
+    {
+      "name": "Skogly",
+      "pageNumber": 589
+    },
+    {
+      "name": "Fjellvang",
+      "pageNumber": 590
+    },
+    {
+      "name": "Tungeteigen",
+      "pageNumber": 591
+    },
+    {
+      "name": "Solstad",
+      "pageNumber": 593
+    },
+    {
+      "name": "Elvetun",
+      "pageNumber": 594
+    },
+    {
+      "name": "Kvenshagen",
+      "pageNumber": 596,
+      "parts": [
+        {
+          "label": "Frammigarden",
+          "pageNumber": 597
+        },
+        {
+          "label": "Attigarden, Reknes",
+          "pageNumber": 602
+        }
+      ]
+    },
+    {
+      "name": "Fjellborg",
+      "otherNames": [
+        "Grøttebui"
+      ],
+      "pageNumber": 608
+    },
+    {
+      "name": "Vetle Brøyni",
+      "pageNumber": 611
+    },
+    {
+      "name": "Bjøråker",
+      "pageNumber": 616,
+      "parts": [
+        {
+          "label": "Merket",
+          "pageNumber": 623
+        },
+        {
+          "label": "Tråni",
+          "pageNumber": 623
+        },
+        {
+          "label": "Trondgjerdet",
+          "pageNumber": 624
+        },
+        {
+          "label": "Jorven",
+          "pageNumber": 625
+        }
+      ]
+    },
+    {
+      "name": "Eråker",
+      "pageNumber": 627,
+      "parts": [
+        {
+          "label": "Attigarden",
+          "pageNumber": 631
+        },
+        {
+          "label": "Nilsegard",
+          "pageNumber": 639
+        },
+        {
+          "label": "Ågrimgard",
+          "pageNumber": 641
+        },
+        {
+          "label": "Træet",
+          "pageNumber": 644
+        },
+        {
+          "label": "Klakken",
+          "pageNumber": 645
+        },
+        {
+          "label": "Grandaplassen",
+          "pageNumber": 647
+        },
+        {
+          "label": "Runntupp",
+          "pageNumber": 648
+        },
+        {
+          "label": "Tåkeleim",
+          "pageNumber": 649
+        }
+      ]
+    },
+    {
+      "name": "Borlo",
+      "pageNumber": 654,
+      "parts": [
+        {
+          "label": "Attigarden",
+          "pageNumber": 658
+        },
+        {
+          "label": "Frammigarden",
+          "pageNumber": 659
+        }
+      ]
+    },
+    {
+      "name": "Borloshagen",
+      "pageNumber": 668
+    },
+    {
+      "name": "Ulvisbakken",
+      "pageNumber": 672
+    },
+    {
+      "name": "Øyni",
+      "otherNames": [
+        "Gram"
+      ],
+      "pageNumber": 679,
+      "parts": [
+        {
+          "label": "Øynahagen",
+          "pageNumber": 686
+        }
+      ]
+    },
+    {
+      "name": "Holken",
+      "pageNumber": 689
+    },
+    {
+      "name": "Enden",
+      "pageNumber": 694
+    },
+    {
+      "name": "Maristova",
+      "pageNumber": 700,
+      "parts": [
+        {
+          "label": "Skrebakkane",
+          "pageNumber": 712
+        }
+      ]
+    },
+    {
+      "name": "Hansegjerdet",
+      "pageNumber": 715,
+      "parts": [
+        {
+          "label": "Svingen",
+          "pageNumber": 717
+        }
+      ]
+    },
+    {
+      "name": "Solbakken",
+      "pageNumber": 719
+    },
+    {
+      "name": "Høgset",
+      "pageNumber": 720
+    },
+    {
+      "name": "Bergstølen",
+      "pageNumber": 721
+    },
+    {
+      "name": "Breistølen",
+      "pageNumber": 727
+    }
+  ]
+}

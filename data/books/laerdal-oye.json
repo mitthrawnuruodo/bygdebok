@@ -1,0 +1,139 @@
+{
+  "id": "laerdal-oye",
+  "title": "Øyeslekten fra Lærdal: Slektsregister",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2008020400044",
+  "area": "Lærdal",
+  "author": "Ragnar Øye og Dag Jarnøy",
+  "about": "Slektsbok, ordnet etter de 14 barna til Ragnhild og Thomas Øye, med litt om gården Øye. Registeret bakerst er ordnet etter etternavn og gårdsnavn, og viser til numrene i boken og ikke til sidetall.",
+  "yearReleased": 1994,
+  "coverageFrom": 1620,
+  "coverageTo": 1994,
+  "kind": "family",
+  "indexPage": 191,
+  "pageOffset": 5,
+  "sections": [
+    {
+      "name": "Øyeslekten",
+      "pageNumber": 5
+    },
+    {
+      "name": "Raa-slekten i Lærdal",
+      "pageNumber": 33
+    },
+    {
+      "name": "Ragnhild og Thomas Øye",
+      "pageNumber": 55,
+      "parts": [
+        {
+          "label": "Gren 1",
+          "pageNumber": 57
+        },
+        {
+          "label": "Gren 2",
+          "pageNumber": 59
+        },
+        {
+          "label": "Gren 3",
+          "pageNumber": 82
+        },
+        {
+          "label": "Gren 4",
+          "pageNumber": 92
+        },
+        {
+          "label": "Gren 5",
+          "pageNumber": 92
+        },
+        {
+          "label": "Gren 6",
+          "pageNumber": 98
+        },
+        {
+          "label": "Gren 7",
+          "pageNumber": 101
+        },
+        {
+          "label": "Gren 8",
+          "pageNumber": 119
+        },
+        {
+          "label": "Gren 9",
+          "pageNumber": 119
+        },
+        {
+          "label": "Gren 10",
+          "pageNumber": 149
+        },
+        {
+          "label": "Gren 11",
+          "pageNumber": 149
+        },
+        {
+          "label": "Gren 12",
+          "pageNumber": 150
+        },
+        {
+          "label": "Gren 13",
+          "pageNumber": 151
+        },
+        {
+          "label": "Gren 14",
+          "pageNumber": 162
+        }
+      ]
+    },
+    {
+      "name": "Bolette og Ole Tandberg",
+      "pageNumber": 171
+    },
+    {
+      "name": "Familien Lasse Øye (Boe)",
+      "pageNumber": 179
+    },
+    {
+      "name": "Slekten Ørbeck",
+      "pageNumber": 187
+    }
+  ],
+  "farms": [
+    {
+      "name": "Øye",
+      "pageNumber": 11,
+      "parts": [
+        {
+          "label": "Bnr. 2 og 3",
+          "pageNumber": 14
+        },
+        {
+          "label": "Bnr. 4",
+          "pageNumber": 15
+        },
+        {
+          "label": "Øye i 1994",
+          "pageNumber": 52
+        }
+      ]
+    },
+    {
+      "name": "Hansengården",
+      "pageNumber": 41
+    },
+    {
+      "name": "Bergo",
+      "pageNumber": 42
+    },
+    {
+      "name": "Nøisomhet",
+      "pageNumber": 42
+    },
+    {
+      "name": "Øyane",
+      "pageNumber": 42
+    },
+    {
+      "name": "Devegge",
+      "about": "i Nesbyen i Hallingdal",
+      "pageNumber": 163
+    }
+  ]
+}

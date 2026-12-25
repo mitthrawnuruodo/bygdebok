@@ -570,7 +570,8 @@
     ],
     [
       "Skrede",
-      "Skre"
+      "Skre",
+      "Skreda"
     ],
     [
       "Håheim",
@@ -1165,7 +1166,8 @@
     ],
     [
       "Molde",
-      "Molda"
+      "Molda",
+      "Moldo"
     ],
     [
       "Norddal",
@@ -1498,7 +1500,8 @@
     ],
     [
       "Voll",
-      "Vodl"
+      "Vodl",
+      "Vold"
     ],
     [
       "Sandvik",
@@ -1937,7 +1940,10 @@
     ],
     [
       "Byrkjo",
-      "Byrkje"
+      "Byrkje",
+      "Børkjo",
+      "Bjørkum",
+      "Bjørko"
     ],
     [
       "Tvinno",
@@ -2135,7 +2141,8 @@
     ],
     [
       "Røysa",
-      "Røyso"
+      "Røyso",
+      "Røysi"
     ],
     [
       "Einehaug",
@@ -2800,6 +2807,135 @@
     [
       "Bergmål",
       "Bermål"
+    ],
+    [
+      "Kyrkjevoll",
+      "Kjørkjevoll"
+    ],
+    [
+      "Æråker",
+      "Eråker"
+    ],
+    [
+      "Breidstølen",
+      "Breistølen"
+    ],
+    [
+      "Husum",
+      "Huso"
+    ],
+    [
+      "Teige",
+      "Teigo",
+      "Teigum"
+    ],
+    [
+      "Tofte",
+      "Tofto"
+    ],
+    [
+      "Norheim",
+      "Nordheim"
+    ],
+    [
+      "Fjellestad",
+      "Fjellstad"
+    ],
+    [
+      "Lysne",
+      "Ljøsne",
+      "Ljøsno"
+    ],
+    [
+      "Selto",
+      "Sælto",
+      "Seltum",
+      "Seltun"
+    ],
+    [
+      "Stuve",
+      "Stuvo"
+    ],
+    [
+      "Bjørkly",
+      "Bjørkely"
+    ],
+    [
+      "Grøte",
+      "Grøto",
+      "Grøthe"
+    ],
+    [
+      "Hunderi",
+      "Hundæri"
+    ],
+    [
+      "Skjær",
+      "Skjer"
+    ],
+    [
+      "Kvigne",
+      "Kvigno"
+    ],
+    [
+      "Neset",
+      "Nesset"
+    ],
+    [
+      "Årethun",
+      "Åretun"
+    ],
+    [
+      "Kvernasva",
+      "Kvednasva"
+    ],
+    [
+      "Tråe",
+      "Tråo"
+    ],
+    [
+      "Voldum",
+      "Voldo"
+    ],
+    [
+      "Stødnum",
+      "Stødno"
+    ],
+    [
+      "Æri",
+      "Eri"
+    ],
+    [
+      "Bjåråker",
+      "Bjøråker"
+    ],
+    [
+      "Ulvisbakke",
+      "Ulvisbakken"
+    ],
+    [
+      "Sagøen",
+      "Sagøyna"
+    ],
+    [
+      "Sjøbakkane",
+      "Sjøbakken"
+    ],
+    [
+      "Neverlo",
+      "Nevlo"
+    ],
+    [
+      "Flintegard",
+      "Flintegarden"
+    ],
+    [
+      "Tønjum",
+      "Tynjo"
+    ],
+    [
+      "Hønjum",
+      "Hynjo"
     ]
   ]
 }

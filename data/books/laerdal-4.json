@@ -1,0 +1,168 @@
+{
+  "id": "laerdal-4",
+  "title": "Lærdal bygdebok 4: Heim og ætt. Hauge sokn, Lærdalsøyri, Mjelde, Øye og Stødno",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2017030648023",
+  "area": "Lærdal",
+  "author": "Kåre Hovland og Alfred Espe",
+  "about": "Handler mest om strandstedet Lærdalsøyri. Registeret over gateadresser står på s. 599, over gårds- og bruksnumre på s. 604 og over matrikkel- og husnavn på s. 611.",
+  "yearReleased": 2001,
+  "coverageFrom": 1600,
+  "coverageTo": 2001,
+  "coverageNote": "omtrentlig",
+  "indexPage": 3,
+  "pageOffset": 3,
+  "offsetChanges": [
+    {
+      "fromPage": 305,
+      "offset": 19
+    }
+  ],
+  "farms": [
+    {
+      "name": "Gamle Lærdalsøyri",
+      "otherNames": [
+        "Øyri"
+      ],
+      "pageNumber": 31,
+      "parts": [
+        {
+          "label": "Habben",
+          "pageNumber": 37
+        },
+        {
+          "label": "Lågøyna",
+          "pageNumber": 62
+        },
+        {
+          "label": "Byborgarar og handelsmenn",
+          "pageNumber": 105
+        },
+        {
+          "label": "Gjestgjevargarden",
+          "pageNumber": 152
+        },
+        {
+          "label": "Utan kjend bustad",
+          "pageNumber": 199
+        }
+      ]
+    },
+    {
+      "name": "Balkan",
+      "pageNumber": 205
+    },
+    {
+      "name": "Hillegård",
+      "pageNumber": 223
+    },
+    {
+      "name": "Gjerde",
+      "pageNumber": 244
+    },
+    {
+      "name": "Øyramarki",
+      "pageNumber": 291
+    },
+    {
+      "name": "Fortun",
+      "pageNumber": 333
+    },
+    {
+      "name": "Uthushaugen",
+      "pageNumber": 362
+    },
+    {
+      "name": "Grimsgjerde",
+      "pageNumber": 368
+    },
+    {
+      "name": "Flintegjerdet",
+      "pageNumber": 370
+    },
+    {
+      "name": "Bergo",
+      "pageNumber": 375
+    },
+    {
+      "name": "Brattegjerdet",
+      "pageNumber": 385
+    },
+    {
+      "name": "Einemo",
+      "pageNumber": 429
+    },
+    {
+      "name": "Skaffarøyna",
+      "pageNumber": 437
+    },
+    {
+      "name": "Hanseskogen",
+      "pageNumber": 450
+    },
+    {
+      "name": "Øyane",
+      "pageNumber": 450
+    },
+    {
+      "name": "Sviggum",
+      "pageNumber": 450
+    },
+    {
+      "name": "Ofta",
+      "pageNumber": 501,
+      "parts": [
+        {
+          "label": "Ofta Vest",
+          "pageNumber": 510
+        },
+        {
+          "label": "Ofta Aust",
+          "pageNumber": 514
+        }
+      ]
+    },
+    {
+      "name": "Mjelde",
+      "otherNames": [
+        "Mjoldo"
+      ],
+      "pageNumber": 523,
+      "parts": [
+        {
+          "label": "Mjoldagarden",
+          "pageNumber": 527
+        },
+        {
+          "label": "Tørigarden eller Natvikgarden",
+          "pageNumber": 537
+        },
+        {
+          "label": "Bnr. 3",
+          "pageNumber": 541
+        },
+        {
+          "label": "Mjelde og Øye",
+          "pageNumber": 545
+        }
+      ]
+    },
+    {
+      "name": "Øye",
+      "pageNumber": 555,
+      "parts": [
+        {
+          "label": "Bnr. 2 og 3",
+          "pageNumber": 558
+        },
+        {
+          "label": "Bnr. 4",
+          "pageNumber": 569
+        }
+      ]
+    },
+    {
+      "name": "Stødno",
+      "pageNumber": 578
+    }
+  ]
+}

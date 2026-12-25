@@ -1,0 +1,390 @@
+{
+  "id": "laerdal-1938",
+  "title": "Lærdal og Borgund: Bygd og ætter",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2014101008054",
+  "area": "Lærdal",
+  "author": "Jon Laberg",
+  "about": "Gårdene i Lærdal begynner på s. 265, og gårdene i Borgund på s. 741. Resten av boken er bygdehistorie.",
+  "yearReleased": 1938,
+  "coverageFrom": 1600,
+  "coverageTo": 1938,
+  "coverageNote": "omtrentlig",
+  "indexPage": 3,
+  "pageOffset": 5,
+  "farms": [
+    {
+      "name": "Galdane",
+      "pageNumber": 265
+    },
+    {
+      "name": "Seltum",
+      "pageNumber": 267
+    },
+    {
+      "name": "Nordre Bjørkum",
+      "pageNumber": 269
+    },
+    {
+      "name": "Søndre Bjørkum",
+      "pageNumber": 273
+    },
+    {
+      "name": "Hønjum",
+      "pageNumber": 276
+    },
+    {
+      "name": "Mo",
+      "pageNumber": 278
+    },
+    {
+      "name": "Rå",
+      "pageNumber": 291
+    },
+    {
+      "name": "Klokkargarden",
+      "about": "på Rå",
+      "pageNumber": 298
+    },
+    {
+      "name": "Rikheim",
+      "pageNumber": 302
+    },
+    {
+      "name": "Øvre Ljøsne",
+      "pageNumber": 321
+    },
+    {
+      "name": "Midtre Ljøsne",
+      "pageNumber": 327
+    },
+    {
+      "name": "Nedre Ljøsne",
+      "pageNumber": 334
+    },
+    {
+      "name": "Ljøsnagrendi",
+      "about": "husmennene i grenda",
+      "pageNumber": 344
+    },
+    {
+      "name": "Bø",
+      "pageNumber": 359
+    },
+    {
+      "name": "Grøte",
+      "pageNumber": 377
+    },
+    {
+      "name": "Nedre Voll",
+      "pageNumber": 390
+    },
+    {
+      "name": "Øvre Voll",
+      "pageNumber": 401
+    },
+    {
+      "name": "Tønjum",
+      "pageNumber": 409
+    },
+    {
+      "name": "Prestgarden",
+      "pageNumber": 429
+    },
+    {
+      "name": "Prest-Øygarden",
+      "pageNumber": 433
+    },
+    {
+      "name": "Øvre Æri",
+      "pageNumber": 437
+    },
+    {
+      "name": "Nedre Æri",
+      "pageNumber": 445
+    },
+    {
+      "name": "Molde",
+      "pageNumber": 462
+    },
+    {
+      "name": "Færestad",
+      "pageNumber": 466
+    },
+    {
+      "name": "Hauge",
+      "pageNumber": 470
+    },
+    {
+      "name": "Skjær",
+      "pageNumber": 479
+    },
+    {
+      "name": "Stebole",
+      "pageNumber": 486
+    },
+    {
+      "name": "Hundæri",
+      "pageNumber": 488
+    },
+    {
+      "name": "Mjelde",
+      "pageNumber": 500
+    },
+    {
+      "name": "Øye",
+      "pageNumber": 510
+    },
+    {
+      "name": "Stødnum",
+      "pageNumber": 520
+    },
+    {
+      "name": "Haugane",
+      "pageNumber": 528
+    },
+    {
+      "name": "Fleskheller",
+      "pageNumber": 529
+    },
+    {
+      "name": "Sjøbakkane",
+      "pageNumber": 531
+    },
+    {
+      "name": "Sagøen",
+      "pageNumber": 531
+    },
+    {
+      "name": "Ekrene",
+      "pageNumber": 533
+    },
+    {
+      "name": "Tøri",
+      "pageNumber": 541
+    },
+    {
+      "name": "Sæl",
+      "pageNumber": 544
+    },
+    {
+      "name": "Kvigne",
+      "pageNumber": 547
+    },
+    {
+      "name": "Helland",
+      "pageNumber": 555
+    },
+    {
+      "name": "Bjørkum",
+      "pageNumber": 559
+    },
+    {
+      "name": "Sanden",
+      "pageNumber": 563
+    },
+    {
+      "name": "Erdal",
+      "about": "husmennene i grenda",
+      "pageNumber": 566
+    },
+    {
+      "name": "Vindedal",
+      "pageNumber": 573
+    },
+    {
+      "name": "Fodnes",
+      "pageNumber": 584
+    },
+    {
+      "name": "Aspevik",
+      "pageNumber": 586
+    },
+    {
+      "name": "Sandnes",
+      "pageNumber": 590
+    },
+    {
+      "name": "Åretun",
+      "pageNumber": 592
+    },
+    {
+      "name": "Lærdalsøyri",
+      "pageNumber": 599,
+      "parts": [
+        {
+          "label": "Gastgjevarar",
+          "pageNumber": 608
+        },
+        {
+          "label": "Handelsmenn",
+          "pageNumber": 613
+        },
+        {
+          "label": "Øyrafolket",
+          "pageNumber": 618
+        }
+      ]
+    },
+    {
+      "name": "Nedre Hegg",
+      "pageNumber": 741
+    },
+    {
+      "name": "Nedre Husum",
+      "otherNames": [
+        "Spangelo"
+      ],
+      "pageNumber": 743
+    },
+    {
+      "name": "Nedre Kvamme",
+      "pageNumber": 747
+    },
+    {
+      "name": "Husum",
+      "pageNumber": 754
+    },
+    {
+      "name": "Neset",
+      "pageNumber": 763
+    },
+    {
+      "name": "Nordre Tråe",
+      "otherNames": [
+        "Ytre Tråe"
+      ],
+      "pageNumber": 771
+    },
+    {
+      "name": "Søndre Tråe",
+      "pageNumber": 772
+    },
+    {
+      "name": "Nedre Lo",
+      "otherNames": [
+        "Neverlo"
+      ],
+      "pageNumber": 774
+    },
+    {
+      "name": "Kyrkjevoll",
+      "pageNumber": 776
+    },
+    {
+      "name": "Hatleberg",
+      "pageNumber": 783
+    },
+    {
+      "name": "Øvre Lo",
+      "pageNumber": 785
+    },
+    {
+      "name": "Lid",
+      "pageNumber": 788
+    },
+    {
+      "name": "Voldum",
+      "pageNumber": 791
+    },
+    {
+      "name": "Horge",
+      "pageNumber": 794
+    },
+    {
+      "name": "Hillestad",
+      "pageNumber": 799
+    },
+    {
+      "name": "Røsgjerdet",
+      "pageNumber": 805
+    },
+    {
+      "name": "Flintegard",
+      "pageNumber": 805
+    },
+    {
+      "name": "Nygard",
+      "pageNumber": 807
+    },
+    {
+      "name": "Steingjerdet",
+      "pageNumber": 808
+    },
+    {
+      "name": "Berge",
+      "pageNumber": 809
+    },
+    {
+      "name": "Eggum",
+      "pageNumber": 813
+    },
+    {
+      "name": "Sprakehaugen",
+      "pageNumber": 816
+    },
+    {
+      "name": "Hovland",
+      "pageNumber": 822
+    },
+    {
+      "name": "Øvre Kvamme",
+      "pageNumber": 826
+    },
+    {
+      "name": "Tufte",
+      "pageNumber": 832
+    },
+    {
+      "name": "Låi",
+      "pageNumber": 835
+    },
+    {
+      "name": "Haugen",
+      "pageNumber": 837
+    },
+    {
+      "name": "Skårheim",
+      "pageNumber": 838
+    },
+    {
+      "name": "Øvre Hegg",
+      "pageNumber": 843
+    },
+    {
+      "name": "Teigum",
+      "pageNumber": 850
+    },
+    {
+      "name": "Tungeteigen",
+      "pageNumber": 852
+    },
+    {
+      "name": "Kvenshagen",
+      "pageNumber": 853
+    },
+    {
+      "name": "Bjåråker",
+      "pageNumber": 857
+    },
+    {
+      "name": "Æråker",
+      "pageNumber": 860
+    },
+    {
+      "name": "Borlo",
+      "pageNumber": 868
+    },
+    {
+      "name": "Ulvisbakke",
+      "pageNumber": 873
+    },
+    {
+      "name": "Gram",
+      "pageNumber": 875
+    },
+    {
+      "name": "Maristova",
+      "pageNumber": 878
+    }
+  ]
+}

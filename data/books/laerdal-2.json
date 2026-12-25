@@ -1,0 +1,811 @@
+{
+  "id": "laerdal-2",
+  "title": "Lærdal bygdebok 2: Heim og ætt. Tønjum sokn, Galdane - Bø",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2007112600011",
+  "area": "Lærdal",
+  "author": "Alfred Espe og Kåre Hovland",
+  "about": "Oversiktstabellene står på s. 552, og det alfabetiske registeret på s. 579.",
+  "yearReleased": 1990,
+  "coverageFrom": 1600,
+  "coverageTo": 1990,
+  "coverageNote": "omtrentlig",
+  "indexPage": 7,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Galdane",
+      "pageNumber": 17
+    },
+    {
+      "name": "Sælto",
+      "otherNames": [
+        "Seltun"
+      ],
+      "pageNumber": 23,
+      "parts": [
+        {
+          "label": "Ettre Syne",
+          "pageNumber": 31
+        },
+        {
+          "label": "Midtre Syne",
+          "pageNumber": 32
+        },
+        {
+          "label": "Fremre Syne",
+          "pageNumber": 33
+        },
+        {
+          "label": "Sæltøygarden",
+          "pageNumber": 33
+        },
+        {
+          "label": "Koren",
+          "pageNumber": 35
+        },
+        {
+          "label": "Gravdalen",
+          "pageNumber": 37
+        }
+      ]
+    },
+    {
+      "name": "Nordre Børkjo",
+      "otherNames": [
+        "Nordre Bjørkum"
+      ],
+      "pageNumber": 39,
+      "parts": [
+        {
+          "label": "Bnr. 1",
+          "pageNumber": 46
+        },
+        {
+          "label": "Uri",
+          "pageNumber": 50
+        },
+        {
+          "label": "Bnr. 3",
+          "pageNumber": 51
+        }
+      ]
+    },
+    {
+      "name": "Søndre Børkjo",
+      "otherNames": [
+        "Søndre Bjørkum"
+      ],
+      "pageNumber": 52,
+      "parts": [
+        {
+          "label": "Gjerdet",
+          "pageNumber": 61
+        },
+        {
+          "label": "Skvampelen",
+          "pageNumber": 62
+        },
+        {
+          "label": "Høljabakken",
+          "pageNumber": 62
+        }
+      ]
+    },
+    {
+      "name": "Hynjo",
+      "otherNames": [
+        "Hønjum"
+      ],
+      "pageNumber": 64,
+      "parts": [
+        {
+          "label": "Hynjahagen",
+          "pageNumber": 71
+        }
+      ]
+    },
+    {
+      "name": "Ljøsno",
+      "otherNames": [
+        "Lysne"
+      ],
+      "pageNumber": 73
+    },
+    {
+      "name": "Øvste Ljøsno",
+      "otherNames": [
+        "Øvre Lysne"
+      ],
+      "pageNumber": 74,
+      "parts": [
+        {
+          "label": "Mid-Stuvo",
+          "pageNumber": 76
+        },
+        {
+          "label": "Frammi-Stuvo",
+          "pageNumber": 79
+        },
+        {
+          "label": "Sanden",
+          "pageNumber": 81
+        },
+        {
+          "label": "Bnr. 1",
+          "pageNumber": 83
+        },
+        {
+          "label": "Kapteinsgarden",
+          "pageNumber": 87
+        },
+        {
+          "label": "Wendelbogarden",
+          "pageNumber": 91
+        }
+      ]
+    },
+    {
+      "name": "Brugranden",
+      "pageNumber": 100,
+      "parts": [
+        {
+          "label": "Bnr. 10, 21 og 26",
+          "pageNumber": 107
+        }
+      ]
+    },
+    {
+      "name": "Glitre",
+      "pageNumber": 103
+    },
+    {
+      "name": "Sletthaug",
+      "otherNames": [
+        "Ettre Sletten"
+      ],
+      "pageNumber": 110
+    },
+    {
+      "name": "Slettevoll",
+      "otherNames": [
+        "Fremre Sletten"
+      ],
+      "pageNumber": 114
+    },
+    {
+      "name": "Åbryo",
+      "pageNumber": 118
+    },
+    {
+      "name": "Skulehushaugen",
+      "pageNumber": 122
+    },
+    {
+      "name": "Stuvo",
+      "otherNames": [
+        "Stuve",
+        "Atti-Stuvo"
+      ],
+      "pageNumber": 125
+    },
+    {
+      "name": "Solhaug",
+      "pageNumber": 130
+    },
+    {
+      "name": "Solvang",
+      "pageNumber": 132
+    },
+    {
+      "name": "Solheim",
+      "pageNumber": 133
+    },
+    {
+      "name": "Bjørkly",
+      "pageNumber": 135
+    },
+    {
+      "name": "Bjørkehaugen",
+      "pageNumber": 136
+    },
+    {
+      "name": "Solhaug",
+      "pageNumber": 137
+    },
+    {
+      "name": "Solstad",
+      "pageNumber": 138
+    },
+    {
+      "name": "Borg",
+      "pageNumber": 139
+    },
+    {
+      "name": "Soltun",
+      "pageNumber": 140
+    },
+    {
+      "name": "Bjørkely",
+      "pageNumber": 141
+    },
+    {
+      "name": "Midtre Ljøsno",
+      "otherNames": [
+        "Midtre Lysne"
+      ],
+      "pageNumber": 142,
+      "parts": [
+        {
+          "label": "Saue",
+          "pageNumber": 144
+        },
+        {
+          "label": "Sæltøygarden",
+          "pageNumber": 144
+        },
+        {
+          "label": "Sloane",
+          "pageNumber": 146
+        },
+        {
+          "label": "Galtebakken",
+          "pageNumber": 148
+        },
+        {
+          "label": "Sande (Attigardsplassen)",
+          "pageNumber": 150
+        },
+        {
+          "label": "Sande (Frammigardsplassen)",
+          "pageNumber": 152
+        },
+        {
+          "label": "Hunsteigen",
+          "pageNumber": 154
+        },
+        {
+          "label": "Spelemannsstova",
+          "pageNumber": 155
+        },
+        {
+          "label": "Bnr. 1",
+          "pageNumber": 157
+        },
+        {
+          "label": "Ovegarden",
+          "pageNumber": 166
+        }
+      ]
+    },
+    {
+      "name": "Sande",
+      "pageNumber": 174
+    },
+    {
+      "name": "Sæltøyni",
+      "otherNames": [
+        "Fjellheim"
+      ],
+      "pageNumber": 177
+    },
+    {
+      "name": "Solvang",
+      "pageNumber": 183
+    },
+    {
+      "name": "Sandbu",
+      "pageNumber": 185
+    },
+    {
+      "name": "Bjørklund",
+      "pageNumber": 187
+    },
+    {
+      "name": "Nedste Ljøsno",
+      "otherNames": [
+        "Nedre Lysne"
+      ],
+      "pageNumber": 188,
+      "parts": [
+        {
+          "label": "Skorpa",
+          "pageNumber": 200
+        },
+        {
+          "label": "Bakken",
+          "pageNumber": 201
+        },
+        {
+          "label": "Gjerdet",
+          "pageNumber": 203
+        },
+        {
+          "label": "Mureskorpa (Mureplassen)",
+          "pageNumber": 205
+        },
+        {
+          "label": "Bobbeplassen",
+          "pageNumber": 206
+        },
+        {
+          "label": "Lausestova",
+          "pageNumber": 206
+        },
+        {
+          "label": "Hunsteigen",
+          "pageNumber": 207
+        },
+        {
+          "label": "Hagen",
+          "pageNumber": 209
+        },
+        {
+          "label": "Bnr. 2",
+          "pageNumber": 220
+        },
+        {
+          "label": "Bnr. 3",
+          "pageNumber": 227
+        },
+        {
+          "label": "Bårdgarden",
+          "pageNumber": 237
+        }
+      ]
+    },
+    {
+      "name": "Frydenlund",
+      "pageNumber": 211
+    },
+    {
+      "name": "Blåflat",
+      "pageNumber": 231,
+      "parts": [
+        {
+          "label": "Ingvardgarden",
+          "pageNumber": 243
+        }
+      ]
+    },
+    {
+      "name": "Sendstad",
+      "pageNumber": 248,
+      "parts": [
+        {
+          "label": "Kjelsrud",
+          "pageNumber": 248
+        }
+      ]
+    },
+    {
+      "name": "Lundheim",
+      "otherNames": [
+        "Bui"
+      ],
+      "pageNumber": 251
+    },
+    {
+      "name": "Sendestad",
+      "about": "på Hunsteigen",
+      "pageNumber": 253
+    },
+    {
+      "name": "Bønes",
+      "otherNames": [
+        "Offerdel"
+      ],
+      "pageNumber": 255
+    },
+    {
+      "name": "Annaheim",
+      "pageNumber": 257
+    },
+    {
+      "name": "Lyskvam",
+      "pageNumber": 259
+    },
+    {
+      "name": "Hammaren",
+      "pageNumber": 260
+    },
+    {
+      "name": "Turkestova",
+      "pageNumber": 261
+    },
+    {
+      "name": "Øygarden",
+      "otherNames": [
+        "Ødegaard"
+      ],
+      "pageNumber": 263,
+      "parts": [
+        {
+          "label": "Ødegårdsplassen",
+          "pageNumber": 271
+        },
+        {
+          "label": "Skavhaug",
+          "pageNumber": 273
+        },
+        {
+          "label": "Bnr. 9, 10 og 25",
+          "pageNumber": 280
+        }
+      ]
+    },
+    {
+      "name": "Rikheim",
+      "about": "på Øygarden",
+      "pageNumber": 274
+    },
+    {
+      "name": "Ringstad",
+      "pageNumber": 278
+    },
+    {
+      "name": "Mo",
+      "pageNumber": 283,
+      "parts": [
+        {
+          "label": "Øyane: Ranneiplassen",
+          "pageNumber": 290
+        },
+        {
+          "label": "Øyane: Haokoplassen",
+          "pageNumber": 291
+        },
+        {
+          "label": "Øyane: Sjersantplassen",
+          "pageNumber": 293
+        },
+        {
+          "label": "Øyane",
+          "pageNumber": 295
+        },
+        {
+          "label": "Minsteplassen",
+          "pageNumber": 297
+        },
+        {
+          "label": "Kikut",
+          "pageNumber": 298
+        },
+        {
+          "label": "Skogo",
+          "pageNumber": 299
+        },
+        {
+          "label": "Dave-Lasse-plassen",
+          "pageNumber": 300
+        },
+        {
+          "label": "Tådleif-stova",
+          "pageNumber": 300
+        },
+        {
+          "label": "Semløyni",
+          "pageNumber": 300
+        },
+        {
+          "label": "Saltkjelen",
+          "pageNumber": 301
+        },
+        {
+          "label": "Håhaug",
+          "pageNumber": 305
+        },
+        {
+          "label": "Brønnarhaugen",
+          "pageNumber": 306
+        },
+        {
+          "label": "Kloppebakken",
+          "pageNumber": 307
+        },
+        {
+          "label": "Lomensgard",
+          "pageNumber": 307
+        },
+        {
+          "label": "Lasse-Mo eller Ola-Mo",
+          "pageNumber": 308
+        },
+        {
+          "label": "Attigarden eller Ivar-Mo",
+          "pageNumber": 315
+        },
+        {
+          "label": "Bårdgarden",
+          "pageNumber": 321
+        }
+      ]
+    },
+    {
+      "name": "Lybekk",
+      "about": "på Øyane",
+      "pageNumber": 327
+    },
+    {
+      "name": "Øystad",
+      "pageNumber": 329
+    },
+    {
+      "name": "Motun",
+      "pageNumber": 331
+    },
+    {
+      "name": "Moset",
+      "pageNumber": 332
+    },
+    {
+      "name": "Kloppebakken",
+      "about": "bustadtomt",
+      "pageNumber": 333
+    },
+    {
+      "name": "Saltkjelen",
+      "about": "bustadfelt",
+      "pageNumber": 334
+    },
+    {
+      "name": "Rå",
+      "pageNumber": 345,
+      "parts": [
+        {
+          "label": "Råshaugen",
+          "pageNumber": 353
+        },
+        {
+          "label": "Teigolo",
+          "pageNumber": 356
+        },
+        {
+          "label": "Glithaug",
+          "pageNumber": 359
+        },
+        {
+          "label": "Pittergarden",
+          "pageNumber": 361
+        },
+        {
+          "label": "Knutgarden",
+          "pageNumber": 366
+        },
+        {
+          "label": "Klokkargarden",
+          "pageNumber": 371
+        },
+        {
+          "label": "Davegarden",
+          "pageNumber": 377
+        }
+      ]
+    },
+    {
+      "name": "Rikheim",
+      "pageNumber": 383,
+      "parts": [
+        {
+          "label": "Øyane",
+          "pageNumber": 400
+        },
+        {
+          "label": "Todleifplassen (Todleiftuftedn)",
+          "pageNumber": 402
+        },
+        {
+          "label": "Skogaplassen",
+          "pageNumber": 403
+        },
+        {
+          "label": "Davebakken",
+          "pageNumber": 404
+        },
+        {
+          "label": "Suterøyane",
+          "pageNumber": 405
+        },
+        {
+          "label": "Hagen",
+          "pageNumber": 406
+        },
+        {
+          "label": "Ivarhaugen",
+          "pageNumber": 407
+        }
+      ]
+    },
+    {
+      "name": "Øyane",
+      "otherNames": [
+        "Teigen"
+      ],
+      "pageNumber": 409
+    },
+    {
+      "name": "Teigen",
+      "pageNumber": 412
+    },
+    {
+      "name": "Fredheim",
+      "pageNumber": 414
+    },
+    {
+      "name": "Berglund",
+      "pageNumber": 417
+    },
+    {
+      "name": "Sandshaug",
+      "pageNumber": 420
+    },
+    {
+      "name": "Solbakken",
+      "pageNumber": 423
+    },
+    {
+      "name": "Skogen",
+      "pageNumber": 428,
+      "parts": [
+        {
+          "label": "Sollehaugen",
+          "pageNumber": 429
+        }
+      ]
+    },
+    {
+      "name": "Fagerlund",
+      "pageNumber": 431
+    },
+    {
+      "name": "Pønten",
+      "otherNames": [
+        "Nesheim"
+      ],
+      "pageNumber": 434
+    },
+    {
+      "name": "Sørheim",
+      "pageNumber": 437
+    },
+    {
+      "name": "Yttri",
+      "pageNumber": 439
+    },
+    {
+      "name": "Nygard",
+      "pageNumber": 442
+    },
+    {
+      "name": "Svalheim",
+      "pageNumber": 446
+    },
+    {
+      "name": "Blåstad",
+      "pageNumber": 448
+    },
+    {
+      "name": "Blåstad II",
+      "pageNumber": 450
+    },
+    {
+      "name": "Farland",
+      "pageNumber": 451
+    },
+    {
+      "name": "Dokken",
+      "pageNumber": 453
+    },
+    {
+      "name": "Haugen",
+      "otherNames": [
+        "Henrikhaugen"
+      ],
+      "pageNumber": 457
+    },
+    {
+      "name": "Panreid",
+      "pageNumber": 459
+    },
+    {
+      "name": "Bjerkelund",
+      "otherNames": [
+        "Rundøyni"
+      ],
+      "pageNumber": 460
+    },
+    {
+      "name": "Nyheim",
+      "pageNumber": 462
+    },
+    {
+      "name": "Skogly",
+      "pageNumber": 464
+    },
+    {
+      "name": "Granheim",
+      "pageNumber": 466
+    },
+    {
+      "name": "Bolstad",
+      "pageNumber": 468
+    },
+    {
+      "name": "Hauglund",
+      "pageNumber": 471
+    },
+    {
+      "name": "Solvang",
+      "pageNumber": 474
+    },
+    {
+      "name": "Odden",
+      "pageNumber": 475
+    },
+    {
+      "name": "Nybu",
+      "pageNumber": 476
+    },
+    {
+      "name": "Skogtun",
+      "pageNumber": 477
+    },
+    {
+      "name": "Skorpa",
+      "pageNumber": 478
+    },
+    {
+      "name": "Vikheim",
+      "pageNumber": 479
+    },
+    {
+      "name": "Haugen",
+      "pageNumber": 480
+    },
+    {
+      "name": "Bø",
+      "pageNumber": 481,
+      "parts": [
+        {
+          "label": "Skorpa",
+          "pageNumber": 488
+        },
+        {
+          "label": "Øyane",
+          "pageNumber": 489
+        },
+        {
+          "label": "Bondehagen",
+          "pageNumber": 491
+        },
+        {
+          "label": "Øvste Bø eller Flatebø",
+          "pageNumber": 494
+        },
+        {
+          "label": "Øvste Bø",
+          "pageNumber": 500
+        },
+        {
+          "label": "Yste Bø",
+          "pageNumber": 507
+        },
+        {
+          "label": "Mid-Bø",
+          "pageNumber": 516
+        }
+      ]
+    },
+    {
+      "name": "Nybø",
+      "pageNumber": 528
+    },
+    {
+      "name": "Bøtun",
+      "pageNumber": 534
+    },
+    {
+      "name": "Bøhaug",
+      "pageNumber": 537
+    }
+  ]
+}
