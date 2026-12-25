@@ -1,0 +1,371 @@
+{
+  "id": "ardal-3",
+  "title": "Bygdebok for Årdal 3: Slektsbandet",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018010848030",
+  "area": "Årdal",
+  "author": "Dagfinn Krossen (red.)",
+  "about": "Hver gård begynner med en liste over brukerne, som viser til siden der familien er omtalt. Den kan stå under en annen gård. Nye slektsnavn i Årdal er listet på s. 19, og registeret begynner på s. 972.",
+  "yearReleased": 1985,
+  "coverageFrom": 1650,
+  "coverageTo": 1985,
+  "coverageNote": "omtrentlig",
+  "indexPage": 7,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Natvik",
+      "pageNumber": 21,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 24
+        },
+        {
+          "label": "Plassane",
+          "pageNumber": 43
+        }
+      ]
+    },
+    {
+      "name": "Hovland",
+      "pageNumber": 85,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 89
+        },
+        {
+          "label": "Plassane",
+          "pageNumber": 101
+        }
+      ]
+    },
+    {
+      "name": "Prestegarden",
+      "pageNumber": 161,
+      "parts": [
+        {
+          "label": "Plassane",
+          "pageNumber": 167
+        }
+      ]
+    },
+    {
+      "name": "Lægreid",
+      "pageNumber": 169,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 174
+        },
+        {
+          "label": "Plassane",
+          "pageNumber": 175
+        }
+      ]
+    },
+    {
+      "name": "Tangen",
+      "pageNumber": 200,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 201
+        },
+        {
+          "label": "Plassane",
+          "pageNumber": 212
+        }
+      ]
+    },
+    {
+      "name": "Eldegarden",
+      "pageNumber": 242,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 243
+        }
+      ]
+    },
+    {
+      "name": "Ve",
+      "pageNumber": 270,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 273
+        },
+        {
+          "label": "Plassane",
+          "pageNumber": 304
+        }
+      ]
+    },
+    {
+      "name": "Moen",
+      "pageNumber": 343,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 344
+        },
+        {
+          "label": "Plassane",
+          "pageNumber": 377
+        }
+      ]
+    },
+    {
+      "name": "Svalheim",
+      "pageNumber": 380,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 382
+        }
+      ]
+    },
+    {
+      "name": "Hjelle",
+      "pageNumber": 389,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 390
+        },
+        {
+          "label": "Plassane",
+          "pageNumber": 403
+        }
+      ]
+    },
+    {
+      "name": "Vetti",
+      "pageNumber": 414,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 415
+        }
+      ]
+    },
+    {
+      "name": "Avdalen",
+      "pageNumber": 471,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 472
+        }
+      ]
+    },
+    {
+      "name": "Voldal",
+      "pageNumber": 479,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 480
+        }
+      ]
+    },
+    {
+      "name": "Dalen",
+      "pageNumber": 490
+    },
+    {
+      "name": "Hestetun",
+      "pageNumber": 516,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 519
+        },
+        {
+          "label": "Plassane",
+          "pageNumber": 624
+        }
+      ]
+    },
+    {
+      "name": "Midtun",
+      "pageNumber": 564,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 567
+        },
+        {
+          "label": "Plassane",
+          "pageNumber": 624
+        }
+      ]
+    },
+    {
+      "name": "Øyri",
+      "pageNumber": 585,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 586
+        },
+        {
+          "label": "Plassane",
+          "pageNumber": 624
+        }
+      ]
+    },
+    {
+      "name": "Øvsttun",
+      "pageNumber": 597,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 598
+        },
+        {
+          "label": "Plassane",
+          "pageNumber": 624
+        }
+      ]
+    },
+    {
+      "name": "Farnes",
+      "about": "husmannsplassene under gårdene der",
+      "pageNumber": 624
+    },
+    {
+      "name": "Melheim",
+      "pageNumber": 648
+    },
+    {
+      "name": "Holsæter",
+      "pageNumber": 649,
+      "parts": [
+        {
+          "label": "Plassane",
+          "pageNumber": 650
+        }
+      ]
+    },
+    {
+      "name": "Åbøle",
+      "pageNumber": 668,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 670
+        }
+      ]
+    },
+    {
+      "name": "Nundal",
+      "pageNumber": 682,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 685
+        },
+        {
+          "label": "Plassane",
+          "pageNumber": 710
+        }
+      ]
+    },
+    {
+      "name": "Brekka",
+      "pageNumber": 728
+    },
+    {
+      "name": "Hæreid",
+      "pageNumber": 729,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 732
+        },
+        {
+          "label": "Plassane",
+          "pageNumber": 792
+        }
+      ]
+    },
+    {
+      "name": "Årebru",
+      "pageNumber": 796
+    },
+    {
+      "name": "Asperheim",
+      "pageNumber": 797,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 799
+        },
+        {
+          "label": "Plassane",
+          "pageNumber": 847
+        }
+      ]
+    },
+    {
+      "name": "Dalåker",
+      "pageNumber": 857,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 858
+        }
+      ]
+    },
+    {
+      "name": "Jamnåkre",
+      "pageNumber": 883,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 884
+        },
+        {
+          "label": "Plassane",
+          "pageNumber": 886
+        }
+      ]
+    },
+    {
+      "name": "Seim",
+      "pageNumber": 896,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 899
+        }
+      ]
+    },
+    {
+      "name": "Indre Offerdal",
+      "pageNumber": 924,
+      "parts": [
+        {
+          "label": "Plassane",
+          "pageNumber": 925
+        },
+        {
+          "label": "Garden",
+          "pageNumber": 927
+        }
+      ]
+    },
+    {
+      "name": "Ytre Offerdal",
+      "pageNumber": 926,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 964
+        }
+      ]
+    }
+  ]
+}

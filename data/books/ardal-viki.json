@@ -1,0 +1,89 @@
+{
+  "id": "ardal-viki",
+  "title": "Soga om Viki og Vikadalen: Garden, grendi, ætti",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2011080106005",
+  "area": "Årdal",
+  "author": "Andreas Bjørkum",
+  "about": "Om gården Natvik, som lokalt heter Viki, og grenda rundt. Slektsdelen begynner på s. 313, med slektene Heiberg, Cunningham og Ørbech.",
+  "yearReleased": 2004,
+  "coverageFrom": 1600,
+  "coverageTo": 2001,
+  "coverageNote": "omtrentlig",
+  "indexPage": 9,
+  "pageOffset": -1,
+  "farms": [
+    {
+      "name": "Viki",
+      "otherNames": [
+        "Natvik",
+        "Vikagarden"
+      ],
+      "pageNumber": 30,
+      "parts": [
+        {
+          "label": "Husmannsplassane",
+          "pageNumber": 52
+        },
+        {
+          "label": "Bermål",
+          "pageNumber": 58
+        },
+        {
+          "label": "Sagi",
+          "pageNumber": 60
+        },
+        {
+          "label": "Bakken",
+          "pageNumber": 62
+        },
+        {
+          "label": "Sva",
+          "pageNumber": 64
+        },
+        {
+          "label": "Hamnen",
+          "pageNumber": 66
+        },
+        {
+          "label": "Stova hans Gamle-Haoko",
+          "pageNumber": 68
+        },
+        {
+          "label": "Sundane",
+          "pageNumber": 68
+        },
+        {
+          "label": "Haugen",
+          "pageNumber": 69
+        },
+        {
+          "label": "Eldhusvollen",
+          "pageNumber": 71
+        },
+        {
+          "label": "Fremre Haugen",
+          "pageNumber": 73
+        },
+        {
+          "label": "Bø og Øvre Bø",
+          "pageNumber": 75
+        }
+      ]
+    },
+    {
+      "name": "Vikadalen",
+      "about": "grenda med Viki og Hovland",
+      "pageNumber": 210
+    },
+    {
+      "name": "Hovland",
+      "pageNumber": 212,
+      "parts": [
+        {
+          "label": "Plassar og nye heimar",
+          "pageNumber": 223
+        }
+      ]
+    }
+  ]
+}

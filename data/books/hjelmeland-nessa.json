@@ -1,0 +1,16 @@
+{
+  "id": "hjelmeland-nessa",
+  "title": "Nessa: Gard og ætt",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018100807074",
+  "area": "Hjelmeland",
+  "author": "Tom Gaudland (red.)",
+  "about": "Om gårdsnummer 141, bruksnummer 2, i Årdal i Ryfylke. Boken krever tilgang hos nb.no, så sidetall er ikke registrert her.",
+  "yearReleased": 2012,
+  "restricted": true,
+  "farms": [
+    {
+      "name": "Nessa",
+      "about": "i Årdal"
+    }
+  ]
+}

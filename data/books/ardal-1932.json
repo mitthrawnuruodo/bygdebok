@@ -1,0 +1,132 @@
+{
+  "id": "ardal-1932",
+  "title": "Årdal i Sogn: Bygd og ætter",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2012031324054",
+  "area": "Årdal",
+  "author": "Jon Laberg",
+  "about": "Bygdehistorie til s. 190, og deretter gårdene. Bruksnumrene i boken er forfatterens egne, og ikke de samme som i matrikkelen.",
+  "yearReleased": 1932,
+  "coverageFrom": 1600,
+  "coverageTo": 1932,
+  "coverageNote": "omtrentlig",
+  "indexPage": 7,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Nattvik",
+      "pageNumber": 193
+    },
+    {
+      "name": "Hovland",
+      "pageNumber": 215
+    },
+    {
+      "name": "Prestgarden",
+      "pageNumber": 235
+    },
+    {
+      "name": "Lægreid",
+      "pageNumber": 242
+    },
+    {
+      "name": "Eldegard",
+      "pageNumber": 269
+    },
+    {
+      "name": "Ve",
+      "pageNumber": 276
+    },
+    {
+      "name": "Moen",
+      "pageNumber": 290
+    },
+    {
+      "name": "Svalheim",
+      "pageNumber": 295
+    },
+    {
+      "name": "Hjelle",
+      "pageNumber": 300
+    },
+    {
+      "name": "Vetti",
+      "pageNumber": 306
+    },
+    {
+      "name": "Avdalen",
+      "pageNumber": 313
+    },
+    {
+      "name": "Voldal",
+      "pageNumber": 317
+    },
+    {
+      "name": "Hestetun",
+      "pageNumber": 323
+    },
+    {
+      "name": "Midtun",
+      "pageNumber": 337
+    },
+    {
+      "name": "Øyri",
+      "pageNumber": 346
+    },
+    {
+      "name": "Øvsttun",
+      "pageNumber": 350
+    },
+    {
+      "name": "Mælheim",
+      "pageNumber": 369
+    },
+    {
+      "name": "Holsæter",
+      "pageNumber": 373
+    },
+    {
+      "name": "Åbøle",
+      "pageNumber": 379
+    },
+    {
+      "name": "Nundal",
+      "pageNumber": 387
+    },
+    {
+      "name": "Brekken",
+      "pageNumber": 404
+    },
+    {
+      "name": "Hæreid",
+      "pageNumber": 407
+    },
+    {
+      "name": "Årebru",
+      "pageNumber": 429
+    },
+    {
+      "name": "Asperheim",
+      "pageNumber": 433
+    },
+    {
+      "name": "Dalåkre",
+      "pageNumber": 443
+    },
+    {
+      "name": "Javnåkre",
+      "pageNumber": 451
+    },
+    {
+      "name": "Seim",
+      "pageNumber": 455
+    },
+    {
+      "name": "Indre Ofredal",
+      "pageNumber": 477
+    },
+    {
+      "name": "Ytre Ofredal",
+      "pageNumber": 503
+    }
+  ]
+}
