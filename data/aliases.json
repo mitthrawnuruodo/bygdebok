@@ -46,7 +46,8 @@
     ],
     [
       "Østhus",
-      "Øvsthus"
+      "Øvsthus",
+      "Øfsthus"
     ],
     [
       "Ådna",
@@ -889,7 +890,8 @@
     ],
     [
       "Tveita",
-      "Tveito"
+      "Tveito",
+      "Tveite"
     ],
     [
       "Askvold",
@@ -1788,6 +1790,95 @@
     [
       "Silda",
       "Silla"
+    ],
+    [
+      "Vinje",
+      "Vinja"
+    ],
+    [
+      "Tufte",
+      "Tufta"
+    ],
+    [
+      "Øyjorda",
+      "Øyjorden",
+      "Øyjordi"
+    ],
+    [
+      "Hyrt",
+      "Hirth"
+    ],
+    [
+      "Høn",
+      "Høen"
+    ],
+    [
+      "Kvarme",
+      "Kvårmo"
+    ],
+    [
+      "Løken",
+      "Løkjo"
+    ],
+    [
+      "Egdetveit",
+      "Igdetveit"
+    ],
+    [
+      "Engeland",
+      "Engjaland"
+    ],
+    [
+      "Gjelbakken",
+      "Gilbakken"
+    ],
+    [
+      "Bratthole",
+      "Brathole"
+    ],
+    [
+      "Kvassdalen",
+      "Kvasdalen"
+    ],
+    [
+      "Humlebrekke",
+      "Homlabrekk"
+    ],
+    [
+      "Ulvundsøyne",
+      "Ulvundsøien"
+    ],
+    [
+      "Årmot",
+      "Armot"
+    ],
+    [
+      "Vetletun",
+      "Lilletun"
+    ],
+    [
+      "Vetle",
+      "Vetla"
+    ],
+    [
+      "Slæn",
+      "Slen"
+    ],
+    [
+      "Sundsvoll",
+      "Sundsvål"
+    ],
+    [
+      "Moldbakken",
+      "Mollbakken"
+    ],
+    [
+      "Haugstølen",
+      "Haugsstølen"
+    ],
+    [
+      "Stalheimsøyne",
+      "Stalheimsøy"
     ]
   ]
 }

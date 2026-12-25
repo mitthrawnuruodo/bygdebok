@@ -1,0 +1,441 @@
+{
+  "id": "vossestrand-1",
+  "title": "Voss bygdebok 1: Ættebok for Vossestrand",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2017110848091",
+  "area": "Vossestrand",
+  "author": "Roald Lyngvær",
+  "about": "Delt i tre: Holbygdi og Vinjegrendi (s. 13), Myrkdalen (s. 231) og Oppheim sokn (s. 365).",
+  "yearReleased": 1971,
+  "coverageFrom": 1600,
+  "coverageTo": 1930,
+  "coverageNote": "omtrentlig",
+  "indexPage": 5,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Arnetveit",
+      "pageNumber": 17
+    },
+    {
+      "name": "Bidne",
+      "about": "i Vinje sokn, kalt \"Bidne V\" i boka",
+      "pageNumber": 21
+    },
+    {
+      "name": "Bratthole",
+      "pageNumber": 28
+    },
+    {
+      "name": "Draugsvoll",
+      "pageNumber": 33
+    },
+    {
+      "name": "Engjaland",
+      "pageNumber": 42
+    },
+    {
+      "name": "Finne",
+      "pageNumber": 45
+    },
+    {
+      "name": "Fjeli",
+      "pageNumber": 50
+    },
+    {
+      "name": "Gavle",
+      "pageNumber": 56
+    },
+    {
+      "name": "Lomsdalen",
+      "pageNumber": 64
+    },
+    {
+      "name": "Gilbakken",
+      "pageNumber": 65
+    },
+    {
+      "name": "Haga",
+      "pageNumber": 68
+    },
+    {
+      "name": "Herheim",
+      "pageNumber": 75
+    },
+    {
+      "name": "Hjellen",
+      "pageNumber": 83
+    },
+    {
+      "name": "Hole",
+      "pageNumber": 85
+    },
+    {
+      "name": "Homlabrekk",
+      "pageNumber": 100
+    },
+    {
+      "name": "Hommedal",
+      "pageNumber": 103
+    },
+    {
+      "name": "Hydningen",
+      "pageNumber": 108
+    },
+    {
+      "name": "Store-Høn",
+      "pageNumber": 111
+    },
+    {
+      "name": "Vetle-Høn",
+      "pageNumber": 117
+    },
+    {
+      "name": "Igdetveit",
+      "pageNumber": 119
+    },
+    {
+      "name": "Ytre Kvårmo",
+      "pageNumber": 125
+    },
+    {
+      "name": "Indre Kvårmo",
+      "pageNumber": 132
+    },
+    {
+      "name": "Lund",
+      "pageNumber": 136
+    },
+    {
+      "name": "Løkjo",
+      "pageNumber": 140
+    },
+    {
+      "name": "Nedre Meland",
+      "pageNumber": 142
+    },
+    {
+      "name": "Øvre Meland",
+      "pageNumber": 147
+    },
+    {
+      "name": "Midtun",
+      "pageNumber": 152
+    },
+    {
+      "name": "Njåtveit",
+      "pageNumber": 156
+    },
+    {
+      "name": "Rødne",
+      "pageNumber": 159
+    },
+    {
+      "name": "Sausjord",
+      "pageNumber": 161
+    },
+    {
+      "name": "Kroken",
+      "pageNumber": 167
+    },
+    {
+      "name": "Selje",
+      "pageNumber": 170
+    },
+    {
+      "name": "Skogstad",
+      "pageNumber": 176
+    },
+    {
+      "name": "Straume",
+      "pageNumber": 178
+    },
+    {
+      "name": "Indre Sundve",
+      "pageNumber": 181
+    },
+    {
+      "name": "Ytre Sundve",
+      "pageNumber": 185
+    },
+    {
+      "name": "Sundveshaug",
+      "pageNumber": 192
+    },
+    {
+      "name": "Sundvesflyne",
+      "pageNumber": 195
+    },
+    {
+      "name": "Taulen",
+      "pageNumber": 198
+    },
+    {
+      "name": "Tveite",
+      "about": "i Holbygdi, kalt \"Tveite HB\" i boka",
+      "pageNumber": 200
+    },
+    {
+      "name": "Nedre Vinje",
+      "pageNumber": 205
+    },
+    {
+      "name": "Vetletun",
+      "pageNumber": 214
+    },
+    {
+      "name": "Øvre Vinje",
+      "pageNumber": 220
+    },
+    {
+      "name": "Skottfjellet",
+      "pageNumber": 229
+    },
+    {
+      "name": "Bygd",
+      "pageNumber": 235
+    },
+    {
+      "name": "Bystølen",
+      "pageNumber": 245
+    },
+    {
+      "name": "Fliseram",
+      "pageNumber": 250
+    },
+    {
+      "name": "Helgeland",
+      "pageNumber": 257
+    },
+    {
+      "name": "Store-Hyrt",
+      "pageNumber": 267
+    },
+    {
+      "name": "Vetle-Hyrt",
+      "pageNumber": 272
+    },
+    {
+      "name": "Kvassdalen",
+      "pageNumber": 278
+    },
+    {
+      "name": "Myrland",
+      "pageNumber": 281
+    },
+    {
+      "name": "Myrlandshaugen",
+      "pageNumber": 285
+    },
+    {
+      "name": "Mørkve",
+      "pageNumber": 286
+    },
+    {
+      "name": "Nesheim",
+      "pageNumber": 301
+    },
+    {
+      "name": "Overland",
+      "pageNumber": 317
+    },
+    {
+      "name": "Nedre Skjervheim",
+      "pageNumber": 323
+    },
+    {
+      "name": "Øvre Skjervheim",
+      "pageNumber": 332
+    },
+    {
+      "name": "Tveite",
+      "about": "i Myrkdalen, kalt \"Tveite MD\" i boka",
+      "pageNumber": 339
+    },
+    {
+      "name": "Ulvund",
+      "pageNumber": 345
+    },
+    {
+      "name": "Ulvundståe",
+      "pageNumber": 354
+    },
+    {
+      "name": "Ulvundsøyne",
+      "pageNumber": 357
+    },
+    {
+      "name": "Årmot",
+      "pageNumber": 360
+    },
+    {
+      "name": "Almenningen",
+      "pageNumber": 369
+    },
+    {
+      "name": "Berge",
+      "pageNumber": 371
+    },
+    {
+      "name": "Bidne",
+      "about": "i Oppheim sokn, kalt \"Bidne S\" i boka",
+      "pageNumber": 375
+    },
+    {
+      "name": "Bidneshovden",
+      "pageNumber": 380
+    },
+    {
+      "name": "Brekke",
+      "pageNumber": 382
+    },
+    {
+      "name": "Ettesvoll",
+      "pageNumber": 386
+    },
+    {
+      "name": "Førde",
+      "pageNumber": 389
+    },
+    {
+      "name": "Giljarhus",
+      "pageNumber": 392
+    },
+    {
+      "name": "Grindeland",
+      "pageNumber": 399
+    },
+    {
+      "name": "Halsne",
+      "pageNumber": 409
+    },
+    {
+      "name": "Hauge",
+      "pageNumber": 411
+    },
+    {
+      "name": "Haugstølen",
+      "pageNumber": 421
+    },
+    {
+      "name": "Haugsviken",
+      "pageNumber": 424
+    },
+    {
+      "name": "Heggland",
+      "pageNumber": 426
+    },
+    {
+      "name": "Store-Hemre",
+      "pageNumber": 431
+    },
+    {
+      "name": "Vetle-Hemre",
+      "pageNumber": 436
+    },
+    {
+      "name": "Hest",
+      "pageNumber": 439
+    },
+    {
+      "name": "Jordalen",
+      "pageNumber": 442
+    },
+    {
+      "name": "Kjønnegard",
+      "pageNumber": 453
+    },
+    {
+      "name": "Kvamme",
+      "pageNumber": 460
+    },
+    {
+      "name": "Lunde",
+      "pageNumber": 468
+    },
+    {
+      "name": "Løn",
+      "pageNumber": 476
+    },
+    {
+      "name": "Markusteigen",
+      "pageNumber": 490
+    },
+    {
+      "name": "Mollbakken",
+      "pageNumber": 493
+    },
+    {
+      "name": "Nåsen",
+      "pageNumber": 496
+    },
+    {
+      "name": "Nedre Oppheim",
+      "pageNumber": 508
+    },
+    {
+      "name": "Øvre Oppheim",
+      "pageNumber": 517
+    },
+    {
+      "name": "Oppheimsvangen",
+      "pageNumber": 523
+    },
+    {
+      "name": "Rygg",
+      "pageNumber": 528
+    },
+    {
+      "name": "Selland",
+      "pageNumber": 536
+    },
+    {
+      "name": "Sivle",
+      "pageNumber": 542
+    },
+    {
+      "name": "Sivlesøyne",
+      "pageNumber": 548
+    },
+    {
+      "name": "Slen",
+      "pageNumber": 550
+    },
+    {
+      "name": "Stalheim",
+      "pageNumber": 556
+    },
+    {
+      "name": "Stalheimsøyne",
+      "pageNumber": 567
+    },
+    {
+      "name": "Sundsvoll",
+      "pageNumber": 570
+    },
+    {
+      "name": "Teigen",
+      "pageNumber": 574
+    },
+    {
+      "name": "Tufte",
+      "pageNumber": 579
+    },
+    {
+      "name": "Tveite",
+      "about": "i Oppheim sokn, kalt \"Tveite O.\" i boka",
+      "pageNumber": 583
+    },
+    {
+      "name": "Ure",
+      "pageNumber": 593
+    },
+    {
+      "name": "Øfsthus",
+      "pageNumber": 598
+    },
+    {
+      "name": "Øyjorden",
+      "pageNumber": 599
+    }
+  ]
+}

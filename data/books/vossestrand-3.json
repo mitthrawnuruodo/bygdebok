@@ -1,0 +1,187 @@
+{
+  "id": "vossestrand-3",
+  "title": "Voss bygdebok 3: Gardssoge for Oppheim sokn",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2012080724006",
+  "area": "Vossestrand",
+  "author": "Torstein Hellesnes og Johannes Gjerdåker",
+  "about": "Etter gårdene følger geologi (s. 317) og allment om Oppheim sokn (fra s. 323), blant annet husmenn, veger og skoler.",
+  "yearReleased": 1980,
+  "coverageFrom": 1600,
+  "coverageTo": 1978,
+  "coverageNote": "omtrentlig",
+  "indexPage": 9,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Bidne",
+      "pageNumber": 13
+    },
+    {
+      "name": "Bidneshovden",
+      "pageNumber": 20
+    },
+    {
+      "name": "Sundsvål",
+      "pageNumber": 24
+    },
+    {
+      "name": "Oppheimsvangen",
+      "pageNumber": 35
+    },
+    {
+      "name": "Nedre Oppheim",
+      "pageNumber": 41
+    },
+    {
+      "name": "Øvre Oppheim",
+      "pageNumber": 51
+    },
+    {
+      "name": "Berge",
+      "pageNumber": 61
+    },
+    {
+      "name": "Vetleteigen",
+      "otherNames": [
+        "Hest"
+      ],
+      "pageNumber": 66
+    },
+    {
+      "name": "Ure",
+      "pageNumber": 72
+    },
+    {
+      "name": "Løn",
+      "pageNumber": 80
+    },
+    {
+      "name": "Heggland",
+      "pageNumber": 92
+    },
+    {
+      "name": "Ettesvoll",
+      "pageNumber": 99
+    },
+    {
+      "name": "Kvamme",
+      "pageNumber": 104
+    },
+    {
+      "name": "Rygg",
+      "pageNumber": 112
+    },
+    {
+      "name": "Hauge",
+      "pageNumber": 120
+    },
+    {
+      "name": "Giljarhus",
+      "pageNumber": 131
+    },
+    {
+      "name": "Lunde",
+      "pageNumber": 138
+    },
+    {
+      "name": "Tveito",
+      "pageNumber": 150
+    },
+    {
+      "name": "Slæn",
+      "pageNumber": 158
+    },
+    {
+      "name": "Stalheim",
+      "pageNumber": 167
+    },
+    {
+      "name": "Brekke",
+      "pageNumber": 191
+    },
+    {
+      "name": "Sivle",
+      "pageNumber": 196
+    },
+    {
+      "name": "Jordalen",
+      "pageNumber": 205
+    },
+    {
+      "name": "Stalheimsøy",
+      "pageNumber": 219
+    },
+    {
+      "name": "Nåsen",
+      "pageNumber": 223
+    },
+    {
+      "name": "Fyre",
+      "pageNumber": 232
+    },
+    {
+      "name": "Øvsthus",
+      "pageNumber": 239
+    },
+    {
+      "name": "Kyrkjeteigen",
+      "pageNumber": 241
+    },
+    {
+      "name": "Brandset",
+      "otherNames": [
+        "Moldbakken"
+      ],
+      "pageNumber": 244
+    },
+    {
+      "name": "Haugsstølen",
+      "otherNames": [
+        "Lien"
+      ],
+      "pageNumber": 250
+    },
+    {
+      "name": "Selland",
+      "pageNumber": 254
+    },
+    {
+      "name": "Grindeland",
+      "pageNumber": 265
+    },
+    {
+      "name": "Teigen",
+      "pageNumber": 279
+    },
+    {
+      "name": "Store Hemre",
+      "pageNumber": 283
+    },
+    {
+      "name": "Vetle Hemre",
+      "pageNumber": 288
+    },
+    {
+      "name": "Kjønnegard",
+      "pageNumber": 293
+    },
+    {
+      "name": "Markusteigen",
+      "otherNames": [
+        "Halsne"
+      ],
+      "pageNumber": 300
+    },
+    {
+      "name": "Tufte",
+      "pageNumber": 306
+    },
+    {
+      "name": "Øyjordi",
+      "otherNames": [
+        "Ødegård"
+      ],
+      "pageNumber": 311
+    }
+  ]
+}

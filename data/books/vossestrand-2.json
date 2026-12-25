@@ -1,0 +1,256 @@
+{
+  "id": "vossestrand-2",
+  "title": "Voss bygdebok 2: Gardssoge for Vossestrand. Vinje sokn",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018010829004",
+  "area": "Vossestrand",
+  "author": "Torstein Hellesnes",
+  "about": "Har en innledning om bygda og gården på s. 15.",
+  "yearReleased": 1972,
+  "coverageFrom": 1600,
+  "coverageTo": 1970,
+  "coverageNote": "omtrentlig",
+  "indexPage": 11,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Bidne",
+      "pageNumber": 42
+    },
+    {
+      "name": "Finne",
+      "pageNumber": 49
+    },
+    {
+      "name": "Lilletun",
+      "pageNumber": 56
+    },
+    {
+      "name": "Vinje",
+      "pageNumber": 60
+    },
+    {
+      "name": "Nedre Vinje",
+      "pageNumber": 72
+    },
+    {
+      "name": "Gjestgiveriet Nyhaugen",
+      "pageNumber": 82
+    },
+    {
+      "name": "Draugsvoll",
+      "pageNumber": 85
+    },
+    {
+      "name": "Ulvundsøien",
+      "pageNumber": 96
+    },
+    {
+      "name": "Ulvund",
+      "pageNumber": 100
+    },
+    {
+      "name": "Nesheim",
+      "pageNumber": 112
+    },
+    {
+      "name": "Fliseram",
+      "pageNumber": 128
+    },
+    {
+      "name": "Bygd",
+      "pageNumber": 138
+    },
+    {
+      "name": "Armot",
+      "pageNumber": 151
+    },
+    {
+      "name": "Kvasdalen",
+      "pageNumber": 162
+    },
+    {
+      "name": "Bystølen",
+      "pageNumber": 167
+    },
+    {
+      "name": "Helgeland",
+      "pageNumber": 176
+    },
+    {
+      "name": "Myrland",
+      "pageNumber": 185
+    },
+    {
+      "name": "Overland",
+      "pageNumber": 191
+    },
+    {
+      "name": "Hirth",
+      "otherNames": [
+        "Vetla-Hyrt"
+      ],
+      "pageNumber": 200
+    },
+    {
+      "name": "Store Hirth",
+      "pageNumber": 208
+    },
+    {
+      "name": "Mørkve",
+      "pageNumber": 215
+    },
+    {
+      "name": "Skjervheim",
+      "pageNumber": 235
+    },
+    {
+      "name": "Øvre Skjervheim",
+      "pageNumber": 238
+    },
+    {
+      "name": "Nedre Skjervheim",
+      "pageNumber": 245
+    },
+    {
+      "name": "Tveite",
+      "about": "i Myrkdalen",
+      "pageNumber": 254
+    },
+    {
+      "name": "Sundve",
+      "pageNumber": 261
+    },
+    {
+      "name": "Indre Sundve",
+      "pageNumber": 266
+    },
+    {
+      "name": "Ytre Sundve",
+      "pageNumber": 269
+    },
+    {
+      "name": "Gavle",
+      "pageNumber": 277
+    },
+    {
+      "name": "Sausjord",
+      "pageNumber": 291
+    },
+    {
+      "name": "Herheim",
+      "pageNumber": 300
+    },
+    {
+      "name": "Engeland",
+      "pageNumber": 313
+    },
+    {
+      "name": "Gjelbakken",
+      "pageNumber": 320
+    },
+    {
+      "name": "Tveite",
+      "about": "i Holbygdi",
+      "pageNumber": 325
+    },
+    {
+      "name": "Store-Høen",
+      "pageNumber": 332
+    },
+    {
+      "name": "Litle-Høen",
+      "pageNumber": 338
+    },
+    {
+      "name": "Haga",
+      "pageNumber": 341
+    },
+    {
+      "name": "Brathole",
+      "pageNumber": 353
+    },
+    {
+      "name": "Straume",
+      "pageNumber": 360
+    },
+    {
+      "name": "Hydningen",
+      "pageNumber": 365
+    },
+    {
+      "name": "Øvre Mæland",
+      "pageNumber": 370
+    },
+    {
+      "name": "Nedre Mæland",
+      "pageNumber": 380
+    },
+    {
+      "name": "Hole",
+      "pageNumber": 386
+    },
+    {
+      "name": "Egdetveit",
+      "pageNumber": 402
+    },
+    {
+      "name": "Selje",
+      "pageNumber": 411
+    },
+    {
+      "name": "Arnetveit",
+      "pageNumber": 418
+    },
+    {
+      "name": "Hommedal",
+      "pageNumber": 424
+    },
+    {
+      "name": "Fjeli",
+      "otherNames": [
+        "Fjellby"
+      ],
+      "pageNumber": 433
+    },
+    {
+      "name": "Lund",
+      "pageNumber": 441
+    },
+    {
+      "name": "Løken",
+      "pageNumber": 449
+    },
+    {
+      "name": "Njåtveit",
+      "pageNumber": 454
+    },
+    {
+      "name": "Rødne",
+      "pageNumber": 460
+    },
+    {
+      "name": "Hjellen",
+      "pageNumber": 466
+    },
+    {
+      "name": "Taulen",
+      "pageNumber": 471
+    },
+    {
+      "name": "Skogstad",
+      "pageNumber": 477
+    },
+    {
+      "name": "Ytre Kvarme",
+      "pageNumber": 482
+    },
+    {
+      "name": "Indre Kvarme",
+      "pageNumber": 489
+    },
+    {
+      "name": "Humlebrekke",
+      "pageNumber": 495
+    }
+  ]
+}
