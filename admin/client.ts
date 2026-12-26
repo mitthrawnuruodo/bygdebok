@@ -176,7 +176,7 @@ function connectOffsetHelp(form: HTMLFormElement) {
 
 function bookForm(original: Partial<Book>, save: (form: HTMLFormElement) => Promise<string>) {
   const form = formFrom('book-form');
-  const { farms: _farms, sections: _sections, offsetChanges, available, restricted, ...values } = original;
+  const { farms: _farms, sections: _sections, otherCopy: _otherCopy, offsetChanges, available, restricted, ...values } = original;
   fill(form, {
     ...values,
     offsetChanges: offsetChanges?.map(({ fromPage, offset }) => `${fromPage}, ${offset}`).join('\n'),

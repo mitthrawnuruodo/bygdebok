@@ -45,7 +45,7 @@ vercel.json
 `build-data` writes:
 
 - `public/generated/index.json`: site settings, alias groups, letters in use, all book metadata except
-  `about` and `sections`, and for each farm its book id, `name`, `otherNames`, `about`, Rygh forms and page data.
+  `about`, `otherCopy` and `sections`, and for each farm its book id, `name`, `otherNames`, `about`, Rygh forms and page data.
   Named places among the `parts` are there too, as `places`.
   This is everything search results need, including what it takes to build links.
 - `public/generated/books/<id>.json`: the full book, fetched only when that book is opened.
@@ -68,6 +68,7 @@ Book. Required: `id`, `title`, `nbUrl`, `pageOffset`, `farms`. Everything else i
 | `area` | string | Parish, municipality or district covered |
 | `region` | string | Only where the book belongs under another region than its area does in `site.json` |
 | `author`, `about` | string | `about` is our own text |
+| `otherCopy` | object | Only where the publisher has put the book out elsewhere too: `{ "name": "Yumpu", "url": "https://..." }`. Shown as a link after `about` |
 | `yearReleased` | integer | Publication year, not the period covered |
 | `coverageFrom`, `coverageTo` | integer or null | Period covered, see below |
 | `coverageNote` | string | For fuzzy cases, for example "mest 1800-1900" |
@@ -383,7 +384,7 @@ content. A missing file there must give 404, not `index.html`, or browsers would
 
 ## Boundaries
 
-- Link to nb.no only. Never embed, proxy, scrape or download its pages. Some books can only
+- Link to nb.no only, apart from `otherCopy`, which the maintainer approves for each book. Never embed, proxy, scrape or download its pages. Some books can only
   be read from Norway or with special access.
 - No analytics, cookies or tracking. The choice of colours is kept in the reader's own browser
   (`localStorage`) and is never sent anywhere.

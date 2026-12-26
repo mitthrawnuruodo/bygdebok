@@ -5,7 +5,7 @@ import { bookLink, indexLink } from '../../shared/links.ts';
 import { formatPeriod } from '../../shared/periods.ts';
 import { type FarmMatch, placesOf, searchFarms } from '../../shared/search.ts';
 import { compareNames, comparePages } from '../../shared/sorting.ts';
-import type { Farm, IndexBook, Section } from '../../shared/types.ts';
+import type { Book, Farm, IndexBook, Section } from '../../shared/types.ts';
 import { AccessNote } from '../components/AccessNote.tsx';
 import { ExternalLink } from '../components/ExternalLink.tsx';
 import { FarmParts } from '../components/FarmParts.tsx';
@@ -53,12 +53,27 @@ function BookDetails({ book }: { book: IndexBook }) {
       {full?.status === 'error' && <LoadError onRetry={() => loadBook(book.id)} />}
       {full?.status === 'ready' && (
         <>
-          {full.data.about && <p className="about">{full.data.about}</p>}
+          <About book={full.data} />
           {full.data.sections && <Sections book={book} sections={full.data.sections} />}
           {full.data.farms.length > 0 && <Farms book={book} farms={full.data.farms} />}
         </>
       )}
     </>
+  );
+}
+
+function About({ book: { about, otherCopy } }: { book: Book }) {
+  if (!about && !otherCopy) return null;
+  return (
+    <p className="about">
+      {about}
+      {otherCopy && (
+        <>
+          {about && ' '}
+          Kan også leses på <ExternalLink href={otherCopy.url} inText>{otherCopy.name}</ExternalLink>.
+        </>
+      )}
+    </p>
   );
 }
 

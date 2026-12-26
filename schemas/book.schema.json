@@ -42,6 +42,16 @@
     },
     "author": { "$ref": "#/definitions/text" },
     "about": { "description": "Our own text", "$ref": "#/definitions/text" },
+    "otherCopy": {
+      "description": "A copy outside nb.no, only where the publisher has put it out itself. Shown as a link after about",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "url"],
+      "properties": {
+        "name": { "description": "Name of the site", "$ref": "#/definitions/text" },
+        "url": { "type": "string", "pattern": "^https://\\S+$" }
+      }
+    },
     "yearReleased": {
       "description": "Publication year, not the period covered",
       "type": "integer"

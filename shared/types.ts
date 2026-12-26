@@ -45,6 +45,8 @@ export interface Book {
   region?: string;
   author?: string;
   about?: string;
+  /** A copy outside nb.no, shown as a link after `about`. */
+  otherCopy?: { name: string; url: string };
   yearReleased?: number;
   coverageFrom?: number | null;
   coverageTo?: number | null;
@@ -88,7 +90,7 @@ export interface Site {
 }
 
 /** Book metadata as stored in index.json. */
-export type IndexBook = Omit<Book, 'about' | 'sections' | 'farms'>;
+export type IndexBook = Omit<Book, 'about' | 'otherCopy' | 'sections' | 'farms'>;
 
 /** What search results need to know about a farm. */
 export interface IndexFarm {
