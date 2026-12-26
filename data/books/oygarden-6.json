@@ -1,0 +1,27 @@
+{
+  "id": "oygarden-6",
+  "title": "Øygarden bygdebok 6: Gard og slekt, gardsnummer 243-246",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_pliktmonografi_000138351",
+  "area": "Øygarden",
+  "author": "Kjell Alvheim, Kenneth Bratland og Yngve Nedrebø",
+  "about": "Dekker gårdsnummer 243-246. Gårdene er hentet fra omtalen hos nb.no, og sidetallene mangler, fordi boken krever tilgang der.",
+  "yearReleased": 2026,
+  "restricted": true,
+  "farms": [
+    {
+      "name": "Oen"
+    },
+    {
+      "name": "Nålura",
+      "otherNames": [
+        "Rossnes"
+      ]
+    },
+    {
+      "name": "Breivik"
+    },
+    {
+      "name": "Herdlevær"
+    }
+  ]
+}
