@@ -1,0 +1,52 @@
+{
+  "id": "roldal-slekt",
+  "title": "En røldalslekt",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2011111708007",
+  "area": "Røldal",
+  "author": "Bernhard Berntsen",
+  "about": "Slektsbok i manuskript, bygd på Røldal bygdebok og ført videre. Følger etterkommerne etter Tore på Hamre, nevnt i 1563. Boken har ikke innholdsliste eller gjennomgående sidetall, så sidetallene her er bildenumrene hos nb.no. Bokstavene og tallene i parentes er slektskodene i boken.",
+  "yearReleased": 1987,
+  "coverageFrom": 1563,
+  "coverageTo": 1987,
+  "kind": "family",
+  "pageOffset": -1,
+  "sections": [
+    {
+      "name": "De første ni generasjonene",
+      "pageNumber": 7
+    },
+    {
+      "name": "Amund Nilsson Hamre og Britta Olsdtr. Gryting (A1a 2a2)",
+      "pageNumber": 41
+    },
+    {
+      "name": "Helge Nilsson Hamre og Anna Knutsdtr. Seim (A1a 2a5)",
+      "pageNumber": 73
+    },
+    {
+      "name": "Britta Olsdtr. Berge og Ola Olson Gryting (B2a 1b1, C1e 1a1)",
+      "pageNumber": 101
+    },
+    {
+      "name": "Åsmund Olson Berge og Margit Olsdtr. Prestegård (B2a 1b3)",
+      "pageNumber": 125
+    },
+    {
+      "name": "Anders Larsson Hegerland (B2e 1a1)",
+      "pageNumber": 151
+    },
+    {
+      "name": "Tore Monsson Bratteteig og Britta Beleistdtr. Grytøyo (C1a 5b5)",
+      "pageNumber": 157
+    },
+    {
+      "name": "Orm Olson Berge og Marta Brynjelsdtr. Uttun (C1e 1a2)",
+      "pageNumber": 173
+    },
+    {
+      "name": "Nils Helgeson Øverland og Durdei Sveinsdtr. Hagen (C1e 1b3)",
+      "pageNumber": 205
+    }
+  ],
+  "farms": []
+}

@@ -1,0 +1,343 @@
+{
+  "id": "roldal",
+  "title": "Røldal bygdebok",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2016092948162",
+  "area": "Røldal",
+  "author": "Knut og Alma Dalen",
+  "about": "Første del er bygdesoge, andre del (fra s. 267) er gards- og ættesoge.",
+  "yearReleased": 1960,
+  "coverageFrom": 1563,
+  "coverageTo": 1960,
+  "coverageNote": "omtrentlig",
+  "indexPage": 8,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Austmannlia",
+      "pageNumber": 268
+    },
+    {
+      "name": "Øvre Berge",
+      "pageNumber": 269
+    },
+    {
+      "name": "Nedre Berge",
+      "otherNames": [
+        "Nerberge"
+      ],
+      "pageNumber": 273
+    },
+    {
+      "name": "Botnen",
+      "pageNumber": 278
+    },
+    {
+      "name": "Bratteteig",
+      "pageNumber": 293
+    },
+    {
+      "name": "Bruleite",
+      "pageNumber": 298
+    },
+    {
+      "name": "Bøen",
+      "pageNumber": 300
+    },
+    {
+      "name": "Dalen",
+      "pageNumber": 302
+    },
+    {
+      "name": "Eide",
+      "pageNumber": 307
+    },
+    {
+      "name": "Einerhaug",
+      "pageNumber": 308
+    },
+    {
+      "name": "Ekkje",
+      "pageNumber": 309
+    },
+    {
+      "name": "Ekkjehaugen",
+      "pageNumber": 312
+    },
+    {
+      "name": "Ekkjestølen",
+      "pageNumber": 314
+    },
+    {
+      "name": "Ekkjevikja",
+      "pageNumber": 315
+    },
+    {
+      "name": "Fjetland",
+      "pageNumber": 319
+    },
+    {
+      "name": "Grave",
+      "pageNumber": 322
+    },
+    {
+      "name": "Gryting",
+      "pageNumber": 323
+    },
+    {
+      "name": "Grytøyo",
+      "pageNumber": 330
+    },
+    {
+      "name": "Grøve",
+      "pageNumber": 334
+    },
+    {
+      "name": "Hadla",
+      "pageNumber": 340
+    },
+    {
+      "name": "Austre Hagen",
+      "pageNumber": 341
+    },
+    {
+      "name": "Ytre Hagen",
+      "pageNumber": 349
+    },
+    {
+      "name": "Hamrane",
+      "pageNumber": 357
+    },
+    {
+      "name": "Hamre",
+      "pageNumber": 359
+    },
+    {
+      "name": "Hauge",
+      "pageNumber": 372
+    },
+    {
+      "name": "Haugen",
+      "pageNumber": 378
+    },
+    {
+      "name": "Hegerland",
+      "pageNumber": 380
+    },
+    {
+      "name": "Hellemo",
+      "pageNumber": 385
+    },
+    {
+      "name": "Hellerslia",
+      "pageNumber": 386
+    },
+    {
+      "name": "Hitli",
+      "pageNumber": 388
+    },
+    {
+      "name": "Holmane",
+      "pageNumber": 390
+    },
+    {
+      "name": "Hovdaflota",
+      "pageNumber": 391
+    },
+    {
+      "name": "Håra",
+      "pageNumber": 392
+    },
+    {
+      "name": "Hårajuvet",
+      "pageNumber": 400
+    },
+    {
+      "name": "Håranes",
+      "pageNumber": 403
+    },
+    {
+      "name": "Innigard",
+      "pageNumber": 405
+    },
+    {
+      "name": "Juvet",
+      "pageNumber": 407
+    },
+    {
+      "name": "Kalvajuv",
+      "pageNumber": 413
+    },
+    {
+      "name": "Klappeberg",
+      "pageNumber": 414
+    },
+    {
+      "name": "Kleiva",
+      "pageNumber": 415
+    },
+    {
+      "name": "Krokenteig",
+      "pageNumber": 416
+    },
+    {
+      "name": "Kvammen",
+      "pageNumber": 417
+    },
+    {
+      "name": "Kvile",
+      "pageNumber": 419
+    },
+    {
+      "name": "Legård",
+      "pageNumber": 421
+    },
+    {
+      "name": "Leite",
+      "pageNumber": 423
+    },
+    {
+      "name": "Lia",
+      "pageNumber": 424
+    },
+    {
+      "name": "Litleteig",
+      "pageNumber": 425
+    },
+    {
+      "name": "Lono",
+      "pageNumber": 428
+    },
+    {
+      "name": "Lynghamar",
+      "pageNumber": 438
+    },
+    {
+      "name": "Lågja",
+      "pageNumber": 440
+    },
+    {
+      "name": "Medhus",
+      "pageNumber": 442
+    },
+    {
+      "name": "Midtun",
+      "pageNumber": 448
+    },
+    {
+      "name": "Nistov",
+      "pageNumber": 452
+    },
+    {
+      "name": "Odland",
+      "pageNumber": 456
+    },
+    {
+      "name": "Oppistov",
+      "pageNumber": 465
+    },
+    {
+      "name": "Prestegård",
+      "pageNumber": 468
+    },
+    {
+      "name": "Rabbe",
+      "pageNumber": 473
+    },
+    {
+      "name": "Remen",
+      "pageNumber": 480
+    },
+    {
+      "name": "Runnane",
+      "pageNumber": 481
+    },
+    {
+      "name": "Saltvoll",
+      "pageNumber": 484
+    },
+    {
+      "name": "Seim",
+      "pageNumber": 492
+    },
+    {
+      "name": "Selland",
+      "pageNumber": 499
+    },
+    {
+      "name": "Stengårdsbakken",
+      "pageNumber": 506
+    },
+    {
+      "name": "Storhaug",
+      "pageNumber": 508
+    },
+    {
+      "name": "Storhovden",
+      "pageNumber": 510
+    },
+    {
+      "name": "Svandalsflona",
+      "pageNumber": 512
+    },
+    {
+      "name": "Teigen",
+      "pageNumber": 514
+    },
+    {
+      "name": "Tufte",
+      "pageNumber": 516
+    },
+    {
+      "name": "Turtveit",
+      "pageNumber": 523
+    },
+    {
+      "name": "Tveita",
+      "pageNumber": 524
+    },
+    {
+      "name": "Tveito",
+      "pageNumber": 526
+    },
+    {
+      "name": "Tverrberge",
+      "pageNumber": 533
+    },
+    {
+      "name": "Uralia",
+      "pageNumber": 535
+    },
+    {
+      "name": "Urene",
+      "pageNumber": 536
+    },
+    {
+      "name": "Uttun",
+      "pageNumber": 540
+    },
+    {
+      "name": "Valldalen",
+      "pageNumber": 544
+    },
+    {
+      "name": "Vetlehovden",
+      "pageNumber": 546
+    },
+    {
+      "name": "Vikja",
+      "pageNumber": 547
+    },
+    {
+      "name": "Øvland",
+      "pageNumber": 549
+    },
+    {
+      "name": "Øvregård",
+      "pageNumber": 555
+    },
+    {
+      "name": "Øyane",
+      "pageNumber": 556
+    }
+  ]
+}
