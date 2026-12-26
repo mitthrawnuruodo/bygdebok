@@ -251,7 +251,7 @@ whole words only, are labelled like an alias, and do not need to be listed in `a
 
 | Route | Content |
 |---|---|
-| `/` | Large search field, letter strip, list of regions with number of books |
+| `/` | Large search field, letter strip, list of regions with number of books, then "Andre bøker" with "Slektsbøker" |
 | `/sok?q=&periode=&sorter=` | Search results |
 | `/bokstav/:letter` | Farm names starting with a letter |
 | `/boker?visning=` | All books, grouped by region and area with links to each region (default), or alphabetical |

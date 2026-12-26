@@ -1,5 +1,5 @@
 import { Link } from 'react-router';
-import { bookCount, groupByRegion, regionAnchor } from '../../shared/areas.ts';
+import { bookCount, FAMILY_BOOKS, groupByRegion, regionAnchor, type RegionGroup } from '../../shared/areas.ts';
 import { LetterStrip } from '../components/LetterStrip.tsx';
 import { SearchForm } from '../components/SearchForm.tsx';
 import { useIndex } from '../store.ts';
@@ -8,6 +8,10 @@ import { usePageMeta } from '../usePageMeta.ts';
 
 export function HomePage() {
   usePageMeta();
+  const { books, site } = useIndex();
+  const groups = groupByRegion(books, site.regions);
+  const isOther = ({ name }: RegionGroup) => !name || name === FAMILY_BOOKS;
+  const others = groups.filter(isOther);
   return (
     <>
       <h1>Finn gårder i bygdebøker</h1>
@@ -18,18 +22,23 @@ export function HomePage() {
       </section>
       <section aria-labelledby="regioner">
         <h2 id="regioner" className="label">Bøker etter region</h2>
-        <RegionList />
+        <GroupList groups={groups.filter((group) => !isOther(group))} />
       </section>
+      {others.length > 0 && (
+        <section aria-labelledby="andre">
+          <h2 id="andre" className="label">Andre bøker</h2>
+          <GroupList groups={others} />
+        </section>
+      )}
     </>
   );
 }
 
-/** Links to the regions in the list of all books. */
-function RegionList() {
-  const { books, site } = useIndex();
+/** Links to the groups in the list of all books. */
+function GroupList({ groups }: { groups: RegionGroup[] }) {
   return (
     <ul className="card name-list">
-      {groupByRegion(books, site.regions).map((group) => {
+      {groups.map((group) => {
         const { name } = group;
         return (
           <li key={`${group.isRegion} ${name}`}>
