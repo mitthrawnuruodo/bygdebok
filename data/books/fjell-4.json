@@ -1,0 +1,48 @@
+{
+  "id": "fjell-4",
+  "title": "Fjell bygdebok 4: Gards- og slektshistoria for gardsnummer 30-41",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2016011248077",
+  "area": "Fjell",
+  "author": "Halvor Skurtveit m.fl.",
+  "about": "Dekker gårdsnummer 30-41. Gårdene er hentet fra oversikten i bind 2, og sidetallene mangler, fordi boken krever tilgang hos nb.no.",
+  "yearReleased": 2008,
+  "restricted": true,
+  "farms": [
+    {
+      "name": "Knappskog"
+    },
+    {
+      "name": "Geitanger"
+    },
+    {
+      "name": "Morland"
+    },
+    {
+      "name": "Kolltveit"
+    },
+    {
+      "name": "Bildøyna"
+    },
+    {
+      "name": "Straume"
+    },
+    {
+      "name": "Foldnes"
+    },
+    {
+      "name": "Anglavika"
+    },
+    {
+      "name": "Vågo"
+    },
+    {
+      "name": "Rennedalen"
+    },
+    {
+      "name": "Knarrvika"
+    },
+    {
+      "name": "Arefjord"
+    }
+  ]
+}

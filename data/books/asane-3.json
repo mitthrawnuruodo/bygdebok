@@ -1,0 +1,72 @@
+{
+  "id": "asane-3",
+  "title": "Åsane - i fortid og nåtid 3: Slektshistorie",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2013061808115",
+  "area": "Åsane",
+  "author": "Kenneth Bratland",
+  "about": "Gårdene er hentet fra tittelen, og sidetallene mangler, fordi boken krever tilgang hos nb.no.",
+  "yearReleased": 2009,
+  "restricted": true,
+  "farms": [
+    {
+      "name": "Teigland"
+    },
+    {
+      "name": "Eikås"
+    },
+    {
+      "name": "Birkeland"
+    },
+    {
+      "name": "Hetlebakke"
+    },
+    {
+      "name": "Blindheim"
+    },
+    {
+      "name": "Hjortland"
+    },
+    {
+      "name": "Flaktveit"
+    },
+    {
+      "name": "Li"
+    },
+    {
+      "name": "Rolland"
+    },
+    {
+      "name": "Myrdal"
+    },
+    {
+      "name": "Ulset"
+    },
+    {
+      "name": "Saurås"
+    },
+    {
+      "name": "Angeltveit"
+    },
+    {
+      "name": "Vesterlid"
+    },
+    {
+      "name": "Mellingen"
+    },
+    {
+      "name": "Espelid"
+    },
+    {
+      "name": "Baugtveit"
+    },
+    {
+      "name": "Hitland"
+    },
+    {
+      "name": "Søre Toppe"
+    },
+    {
+      "name": "Nordre Toppe"
+    }
+  ]
+}

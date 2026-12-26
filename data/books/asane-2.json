@@ -1,0 +1,54 @@
+{
+  "id": "asane-2",
+  "title": "Åsane - i fortid og nåtid 2: Slektshistorie",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018041948061",
+  "area": "Åsane",
+  "author": "Kenneth Bratland",
+  "about": "Gårdene er hentet fra tittelen, og sidetallene mangler, fordi boken krever tilgang hos nb.no.",
+  "yearReleased": 2008,
+  "restricted": true,
+  "farms": [
+    {
+      "name": "Tellevik"
+    },
+    {
+      "name": "Falkanger"
+    },
+    {
+      "name": "Sætre"
+    },
+    {
+      "name": "Ytre Hordvik"
+    },
+    {
+      "name": "Midtre Hordvik"
+    },
+    {
+      "name": "Indre Hordvik"
+    },
+    {
+      "name": "Steinestø"
+    },
+    {
+      "name": "Tuft"
+    },
+    {
+      "name": "Hylkje"
+    },
+    {
+      "name": "Almås"
+    },
+    {
+      "name": "Haukås"
+    },
+    {
+      "name": "Breistein"
+    },
+    {
+      "name": "Brurås"
+    },
+    {
+      "name": "Sæterstøl"
+    }
+  ]
+}

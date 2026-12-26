@@ -1,0 +1,36 @@
+{
+  "id": "oygarden-5",
+  "title": "Øygarden bygdebok 5: Gard og slekt, gardsnummer 247-254",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_pliktmonografi_000066458",
+  "area": "Øygarden",
+  "author": "Kjell Alvheim, Kenneth Bratland og Yngve Nedrebø",
+  "about": "Dekker gårdsnummer 247-254, Alvheim krins. Gårdene er hentet fra omtalen hos nb.no, og sidetallene mangler, fordi boken krever tilgang der.",
+  "yearReleased": 2025,
+  "restricted": true,
+  "farms": [
+    {
+      "name": "Alvheim"
+    },
+    {
+      "name": "Tjeldstø"
+    },
+    {
+      "name": "Heggholmen"
+    },
+    {
+      "name": "Heggøyna"
+    },
+    {
+      "name": "Dåvøyna"
+    },
+    {
+      "name": "Eide"
+    },
+    {
+      "name": "Harkestad"
+    },
+    {
+      "name": "Naustdal"
+    }
+  ]
+}

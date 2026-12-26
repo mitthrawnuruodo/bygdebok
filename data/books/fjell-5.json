@@ -1,0 +1,63 @@
+{
+  "id": "fjell-5",
+  "title": "Fjell bygdebok 5: Gards- og slektshistoria for gardsnummer 42-58",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018030748503",
+  "area": "Fjell",
+  "author": "Halvor Skurtveit m.fl.",
+  "about": "Dekker gårdsnummer 42-58. Gårdene er hentet fra oversikten i bind 2, og sidetallene mangler, fordi boken krever tilgang hos nb.no.",
+  "yearReleased": 2010,
+  "restricted": true,
+  "farms": [
+    {
+      "name": "Brattholmen"
+    },
+    {
+      "name": "Snekkevika"
+    },
+    {
+      "name": "Gavlen"
+    },
+    {
+      "name": "Ebbesvika"
+    },
+    {
+      "name": "Nordre Ekrhovda"
+    },
+    {
+      "name": "Søre Ekrhovda"
+    },
+    {
+      "name": "Li"
+    },
+    {
+      "name": "Liaskjeret"
+    },
+    {
+      "name": "Nordre Bjorøyna"
+    },
+    {
+      "name": "Søre Bjorøyna"
+    },
+    {
+      "name": "Haganes"
+    },
+    {
+      "name": "Tellnes"
+    },
+    {
+      "name": "Dala"
+    },
+    {
+      "name": "Dalseidet"
+    },
+    {
+      "name": "Søre Fjell"
+    },
+    {
+      "name": "Midtre Fjell"
+    },
+    {
+      "name": "Nordre Fjell"
+    }
+  ]
+}

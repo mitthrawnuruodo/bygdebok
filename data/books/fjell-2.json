@@ -1,0 +1,100 @@
+{
+  "id": "fjell-2",
+  "title": "Fjell bygdebok 2: Gards- og slektshistoria for gardsnummer 1-19",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2015082448183",
+  "area": "Fjell",
+  "author": "Halvor Skurtveit, Nils Kolle, Frode Fyllingsnes og Gunnstein Akselberg",
+  "about": "Lenkene går til delen om folket på hver gård. Historien om selve gården står på sidene rett foran. Kart og liste over alle gårdene i Fjell står på innsiden av permen. Personregister står fra s. 634.",
+  "yearReleased": 2005,
+  "coverageFrom": 1519,
+  "coverageTo": 2005,
+  "coverageNote": "omtrentlig",
+  "indexPage": 6,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Trengereid",
+      "pageNumber": 24
+    },
+    {
+      "name": "Kallestad",
+      "pageNumber": 54
+    },
+    {
+      "name": "Ekra",
+      "pageNumber": 86
+    },
+    {
+      "name": "Nordvika",
+      "pageNumber": 101
+    },
+    {
+      "name": "Bratten",
+      "otherNames": [
+        "Brattenborg"
+      ],
+      "pageNumber": 125
+    },
+    {
+      "name": "Nese",
+      "pageNumber": 140
+    },
+    {
+      "name": "Tveita",
+      "pageNumber": 181
+    },
+    {
+      "name": "Ulveset",
+      "pageNumber": 198
+    },
+    {
+      "name": "Åse",
+      "pageNumber": 228
+    },
+    {
+      "name": "Skoge",
+      "pageNumber": 262
+    },
+    {
+      "name": "Møvika",
+      "pageNumber": 294
+    },
+    {
+      "name": "Syltøyna",
+      "pageNumber": 326
+    },
+    {
+      "name": "Hissøyna",
+      "pageNumber": 366
+    },
+    {
+      "name": "Lokøyna",
+      "pageNumber": 396
+    },
+    {
+      "name": "Løno",
+      "about": "under Lokøyna",
+      "pageNumber": 450
+    },
+    {
+      "name": "Skålvika",
+      "pageNumber": 478
+    },
+    {
+      "name": "Langøyna",
+      "pageNumber": 510
+    },
+    {
+      "name": "Sekkingstad",
+      "pageNumber": 532
+    },
+    {
+      "name": "Algrøyna",
+      "pageNumber": 582
+    },
+    {
+      "name": "Dyrøyna",
+      "pageNumber": 625
+    }
+  ]
+}

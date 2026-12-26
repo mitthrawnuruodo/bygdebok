@@ -1,0 +1,39 @@
+{
+  "id": "asane-5",
+  "title": "Åsane - i fortid og nåtid 5: Slektshistorie",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2020030507030",
+  "area": "Åsane",
+  "author": "Kenneth Bratland",
+  "about": "Gårdene er hentet fra tittelen, og sidetallene mangler, fordi boken krever tilgang hos nb.no.",
+  "yearReleased": 2012,
+  "restricted": true,
+  "farms": [
+    {
+      "name": "Åstveit"
+    },
+    {
+      "name": "Storøy",
+      "otherNames": [
+        "Storøen"
+      ]
+    },
+    {
+      "name": "Ervik"
+    },
+    {
+      "name": "Nedre Selvik"
+    },
+    {
+      "name": "Øvre Selvik"
+    },
+    {
+      "name": "Jordal"
+    },
+    {
+      "name": "Øvre Eide"
+    },
+    {
+      "name": "Eidsvåg"
+    }
+  ]
+}

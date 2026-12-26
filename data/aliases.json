@@ -1070,7 +1070,8 @@
     ],
     [
       "Våge",
-      "Våga"
+      "Våga",
+      "Vågo"
     ],
     [
       "Åkre",
@@ -1830,7 +1831,8 @@
     [
       "Øyjorda",
       "Øyjorden",
-      "Øyjordi"
+      "Øyjordi",
+      "Øyjord"
     ],
     [
       "Hyrt",
@@ -2960,7 +2962,8 @@
     ],
     [
       "Terøy",
-      "Terøya"
+      "Terøya",
+      "Terøyi"
     ],
     [
       "Godøy",
@@ -2969,6 +2972,117 @@
     [
       "Øvregard",
       "Øvregård"
+    ],
+    [
+      "Maurangsnes",
+      "Morangsnes"
+    ],
+    [
+      "Øvrehus",
+      "Øvrhus"
+    ],
+    [
+      "Varavik",
+      "Varaviki"
+    ],
+    [
+      "Skortveit",
+      "Skartveit"
+    ],
+    [
+      "Ruglebarmen",
+      "Ruglebarm"
+    ],
+    [
+      "Ækre",
+      "Storekre",
+      "Vetlekre"
+    ],
+    [
+      "Seglem",
+      "Segleim"
+    ],
+    [
+      "Sæberg",
+      "Setberg"
+    ],
+    [
+      "Bjørnebøle",
+      "Bjørnabøle"
+    ],
+    [
+      "Atramadal",
+      "Attramadal"
+    ],
+    [
+      "Støo",
+      "Støa",
+      "Stødo"
+    ],
+    [
+      "Ljostveit",
+      "Lusstveit"
+    ],
+    [
+      "Raudstein",
+      "Raustein"
+    ],
+    [
+      "Hesvik",
+      "Hessvik"
+    ],
+    [
+      "Longgoto",
+      "Langgaato"
+    ],
+    [
+      "Hamarhaug",
+      "Hammerhaug",
+      "Hammarok"
+    ],
+    [
+      "Spilde",
+      "Spildo"
+    ],
+    [
+      "Kirkhus",
+      "Kyrkj'hus"
+    ],
+    [
+      "Skålevik",
+      "Skålvika"
+    ],
+    [
+      "Knarvik",
+      "Knarrvika"
+    ],
+    [
+      "Anglevik",
+      "Anglavika"
+    ],
+    [
+      "Bjorøy",
+      "Bjorøyna"
+    ],
+    [
+      "Bratholmen",
+      "Brattholmen"
+    ],
+    [
+      "Dalseid",
+      "Dalseidet"
+    ],
+    [
+      "Geitanger",
+      "Gjeitanger"
+    ],
+    [
+      "Dale",
+      "Dala"
+    ],
+    [
+      "Heggøy",
+      "Heggøyna"
     ]
   ]
 }

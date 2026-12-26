@@ -1,0 +1,48 @@
+{
+  "id": "fjell-3",
+  "title": "Fjell bygdebok 3: Gards- og slektshistoria for gardsnummer 20-29 og 59-60",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2014061308021",
+  "area": "Fjell",
+  "author": "Halvor Skurtveit m.fl.",
+  "about": "Dekker gårdsnummer 20-29 og 59-60. Gårdene er hentet fra oversikten i bind 2, og sidetallene mangler, fordi boken krever tilgang hos nb.no.",
+  "yearReleased": 2006,
+  "restricted": true,
+  "farms": [
+    {
+      "name": "Eide"
+    },
+    {
+      "name": "Kårtveit"
+    },
+    {
+      "name": "Pollen"
+    },
+    {
+      "name": "Angeltveit"
+    },
+    {
+      "name": "Landro"
+    },
+    {
+      "name": "Solsvika"
+    },
+    {
+      "name": "Vindnes"
+    },
+    {
+      "name": "Ågotnes"
+    },
+    {
+      "name": "Spjeld"
+    },
+    {
+      "name": "Fjæreide"
+    },
+    {
+      "name": "Misje"
+    },
+    {
+      "name": "Turøyna"
+    }
+  ]
+}

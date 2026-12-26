@@ -1,0 +1,105 @@
+{
+  "id": "sund-1970",
+  "title": "Bygdebok for Sund: Eit lite utsnitt av Sund si soge",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2011011206093",
+  "area": "Sund",
+  "author": "Johs. Evensen Hummelsund",
+  "about": "Mest bygdesoge. Kapittelet \"Nokre gardar i Sund\" (s. 171-282) tar for seg noen av gårdene.",
+  "yearReleased": 1970,
+  "indexPage": 5,
+  "indexPageOffsetOverride": 1,
+  "pageOffset": 11,
+  "farms": [
+    {
+      "name": "Tyssøy",
+      "pageNumber": 171
+    },
+    {
+      "name": "Bjelkarøy",
+      "pageNumber": 177
+    },
+    {
+      "name": "Bukken",
+      "otherNames": [
+        "Buck van Raa"
+      ],
+      "pageNumber": 179
+    },
+    {
+      "name": "Glesvær",
+      "pageNumber": 188
+    },
+    {
+      "name": "Telavåg",
+      "pageNumber": 209
+    },
+    {
+      "name": "Skogsvåg",
+      "pageNumber": 230
+    },
+    {
+      "name": "Håkonsund",
+      "pageNumber": 241
+    },
+    {
+      "name": "Lysekloster",
+      "about": "i Os",
+      "pageNumber": 244
+    },
+    {
+      "name": "Toft",
+      "pageNumber": 247
+    },
+    {
+      "name": "Risøya",
+      "pageNumber": 247
+    },
+    {
+      "name": "Døscherholmen",
+      "pageNumber": 247
+    },
+    {
+      "name": "Viksøy",
+      "pageNumber": 251
+    },
+    {
+      "name": "Hummelsund",
+      "pageNumber": 252
+    },
+    {
+      "name": "Trellevik",
+      "pageNumber": 266
+    },
+    {
+      "name": "Kårevik",
+      "pageNumber": 268
+    },
+    {
+      "name": "Spilde",
+      "pageNumber": 268
+    },
+    {
+      "name": "Eide",
+      "pageNumber": 268
+    },
+    {
+      "name": "Golta",
+      "otherNames": [
+        "Golten"
+      ],
+      "pageNumber": 271
+    },
+    {
+      "name": "Sæle",
+      "pageNumber": 275
+    },
+    {
+      "name": "Varøy",
+      "pageNumber": 277
+    },
+    {
+      "name": "Lerøy",
+      "pageNumber": 279
+    }
+  ]
+}

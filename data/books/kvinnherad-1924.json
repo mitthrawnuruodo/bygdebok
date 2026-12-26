@@ -1,0 +1,689 @@
+{
+  "id": "kvinnherad-1924",
+  "title": "Kvinnherad: Naturtilhøve og gardssoga",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2012051805073",
+  "area": "Kvinnherad",
+  "author": "Arne Stuland",
+  "yearReleased": 1924,
+  "coverageFrom": 1600,
+  "coverageTo": 1924,
+  "coverageNote": "omtrentlig",
+  "indexPage": 9,
+  "indexPageOffsetOverride": 3,
+  "pageOffset": 19,
+  "farms": [
+    {
+      "name": "Gausvik",
+      "pageNumber": 48
+    },
+    {
+      "name": "Aarvik",
+      "pageNumber": 51
+    },
+    {
+      "name": "Aarsand",
+      "pageNumber": 55
+    },
+    {
+      "name": "Hessvik",
+      "pageNumber": 58
+    },
+    {
+      "name": "Morangsnes",
+      "pageNumber": 61
+    },
+    {
+      "name": "Eikenes",
+      "pageNumber": 64
+    },
+    {
+      "name": "Gjerdesteigen",
+      "pageNumber": 67
+    },
+    {
+      "name": "Nedre Øyjord",
+      "about": "i Mauranger",
+      "pageNumber": 67
+    },
+    {
+      "name": "Øvre Øyjordi",
+      "about": "i Mauranger",
+      "pageNumber": 69
+    },
+    {
+      "name": "Braatun",
+      "pageNumber": 70
+    },
+    {
+      "name": "Mehus",
+      "pageNumber": 74
+    },
+    {
+      "name": "Bakka",
+      "about": "i Gjetingsdalen",
+      "pageNumber": 77
+    },
+    {
+      "name": "Bergstø",
+      "pageNumber": 80
+    },
+    {
+      "name": "Flatebø",
+      "pageNumber": 81
+    },
+    {
+      "name": "Øyre",
+      "pageNumber": 86
+    },
+    {
+      "name": "Nordrepollen",
+      "pageNumber": 89
+    },
+    {
+      "name": "Austrepollen",
+      "pageNumber": 89
+    },
+    {
+      "name": "Nerhus",
+      "about": "i Mauranger",
+      "pageNumber": 92
+    },
+    {
+      "name": "Øvrhus",
+      "pageNumber": 95
+    },
+    {
+      "name": "Gjerde",
+      "about": "i Mauranger",
+      "pageNumber": 99
+    },
+    {
+      "name": "Sundal",
+      "pageNumber": 102
+    },
+    {
+      "name": "Bondhus",
+      "pageNumber": 107
+    },
+    {
+      "name": "Kroka",
+      "pageNumber": 113
+    },
+    {
+      "name": "Tveitnes",
+      "pageNumber": 115
+    },
+    {
+      "name": "Fureberg",
+      "pageNumber": 117
+    },
+    {
+      "name": "Ænes",
+      "pageNumber": 121
+    },
+    {
+      "name": "Svoldal",
+      "pageNumber": 132
+    },
+    {
+      "name": "Klubben",
+      "pageNumber": 138
+    },
+    {
+      "name": "Lyngstrandi",
+      "pageNumber": 138
+    },
+    {
+      "name": "Vetle Svoldal",
+      "pageNumber": 138
+    },
+    {
+      "name": "Varaneset",
+      "pageNumber": 139
+    },
+    {
+      "name": "Varaviki",
+      "pageNumber": 139
+    },
+    {
+      "name": "Ramsgrø",
+      "pageNumber": 140
+    },
+    {
+      "name": "Skartveit",
+      "pageNumber": 140
+    },
+    {
+      "name": "Aarsnes",
+      "pageNumber": 141
+    },
+    {
+      "name": "Skogen",
+      "pageNumber": 141
+    },
+    {
+      "name": "Geitebu",
+      "pageNumber": 143
+    },
+    {
+      "name": "Pileteigen",
+      "pageNumber": 143
+    },
+    {
+      "name": "Sætre",
+      "pageNumber": 144
+    },
+    {
+      "name": "Ruglebarm",
+      "pageNumber": 145
+    },
+    {
+      "name": "Helle",
+      "pageNumber": 148
+    },
+    {
+      "name": "Store Gjerde",
+      "about": "på Løfallstrand",
+      "pageNumber": 150
+    },
+    {
+      "name": "Vetle Gjerde",
+      "about": "på Løfallstrand",
+      "pageNumber": 152
+    },
+    {
+      "name": "Store Ækre",
+      "pageNumber": 153
+    },
+    {
+      "name": "Vetle Ækre",
+      "pageNumber": 156
+    },
+    {
+      "name": "Løfall",
+      "pageNumber": 158
+    },
+    {
+      "name": "Pile",
+      "pageNumber": 160
+    },
+    {
+      "name": "Myre",
+      "pageNumber": 163
+    },
+    {
+      "name": "Vedvik",
+      "pageNumber": 165
+    },
+    {
+      "name": "Nes",
+      "pageNumber": 167
+    },
+    {
+      "name": "Skaala",
+      "pageNumber": 173
+    },
+    {
+      "name": "Vang",
+      "pageNumber": 192
+    },
+    {
+      "name": "Kletta",
+      "pageNumber": 195
+    },
+    {
+      "name": "Mel",
+      "pageNumber": 198
+    },
+    {
+      "name": "Eik",
+      "about": "ved Hatteberg",
+      "pageNumber": 205
+    },
+    {
+      "name": "Hatteberg",
+      "about": "med Rosendal",
+      "pageNumber": 207
+    },
+    {
+      "name": "Om",
+      "pageNumber": 218
+    },
+    {
+      "name": "Malmanger",
+      "pageNumber": 220
+    },
+    {
+      "name": "Skeie",
+      "pageNumber": 243
+    },
+    {
+      "name": "Seim",
+      "pageNumber": 250
+    },
+    {
+      "name": "Segleim",
+      "pageNumber": 265
+    },
+    {
+      "name": "Guddal",
+      "pageNumber": 269
+    },
+    {
+      "name": "Naterstad",
+      "pageNumber": 274
+    },
+    {
+      "name": "Lund",
+      "pageNumber": 280
+    },
+    {
+      "name": "Setberg",
+      "pageNumber": 284
+    },
+    {
+      "name": "Vetle Omvik",
+      "pageNumber": 287
+    },
+    {
+      "name": "Store Omvik",
+      "pageNumber": 291
+    },
+    {
+      "name": "Tveit",
+      "otherNames": [
+        "Tvedt"
+      ],
+      "about": "i Omvikedalen",
+      "pageNumber": 299
+    },
+    {
+      "name": "Hjelmeland",
+      "pageNumber": 304
+    },
+    {
+      "name": "Bakka",
+      "about": "i Omvikedalen",
+      "pageNumber": 310
+    },
+    {
+      "name": "Stuland",
+      "pageNumber": 313
+    },
+    {
+      "name": "Landa",
+      "pageNumber": 318
+    },
+    {
+      "name": "Bjørnabøle",
+      "pageNumber": 323
+    },
+    {
+      "name": "Myklebust",
+      "about": "i Omvikedalen",
+      "pageNumber": 328
+    },
+    {
+      "name": "Røysland",
+      "pageNumber": 339
+    },
+    {
+      "name": "Øyjord",
+      "about": "i Omvikedalen",
+      "pageNumber": 341
+    },
+    {
+      "name": "Fausk",
+      "pageNumber": 343
+    },
+    {
+      "name": "Rabben",
+      "pageNumber": 347
+    },
+    {
+      "name": "Ripel",
+      "pageNumber": 349
+    },
+    {
+      "name": "Øvre Sandvik",
+      "pageNumber": 353
+    },
+    {
+      "name": "Nedre Sandvik",
+      "pageNumber": 356
+    },
+    {
+      "name": "Fet",
+      "about": "i Omvikedalen",
+      "pageNumber": 366
+    },
+    {
+      "name": "Dimmelsvik",
+      "pageNumber": 373
+    },
+    {
+      "name": "Snilstveit",
+      "pageNumber": 377
+    },
+    {
+      "name": "Øye",
+      "pageNumber": 384
+    },
+    {
+      "name": "Kalven",
+      "pageNumber": 389
+    },
+    {
+      "name": "Josnes",
+      "pageNumber": 391
+    },
+    {
+      "name": "Indre Rød",
+      "pageNumber": 395
+    },
+    {
+      "name": "Ytre Rød",
+      "pageNumber": 398
+    },
+    {
+      "name": "Myklebust",
+      "about": "i Uskedalen",
+      "pageNumber": 400
+    },
+    {
+      "name": "Kjerland",
+      "pageNumber": 417
+    },
+    {
+      "name": "Haugland",
+      "pageNumber": 425
+    },
+    {
+      "name": "Nedre Musland",
+      "pageNumber": 431
+    },
+    {
+      "name": "Søre Musland",
+      "pageNumber": 434
+    },
+    {
+      "name": "Øvre Døssland",
+      "pageNumber": 437
+    },
+    {
+      "name": "Nedre Døssland",
+      "pageNumber": 440
+    },
+    {
+      "name": "Øvre Fet",
+      "pageNumber": 443
+    },
+    {
+      "name": "Nedre Fet",
+      "pageNumber": 446
+    },
+    {
+      "name": "Eik",
+      "about": "i Uskedalen",
+      "pageNumber": 451
+    },
+    {
+      "name": "Steinsletto",
+      "pageNumber": 455
+    },
+    {
+      "name": "Skorpo",
+      "pageNumber": 457
+    },
+    {
+      "name": "Hamnaraas",
+      "pageNumber": 464
+    },
+    {
+      "name": "Hauge",
+      "pageNumber": 469
+    },
+    {
+      "name": "Kyrkj'hus",
+      "otherNames": [
+        "Kirkhus"
+      ],
+      "pageNumber": 475
+    },
+    {
+      "name": "Boland",
+      "pageNumber": 484
+    },
+    {
+      "name": "Lid",
+      "pageNumber": 487
+    },
+    {
+      "name": "Skaga",
+      "pageNumber": 490
+    },
+    {
+      "name": "Gaate",
+      "pageNumber": 493
+    },
+    {
+      "name": "Eikeland",
+      "pageNumber": 495
+    },
+    {
+      "name": "Gjerde",
+      "about": "på Hatlestrand",
+      "pageNumber": 501
+    },
+    {
+      "name": "Hjortaas",
+      "pageNumber": 503
+    },
+    {
+      "name": "Hjortland",
+      "pageNumber": 506
+    },
+    {
+      "name": "Indre Netland",
+      "pageNumber": 509
+    },
+    {
+      "name": "Ytre Netland",
+      "pageNumber": 513
+    },
+    {
+      "name": "Lagmannsteigen",
+      "pageNumber": 515
+    },
+    {
+      "name": "Ask",
+      "pageNumber": 516
+    },
+    {
+      "name": "Nord-Ask",
+      "pageNumber": 518
+    },
+    {
+      "name": "Attramadal",
+      "pageNumber": 520
+    },
+    {
+      "name": "Tveitane",
+      "pageNumber": 522
+    },
+    {
+      "name": "Kviteberg",
+      "pageNumber": 526
+    },
+    {
+      "name": "Røyrane",
+      "pageNumber": 528
+    },
+    {
+      "name": "Skarvatun",
+      "pageNumber": 530
+    },
+    {
+      "name": "Stødo",
+      "pageNumber": 534
+    },
+    {
+      "name": "Fugleberg",
+      "pageNumber": 535
+    },
+    {
+      "name": "Øvre Tufta",
+      "pageNumber": 541
+    },
+    {
+      "name": "Nedre Tufta",
+      "pageNumber": 543
+    },
+    {
+      "name": "Ulvenes",
+      "pageNumber": 545
+    },
+    {
+      "name": "Husa",
+      "pageNumber": 548
+    },
+    {
+      "name": "Store Dale",
+      "pageNumber": 554
+    },
+    {
+      "name": "Vetle Dale",
+      "pageNumber": 557
+    },
+    {
+      "name": "Roaldstveit",
+      "pageNumber": 563
+    },
+    {
+      "name": "Traavik",
+      "pageNumber": 566
+    },
+    {
+      "name": "Berge",
+      "about": "i Ølve",
+      "pageNumber": 572
+    },
+    {
+      "name": "Nerhus",
+      "about": "i Ølve",
+      "pageNumber": 575
+    },
+    {
+      "name": "Presthus",
+      "pageNumber": 578
+    },
+    {
+      "name": "Lusstveit",
+      "pageNumber": 583
+    },
+    {
+      "name": "Lønning",
+      "pageNumber": 586
+    },
+    {
+      "name": "Haavik",
+      "pageNumber": 589
+    },
+    {
+      "name": "Nedre Hammarok",
+      "otherNames": [
+        "Hammerhaug"
+      ],
+      "pageNumber": 594
+    },
+    {
+      "name": "Øvre Hammarok",
+      "pageNumber": 595
+    },
+    {
+      "name": "Stussvik",
+      "pageNumber": 597
+    },
+    {
+      "name": "Terøyi",
+      "pageNumber": 599
+    },
+    {
+      "name": "Berge",
+      "about": "i Husnes",
+      "pageNumber": 604
+    },
+    {
+      "name": "Bringedal",
+      "pageNumber": 607
+    },
+    {
+      "name": "Tveit",
+      "about": "i Bringedalsbygda",
+      "pageNumber": 610
+    },
+    {
+      "name": "Helvik",
+      "pageNumber": 614
+    },
+    {
+      "name": "Raustein",
+      "pageNumber": 620
+    },
+    {
+      "name": "Langgaato",
+      "pageNumber": 622
+    },
+    {
+      "name": "Undarheim",
+      "pageNumber": 624
+    },
+    {
+      "name": "Helland",
+      "pageNumber": 633
+    },
+    {
+      "name": "Bogsnes",
+      "pageNumber": 636
+    },
+    {
+      "name": "Røssland",
+      "pageNumber": 639
+    },
+    {
+      "name": "Øvre Kaldestad",
+      "pageNumber": 644
+    },
+    {
+      "name": "Nedre Kaldestad",
+      "pageNumber": 647
+    },
+    {
+      "name": "Grøstøl",
+      "pageNumber": 650
+    },
+    {
+      "name": "Øvre Røyrvik",
+      "pageNumber": 652
+    },
+    {
+      "name": "Nedre Røyrvik",
+      "pageNumber": 654
+    },
+    {
+      "name": "Vaage",
+      "pageNumber": 657
+    },
+    {
+      "name": "Sunde",
+      "pageNumber": 664
+    },
+    {
+      "name": "Upsonger",
+      "otherNames": [
+        "Opsanger"
+      ],
+      "pageNumber": 670
+    }
+  ]
+}
