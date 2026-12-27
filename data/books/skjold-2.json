@@ -1,0 +1,407 @@
+{
+  "id": "skjold-2",
+  "title": "Skjold. Gard og ætt 2",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2008090104066",
+  "area": "Skjold",
+  "author": "Nils Olav Østrem",
+  "about": "Gnr. 168-188 i Vindafjord. Resten av Skjold står i Tysvær 4 og 5. Bruks- og plassnavn står på s. 489 og personregister på s. 492, begge også for bind 1. Kart står fra s. 524.",
+  "yearReleased": 1999,
+  "coverageFrom": 1600,
+  "coverageTo": 1999,
+  "coverageNote": "omtrentlig",
+  "indexPage": 5,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Skjold prestegard",
+      "pageNumber": 17,
+      "parts": [
+        {
+          "label": "Ekrene",
+          "pageNumber": 90
+        },
+        {
+          "label": "Kleivå",
+          "pageNumber": 85
+        },
+        {
+          "label": "Magnevikjå, Skjoldavikjå",
+          "pageNumber": 78
+        },
+        {
+          "label": "Plasset",
+          "pageNumber": 83
+        },
+        {
+          "label": "Skjoldavik",
+          "pageNumber": 91
+        },
+        {
+          "label": "Skulestykkje",
+          "pageNumber": 91
+        },
+        {
+          "label": "Stykkje",
+          "pageNumber": 88
+        },
+        {
+          "label": "Treet",
+          "pageNumber": 87
+        }
+      ]
+    },
+    {
+      "name": "Vikjå",
+      "pageNumber": 95
+    },
+    {
+      "name": "Smedsvik",
+      "otherNames": [
+        "Beitå"
+      ],
+      "pageNumber": 113,
+      "parts": [
+        {
+          "label": "Båtavikjå",
+          "pageNumber": 138
+        },
+        {
+          "label": "Haugen",
+          "pageNumber": 140
+        },
+        {
+          "label": "Knipen",
+          "pageNumber": 137
+        },
+        {
+          "label": "Skotteslåtten",
+          "pageNumber": 139
+        },
+        {
+          "label": "Treet",
+          "pageNumber": 140
+        }
+      ]
+    },
+    {
+      "name": "Eggja",
+      "pageNumber": 143,
+      "parts": [
+        {
+          "label": "Bakken",
+          "pageNumber": 167
+        },
+        {
+          "label": "Berghaug",
+          "pageNumber": 166
+        },
+        {
+          "label": "Eggjaliå",
+          "pageNumber": 166
+        },
+        {
+          "label": "Gardhaug",
+          "pageNumber": 166
+        },
+        {
+          "label": "Hommelsto",
+          "pageNumber": 166
+        },
+        {
+          "label": "Lofthus",
+          "pageNumber": 170
+        },
+        {
+          "label": "Sjuratre",
+          "pageNumber": 169
+        },
+        {
+          "label": "Veien",
+          "pageNumber": 169
+        },
+        {
+          "label": "Øvra Treet",
+          "pageNumber": 170
+        }
+      ]
+    },
+    {
+      "name": "Solheim",
+      "pageNumber": 173
+    },
+    {
+      "name": "Tveit",
+      "pageNumber": 183,
+      "parts": [
+        {
+          "label": "Breiava",
+          "pageNumber": 208
+        },
+        {
+          "label": "Holå",
+          "pageNumber": 206
+        },
+        {
+          "label": "Holå",
+          "pageNumber": 207
+        },
+        {
+          "label": "Liå",
+          "pageNumber": 210
+        },
+        {
+          "label": "Reileren",
+          "pageNumber": 210
+        },
+        {
+          "label": "Reileren",
+          "pageNumber": 211
+        },
+        {
+          "label": "Ringen",
+          "pageNumber": 210
+        },
+        {
+          "label": "Rolestykkje",
+          "pageNumber": 211
+        }
+      ]
+    },
+    {
+      "name": "Austrheim øvra",
+      "pageNumber": 213,
+      "parts": [
+        {
+          "label": "Bakken",
+          "pageNumber": 235
+        },
+        {
+          "label": "Hardingestykkje",
+          "pageNumber": 236
+        },
+        {
+          "label": "Hauane",
+          "pageNumber": 236
+        }
+      ]
+    },
+    {
+      "name": "Rossabø",
+      "pageNumber": 239,
+      "parts": [
+        {
+          "label": "Nilsaplasset",
+          "pageNumber": 248
+        }
+      ]
+    },
+    {
+      "name": "Elleflot",
+      "pageNumber": 251,
+      "parts": [
+        {
+          "label": "Bakken",
+          "pageNumber": 266
+        },
+        {
+          "label": "Bjønndalen",
+          "pageNumber": 269
+        },
+        {
+          "label": "Gjerde",
+          "pageNumber": 267
+        },
+        {
+          "label": "Haugen",
+          "pageNumber": 268
+        },
+        {
+          "label": "Kleivå",
+          "pageNumber": 266
+        }
+      ]
+    },
+    {
+      "name": "Austrheim nedra",
+      "pageNumber": 271,
+      "parts": [
+        {
+          "label": "Gjerde",
+          "pageNumber": 289
+        },
+        {
+          "label": "Sagjå",
+          "pageNumber": 288
+        },
+        {
+          "label": "Tømmervik",
+          "pageNumber": 289
+        }
+      ]
+    },
+    {
+      "name": "Haugen",
+      "pageNumber": 293,
+      "parts": [
+        {
+          "label": "Raspetré",
+          "pageNumber": 303
+        }
+      ]
+    },
+    {
+      "name": "Sørhus",
+      "pageNumber": 305,
+      "parts": [
+        {
+          "label": "Kronå",
+          "pageNumber": 323
+        },
+        {
+          "label": "Myrane",
+          "pageNumber": 324
+        },
+        {
+          "label": "Rindå",
+          "pageNumber": 324
+        },
+        {
+          "label": "Skjenabakken",
+          "pageNumber": 323
+        },
+        {
+          "label": "Såtå",
+          "pageNumber": 322
+        },
+        {
+          "label": "Treet",
+          "pageNumber": 321
+        }
+      ]
+    },
+    {
+      "name": "Bjerga",
+      "pageNumber": 327,
+      "parts": [
+        {
+          "label": "Asbjørnsplasset",
+          "pageNumber": 339
+        },
+        {
+          "label": "Grønnemyr",
+          "pageNumber": 340
+        }
+      ]
+    },
+    {
+      "name": "Frøvik",
+      "pageNumber": 343,
+      "parts": [
+        {
+          "label": "Beinvéen",
+          "pageNumber": 367
+        },
+        {
+          "label": "Klubben",
+          "pageNumber": 366
+        },
+        {
+          "label": "Tonge",
+          "pageNumber": 362
+        },
+        {
+          "label": "Trodladalen",
+          "pageNumber": 368
+        },
+        {
+          "label": "Tømmervik",
+          "pageNumber": 364
+        }
+      ]
+    },
+    {
+      "name": "Skogen nordre",
+      "pageNumber": 371
+    },
+    {
+      "name": "Skogen søre",
+      "pageNumber": 379
+    },
+    {
+      "name": "Kyrkjeteig",
+      "pageNumber": 389,
+      "parts": [
+        {
+          "label": "Sagatreet",
+          "pageNumber": 403
+        }
+      ]
+    },
+    {
+      "name": "Longalandsvik",
+      "pageNumber": 405,
+      "parts": [
+        {
+          "label": "Dokkjå",
+          "pageNumber": 422
+        },
+        {
+          "label": "Goavikjå",
+          "pageNumber": 421
+        }
+      ]
+    },
+    {
+      "name": "Longaland",
+      "pageNumber": 425,
+      "parts": [
+        {
+          "label": "Haugen",
+          "pageNumber": 441
+        },
+        {
+          "label": "Heddal",
+          "pageNumber": 441
+        },
+        {
+          "label": "Loen",
+          "pageNumber": 441
+        }
+      ]
+    },
+    {
+      "name": "Hamn",
+      "pageNumber": 443
+    },
+    {
+      "name": "Hatlastad",
+      "pageNumber": 451,
+      "parts": [
+        {
+          "label": "Bakkane",
+          "pageNumber": 474
+        },
+        {
+          "label": "Josefstykkje",
+          "pageNumber": 474
+        },
+        {
+          "label": "Kroken",
+          "pageNumber": 472
+        },
+        {
+          "label": "Nygård",
+          "pageNumber": 473
+        },
+        {
+          "label": "Skoganeset",
+          "pageNumber": 472
+        },
+        {
+          "label": "Sveå",
+          "pageNumber": 472
+        }
+      ]
+    }
+  ]
+}
