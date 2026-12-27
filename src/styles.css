@@ -526,25 +526,6 @@ h3[id] {
   flex: 1 0 100%;
 }
 
-/* Wide enough for "Strandebarm og Varaldsøy" on one line */
-.region-list .farm-parts ul {
-  grid-template-columns: repeat(auto-fill, minmax(min(16rem, 100%), 1fr));
-  column-gap: 2.5rem;
-}
-
-/* A row of dots from each area to its number of books, as in a printed table of contents */
-.region-list .farm-parts li::after {
-  flex: 1;
-  order: 1;
-  height: 0.75rem;
-  background: radial-gradient(circle, var(--accent) 0.8px, transparent 1.2px) right bottom / 6px 4px round no-repeat;
-  content: '';
-}
-
-.region-list .farm-parts .meta {
-  order: 2;
-}
-
 .fold {
   display: inline-flex;
   align-items: center;
@@ -665,10 +646,11 @@ p.farm-name {
   cursor: pointer;
 }
 
+/* Wide enough for "Strandebarm og Varaldsøy" on one line */
 .farm-parts ul {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr));
-  gap: 0 1.5rem;
+  grid-template-columns: repeat(auto-fill, minmax(min(16rem, 100%), 1fr));
+  gap: 0 2.5rem;
 }
 
 .card .farm-parts li {
@@ -679,6 +661,20 @@ p.farm-name {
   justify-content: space-between;
   gap: 0.75rem;
   min-height: 2.75rem;
+}
+
+/* A row of dots from each name to its page or number of books, as in a printed table of contents */
+.farm-parts li::after {
+  flex: 1 0 1.5rem;
+  order: 1;
+  height: 0.75rem;
+  background: radial-gradient(circle, var(--accent) 0.8px, transparent 1.2px) right bottom / 6px 4px round no-repeat;
+  content: '';
+}
+
+.farm-parts .meta {
+  flex: none;
+  order: 2;
 }
 
 .card .farm-places li {
