@@ -1,0 +1,514 @@
+{
+  "id": "erfjord-1",
+  "title": "Erfjord: Gardar og folk 1: Erfjordbygdå, Lovradalen og Tøssebotnen (gardsnummer 48-60)",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2011050608007",
+  "area": "Erfjord",
+  "author": "Ernst Berge Drange",
+  "about": "Hvert kapittel har først natur og ressurser, så gårdens historie og til slutt folkene på gården. Navneregistre, ordliste og alfabetiske lister over gårder og husmannsplasser for begge bindene står i bind 2.",
+  "yearReleased": 2004,
+  "indexPage": 5,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Sandvikjå",
+      "otherNames": [
+        "Sandvik"
+      ],
+      "pageNumber": 24,
+      "parts": [
+        {
+          "label": "Ormannsvikjå",
+          "pageNumber": 25
+        },
+        {
+          "label": "Apalvikjå",
+          "pageNumber": 25
+        },
+        {
+          "label": "Gullsmedvikjå",
+          "pageNumber": 54
+        },
+        {
+          "label": "Hajen",
+          "pageNumber": 56
+        },
+        {
+          "label": "Onglahåle",
+          "pageNumber": 56
+        },
+        {
+          "label": "Hajen",
+          "pageNumber": 58
+        }
+      ]
+    },
+    {
+      "name": "Bog",
+      "pageNumber": 60,
+      "parts": [
+        {
+          "label": "Berget (Berje)",
+          "pageNumber": 92
+        },
+        {
+          "label": "Bogsundet",
+          "pageNumber": 92
+        },
+        {
+          "label": "Eikjehauen",
+          "pageNumber": 94
+        },
+        {
+          "label": "Simåbøen",
+          "pageNumber": 94
+        },
+        {
+          "label": "Bøen",
+          "pageNumber": 96
+        }
+      ]
+    },
+    {
+      "name": "Erfjord",
+      "pageNumber": 101,
+      "parts": [
+        {
+          "label": "Oppkommeneset",
+          "pageNumber": 146
+        },
+        {
+          "label": "Bakkjen (Aslakbakkjen)",
+          "pageNumber": 147
+        },
+        {
+          "label": "Einerneset",
+          "pageNumber": 147
+        },
+        {
+          "label": "Porstonå",
+          "pageNumber": 147
+        },
+        {
+          "label": "Holmen",
+          "pageNumber": 149
+        },
+        {
+          "label": "Austneset",
+          "pageNumber": 151
+        },
+        {
+          "label": "Hamradn",
+          "pageNumber": 151
+        },
+        {
+          "label": "Hauen",
+          "pageNumber": 153
+        },
+        {
+          "label": "Støkkje",
+          "pageNumber": 153
+        },
+        {
+          "label": "Stølen",
+          "pageNumber": 153
+        },
+        {
+          "label": "Tre",
+          "pageNumber": 153
+        },
+        {
+          "label": "Buflotå",
+          "pageNumber": 154
+        },
+        {
+          "label": "Velomsmuren",
+          "pageNumber": 154
+        },
+        {
+          "label": "Stølane",
+          "pageNumber": 163
+        }
+      ]
+    },
+    {
+      "name": "Erøynå",
+      "pageNumber": 168,
+      "parts": [
+        {
+          "label": "Flotå",
+          "pageNumber": 225
+        },
+        {
+          "label": "Øynå",
+          "pageNumber": 225
+        },
+        {
+          "label": "Neset (Nese)",
+          "pageNumber": 226
+        },
+        {
+          "label": "Sundet (Sunde)",
+          "pageNumber": 226
+        },
+        {
+          "label": "Lervikjå",
+          "pageNumber": 227
+        },
+        {
+          "label": "Hauen",
+          "pageNumber": 228
+        },
+        {
+          "label": "Smeavikjå",
+          "pageNumber": 230
+        },
+        {
+          "label": "Brakahauen",
+          "pageNumber": 232
+        },
+        {
+          "label": "Einerhauen",
+          "pageNumber": 232
+        },
+        {
+          "label": "Hauaneset",
+          "pageNumber": 234
+        },
+        {
+          "label": "Hauasundet",
+          "pageNumber": 234
+        },
+        {
+          "label": "Øspedalen",
+          "pageNumber": 234
+        },
+        {
+          "label": "Bakketun",
+          "pageNumber": 236
+        },
+        {
+          "label": "Bekketun",
+          "pageNumber": 237
+        },
+        {
+          "label": "Flekketun",
+          "pageNumber": 237
+        },
+        {
+          "label": "Tre",
+          "pageNumber": 237
+        }
+      ]
+    },
+    {
+      "name": "Tednes",
+      "pageNumber": 253,
+      "parts": [
+        {
+          "label": "Bøen",
+          "pageNumber": 288
+        },
+        {
+          "label": "Levarskjeret",
+          "pageNumber": 293
+        },
+        {
+          "label": "Rotteneset",
+          "pageNumber": 293
+        },
+        {
+          "label": "Farmannsvikjå",
+          "pageNumber": 297
+        },
+        {
+          "label": "Ivarstøå",
+          "pageNumber": 297
+        },
+        {
+          "label": "Skåradn",
+          "pageNumber": 297
+        },
+        {
+          "label": "Husflotå",
+          "pageNumber": 298
+        },
+        {
+          "label": "Sauaneset",
+          "pageNumber": 299
+        }
+      ]
+    },
+    {
+      "name": "Vik",
+      "pageNumber": 307,
+      "parts": [
+        {
+          "label": "Dalen (Surnavikjå)",
+          "pageNumber": 341
+        },
+        {
+          "label": "Surnavikjå",
+          "pageNumber": 341
+        },
+        {
+          "label": "Strannå",
+          "pageNumber": 344
+        },
+        {
+          "label": "Vikestrannå",
+          "pageNumber": 344
+        },
+        {
+          "label": "Nera Strannå",
+          "pageNumber": 346
+        },
+        {
+          "label": "Neset",
+          "pageNumber": 347
+        },
+        {
+          "label": "Vikeneset",
+          "pageNumber": 347
+        },
+        {
+          "label": "Pletten",
+          "pageNumber": 349
+        },
+        {
+          "label": "Vikeleite",
+          "pageNumber": 349
+        },
+        {
+          "label": "Flotå",
+          "pageNumber": 350
+        },
+        {
+          "label": "Porsen",
+          "pageNumber": 350
+        },
+        {
+          "label": "Vikesjøen",
+          "pageNumber": 351
+        },
+        {
+          "label": "Gjer'e",
+          "pageNumber": 352
+        },
+        {
+          "label": "Nesadalen",
+          "pageNumber": 352
+        }
+      ]
+    },
+    {
+      "name": "Føljesvoll",
+      "otherNames": [
+        "Føljesvodl"
+      ],
+      "pageNumber": 359,
+      "parts": [
+        {
+          "label": "Myradn",
+          "pageNumber": 396
+        },
+        {
+          "label": "Tre",
+          "pageNumber": 396
+        },
+        {
+          "label": "Bakkjen",
+          "pageNumber": 397
+        },
+        {
+          "label": "Holå",
+          "pageNumber": 397
+        },
+        {
+          "label": "Torjerstøkkje",
+          "pageNumber": 397
+        },
+        {
+          "label": "Hajen (Kittelstøkkje)",
+          "pageNumber": 398
+        }
+      ]
+    },
+    {
+      "name": "Lovra",
+      "pageNumber": 401,
+      "parts": [
+        {
+          "label": "Lovrasagjå",
+          "pageNumber": 455
+        },
+        {
+          "label": "Breivikjå",
+          "pageNumber": 456
+        },
+        {
+          "label": "Lovraslåttå",
+          "pageNumber": 459
+        },
+        {
+          "label": "Slåttå",
+          "pageNumber": 459
+        },
+        {
+          "label": "Jupadalen",
+          "pageNumber": 460
+        },
+        {
+          "label": "Bersle (Bergsled)",
+          "pageNumber": 461
+        },
+        {
+          "label": "Kleivadn",
+          "pageNumber": 461
+        },
+        {
+          "label": "Klungtveit",
+          "pageNumber": 462
+        },
+        {
+          "label": "Spøneflotå",
+          "pageNumber": 462
+        },
+        {
+          "label": "Støkkje",
+          "pageNumber": 462
+        },
+        {
+          "label": "Lovraslåttå",
+          "pageNumber": 465
+        }
+      ]
+    },
+    {
+      "name": "Hamra",
+      "pageNumber": 467,
+      "parts": [
+        {
+          "label": "Eie",
+          "pageNumber": 510
+        },
+        {
+          "label": "Hamraeie",
+          "pageNumber": 510
+        },
+        {
+          "label": "Eskevikjå",
+          "pageNumber": 512
+        },
+        {
+          "label": "Saneset",
+          "pageNumber": 516
+        },
+        {
+          "label": "Tyskevikjå",
+          "pageNumber": 516
+        },
+        {
+          "label": "Åradalen",
+          "pageNumber": 518
+        },
+        {
+          "label": "Åraflotå",
+          "pageNumber": 519
+        },
+        {
+          "label": "Sveflotå",
+          "pageNumber": 521
+        },
+        {
+          "label": "Bakkjen",
+          "pageNumber": 522
+        },
+        {
+          "label": "Legdå",
+          "pageNumber": 522
+        },
+        {
+          "label": "Ruskebakkjen",
+          "pageNumber": 522
+        },
+        {
+          "label": "Sirihauen",
+          "pageNumber": 522
+        },
+        {
+          "label": "Skiftesvikjå",
+          "pageNumber": 522
+        },
+        {
+          "label": "Vikadn",
+          "pageNumber": 522
+        },
+        {
+          "label": "Øykhajen",
+          "pageNumber": 522
+        }
+      ]
+    },
+    {
+      "name": "Kolstø",
+      "pageNumber": 529,
+      "parts": [
+        {
+          "label": "Tre",
+          "pageNumber": 555
+        }
+      ]
+    },
+    {
+      "name": "Rød",
+      "pageNumber": 556,
+      "parts": [
+        {
+          "label": "Apalhauen",
+          "pageNumber": 575
+        },
+        {
+          "label": "Forehauen",
+          "pageNumber": 576
+        }
+      ]
+    },
+    {
+      "name": "Tysse",
+      "otherNames": [
+        "Tøsse"
+      ],
+      "pageNumber": 578,
+      "parts": [
+        {
+          "label": "Brekkå",
+          "pageNumber": 620
+        },
+        {
+          "label": "Sjøen",
+          "pageNumber": 622
+        },
+        {
+          "label": "Tøssesjøen",
+          "pageNumber": 622
+        },
+        {
+          "label": "Holmen",
+          "pageNumber": 624
+        },
+        {
+          "label": "Kalhajen",
+          "pageNumber": 624
+        },
+        {
+          "label": "Tveitadn",
+          "pageNumber": 624
+        }
+      ]
+    },
+    {
+      "name": "Sørhus",
+      "pageNumber": 626
+    }
+  ]
+}
