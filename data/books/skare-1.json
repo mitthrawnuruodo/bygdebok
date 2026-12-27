@@ -1,0 +1,122 @@
+{
+  "id": "skare-1",
+  "title": "Gard og folk i Skåre 1",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2010092008025",
+  "area": "Skåre",
+  "author": "Arne Langhelle, Svein Ivar Langhelle og Nils Olav Østrem",
+  "about": "Gards- og ættesoge for Skåre herad, nå en del av Haugesund. Gnr. 1-25. Personregister står på s. 617.",
+  "yearReleased": 1999,
+  "coverageFrom": 1600,
+  "coverageTo": 1999,
+  "coverageNote": "omtrentlig",
+  "indexPage": 3,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Vassbrekkå",
+      "pageNumber": 13
+    },
+    {
+      "name": "Ørpetveit",
+      "pageNumber": 22
+    },
+    {
+      "name": "Fedjedal",
+      "pageNumber": 42
+    },
+    {
+      "name": "Tømmerdal",
+      "pageNumber": 68
+    },
+    {
+      "name": "Skastad",
+      "pageNumber": 96
+    },
+    {
+      "name": "Halseid",
+      "pageNumber": 126
+    },
+    {
+      "name": "Kalland",
+      "pageNumber": 146
+    },
+    {
+      "name": "Skokland",
+      "pageNumber": 179
+    },
+    {
+      "name": "Storstein",
+      "pageNumber": 208
+    },
+    {
+      "name": "Saltveit",
+      "pageNumber": 220
+    },
+    {
+      "name": "Søra Vikse",
+      "pageNumber": 236
+    },
+    {
+      "name": "Bakken",
+      "pageNumber": 291
+    },
+    {
+      "name": "Støle",
+      "pageNumber": 301
+    },
+    {
+      "name": "Hagland litle",
+      "otherNames": [
+        "Hagland austre"
+      ],
+      "pageNumber": 325
+    },
+    {
+      "name": "Hagland store",
+      "otherNames": [
+        "Hagland vestre"
+      ],
+      "pageNumber": 356
+    },
+    {
+      "name": "Bergstøl",
+      "pageNumber": 387
+    },
+    {
+      "name": "Bleivik",
+      "pageNumber": 410
+    },
+    {
+      "name": "Grønhidler",
+      "pageNumber": 423
+    },
+    {
+      "name": "Førland",
+      "pageNumber": 446
+    },
+    {
+      "name": "Årabrot",
+      "pageNumber": 472
+    },
+    {
+      "name": "Tornes",
+      "pageNumber": 492
+    },
+    {
+      "name": "Kvala",
+      "pageNumber": 509
+    },
+    {
+      "name": "Steinsnes",
+      "pageNumber": 551
+    },
+    {
+      "name": "Austrheim",
+      "pageNumber": 574
+    },
+    {
+      "name": "Veste",
+      "pageNumber": 595
+    }
+  ]
+}

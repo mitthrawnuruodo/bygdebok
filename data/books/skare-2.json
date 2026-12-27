@@ -1,0 +1,79 @@
+{
+  "id": "skare-2",
+  "title": "Gard og folk i Skåre 2",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2010083103020",
+  "area": "Skåre",
+  "author": "Arne Langhelle, Svein Ivar Langhelle og Nils Olav Østrem",
+  "about": "Gards- og ættesoge for Skåre herad, nå en del av Haugesund. Gnr. 26-39. Sidetallene fortsetter fra bind 1. Personregister står på s. 1182.",
+  "yearReleased": 1999,
+  "coverageFrom": 1600,
+  "coverageTo": 1999,
+  "coverageNote": "omtrentlig",
+  "indexPage": 647,
+  "pageOffset": -641,
+  "farms": [
+    {
+      "name": "Gardå",
+      "pageNumber": 657
+    },
+    {
+      "name": "Røvær",
+      "pageNumber": 724
+    },
+    {
+      "name": "Haugå",
+      "pageNumber": 767
+    },
+    {
+      "name": "Grønhaug",
+      "pageNumber": 834
+    },
+    {
+      "name": "Sørhaug",
+      "pageNumber": 862
+    },
+    {
+      "name": "Litlasund",
+      "pageNumber": 919
+    },
+    {
+      "name": "Saltveit",
+      "otherNames": [
+        "Øydegarden"
+      ],
+      "pageNumber": 968
+    },
+    {
+      "name": "Storasund",
+      "pageNumber": 978
+    },
+    {
+      "name": "Hemmingstad",
+      "pageNumber": 1021
+    },
+    {
+      "name": "Rossabø",
+      "pageNumber": 1037
+    },
+    {
+      "name": "Sakkestad",
+      "pageNumber": 1103
+    },
+    {
+      "name": "Vibrandsøy",
+      "pageNumber": 1128
+    },
+    {
+      "name": "Hasseløy",
+      "pageNumber": 1156
+    },
+    {
+      "name": "Risøy",
+      "otherNames": [
+        "Prestøy",
+        "Buggøya"
+      ],
+      "pageNumber": 1169
+    }
+  ]
+}
