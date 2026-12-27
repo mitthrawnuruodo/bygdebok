@@ -1,0 +1,537 @@
+{
+  "id": "sand-1",
+  "title": "Sand: Gardar og folk 1: Vintraleå og Hylsstronnå (gardsnummer 1-23)",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2017081629008",
+  "area": "Sand",
+  "author": "Ernst Berge Drange",
+  "about": "Første del av hvert kapittel er gårdshistorie, og deretter kommer folkene på gården. En alfabetisk liste over gårder, husmannsplasser og småbruk i alle tre bindene står i bind 3, s. 680. Ordliste og kilder er også i bind 3.",
+  "yearReleased": 1997,
+  "indexPage": 5,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Ropeid",
+      "pageNumber": 9,
+      "parts": [
+        {
+          "label": "Barlundvikjå",
+          "pageNumber": 36
+        },
+        {
+          "label": "Holmadn",
+          "pageNumber": 37
+        },
+        {
+          "label": "Kråke",
+          "pageNumber": 40
+        },
+        {
+          "label": "Brakaskar",
+          "pageNumber": 42
+        },
+        {
+          "label": "Sørviksneset",
+          "pageNumber": 42
+        }
+      ]
+    },
+    {
+      "name": "Ytre Selland",
+      "pageNumber": 44,
+      "parts": [
+        {
+          "label": "Råmyrå",
+          "pageNumber": 65
+        },
+        {
+          "label": "Storamyrå (Dyråsen)",
+          "pageNumber": 66
+        },
+        {
+          "label": "Vårbedalen",
+          "pageNumber": 66
+        }
+      ]
+    },
+    {
+      "name": "Østabø",
+      "pageNumber": 67,
+      "parts": [
+        {
+          "label": "Myradn",
+          "pageNumber": 85
+        },
+        {
+          "label": "Njedlaplasset",
+          "pageNumber": 86
+        },
+        {
+          "label": "Stødl (Stølen)",
+          "pageNumber": 87
+        }
+      ]
+    },
+    {
+      "name": "Tysseland",
+      "pageNumber": 89,
+      "parts": [
+        {
+          "label": "Sagmeisterstovå",
+          "pageNumber": 120
+        },
+        {
+          "label": "Indre Liå (Flåtedn)",
+          "pageNumber": 121
+        },
+        {
+          "label": "Ytre Liå",
+          "pageNumber": 121
+        },
+        {
+          "label": "Sahålå",
+          "pageNumber": 122
+        },
+        {
+          "label": "Myrå",
+          "pageNumber": 124
+        },
+        {
+          "label": "Rolighetå",
+          "pageNumber": 124
+        },
+        {
+          "label": "Trosavikjå",
+          "pageNumber": 124
+        },
+        {
+          "label": "Håkåplasset",
+          "pageNumber": 125
+        },
+        {
+          "label": "Teien",
+          "pageNumber": 126
+        }
+      ]
+    },
+    {
+      "name": "Rørvikjå",
+      "pageNumber": 127,
+      "parts": [
+        {
+          "label": "Rørvik-Hajen",
+          "pageNumber": 158
+        },
+        {
+          "label": "Smeavikjå",
+          "pageNumber": 160
+        },
+        {
+          "label": "Nedre Hajen",
+          "pageNumber": 161
+        },
+        {
+          "label": "Øvre Hajen (Åshajen)",
+          "pageNumber": 162
+        },
+        {
+          "label": "Skogastykkje",
+          "pageNumber": 162
+        }
+      ]
+    },
+    {
+      "name": "Ås",
+      "pageNumber": 164,
+      "parts": [
+        {
+          "label": "Åssjøen",
+          "pageNumber": 202
+        },
+        {
+          "label": "Åssagjå",
+          "pageNumber": 203
+        },
+        {
+          "label": "Åssjøen",
+          "pageNumber": 204
+        },
+        {
+          "label": "Åsklubben",
+          "pageNumber": 206
+        },
+        {
+          "label": "Hildrane (Åshajen)",
+          "pageNumber": 208
+        },
+        {
+          "label": "Åshajen",
+          "pageNumber": 209
+        }
+      ]
+    },
+    {
+      "name": "Ilstad",
+      "pageNumber": 212,
+      "parts": [
+        {
+          "label": "Ilstadvikjå",
+          "pageNumber": 237
+        }
+      ]
+    },
+    {
+      "name": "Tjelmeland",
+      "pageNumber": 242,
+      "parts": [
+        {
+          "label": "Teigen",
+          "pageNumber": 274
+        },
+        {
+          "label": "Tångjen",
+          "pageNumber": 274
+        },
+        {
+          "label": "Naustvikjå",
+          "pageNumber": 276
+        },
+        {
+          "label": "Sellandsøynå",
+          "pageNumber": 276
+        },
+        {
+          "label": "Flåtavikjå",
+          "pageNumber": 277
+        },
+        {
+          "label": "Litlebøen",
+          "pageNumber": 278
+        },
+        {
+          "label": "Persflåtå",
+          "pageNumber": 278
+        }
+      ]
+    },
+    {
+      "name": "Vestre Fattnes",
+      "pageNumber": 281,
+      "parts": [
+        {
+          "label": "Gongstø",
+          "pageNumber": 326
+        },
+        {
+          "label": "Gongstø",
+          "pageNumber": 351
+        },
+        {
+          "label": "Tre",
+          "pageNumber": 351
+        }
+      ]
+    },
+    {
+      "name": "Austre Fattnes",
+      "pageNumber": 281,
+      "parts": [
+        {
+          "label": "Sandvikjå",
+          "pageNumber": 350
+        },
+        {
+          "label": "Gongstø",
+          "pageNumber": 351
+        }
+      ]
+    },
+    {
+      "name": "Steinsland",
+      "pageNumber": 281
+    },
+    {
+      "name": "Drarvikjå",
+      "otherNames": [
+        "Drarvik",
+        "Dravikjå"
+      ],
+      "pageNumber": 355,
+      "parts": [
+        {
+          "label": "Neset",
+          "pageNumber": 376
+        },
+        {
+          "label": "Teigen",
+          "pageNumber": 376
+        },
+        {
+          "label": "Skårå",
+          "pageNumber": 377
+        },
+        {
+          "label": "Vikjå",
+          "pageNumber": 377
+        }
+      ]
+    },
+    {
+      "name": "Løland",
+      "pageNumber": 378,
+      "parts": [
+        {
+          "label": "Bjødnavikjå",
+          "pageNumber": 420
+        },
+        {
+          "label": "Bjødnaflåtå",
+          "pageNumber": 424
+        },
+        {
+          "label": "Hauen",
+          "pageNumber": 424
+        }
+      ]
+    },
+    {
+      "name": "Fattland",
+      "pageNumber": 426,
+      "parts": [
+        {
+          "label": "Stykkje",
+          "pageNumber": 457
+        },
+        {
+          "label": "Teigen",
+          "pageNumber": 459
+        },
+        {
+          "label": "Teigen (Fattlandsskjeret)",
+          "pageNumber": 460
+        }
+      ]
+    },
+    {
+      "name": "Ytre Vanvik",
+      "pageNumber": 462,
+      "parts": [
+        {
+          "label": "Garvikjå",
+          "pageNumber": 515
+        },
+        {
+          "label": "Ulsnes",
+          "pageNumber": 515
+        },
+        {
+          "label": "Garvikjå",
+          "pageNumber": 517
+        },
+        {
+          "label": "Teigen",
+          "pageNumber": 518
+        },
+        {
+          "label": "Ullsnes",
+          "pageNumber": 518
+        },
+        {
+          "label": "Kleivå",
+          "pageNumber": 521
+        },
+        {
+          "label": "Naustflåtå",
+          "pageNumber": 522
+        },
+        {
+          "label": "Døyldå",
+          "pageNumber": 525
+        }
+      ]
+    },
+    {
+      "name": "Indre Vanvik",
+      "pageNumber": 462,
+      "parts": [
+        {
+          "label": "Hedlesbø",
+          "pageNumber": 503
+        },
+        {
+          "label": "Bergalands-Teigen",
+          "pageNumber": 506
+        },
+        {
+          "label": "Ørå",
+          "pageNumber": 506
+        },
+        {
+          "label": "Naustbakken",
+          "pageNumber": 506
+        },
+        {
+          "label": "Eikekro",
+          "pageNumber": 506
+        }
+      ]
+    },
+    {
+      "name": "Ørland",
+      "pageNumber": 529,
+      "parts": [
+        {
+          "label": "Eikjå",
+          "pageNumber": 542
+        },
+        {
+          "label": "Hildraliå",
+          "pageNumber": 543
+        }
+      ]
+    },
+    {
+      "name": "Ytre Bjerga",
+      "pageNumber": 545,
+      "parts": [
+        {
+          "label": "Bøen",
+          "pageNumber": 580
+        },
+        {
+          "label": "Kuflåtå",
+          "pageNumber": 580
+        }
+      ]
+    },
+    {
+      "name": "Indre Bjerga",
+      "pageNumber": 545,
+      "parts": [
+        {
+          "label": "Ommundsteigen",
+          "pageNumber": 584
+        },
+        {
+          "label": "Bjergasagjå",
+          "pageNumber": 585
+        },
+        {
+          "label": "Flatberg",
+          "pageNumber": 585
+        },
+        {
+          "label": "Ørå",
+          "pageNumber": 587
+        }
+      ]
+    },
+    {
+      "name": "Tengesdal",
+      "pageNumber": 588,
+      "parts": [
+        {
+          "label": "Bakkadn",
+          "pageNumber": 622
+        },
+        {
+          "label": "Tre",
+          "pageNumber": 624
+        },
+        {
+          "label": "Brekke (Steinhauen)",
+          "pageNumber": 630
+        },
+        {
+          "label": "Kobbaskjer",
+          "pageNumber": 631
+        },
+        {
+          "label": "Sagmeisterstovå",
+          "pageNumber": 631
+        },
+        {
+          "label": "Tengesdalsjøen",
+          "pageNumber": 631
+        },
+        {
+          "label": "Hagen",
+          "pageNumber": 632
+        },
+        {
+          "label": "Bakkadn",
+          "pageNumber": 633
+        },
+        {
+          "label": "Slettå (Klypeslettå)",
+          "pageNumber": 634
+        },
+        {
+          "label": "Brekke",
+          "pageNumber": 635
+        },
+        {
+          "label": "Tre",
+          "pageNumber": 635
+        },
+        {
+          "label": "Århauen",
+          "pageNumber": 635
+        },
+        {
+          "label": "Ekrå",
+          "pageNumber": 636
+        },
+        {
+          "label": "Klypemyrå",
+          "pageNumber": 636
+        },
+        {
+          "label": "Skjeraholet",
+          "pageNumber": 636
+        },
+        {
+          "label": "Øvre Slettå",
+          "pageNumber": 636
+        }
+      ]
+    },
+    {
+      "name": "Indre Selland",
+      "pageNumber": 639,
+      "parts": [
+        {
+          "label": "Sellands-Plasset",
+          "pageNumber": 654
+        },
+        {
+          "label": "Fedledalen",
+          "pageNumber": 655
+        }
+      ]
+    },
+    {
+      "name": "Lingvong",
+      "pageNumber": 656,
+      "parts": [
+        {
+          "label": "Skårå",
+          "pageNumber": 674
+        },
+        {
+          "label": "Skåradalen",
+          "pageNumber": 676
+        }
+      ]
+    },
+    {
+      "name": "Hylen",
+      "pageNumber": 678,
+      "parts": [
+        {
+          "label": "Kvitanes",
+          "pageNumber": 704
+        }
+      ]
+    }
+  ]
+}

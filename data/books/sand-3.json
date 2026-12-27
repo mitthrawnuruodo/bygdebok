@@ -1,0 +1,180 @@
+{
+  "id": "sand-3",
+  "title": "Sand: Gardar og folk 3: Sand og strandstaden Sandslandet (gardsnummer 34-35)",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2017081629006",
+  "area": "Sand",
+  "author": "Ernst Berge Drange",
+  "about": "Boken handler om gården Sand, strandstedet Sandslandet og laksefisket i Sandsfossen. En liste over husene på Sandslandet, med navn og sidetall, står på s. 677, og ordliste på s. 671. En alfabetisk liste over gårder, husmannsplasser og småbruk i alle tre bindene står i bind 3, s. 680. Navneregisteret til bøkene er et eget hefte.",
+  "yearReleased": 2000,
+  "coverageTo": 1995,
+  "indexPage": 680,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Sand",
+      "pageNumber": 9,
+      "parts": [
+        {
+          "label": "Bjødnavikjå",
+          "pageNumber": 79
+        },
+        {
+          "label": "Britastykkje",
+          "pageNumber": 79
+        },
+        {
+          "label": "Einersneset",
+          "pageNumber": 80
+        },
+        {
+          "label": "Litlavikjå",
+          "pageNumber": 80
+        },
+        {
+          "label": "Prestahauen",
+          "pageNumber": 80
+        },
+        {
+          "label": "Olastien",
+          "pageNumber": 81
+        },
+        {
+          "label": "Bjødnateigen",
+          "pageNumber": 82
+        },
+        {
+          "label": "Enkjesetet",
+          "pageNumber": 83
+        },
+        {
+          "label": "Rophaug",
+          "pageNumber": 88
+        },
+        {
+          "label": "Brakahauen",
+          "pageNumber": 93
+        },
+        {
+          "label": "Åsen (Lauvås)",
+          "pageNumber": 93
+        },
+        {
+          "label": "Vestly",
+          "pageNumber": 94
+        },
+        {
+          "label": "Vonheim",
+          "pageNumber": 94
+        },
+        {
+          "label": "Midvik",
+          "pageNumber": 95
+        },
+        {
+          "label": "Teglverket",
+          "pageNumber": 104
+        }
+      ]
+    },
+    {
+      "name": "Sandslandet",
+      "about": "strandstedet på Sand",
+      "pageNumber": 129,
+      "parts": [
+        {
+          "label": "Norenden",
+          "pageNumber": 188
+        },
+        {
+          "label": "Bakkjen",
+          "pageNumber": 254
+        },
+        {
+          "label": "Hauadn",
+          "pageNumber": 263
+        },
+        {
+          "label": "Smørdalen",
+          "pageNumber": 292
+        },
+        {
+          "label": "Bekkjatorjå",
+          "pageNumber": 292
+        },
+        {
+          "label": "Gatå",
+          "pageNumber": 335
+        },
+        {
+          "label": "Bakkadn",
+          "pageNumber": 453
+        },
+        {
+          "label": "Sørenden",
+          "pageNumber": 470
+        },
+        {
+          "label": "Groen",
+          "pageNumber": 470
+        },
+        {
+          "label": "Osbakkstronnå",
+          "pageNumber": 470
+        },
+        {
+          "label": "Osbakkjen",
+          "pageNumber": 485
+        },
+        {
+          "label": "Lågabrotet",
+          "pageNumber": 485
+        },
+        {
+          "label": "Lagarhustunet",
+          "pageNumber": 501
+        },
+        {
+          "label": "Dalane",
+          "pageNumber": 562
+        },
+        {
+          "label": "Einersbakkjen",
+          "pageNumber": 566
+        },
+        {
+          "label": "Einersneset",
+          "pageNumber": 566
+        },
+        {
+          "label": "Prestahauen",
+          "pageNumber": 573
+        },
+        {
+          "label": "Britastykkje",
+          "pageNumber": 586
+        },
+        {
+          "label": "Bjødnateigen",
+          "pageNumber": 591
+        },
+        {
+          "label": "Maleniusåsen",
+          "pageNumber": 592
+        },
+        {
+          "label": "Flataberget",
+          "pageNumber": 600
+        },
+        {
+          "label": "Prestaåsen",
+          "pageNumber": 603
+        }
+      ]
+    },
+    {
+      "name": "Sands laksefiskeri",
+      "about": "eget matrikulert laksefiske, ikke en gård",
+      "pageNumber": 620
+    }
+  ]
+}

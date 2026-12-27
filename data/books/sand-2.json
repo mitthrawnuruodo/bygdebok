@@ -1,0 +1,391 @@
+{
+  "id": "sand-2",
+  "title": "Sand: Gardar og folk 2: Eide, Sandsbygdå og fjordgardane (gardsnummer 24-33 og 36-40)",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2010082403059",
+  "area": "Sand",
+  "author": "Ernst Berge Drange",
+  "about": "Første del av hvert kapittel er gårdshistorie, og deretter kommer folkene på gården. En alfabetisk liste over gårder, husmannsplasser og småbruk i alle tre bindene står i bind 3, s. 680. Ordliste og kilder er også i bind 3.",
+  "yearReleased": 1998,
+  "indexPage": 5,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Eide",
+      "pageNumber": 9,
+      "parts": [
+        {
+          "label": "Eidssjøen",
+          "pageNumber": 94
+        },
+        {
+          "label": "Kalhagen (Nilsaplasset)",
+          "pageNumber": 95
+        },
+        {
+          "label": "Kalhagen (Eivindsplasset)",
+          "pageNumber": 96
+        },
+        {
+          "label": "Kjeadalen",
+          "pageNumber": 98
+        },
+        {
+          "label": "Øvre Eidsbakkadn",
+          "pageNumber": 98
+        },
+        {
+          "label": "Larsaplasset",
+          "pageNumber": 99
+        },
+        {
+          "label": "Nedre Eidsbakkadn",
+          "pageNumber": 100
+        },
+        {
+          "label": "Hansaplasset",
+          "pageNumber": 100
+        },
+        {
+          "label": "Eidsbakkadn (Kjestiskårå)",
+          "pageNumber": 101
+        },
+        {
+          "label": "Trosavikjå",
+          "pageNumber": 102
+        },
+        {
+          "label": "Neset",
+          "pageNumber": 105
+        },
+        {
+          "label": "Samelshajen",
+          "pageNumber": 106
+        },
+        {
+          "label": "Eidsbakkadn",
+          "pageNumber": 118
+        },
+        {
+          "label": "Bjørkaren",
+          "pageNumber": 120
+        }
+      ]
+    },
+    {
+      "name": "Helland",
+      "otherNames": [
+        "Hedland"
+      ],
+      "pageNumber": 126,
+      "parts": [
+        {
+          "label": "Tre",
+          "pageNumber": 175
+        },
+        {
+          "label": "Kløv",
+          "pageNumber": 190
+        },
+        {
+          "label": "Hauen",
+          "pageNumber": 191
+        },
+        {
+          "label": "Kløv",
+          "pageNumber": 192
+        }
+      ]
+    },
+    {
+      "name": "Mo",
+      "pageNumber": 197,
+      "parts": [
+        {
+          "label": "Revhaug",
+          "pageNumber": 218
+        }
+      ]
+    },
+    {
+      "name": "Hanakam",
+      "pageNumber": 220,
+      "parts": [
+        {
+          "label": "Ytre Neset",
+          "pageNumber": 262
+        },
+        {
+          "label": "Indre Neset",
+          "pageNumber": 264
+        },
+        {
+          "label": "Tre",
+          "pageNumber": 272
+        },
+        {
+          "label": "Endresparten",
+          "pageNumber": 273
+        },
+        {
+          "label": "Bøen",
+          "pageNumber": 274
+        }
+      ]
+    },
+    {
+      "name": "Brommeland",
+      "pageNumber": 279,
+      "parts": [
+        {
+          "label": "Myrabø",
+          "pageNumber": 312
+        },
+        {
+          "label": "Juvåsen",
+          "pageNumber": 318
+        },
+        {
+          "label": "Slåttehauen (Torjusplasset)",
+          "pageNumber": 319
+        },
+        {
+          "label": "Myradn (Nilsaplasset)",
+          "pageNumber": 320
+        }
+      ]
+    },
+    {
+      "name": "Grov",
+      "pageNumber": 322,
+      "parts": [
+        {
+          "label": "Torjusstykkje",
+          "pageNumber": 326
+        },
+        {
+          "label": "Heggtveit",
+          "pageNumber": 329
+        },
+        {
+          "label": "Treflåt",
+          "pageNumber": 345
+        },
+        {
+          "label": "Lensmannsgarden",
+          "pageNumber": 346
+        },
+        {
+          "label": "Hatløynå",
+          "pageNumber": 357
+        },
+        {
+          "label": "Evjedalen",
+          "pageNumber": 360
+        },
+        {
+          "label": "Hauen",
+          "pageNumber": 360
+        },
+        {
+          "label": "Grovamoen (Litlamo)",
+          "pageNumber": 363
+        }
+      ]
+    },
+    {
+      "name": "Hiim",
+      "pageNumber": 365,
+      "parts": [
+        {
+          "label": "Hiimsmoen (Tre)",
+          "pageNumber": 415
+        },
+        {
+          "label": "Hiimsmoen",
+          "pageNumber": 416
+        },
+        {
+          "label": "Hiimsmoen (Flåtedn)",
+          "pageNumber": 416
+        },
+        {
+          "label": "Hagahauen",
+          "pageNumber": 417
+        },
+        {
+          "label": "Hiimskleivadn",
+          "pageNumber": 419
+        },
+        {
+          "label": "Kvelven",
+          "pageNumber": 419
+        },
+        {
+          "label": "Ådnestøkkje",
+          "pageNumber": 419
+        }
+      ]
+    },
+    {
+      "name": "Berge",
+      "pageNumber": 429,
+      "parts": [
+        {
+          "label": "Bergs-Hajen",
+          "pageNumber": 459
+        },
+        {
+          "label": "Breivikjå",
+          "pageNumber": 463
+        },
+        {
+          "label": "Hønesteg",
+          "pageNumber": 463
+        },
+        {
+          "label": "Kvelven",
+          "pageNumber": 464
+        }
+      ]
+    },
+    {
+      "name": "Hauge",
+      "otherNames": [
+        "Haua"
+      ],
+      "pageNumber": 471,
+      "parts": [
+        {
+          "label": "Fiskeberget",
+          "pageNumber": 514
+        },
+        {
+          "label": "Breivikjå",
+          "pageNumber": 515
+        },
+        {
+          "label": "Tjelmane",
+          "pageNumber": 516
+        },
+        {
+          "label": "Gjerde",
+          "pageNumber": 520
+        },
+        {
+          "label": "Hauamyradn",
+          "pageNumber": 522
+        }
+      ]
+    },
+    {
+      "name": "Skeie",
+      "pageNumber": 529,
+      "parts": [
+        {
+          "label": "Garaneset",
+          "pageNumber": 566
+        },
+        {
+          "label": "Tjelmane",
+          "pageNumber": 566
+        },
+        {
+          "label": "Breivikjå",
+          "pageNumber": 571
+        },
+        {
+          "label": "Fiskeberget",
+          "pageNumber": 571
+        },
+        {
+          "label": "Mollfadlet",
+          "pageNumber": 571
+        },
+        {
+          "label": "Tjelmane",
+          "pageNumber": 571
+        }
+      ]
+    },
+    {
+      "name": "Vela",
+      "pageNumber": 579,
+      "parts": [
+        {
+          "label": "Stabbavikjå",
+          "pageNumber": 626
+        },
+        {
+          "label": "Grovedn",
+          "pageNumber": 628
+        },
+        {
+          "label": "Velasjøen",
+          "pageNumber": 628
+        },
+        {
+          "label": "Gautehauen",
+          "pageNumber": 629
+        },
+        {
+          "label": "Tuftå",
+          "pageNumber": 630
+        }
+      ]
+    },
+    {
+      "name": "Ersdalen",
+      "pageNumber": 634,
+      "parts": [
+        {
+          "label": "Alsberget",
+          "pageNumber": 656
+        }
+      ]
+    },
+    {
+      "name": "Lovernes",
+      "pageNumber": 660,
+      "parts": [
+        {
+          "label": "Døvikjå",
+          "pageNumber": 683
+        },
+        {
+          "label": "Sørebøen",
+          "pageNumber": 683
+        },
+        {
+          "label": "Tångjen",
+          "pageNumber": 684
+        }
+      ]
+    },
+    {
+      "name": "Kuvikjå",
+      "otherNames": [
+        "Førre"
+      ],
+      "pageNumber": 685,
+      "parts": [
+        {
+          "label": "Kuviksjøen",
+          "pageNumber": 701
+        }
+      ]
+    },
+    {
+      "name": "Nevøynå",
+      "otherNames": [
+        "Nevøy"
+      ],
+      "pageNumber": 703,
+      "parts": [
+        {
+          "label": "Tångjen",
+          "pageNumber": 728
+        }
+      ]
+    }
+  ]
+}

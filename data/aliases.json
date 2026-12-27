@@ -1485,7 +1485,8 @@
     [
       "Kuvik",
       "Kuvika",
-      "Kuvikjo"
+      "Kuvikjo",
+      "Kuvikjå"
     ],
     [
       "Storavik",
@@ -2540,7 +2541,8 @@
     ],
     [
       "Hanekamb",
-      "Hanekam"
+      "Hanekam",
+      "Hanakam"
     ],
     [
       "Tingestad",
@@ -3172,6 +3174,10 @@
     [
       "Dahlen",
       "Dalen"
+    ],
+    [
+      "Fatland",
+      "Fattland"
     ]
   ]
 }
