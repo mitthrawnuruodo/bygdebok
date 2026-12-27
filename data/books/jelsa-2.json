@@ -1,0 +1,79 @@
+{
+  "id": "jelsa-2",
+  "title": "Jelsa: Gardar og folk 2: Høyvik- og Jårvik-gardane på sørsida av Sandsfjorden og halvøynå frå Åsarøy-gardane til Kjølvik på nordsia, inkludert Refsbygdå (gardsnummer 17-36 i gamle Jelsa herad og 105-106 i gamle Imsland)",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018020548122",
+  "area": "Jelsa",
+  "author": "Ernst Berge Drange",
+  "about": "Dekker gårdsnummer 17-36 i Jelsa og 105-106 i Imsland. Boken krever tilgang hos nb.no, så sidetallene mangler, og gårdene er hentet fra tittelen og Jelsa-boka fra 1967. Gårdene i Imsland er ikke registrert her ennå.",
+  "yearReleased": 2013,
+  "restricted": true,
+  "farms": [
+    {
+      "name": "Kjølvik"
+    },
+    {
+      "name": "Gryte"
+    },
+    {
+      "name": "Vatland",
+      "about": "i Refsbygda"
+    },
+    {
+      "name": "Kalvik"
+    },
+    {
+      "name": "Haug"
+    },
+    {
+      "name": "Kleppa"
+    },
+    {
+      "name": "Skimling"
+    },
+    {
+      "name": "Li"
+    },
+    {
+      "name": "Fjetland"
+    },
+    {
+      "name": "Soland"
+    },
+    {
+      "name": "Marvik"
+    },
+    {
+      "name": "Hellevik"
+    },
+    {
+      "name": "Ytre Åserød",
+      "otherNames": [
+        "Ytre Åsarøy"
+      ]
+    },
+    {
+      "name": "Øvrebø"
+    },
+    {
+      "name": "Indre Åserød",
+      "otherNames": [
+        "Indre Åsarøy"
+      ]
+    },
+    {
+      "name": "Indre Jårvik"
+    },
+    {
+      "name": "Ytre Jårvik"
+    },
+    {
+      "name": "Ottøy"
+    },
+    {
+      "name": "Indre Høyvik"
+    },
+    {
+      "name": "Ytre Høyvik"
+    }
+  ]
+}

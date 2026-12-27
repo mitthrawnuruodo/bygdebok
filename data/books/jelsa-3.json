@@ -1,0 +1,35 @@
+{
+  "id": "jelsa-3",
+  "title": "Jelsa: Gardar og folk 3: Gardane på Halvøynå på sør- og vest-sida, inkludert Folløynå, samt gardane på nordsida av Halvøynå (Baksiå) (gardsnummer 11-16 i gamle Jelsa herad, 38-42 i gamle Vikedal og 100-104 og 107-109 i gamle Imsland)",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018030748154",
+  "area": "Jelsa",
+  "author": "Ernst Berge Drange",
+  "about": "Dekker gårdsnummer 11-16 i Jelsa, 38-42 i Vikedal og 100-104 og 107-109 i Imsland. Boken krever tilgang hos nb.no, så sidetallene mangler, og gårdene er hentet fra tittelen og Jelsa-boka fra 1967. Gårdene i Vikedal og Imsland er ikke registrert her ennå.",
+  "yearReleased": 2014,
+  "restricted": true,
+  "farms": [
+    {
+      "name": "Foldøy",
+      "otherNames": [
+        "Folløynå"
+      ]
+    },
+    {
+      "name": "Askvik"
+    },
+    {
+      "name": "Hebnes"
+    },
+    {
+      "name": "Tveita"
+    },
+    {
+      "name": "Mehus",
+      "about": "i Bygda"
+    },
+    {
+      "name": "Østhus",
+      "about": "i Bygda"
+    }
+  ]
+}

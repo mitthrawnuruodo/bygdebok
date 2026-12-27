@@ -1,0 +1,1384 @@
+{
+  "id": "suldal",
+  "title": "Gamle Suldal: Gards- og ættesoge",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018030748048",
+  "area": "Suldal",
+  "author": "Hallvard M. Hoftun",
+  "about": "Dekker Suldal før sammenslåingen med Sand, Erfjord og Jelsa. Innledes med Suldal i eldste tid og utvandringen til Amerika. Alfabetisk register over gårder og husmannsplasser på s. 714, og kart på s. 718-719.",
+  "yearReleased": 1972,
+  "coverageFrom": 1600,
+  "coverageTo": 1950,
+  "indexPage": 714,
+  "pageOffset": 1,
+  "farms": [
+    {
+      "name": "Foss",
+      "pageNumber": 53,
+      "parts": [
+        {
+          "label": "Indre Kvamen",
+          "pageNumber": 66
+        },
+        {
+          "label": "Ytre Kvamen",
+          "pageNumber": 66
+        },
+        {
+          "label": "Tueteigen",
+          "pageNumber": 66
+        },
+        {
+          "label": "Fossbakkane",
+          "pageNumber": 67
+        },
+        {
+          "label": "Høgamo",
+          "pageNumber": 67
+        }
+      ]
+    },
+    {
+      "name": "Kvæstad",
+      "pageNumber": 68,
+      "parts": [
+        {
+          "label": "Kvæstadbøen",
+          "pageNumber": 77
+        },
+        {
+          "label": "Kvæstadteigen",
+          "pageNumber": 78
+        },
+        {
+          "label": "Brua",
+          "pageNumber": 79
+        }
+      ]
+    },
+    {
+      "name": "Førland",
+      "pageNumber": 80,
+      "parts": [
+        {
+          "label": "Førlandshagen",
+          "pageNumber": 88
+        },
+        {
+          "label": "Førlandsmoen",
+          "pageNumber": 88
+        }
+      ]
+    },
+    {
+      "name": "Herabakka",
+      "pageNumber": 90,
+      "parts": [
+        {
+          "label": "Hagane",
+          "pageNumber": 97
+        },
+        {
+          "label": "Haugane",
+          "pageNumber": 97
+        },
+        {
+          "label": "Bakkane",
+          "pageNumber": 98
+        },
+        {
+          "label": "Bjørkemoen",
+          "pageNumber": 98
+        }
+      ]
+    },
+    {
+      "name": "Mo",
+      "pageNumber": 100,
+      "parts": [
+        {
+          "label": "Viketeigen",
+          "pageNumber": 105
+        },
+        {
+          "label": "Teigane",
+          "pageNumber": 106
+        },
+        {
+          "label": "Teigen",
+          "pageNumber": 106
+        },
+        {
+          "label": "Haugen",
+          "pageNumber": 107
+        },
+        {
+          "label": "Luren",
+          "pageNumber": 107
+        },
+        {
+          "label": "Ormaleet",
+          "pageNumber": 107
+        }
+      ]
+    },
+    {
+      "name": "Fjellberg",
+      "pageNumber": 108,
+      "parts": [
+        {
+          "label": "Fjellbergbakkane",
+          "pageNumber": 115
+        },
+        {
+          "label": "Leitet",
+          "pageNumber": 115
+        }
+      ]
+    },
+    {
+      "name": "Hjorteland",
+      "pageNumber": 116
+    },
+    {
+      "name": "Ørekvam",
+      "pageNumber": 125,
+      "parts": [
+        {
+          "label": "Langkoven",
+          "pageNumber": 130
+        }
+      ]
+    },
+    {
+      "name": "Meland",
+      "pageNumber": 132,
+      "parts": [
+        {
+          "label": "Bekkene",
+          "pageNumber": 145
+        },
+        {
+          "label": "Lykkja",
+          "pageNumber": 145
+        },
+        {
+          "label": "Skrapet",
+          "pageNumber": 145
+        },
+        {
+          "label": "Holmatræ",
+          "pageNumber": 146
+        },
+        {
+          "label": "Holmen",
+          "pageNumber": 146
+        }
+      ]
+    },
+    {
+      "name": "Nærheim",
+      "pageNumber": 147,
+      "parts": [
+        {
+          "label": "Brua",
+          "pageNumber": 156
+        },
+        {
+          "label": "Nærheimsmoen I",
+          "pageNumber": 156
+        },
+        {
+          "label": "Nærheimsmoen II",
+          "pageNumber": 156
+        }
+      ]
+    },
+    {
+      "name": "Bergjord",
+      "pageNumber": 158,
+      "parts": [
+        {
+          "label": "Gallandsbakkane",
+          "pageNumber": 167
+        },
+        {
+          "label": "Haugen",
+          "pageNumber": 167
+        }
+      ]
+    },
+    {
+      "name": "Galland",
+      "pageNumber": 168,
+      "parts": [
+        {
+          "label": "Haugane",
+          "pageNumber": 175
+        },
+        {
+          "label": "Gallandsbakkane",
+          "pageNumber": 176
+        },
+        {
+          "label": "Garbru",
+          "pageNumber": 176
+        }
+      ]
+    },
+    {
+      "name": "Ritland",
+      "pageNumber": 178,
+      "parts": [
+        {
+          "label": "Haukedalsmoen",
+          "pageNumber": 185
+        },
+        {
+          "label": "Litlanes",
+          "pageNumber": 185
+        },
+        {
+          "label": "Ritlandsbakken",
+          "pageNumber": 186
+        },
+        {
+          "label": "Ritlandshagane",
+          "pageNumber": 186
+        },
+        {
+          "label": "Skarmyr",
+          "pageNumber": 186
+        }
+      ]
+    },
+    {
+      "name": "Vasshus",
+      "pageNumber": 188
+    },
+    {
+      "name": "Flotnes",
+      "pageNumber": 195,
+      "parts": [
+        {
+          "label": "Flotnesstøa",
+          "pageNumber": 199
+        },
+        {
+          "label": "Løyning",
+          "pageNumber": 199
+        }
+      ]
+    },
+    {
+      "name": "Vidvei",
+      "pageNumber": 200,
+      "parts": [
+        {
+          "label": "Eidet",
+          "pageNumber": 205
+        },
+        {
+          "label": "Vidveihagen",
+          "pageNumber": 205
+        },
+        {
+          "label": "Laberget",
+          "pageNumber": 206
+        },
+        {
+          "label": "Kleiva",
+          "pageNumber": 207
+        },
+        {
+          "label": "Marastøa",
+          "pageNumber": 207
+        },
+        {
+          "label": "Torsvik",
+          "pageNumber": 207
+        },
+        {
+          "label": "Upsa",
+          "pageNumber": 208
+        }
+      ]
+    },
+    {
+      "name": "Valskår",
+      "pageNumber": 210,
+      "parts": [
+        {
+          "label": "Åbø",
+          "pageNumber": 215
+        },
+        {
+          "label": "Havnen",
+          "pageNumber": 216
+        },
+        {
+          "label": "Lia",
+          "pageNumber": 216
+        },
+        {
+          "label": "Sagbakkane",
+          "pageNumber": 216
+        },
+        {
+          "label": "Støa",
+          "pageNumber": 218
+        }
+      ]
+    },
+    {
+      "name": "Li",
+      "pageNumber": 219
+    },
+    {
+      "name": "Nedre Tveitane",
+      "pageNumber": 223,
+      "parts": [
+        {
+          "label": "Vika",
+          "pageNumber": 228
+        }
+      ]
+    },
+    {
+      "name": "Øvre Tveitane",
+      "pageNumber": 231,
+      "parts": [
+        {
+          "label": "Rabben",
+          "pageNumber": 235
+        }
+      ]
+    },
+    {
+      "name": "Mork",
+      "pageNumber": 236,
+      "parts": [
+        {
+          "label": "Jørgensplasset",
+          "pageNumber": 238
+        },
+        {
+          "label": "Stokkatveit",
+          "pageNumber": 239
+        },
+        {
+          "label": "Træ",
+          "pageNumber": 239
+        }
+      ]
+    },
+    {
+      "name": "Steine",
+      "pageNumber": 240,
+      "parts": [
+        {
+          "label": "Steinsbøen I",
+          "pageNumber": 249
+        },
+        {
+          "label": "Steinsbøen II",
+          "pageNumber": 249
+        },
+        {
+          "label": "Steinsbrauta",
+          "pageNumber": 250
+        }
+      ]
+    },
+    {
+      "name": "Underbakka",
+      "pageNumber": 251,
+      "parts": [
+        {
+          "label": "Store Rød",
+          "pageNumber": 260
+        },
+        {
+          "label": "Litle Rød",
+          "pageNumber": 260
+        },
+        {
+          "label": "Moen",
+          "pageNumber": 261
+        },
+        {
+          "label": "Rødslia",
+          "pageNumber": 261
+        },
+        {
+          "label": "Hamaren",
+          "pageNumber": 263
+        },
+        {
+          "label": "Høljebrekk",
+          "pageNumber": 263
+        },
+        {
+          "label": "Risebøen",
+          "pageNumber": 263
+        }
+      ]
+    },
+    {
+      "name": "Tjøstheim",
+      "pageNumber": 264,
+      "parts": [
+        {
+          "label": "Sundvoll",
+          "pageNumber": 275
+        },
+        {
+          "label": "Brauta",
+          "pageNumber": 276
+        },
+        {
+          "label": "Kro",
+          "pageNumber": 276
+        },
+        {
+          "label": "Bergene",
+          "pageNumber": 278
+        },
+        {
+          "label": "Kyrkjereina",
+          "pageNumber": 278
+        },
+        {
+          "label": "Salomonsplasset",
+          "pageNumber": 278
+        },
+        {
+          "label": "Turkevoll",
+          "pageNumber": 278
+        }
+      ]
+    },
+    {
+      "name": "Lunde",
+      "pageNumber": 280,
+      "parts": [
+        {
+          "label": "Bøen",
+          "pageNumber": 294
+        },
+        {
+          "label": "Kolgaren",
+          "pageNumber": 294
+        },
+        {
+          "label": "Moen",
+          "pageNumber": 294
+        }
+      ]
+    },
+    {
+      "name": "Sørestad",
+      "pageNumber": 296,
+      "parts": [
+        {
+          "label": "Brunnavika",
+          "pageNumber": 308
+        },
+        {
+          "label": "Bøen",
+          "pageNumber": 308
+        },
+        {
+          "label": "Runnane",
+          "pageNumber": 308
+        },
+        {
+          "label": "Teigen",
+          "pageNumber": 308
+        }
+      ]
+    },
+    {
+      "name": "Vinje",
+      "pageNumber": 309,
+      "parts": [
+        {
+          "label": "Nedre Moen",
+          "pageNumber": 319
+        },
+        {
+          "label": "Mellom-moen",
+          "pageNumber": 320
+        },
+        {
+          "label": "Øvre-Moen",
+          "pageNumber": 321
+        },
+        {
+          "label": "Prestevika",
+          "pageNumber": 322
+        }
+      ]
+    },
+    {
+      "name": "Mehus",
+      "pageNumber": 324,
+      "parts": [
+        {
+          "label": "Rogntveit",
+          "pageNumber": 327
+        },
+        {
+          "label": "Haugen",
+          "pageNumber": 328
+        }
+      ]
+    },
+    {
+      "name": "Hoftun",
+      "pageNumber": 329,
+      "parts": [
+        {
+          "label": "Raunehaugen",
+          "pageNumber": 336
+        },
+        {
+          "label": "Oddamoen",
+          "pageNumber": 337
+        },
+        {
+          "label": "Øyanes",
+          "pageNumber": 337
+        }
+      ]
+    },
+    {
+      "name": "Fisketjøn",
+      "pageNumber": 338,
+      "parts": [
+        {
+          "label": "Osen",
+          "pageNumber": 359
+        },
+        {
+          "label": "Sjuramoen",
+          "pageNumber": 359
+        },
+        {
+          "label": "Hamaren",
+          "pageNumber": 360
+        },
+        {
+          "label": "Jensaplasset",
+          "pageNumber": 360
+        },
+        {
+          "label": "Brakabakken",
+          "pageNumber": 361
+        },
+        {
+          "label": "Hagen",
+          "pageNumber": 361
+        }
+      ]
+    },
+    {
+      "name": "Stråpa",
+      "pageNumber": 364,
+      "parts": [
+        {
+          "label": "Midtbakken",
+          "pageNumber": 375
+        },
+        {
+          "label": "Teigen",
+          "pageNumber": 376
+        }
+      ]
+    },
+    {
+      "name": "Berge",
+      "pageNumber": 377,
+      "parts": [
+        {
+          "label": "Lia",
+          "pageNumber": 385
+        },
+        {
+          "label": "Rabben",
+          "pageNumber": 385
+        }
+      ]
+    },
+    {
+      "name": "Vik",
+      "pageNumber": 387
+    },
+    {
+      "name": "Veka",
+      "pageNumber": 391,
+      "parts": [
+        {
+          "label": "Vekamoen",
+          "pageNumber": 409
+        },
+        {
+          "label": "Vikane",
+          "pageNumber": 409
+        },
+        {
+          "label": "Brustveit",
+          "pageNumber": 410
+        },
+        {
+          "label": "Eskedalen",
+          "pageNumber": 410
+        },
+        {
+          "label": "Mosbakken",
+          "pageNumber": 410
+        }
+      ]
+    },
+    {
+      "name": "Tjordal",
+      "pageNumber": 412,
+      "parts": [
+        {
+          "label": "Røyredalen",
+          "pageNumber": 417
+        },
+        {
+          "label": "Seltveit",
+          "pageNumber": 417
+        }
+      ]
+    },
+    {
+      "name": "Kolbeinstveit",
+      "pageNumber": 419,
+      "parts": [
+        {
+          "label": "Sundet",
+          "pageNumber": 423
+        },
+        {
+          "label": "Kalhagen",
+          "pageNumber": 424
+        },
+        {
+          "label": "Ørevik",
+          "pageNumber": 424
+        }
+      ]
+    },
+    {
+      "name": "Helganes",
+      "pageNumber": 426,
+      "parts": [
+        {
+          "label": "Skogen",
+          "pageNumber": 433
+        },
+        {
+          "label": "Soveflota I",
+          "pageNumber": 434
+        },
+        {
+          "label": "Soveflota II",
+          "pageNumber": 435
+        },
+        {
+          "label": "Stavanes",
+          "pageNumber": 435
+        }
+      ]
+    },
+    {
+      "name": "Øystad",
+      "pageNumber": 437,
+      "parts": [
+        {
+          "label": "Halvfjerdvik",
+          "pageNumber": 441
+        },
+        {
+          "label": "Øvre Skogen",
+          "pageNumber": 442
+        },
+        {
+          "label": "Haugen",
+          "pageNumber": 443
+        },
+        {
+          "label": "Nedre Skogen",
+          "pageNumber": 443
+        },
+        {
+          "label": "Storhaug",
+          "pageNumber": 443
+        }
+      ]
+    },
+    {
+      "name": "Slagstad",
+      "pageNumber": 444,
+      "parts": [
+        {
+          "label": "Træ",
+          "pageNumber": 447
+        },
+        {
+          "label": "Bøen",
+          "pageNumber": 448
+        },
+        {
+          "label": "Lia",
+          "pageNumber": 448
+        },
+        {
+          "label": "Øvrabø",
+          "pageNumber": 448
+        }
+      ]
+    },
+    {
+      "name": "Kjetilstad",
+      "pageNumber": 449,
+      "parts": [
+        {
+          "label": "Tangen",
+          "pageNumber": 452
+        }
+      ]
+    },
+    {
+      "name": "Bakka",
+      "pageNumber": 453,
+      "parts": [
+        {
+          "label": "Stien",
+          "pageNumber": 462
+        },
+        {
+          "label": "Nedre Litlevik",
+          "pageNumber": 463
+        },
+        {
+          "label": "Øvre Litlevik",
+          "pageNumber": 463
+        },
+        {
+          "label": "Målet",
+          "pageNumber": 463
+        },
+        {
+          "label": "Ruskebøen",
+          "pageNumber": 464
+        },
+        {
+          "label": "Gunvorbakken",
+          "pageNumber": 465
+        },
+        {
+          "label": "Kjetilstadbakken",
+          "pageNumber": 465
+        },
+        {
+          "label": "Nedre Saubakken",
+          "pageNumber": 465
+        },
+        {
+          "label": "Øvre Saubakken",
+          "pageNumber": 466
+        }
+      ]
+    },
+    {
+      "name": "Lofthus",
+      "pageNumber": 453,
+      "parts": [
+        {
+          "label": "Bjørkebakken",
+          "pageNumber": 466
+        },
+        {
+          "label": "Bakken",
+          "pageNumber": 467
+        },
+        {
+          "label": "Bruteigen",
+          "pageNumber": 467
+        },
+        {
+          "label": "Østensplasset",
+          "pageNumber": 467
+        },
+        {
+          "label": "Øvrabø",
+          "pageNumber": 467
+        }
+      ]
+    },
+    {
+      "name": "Sukka",
+      "pageNumber": 468,
+      "parts": [
+        {
+          "label": "Solheim",
+          "pageNumber": 476
+        },
+        {
+          "label": "Brunn (Brunnabakken)",
+          "pageNumber": 477
+        },
+        {
+          "label": "Bruflota",
+          "pageNumber": 478
+        }
+      ]
+    },
+    {
+      "name": "Stuv",
+      "pageNumber": 468,
+      "parts": [
+        {
+          "label": "Solheim",
+          "pageNumber": 475
+        }
+      ]
+    },
+    {
+      "name": "Steinbru",
+      "pageNumber": 479,
+      "parts": [
+        {
+          "label": "Ivarflota",
+          "pageNumber": 485
+        },
+        {
+          "label": "Kaggen",
+          "pageNumber": 486
+        },
+        {
+          "label": "Nedre Vika",
+          "pageNumber": 487
+        },
+        {
+          "label": "Ørevik",
+          "pageNumber": 487
+        },
+        {
+          "label": "Strandanes",
+          "pageNumber": 488
+        },
+        {
+          "label": "Øvre Vika",
+          "pageNumber": 488
+        },
+        {
+          "label": "Øyane I",
+          "pageNumber": 489
+        },
+        {
+          "label": "Øyane II",
+          "pageNumber": 490
+        }
+      ]
+    },
+    {
+      "name": "Vårvik",
+      "pageNumber": 491
+    },
+    {
+      "name": "Våge",
+      "pageNumber": 498,
+      "parts": [
+        {
+          "label": "Røsselia",
+          "pageNumber": 503
+        },
+        {
+          "label": "Vågsvika",
+          "pageNumber": 503
+        }
+      ]
+    },
+    {
+      "name": "Litlehamar",
+      "pageNumber": 504,
+      "parts": [
+        {
+          "label": "Vika",
+          "pageNumber": 508
+        },
+        {
+          "label": "Myra",
+          "pageNumber": 509
+        },
+        {
+          "label": "Tufta",
+          "pageNumber": 510
+        }
+      ]
+    },
+    {
+      "name": "Klungtveit",
+      "pageNumber": 511
+    },
+    {
+      "name": "Mokleiv",
+      "pageNumber": 516,
+      "parts": [
+        {
+          "label": "Lund",
+          "pageNumber": 521
+        },
+        {
+          "label": "Moen",
+          "pageNumber": 521
+        },
+        {
+          "label": "Kalhagen",
+          "pageNumber": 522
+        }
+      ]
+    },
+    {
+      "name": "Børkjenes",
+      "pageNumber": 523
+    },
+    {
+      "name": "Tveit",
+      "about": "i Hamrabø",
+      "pageNumber": 527,
+      "parts": [
+        {
+          "label": "Øvrabø",
+          "pageNumber": 534
+        },
+        {
+          "label": "Øvrabøbråtet",
+          "pageNumber": 534
+        }
+      ]
+    },
+    {
+      "name": "Havrevoll",
+      "pageNumber": 536,
+      "parts": [
+        {
+          "label": "Dalarteigen",
+          "pageNumber": 539
+        },
+        {
+          "label": "Kleiva",
+          "pageNumber": 540
+        },
+        {
+          "label": "Hamneflota",
+          "pageNumber": 541
+        },
+        {
+          "label": "Vikane",
+          "pageNumber": 541
+        },
+        {
+          "label": "Falkelia",
+          "pageNumber": 542
+        }
+      ]
+    },
+    {
+      "name": "Austarå",
+      "pageNumber": 544,
+      "parts": [
+        {
+          "label": "Austaråbøen",
+          "pageNumber": 549
+        },
+        {
+          "label": "Utabjå",
+          "pageNumber": 549
+        }
+      ]
+    },
+    {
+      "name": "Lali",
+      "pageNumber": 551,
+      "parts": [
+        {
+          "label": "Lalibakken I",
+          "pageNumber": 556
+        },
+        {
+          "label": "Lalibakken II",
+          "pageNumber": 556
+        },
+        {
+          "label": "Bordalen",
+          "pageNumber": 557
+        },
+        {
+          "label": "Storevik",
+          "pageNumber": 557
+        }
+      ]
+    },
+    {
+      "name": "Guggedal",
+      "pageNumber": 559,
+      "parts": [
+        {
+          "label": "Djuvik",
+          "pageNumber": 564
+        },
+        {
+          "label": "Smeavika",
+          "pageNumber": 565
+        },
+        {
+          "label": "Spekevika",
+          "pageNumber": 565
+        },
+        {
+          "label": "Bakken",
+          "pageNumber": 566
+        },
+        {
+          "label": "Bøen (Torabø)",
+          "pageNumber": 566
+        },
+        {
+          "label": "Tverrli",
+          "pageNumber": 566
+        }
+      ]
+    },
+    {
+      "name": "Århus",
+      "pageNumber": 567,
+      "parts": [
+        {
+          "label": "Svortebekk",
+          "pageNumber": 570
+        }
+      ]
+    },
+    {
+      "name": "Bråtveit",
+      "pageNumber": 571,
+      "parts": [
+        {
+          "label": "Kverneflota",
+          "pageNumber": 577
+        },
+        {
+          "label": "Kleppaskårlia",
+          "pageNumber": 579
+        }
+      ]
+    },
+    {
+      "name": "Vetrhus",
+      "pageNumber": 580,
+      "parts": [
+        {
+          "label": "Haugane",
+          "pageNumber": 586
+        },
+        {
+          "label": "Teigen",
+          "pageNumber": 586
+        }
+      ]
+    },
+    {
+      "name": "Sandvik",
+      "pageNumber": 588,
+      "parts": [
+        {
+          "label": "Natskår",
+          "pageNumber": 591
+        },
+        {
+          "label": "Lågastein",
+          "pageNumber": 592
+        }
+      ]
+    },
+    {
+      "name": "Gautun",
+      "pageNumber": 593,
+      "parts": [
+        {
+          "label": "Gurograv",
+          "pageNumber": 604
+        },
+        {
+          "label": "Røysane",
+          "pageNumber": 608
+        },
+        {
+          "label": "Vallarvik",
+          "pageNumber": 608
+        },
+        {
+          "label": "Moen",
+          "pageNumber": 609
+        },
+        {
+          "label": "Lia",
+          "pageNumber": 610
+        },
+        {
+          "label": "Bismarvik",
+          "pageNumber": 611
+        },
+        {
+          "label": "Dalen",
+          "pageNumber": 611
+        },
+        {
+          "label": "Baksmett",
+          "pageNumber": 612
+        },
+        {
+          "label": "Båshaug",
+          "pageNumber": 612
+        },
+        {
+          "label": "Moatræ",
+          "pageNumber": 613
+        },
+        {
+          "label": "Stålevik",
+          "pageNumber": 613
+        },
+        {
+          "label": "Ospehaugen",
+          "pageNumber": 616
+        },
+        {
+          "label": "Raudskred",
+          "pageNumber": 616
+        },
+        {
+          "label": "Skåra",
+          "pageNumber": 616
+        }
+      ]
+    },
+    {
+      "name": "Haugen",
+      "pageNumber": 620,
+      "parts": [
+        {
+          "label": "Kilen",
+          "pageNumber": 627
+        },
+        {
+          "label": "Moen",
+          "pageNumber": 629
+        },
+        {
+          "label": "Årnes",
+          "pageNumber": 629
+        }
+      ]
+    },
+    {
+      "name": "Overskeid",
+      "pageNumber": 630,
+      "parts": [
+        {
+          "label": "Røynevarden",
+          "pageNumber": 634
+        },
+        {
+          "label": "Røynevardlia",
+          "pageNumber": 636
+        },
+        {
+          "label": "Overskeidsmoen",
+          "pageNumber": 637
+        }
+      ]
+    },
+    {
+      "name": "Tornes",
+      "pageNumber": 641,
+      "parts": [
+        {
+          "label": "Bøen",
+          "pageNumber": 647
+        },
+        {
+          "label": "Kleppeflota",
+          "pageNumber": 648
+        },
+        {
+          "label": "Øyane",
+          "pageNumber": 648
+        }
+      ]
+    },
+    {
+      "name": "Bratland",
+      "pageNumber": 649,
+      "parts": [
+        {
+          "label": "Rinden",
+          "pageNumber": 655
+        },
+        {
+          "label": "Garlagemyra",
+          "pageNumber": 656
+        },
+        {
+          "label": "Sankahaugen",
+          "pageNumber": 656
+        },
+        {
+          "label": "Ura",
+          "pageNumber": 656
+        },
+        {
+          "label": "Ørebekken",
+          "pageNumber": 657
+        }
+      ]
+    },
+    {
+      "name": "Rossemyr",
+      "pageNumber": 658,
+      "parts": [
+        {
+          "label": "Rossemyrstien",
+          "pageNumber": 661
+        },
+        {
+          "label": "Rossemyrhagen",
+          "pageNumber": 662
+        }
+      ]
+    },
+    {
+      "name": "Roalkvam",
+      "pageNumber": 663,
+      "parts": [
+        {
+          "label": "Holmen",
+          "pageNumber": 672
+        },
+        {
+          "label": "Kvamen",
+          "pageNumber": 672
+        },
+        {
+          "label": "Ripelen",
+          "pageNumber": 673
+        },
+        {
+          "label": "Øyno",
+          "pageNumber": 673
+        },
+        {
+          "label": "Runnane",
+          "pageNumber": 674
+        }
+      ]
+    },
+    {
+      "name": "Tufteskog",
+      "pageNumber": 676,
+      "parts": [
+        {
+          "label": "Dokka",
+          "pageNumber": 679
+        },
+        {
+          "label": "Plasset",
+          "pageNumber": 679
+        },
+        {
+          "label": "Å-i-mellom",
+          "pageNumber": 679
+        }
+      ]
+    },
+    {
+      "name": "Bleskestad",
+      "pageNumber": 680,
+      "parts": [
+        {
+          "label": "Røysa",
+          "pageNumber": 684
+        },
+        {
+          "label": "Hagen",
+          "pageNumber": 685
+        },
+        {
+          "label": "Haugen",
+          "pageNumber": 685
+        },
+        {
+          "label": "Juvet",
+          "pageNumber": 685
+        },
+        {
+          "label": "Træet",
+          "pageNumber": 685
+        },
+        {
+          "label": "Holene",
+          "pageNumber": 686
+        }
+      ]
+    },
+    {
+      "name": "Jordebrekk",
+      "pageNumber": 687,
+      "parts": [
+        {
+          "label": "Hagen (Kalhagen)",
+          "pageNumber": 692
+        },
+        {
+          "label": "Juvet",
+          "pageNumber": 692
+        },
+        {
+          "label": "Tangen",
+          "pageNumber": 692
+        }
+      ]
+    },
+    {
+      "name": "Nordmork",
+      "pageNumber": 695,
+      "parts": [
+        {
+          "label": "Øvrabø",
+          "pageNumber": 699
+        },
+        {
+          "label": "Grindabøen",
+          "pageNumber": 700
+        },
+        {
+          "label": "Dynjaren",
+          "pageNumber": 701
+        },
+        {
+          "label": "Kugrav",
+          "pageNumber": 702
+        },
+        {
+          "label": "Kvernehaugen",
+          "pageNumber": 702
+        }
+      ]
+    }
+  ]
+}

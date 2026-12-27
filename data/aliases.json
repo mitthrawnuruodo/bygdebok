@@ -70,7 +70,8 @@
     ],
     [
       "Bratteland",
-      "Brattland"
+      "Brattland",
+      "Bratland"
     ],
     [
       "Hammarsland",
@@ -3179,6 +3180,46 @@
     [
       "Fatland",
       "Fattland"
+    ],
+    [
+      "Fyljesvoll",
+      "Føljesvoll"
+    ],
+    [
+      "Natland",
+      "Nattland"
+    ],
+    [
+      "Nærheim",
+      "Nerheim"
+    ],
+    [
+      "Berekvam",
+      "Berakvam"
+    ],
+    [
+      "Røykjenes",
+      "Røykenes"
+    ],
+    [
+      "Erøy",
+      "Erøynå"
+    ],
+    [
+      "Hjorteland",
+      "Hjortland"
+    ],
+    [
+      "Langvik",
+      "Långvikjå"
+    ],
+    [
+      "Foldøy",
+      "Folløynå"
+    ],
+    [
+      "Åserød",
+      "Åsarøy"
     ]
   ]
 }

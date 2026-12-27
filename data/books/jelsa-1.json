@@ -1,0 +1,48 @@
+{
+  "id": "jelsa-1",
+  "title": "Jelsa: Gardar og folk 1: Økstrafjorden, Jelsa med Gjerde, Prestegarden og strandstaden, og Berakvam (gardsnummer 37-47)",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2014051406043",
+  "area": "Jelsa",
+  "author": "Ernst Berge Drange",
+  "about": "Dekker gårdsnummer 37-47. Boken krever tilgang hos nb.no, så sidetallene mangler, og gårdene er hentet fra tittelen og Jelsa-boka fra 1967.",
+  "yearReleased": 2010,
+  "restricted": true,
+  "farms": [
+    {
+      "name": "Berakvam"
+    },
+    {
+      "name": "Jelsa"
+    },
+    {
+      "name": "Gjerde"
+    },
+    {
+      "name": "Prestegarden",
+      "otherNames": [
+        "Jelsa prestegård"
+      ]
+    },
+    {
+      "name": "Barkeland"
+    },
+    {
+      "name": "Tveitarå"
+    },
+    {
+      "name": "Romsbotn"
+    },
+    {
+      "name": "Lovraslåtta"
+    },
+    {
+      "name": "Økstra"
+    },
+    {
+      "name": "Fuglestein"
+    },
+    {
+      "name": "Landsnes"
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "id": "erfjord-1959",
+  "title": "Erfjord bygdebok: Frå ætte- og kultursoga i Erfjord",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2011102608053",
+  "area": "Erfjord",
+  "author": "Magnus Våge",
+  "about": "Første del er ættesoge for de 25 gårdene, og fra s. 253 kommer kultursoge for bygda. De samme gårdene står også i Erfjord: Gardar og folk 1-2 fra 2004.",
+  "yearReleased": 1959,
+  "indexPage": 7,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Sandvik",
+      "pageNumber": 9
+    },
+    {
+      "name": "Bog",
+      "pageNumber": 17
+    },
+    {
+      "name": "Kilane",
+      "pageNumber": 26
+    },
+    {
+      "name": "Vågane",
+      "pageNumber": 32,
+      "parts": [
+        {
+          "label": "Slåttestøl",
+          "pageNumber": 466
+        }
+      ]
+    },
+    {
+      "name": "Ås",
+      "pageNumber": 37
+    },
+    {
+      "name": "Bogland",
+      "otherNames": [
+        "Vestre Bogland"
+      ],
+      "pageNumber": 46
+    },
+    {
+      "name": "Tednes",
+      "pageNumber": 49
+    },
+    {
+      "name": "Langvik",
+      "pageNumber": 58
+    },
+    {
+      "name": "Erøy",
+      "pageNumber": 62
+    },
+    {
+      "name": "Erfjord",
+      "pageNumber": 81
+    },
+    {
+      "name": "Vik",
+      "pageNumber": 95
+    },
+    {
+      "name": "Fyljesvoll",
+      "pageNumber": 106
+    },
+    {
+      "name": "Lovra",
+      "pageNumber": 114
+    },
+    {
+      "name": "Hamra",
+      "pageNumber": 129
+    },
+    {
+      "name": "Kolstø",
+      "pageNumber": 141
+    },
+    {
+      "name": "Rød",
+      "pageNumber": 147
+    },
+    {
+      "name": "Tysse",
+      "pageNumber": 152
+    },
+    {
+      "name": "Sørhus",
+      "pageNumber": 161
+    },
+    {
+      "name": "Håland",
+      "pageNumber": 166
+    },
+    {
+      "name": "Tveit",
+      "pageNumber": 191
+    },
+    {
+      "name": "Helgeland",
+      "pageNumber": 200
+    },
+    {
+      "name": "Natland",
+      "pageNumber": 208,
+      "parts": [
+        {
+          "label": "Frøkjedalen",
+          "pageNumber": 466
+        }
+      ]
+    },
+    {
+      "name": "Østerhus",
+      "pageNumber": 218,
+      "parts": [
+        {
+          "label": "Budalen",
+          "pageNumber": 425
+        }
+      ]
+    },
+    {
+      "name": "Rørtveit",
+      "pageNumber": 230,
+      "parts": [
+        {
+          "label": "Oslia",
+          "pageNumber": 237
+        }
+      ]
+    },
+    {
+      "name": "Hausland",
+      "otherNames": [
+        "Haugsland"
+      ],
+      "pageNumber": 238,
+      "parts": [
+        {
+          "label": "Haukalia",
+          "pageNumber": 239
+        }
+      ]
+    }
+  ]
+}
