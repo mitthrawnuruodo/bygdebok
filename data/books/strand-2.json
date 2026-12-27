@@ -1,0 +1,466 @@
+{
+  "id": "strand-2",
+  "title": "Folk i Strand: Ei gards- og ættesoge 2: Gnr. 27-48",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2016020907713",
+  "area": "Strand",
+  "author": "Jan Alsvik",
+  "about": "Dekker gårdsnummer 27-48. Sidetallene fortsetter fra bind 1, der innholdslisten for alle tre bindene står.",
+  "yearReleased": 1995,
+  "coverageTo": 1960,
+  "coverageNote": "til rundt 1960",
+  "pageOffset": -493,
+  "farms": [
+    {
+      "name": "Østerhus",
+      "pageNumber": 501,
+      "parts": [
+        {
+          "label": "Holane",
+          "pageNumber": 517
+        },
+        {
+          "label": "Langevold",
+          "pageNumber": 517
+        },
+        {
+          "label": "Vaudlen",
+          "pageNumber": 517
+        },
+        {
+          "label": "Østerhusflåden",
+          "pageNumber": 518
+        },
+        {
+          "label": "Østerhusgjerdet",
+          "pageNumber": 518
+        }
+      ]
+    },
+    {
+      "name": "Rodabakken",
+      "pageNumber": 521
+    },
+    {
+      "name": "Vaula",
+      "pageNumber": 526,
+      "parts": [
+        {
+          "label": "Vaulali",
+          "pageNumber": 532
+        },
+        {
+          "label": "Grønnevolden",
+          "pageNumber": 533
+        }
+      ]
+    },
+    {
+      "name": "Tjøstheim",
+      "pageNumber": 534,
+      "parts": [
+        {
+          "label": "Hagen",
+          "pageNumber": 554
+        },
+        {
+          "label": "Lyngbakken",
+          "pageNumber": 554
+        },
+        {
+          "label": "Haugen",
+          "pageNumber": 555
+        },
+        {
+          "label": "Ronnene",
+          "pageNumber": 556
+        }
+      ]
+    },
+    {
+      "name": "Prestegarden",
+      "otherNames": [
+        "Løvbrekke"
+      ],
+      "pageNumber": 558,
+      "parts": [
+        {
+          "label": "Auglend",
+          "pageNumber": 570
+        },
+        {
+          "label": "Økland",
+          "pageNumber": 570
+        },
+        {
+          "label": "Lendingane",
+          "pageNumber": 571
+        },
+        {
+          "label": "Saugen",
+          "pageNumber": 571
+        },
+        {
+          "label": "Aaen",
+          "pageNumber": 573
+        },
+        {
+          "label": "Steinane",
+          "pageNumber": 574
+        },
+        {
+          "label": "Løvbrekkheia",
+          "pageNumber": 575
+        },
+        {
+          "label": "Løvbrekkmoen",
+          "pageNumber": 575
+        },
+        {
+          "label": "Smalebakken",
+          "pageNumber": 575
+        },
+        {
+          "label": "Århaug",
+          "pageNumber": 576
+        },
+        {
+          "label": "Håbakk",
+          "pageNumber": 577
+        },
+        {
+          "label": "Sjøbodene",
+          "pageNumber": 578
+        },
+        {
+          "label": "Holmen",
+          "pageNumber": 579
+        },
+        {
+          "label": "Prestneset",
+          "pageNumber": 579
+        }
+      ]
+    },
+    {
+      "name": "Strand",
+      "pageNumber": 618,
+      "parts": [
+        {
+          "label": "Strandasjøen",
+          "pageNumber": 647
+        },
+        {
+          "label": "Strandastøa",
+          "pageNumber": 649
+        },
+        {
+          "label": "Holen",
+          "pageNumber": 650
+        },
+        {
+          "label": "Strandholen",
+          "pageNumber": 650
+        },
+        {
+          "label": "Varhaug",
+          "pageNumber": 650
+        },
+        {
+          "label": "Storflåt",
+          "pageNumber": 651
+        }
+      ]
+    },
+    {
+      "name": "Solbakk",
+      "otherNames": [
+        "Tuftene"
+      ],
+      "pageNumber": 656
+    },
+    {
+      "name": "Nordland",
+      "pageNumber": 660,
+      "parts": [
+        {
+          "label": "Nordlandslia",
+          "pageNumber": 671
+        }
+      ]
+    },
+    {
+      "name": "Nes",
+      "pageNumber": 673,
+      "parts": [
+        {
+          "label": "Neslia",
+          "pageNumber": 684
+        },
+        {
+          "label": "Sedberglia",
+          "pageNumber": 684
+        }
+      ]
+    },
+    {
+      "name": "Melberg",
+      "pageNumber": 686
+    },
+    {
+      "name": "Sedberg",
+      "pageNumber": 700,
+      "parts": [
+        {
+          "label": "Storerøys",
+          "pageNumber": 710
+        }
+      ]
+    },
+    {
+      "name": "Helland",
+      "pageNumber": 712,
+      "parts": [
+        {
+          "label": "Hellandsmoen",
+          "pageNumber": 726
+        },
+        {
+          "label": "Hathammer",
+          "pageNumber": 727
+        },
+        {
+          "label": "Hellandsgjerdet",
+          "pageNumber": 727
+        }
+      ]
+    },
+    {
+      "name": "Åsen",
+      "pageNumber": 729
+    },
+    {
+      "name": "Tveit",
+      "pageNumber": 736
+    },
+    {
+      "name": "Nag",
+      "pageNumber": 746,
+      "parts": [
+        {
+          "label": "Nagalia",
+          "pageNumber": 763
+        },
+        {
+          "label": "Svineflåden",
+          "pageNumber": 763
+        },
+        {
+          "label": "Klemmå",
+          "pageNumber": 764
+        },
+        {
+          "label": "Ligstø",
+          "pageNumber": 764
+        },
+        {
+          "label": "Nodevolden",
+          "pageNumber": 764
+        },
+        {
+          "label": "Ronnene",
+          "pageNumber": 765
+        },
+        {
+          "label": "Bertel-stykket",
+          "pageNumber": 767
+        },
+        {
+          "label": "Markastykket",
+          "pageNumber": 767
+        },
+        {
+          "label": "Runden",
+          "pageNumber": 767
+        },
+        {
+          "label": "Grimsli",
+          "pageNumber": 768
+        }
+      ]
+    },
+    {
+      "name": "Barka",
+      "pageNumber": 772,
+      "parts": [
+        {
+          "label": "Bjørkhaug",
+          "pageNumber": 793
+        },
+        {
+          "label": "Barkaegrå",
+          "pageNumber": 794
+        },
+        {
+          "label": "Barkaneset",
+          "pageNumber": 794
+        },
+        {
+          "label": "Egrene",
+          "pageNumber": 794
+        },
+        {
+          "label": "Bringå",
+          "pageNumber": 795
+        },
+        {
+          "label": "Myrå",
+          "pageNumber": 795
+        },
+        {
+          "label": "Snapnes",
+          "pageNumber": 795
+        },
+        {
+          "label": "Barkavik",
+          "pageNumber": 796
+        }
+      ]
+    },
+    {
+      "name": "Barkved",
+      "pageNumber": 799,
+      "parts": [
+        {
+          "label": "Barkvedmoen",
+          "pageNumber": 819
+        },
+        {
+          "label": "Moen",
+          "pageNumber": 819
+        },
+        {
+          "label": "Tuene",
+          "pageNumber": 819
+        }
+      ]
+    },
+    {
+      "name": "Nedre Fjelde",
+      "pageNumber": 820,
+      "parts": [
+        {
+          "label": "Grøtnes",
+          "pageNumber": 859
+        },
+        {
+          "label": "Heiå",
+          "pageNumber": 861
+        },
+        {
+          "label": "Myrå",
+          "pageNumber": 861
+        },
+        {
+          "label": "Fjeldevika",
+          "pageNumber": 862
+        },
+        {
+          "label": "Holmen",
+          "pageNumber": 862
+        },
+        {
+          "label": "Vigjå",
+          "pageNumber": 862
+        },
+        {
+          "label": "Reset",
+          "pageNumber": 863
+        },
+        {
+          "label": "Spredel",
+          "pageNumber": 863
+        }
+      ]
+    },
+    {
+      "name": "Øvre Fjelde",
+      "pageNumber": 865
+    },
+    {
+      "name": "Leite",
+      "otherNames": [
+        "Førlandsheia",
+        "Førlandsleite"
+      ],
+      "pageNumber": 883
+    },
+    {
+      "name": "Førland",
+      "pageNumber": 888,
+      "parts": [
+        {
+          "label": "Moen",
+          "pageNumber": 911
+        },
+        {
+          "label": "Økland",
+          "pageNumber": 911
+        },
+        {
+          "label": "Førlandslunden",
+          "pageNumber": 912
+        },
+        {
+          "label": "Loen",
+          "pageNumber": 912
+        },
+        {
+          "label": "Bakken",
+          "pageNumber": 913
+        },
+        {
+          "label": "Floen",
+          "pageNumber": 913
+        },
+        {
+          "label": "Førlandshaugen",
+          "pageNumber": 913
+        },
+        {
+          "label": "Grobene",
+          "pageNumber": 913
+        }
+      ]
+    },
+    {
+      "name": "Langeland",
+      "pageNumber": 916,
+      "parts": [
+        {
+          "label": "Grobene",
+          "pageNumber": 937
+        },
+        {
+          "label": "Langelandshaugen",
+          "pageNumber": 937
+        },
+        {
+          "label": "Langelandsmoen",
+          "pageNumber": 938
+        },
+        {
+          "label": "Moen",
+          "pageNumber": 938
+        },
+        {
+          "label": "Langelandsåen",
+          "pageNumber": 939
+        },
+        {
+          "label": "Ånå",
+          "pageNumber": 939
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,453 @@
+{
+  "id": "strand-3",
+  "title": "Folk i Strand: Ei gards- og ættesoge 3: Gnr. 49-69",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2016020907708",
+  "area": "Strand",
+  "author": "Jan Alsvik",
+  "about": "Dekker gårdsnummer 49-69. Sidetallene fortsetter fra bind 2. Liste over husmannsplasser i alle tre bindene på s. 1380, og personregister fra s. 1382.",
+  "yearReleased": 1995,
+  "coverageTo": 1960,
+  "coverageNote": "til rundt 1960",
+  "pageOffset": -941,
+  "farms": [
+    {
+      "name": "Jørpeland",
+      "pageNumber": 949,
+      "parts": [
+        {
+          "label": "Jørpelands-saga",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Osen",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Kvalshaug",
+          "pageNumber": 1028
+        },
+        {
+          "label": "Jørpelandshagen",
+          "pageNumber": 1029
+        },
+        {
+          "label": "Holmen",
+          "pageNumber": 1030
+        },
+        {
+          "label": "Jørpelandsholmen",
+          "pageNumber": 1030
+        },
+        {
+          "label": "Vågen",
+          "pageNumber": 1030
+        },
+        {
+          "label": "Holene",
+          "pageNumber": 1032
+        },
+        {
+          "label": "Steinane",
+          "pageNumber": 1033
+        },
+        {
+          "label": "Steinhagen",
+          "pageNumber": 1033
+        },
+        {
+          "label": "Ålateigen",
+          "pageNumber": 1033
+        },
+        {
+          "label": "Egrå",
+          "pageNumber": 1034
+        },
+        {
+          "label": "Jørpelands-ægren",
+          "pageNumber": 1034
+        },
+        {
+          "label": "Jørpelandsneset",
+          "pageNumber": 1035
+        }
+      ]
+    },
+    {
+      "name": "Dalen",
+      "pageNumber": 1089
+    },
+    {
+      "name": "Fureneset",
+      "pageNumber": 1095
+    },
+    {
+      "name": "Seljeskog",
+      "otherNames": [
+        "Selemork"
+      ],
+      "pageNumber": 1099,
+      "parts": [
+        {
+          "label": "Varhaug",
+          "pageNumber": 1104
+        },
+        {
+          "label": "Hagen",
+          "pageNumber": 1105
+        }
+      ]
+    },
+    {
+      "name": "Tungland",
+      "pageNumber": 1106,
+      "parts": [
+        {
+          "label": "Håhammer",
+          "pageNumber": 1141
+        },
+        {
+          "label": "Krokkhøl",
+          "pageNumber": 1142
+        },
+        {
+          "label": "Lauvbakken",
+          "pageNumber": 1142
+        },
+        {
+          "label": "Bakken",
+          "pageNumber": 1143
+        },
+        {
+          "label": "Tunglandsbakken",
+          "pageNumber": 1143
+        },
+        {
+          "label": "Bjødn-Anna-Stykket",
+          "pageNumber": 1144
+        },
+        {
+          "label": "Neset",
+          "pageNumber": 1144
+        },
+        {
+          "label": "Vegane",
+          "pageNumber": 1144
+        }
+      ]
+    },
+    {
+      "name": "Notvik",
+      "pageNumber": 1148
+    },
+    {
+      "name": "Jøssang",
+      "pageNumber": 1153,
+      "parts": [
+        {
+          "label": "Jøssanghagen",
+          "pageNumber": 1166
+        },
+        {
+          "label": "Jøssanghaugen",
+          "pageNumber": 1166
+        },
+        {
+          "label": "Bakkane",
+          "pageNumber": 1167
+        },
+        {
+          "label": "Jøssangbakken",
+          "pageNumber": 1167
+        },
+        {
+          "label": "Gåsetoen",
+          "pageNumber": 1168
+        },
+        {
+          "label": "Jøssangtoen",
+          "pageNumber": 1168
+        },
+        {
+          "label": "Djupedal",
+          "pageNumber": 1169
+        },
+        {
+          "label": "Kalvahagen",
+          "pageNumber": 1170
+        },
+        {
+          "label": "Torsnes",
+          "pageNumber": 1175
+        }
+      ]
+    },
+    {
+      "name": "Vatne",
+      "pageNumber": 1172
+    },
+    {
+      "name": "Botne",
+      "pageNumber": 1179,
+      "parts": [
+        {
+          "label": "Botnehagen",
+          "pageNumber": 1191
+        },
+        {
+          "label": "Botnebakken",
+          "pageNumber": 1192
+        },
+        {
+          "label": "Botneheia",
+          "pageNumber": 1192
+        },
+        {
+          "label": "Botnestølen",
+          "pageNumber": 1192
+        },
+        {
+          "label": "Botsheia",
+          "pageNumber": 1192
+        }
+      ]
+    },
+    {
+      "name": "Ådnanes",
+      "pageNumber": 1196
+    },
+    {
+      "name": "Svines",
+      "pageNumber": 1202,
+      "parts": [
+        {
+          "label": "Slogsvigen",
+          "pageNumber": 1206
+        },
+        {
+          "label": "Sandvik",
+          "pageNumber": 1207
+        },
+        {
+          "label": "Svineshagen",
+          "pageNumber": 1207
+        }
+      ]
+    },
+    {
+      "name": "Erlandsdalen",
+      "pageNumber": 1208,
+      "parts": [
+        {
+          "label": "Hålå",
+          "pageNumber": 1212
+        }
+      ]
+    },
+    {
+      "name": "Kvalvåg",
+      "pageNumber": 1214,
+      "parts": [
+        {
+          "label": "Kvalvågneset",
+          "pageNumber": 1225
+        },
+        {
+          "label": "Neset",
+          "pageNumber": 1225
+        },
+        {
+          "label": "Barbroneset",
+          "pageNumber": 1226
+        },
+        {
+          "label": "Uføre",
+          "pageNumber": 1227
+        }
+      ]
+    },
+    {
+      "name": "Idsal",
+      "pageNumber": 1229,
+      "parts": [
+        {
+          "label": "Langevold",
+          "pageNumber": 1237
+        },
+        {
+          "label": "Ormevik",
+          "pageNumber": 1237
+        },
+        {
+          "label": "Lodervik",
+          "pageNumber": 1238
+        },
+        {
+          "label": "Norstø",
+          "pageNumber": 1239
+        }
+      ]
+    },
+    {
+      "name": "Idse",
+      "pageNumber": 1241,
+      "parts": [
+        {
+          "label": "Idsesanden",
+          "pageNumber": 1281
+        },
+        {
+          "label": "Pytten",
+          "pageNumber": 1282
+        },
+        {
+          "label": "Tangen",
+          "pageNumber": 1282
+        },
+        {
+          "label": "Hinnarholmen",
+          "pageNumber": 1284
+        }
+      ]
+    },
+    {
+      "name": "Heng",
+      "pageNumber": 1288,
+      "parts": [
+        {
+          "label": "Nesset",
+          "pageNumber": 1300
+        }
+      ]
+    },
+    {
+      "name": "Hidle",
+      "pageNumber": 1304,
+      "parts": [
+        {
+          "label": "Hålå",
+          "pageNumber": 1318
+        },
+        {
+          "label": "Mangella",
+          "pageNumber": 1318
+        }
+      ]
+    },
+    {
+      "name": "Litle Døvik",
+      "pageNumber": 1322,
+      "parts": [
+        {
+          "label": "Døvikhammaren",
+          "pageNumber": 1329
+        },
+        {
+          "label": "Sveltarvik",
+          "pageNumber": 1329
+        },
+        {
+          "label": "Krossnes",
+          "pageNumber": 1330
+        },
+        {
+          "label": "Sandbraut",
+          "pageNumber": 1331
+        }
+      ]
+    },
+    {
+      "name": "Store Døvik",
+      "pageNumber": 1332,
+      "parts": [
+        {
+          "label": "Skiftesvik",
+          "pageNumber": 1341
+        },
+        {
+          "label": "Vigen",
+          "pageNumber": 1341
+        },
+        {
+          "label": "Vigen",
+          "pageNumber": 1342
+        },
+        {
+          "label": "Vikjå",
+          "pageNumber": 1342
+        },
+        {
+          "label": "Svinhagen",
+          "pageNumber": 1343
+        },
+        {
+          "label": "Åsen",
+          "pageNumber": 1343
+        },
+        {
+          "label": "Døvikgjerdet",
+          "pageNumber": 1344
+        },
+        {
+          "label": "Midtbrekkå",
+          "pageNumber": 1344
+        },
+        {
+          "label": "Nausthammer",
+          "pageNumber": 1346
+        }
+      ]
+    },
+    {
+      "name": "Sørskår",
+      "pageNumber": 1347,
+      "parts": [
+        {
+          "label": "Flåden",
+          "pageNumber": 1358
+        },
+        {
+          "label": "Leitet",
+          "pageNumber": 1359
+        },
+        {
+          "label": "Skåraleitet",
+          "pageNumber": 1359
+        },
+        {
+          "label": "Stranda",
+          "pageNumber": 1359
+        }
+      ]
+    },
+    {
+      "name": "Ur",
+      "pageNumber": 1363,
+      "parts": [
+        {
+          "label": "Erevik",
+          "pageNumber": 1374
+        },
+        {
+          "label": "Myrå",
+          "pageNumber": 1374
+        },
+        {
+          "label": "Ursjøen",
+          "pageNumber": 1374
+        },
+        {
+          "label": "Digestykket",
+          "pageNumber": 1375
+        },
+        {
+          "label": "Flådene",
+          "pageNumber": 1375
+        },
+        {
+          "label": "Urliå",
+          "pageNumber": 1375
+        }
+      ]
+    }
+  ]
+}
