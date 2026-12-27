@@ -107,19 +107,61 @@
       "pageNumber": 415,
       "parts": [
         {
-          "label": "Bordvik",
-          "pageNumber": 415
+          "label": "Berget",
+          "pageNumber": 414
+        },
+        {
+          "label": "Eikeliå",
+          "pageNumber": 414
+        },
+        {
+          "label": "Leite",
+          "pageNumber": 414
+        },
+        {
+          "label": "Myrå",
+          "pageNumber": 414
+        },
+        {
+          "label": "Ospehaugen",
+          "pageNumber": 414
+        },
+        {
+          "label": "Paradis",
+          "pageNumber": 414
         }
       ]
     },
     {
+      "name": "Bordvik",
+      "pageNumber": 415
+    },
+    {
       "name": "Risvoll",
-      "pageNumber": 464
+      "pageNumber": 464,
+      "parts": [
+        {
+          "label": "Berget",
+          "pageNumber": 414
+        }
+      ]
     },
     {
       "name": "Nes",
       "pageNumber": 502,
       "parts": [
+        {
+          "label": "Haugen (Kvernhushaugen)",
+          "pageNumber": 414
+        },
+        {
+          "label": "Litlasteg",
+          "pageNumber": 414
+        },
+        {
+          "label": "Myrane",
+          "pageNumber": 414
+        },
         {
           "label": "Ytre Nes",
           "pageNumber": 508
