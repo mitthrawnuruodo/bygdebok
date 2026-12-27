@@ -1,0 +1,72 @@
+{
+  "id": "hamre-vassbygd-eikanger",
+  "title": "Bygdebok for Hamre: Vassbygd og Eikanger skulekrinsar i tidlegare Hamre kommune. Gards- og ættesoga",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2010080308035",
+  "area": "Hamre",
+  "author": "Egil Hopsdal, Sverre Helland og Arne Fyllingsnes",
+  "about": "Dekker gårdsnummer 202-215. Indre Eidsnes hørte til Hosanger kommune, og står i Hosanger 2.",
+  "yearReleased": 1998,
+  "coverageFrom": 1600,
+  "coverageTo": 1998,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 3,
+  "indexPage": 5,
+  "farms": [
+    {
+      "name": "Hjelmås",
+      "pageNumber": 11
+    },
+    {
+      "name": "Fyllingen",
+      "pageNumber": 52
+    },
+    {
+      "name": "Sandvik",
+      "pageNumber": 92
+    },
+    {
+      "name": "Hageseter",
+      "pageNumber": 107
+    },
+    {
+      "name": "Kålås",
+      "pageNumber": 126
+    },
+    {
+      "name": "Heggertveit",
+      "pageNumber": 145
+    },
+    {
+      "name": "Heggernes",
+      "pageNumber": 154
+    },
+    {
+      "name": "Høyland",
+      "pageNumber": 171
+    },
+    {
+      "name": "Myr",
+      "pageNumber": 197
+    },
+    {
+      "name": "Lid",
+      "pageNumber": 212
+    },
+    {
+      "name": "Øvre Eikanger",
+      "pageNumber": 241
+    },
+    {
+      "name": "Nedre Eikanger",
+      "pageNumber": 291
+    },
+    {
+      "name": "Fyllingsnes",
+      "pageNumber": 322
+    },
+    {
+      "name": "Ytre Eidsnes",
+      "pageNumber": 374
+    }
+  ]
+}
