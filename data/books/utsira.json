@@ -1,0 +1,111 @@
+{
+  "id": "utsira",
+  "title": "Utsira. Gard og slekt",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2017031748063",
+  "area": "Utsira",
+  "author": "Jostein Austrheim",
+  "about": "Gnr. 26-31. Boken har også egne kapitler om Utsira fyr (s. 405), Utsira kystradiostasjon (s. 417) og Utsira skole (s. 421). Navneregister står på s. 435.",
+  "yearReleased": 1995,
+  "coverageFrom": 1600,
+  "coverageTo": 1995,
+  "coverageNote": "omtrentlig",
+  "indexPage": 5,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Nordvik",
+      "pageNumber": 21,
+      "parts": [
+        {
+          "label": "Stølen",
+          "pageNumber": 21
+        },
+        {
+          "label": "Espehaugen",
+          "pageNumber": 21
+        }
+      ]
+    },
+    {
+      "name": "Austrheim",
+      "pageNumber": 141,
+      "parts": [
+        {
+          "label": "Skarvanes",
+          "pageNumber": 141
+        },
+        {
+          "label": "Lynghilder",
+          "pageNumber": 141
+        }
+      ]
+    },
+    {
+      "name": "Hovland",
+      "otherNames": [
+        "Haugland"
+      ],
+      "pageNumber": 205,
+      "parts": [
+        {
+          "label": "Tuo",
+          "pageNumber": 205
+        },
+        {
+          "label": "Dahlen",
+          "pageNumber": 205
+        },
+        {
+          "label": "Tiphaugen",
+          "pageNumber": 205
+        }
+      ]
+    },
+    {
+      "name": "Skare",
+      "pageNumber": 263,
+      "parts": [
+        {
+          "label": "Myre",
+          "pageNumber": 263
+        },
+        {
+          "label": "Myren",
+          "pageNumber": 263
+        },
+        {
+          "label": "Ambøres",
+          "pageNumber": 263
+        }
+      ]
+    },
+    {
+      "name": "Klovning",
+      "pageNumber": 319,
+      "parts": [
+        {
+          "label": "Næsset",
+          "pageNumber": 319
+        },
+        {
+          "label": "Spanne",
+          "pageNumber": 361
+        }
+      ]
+    },
+    {
+      "name": "Kvalvik",
+      "pageNumber": 363,
+      "parts": [
+        {
+          "label": "Backen (Kleven, Qvaligspladset)",
+          "pageNumber": 363
+        },
+        {
+          "label": "Jupatræ (Jupatrevik)",
+          "pageNumber": 363
+        }
+      ]
+    }
+  ]
+}
