@@ -1,5 +1,5 @@
 import { expect, test } from 'vitest';
-import { groupByArea, groupByRegion, regionOf, regionAnchor } from '../shared/areas.ts';
+import { areaAnchor, groupByArea, groupByRegion, regionOf, regionAnchor } from '../shared/areas.ts';
 
 const book = (id: string, area?: string, coverageFrom?: number) => ({
   id, title: id, nbUrl: 'https://www.nb.no/items/x', pageOffset: 0, area, coverageFrom,
@@ -71,6 +71,12 @@ test('family books without an area come after the regions, before unknown areas'
 test('regionAnchor makes a plain id that is safe in an address', () => {
   expect(regionAnchor('Indre Sogn')).toBe('indre-sogn');
   expect(regionAnchor('Slektsbøker')).toBe('slektsboker');
+});
+
+test('areaAnchor tells the same area in two regions apart, and an area from its region', () => {
+  expect(areaAnchor('Hardanger', 'Strandebarm og Varaldsøy')).toBe('hardanger-strandebarm-og-varaldsoy');
+  expect(areaAnchor('Nordhordland', 'Haus')).not.toBe(areaAnchor('Midhordland', 'Haus'));
+  expect(areaAnchor('Voss', 'Voss')).not.toBe(regionAnchor('Voss'));
 });
 
 test('a region without books is listed, but not its empty areas', () => {

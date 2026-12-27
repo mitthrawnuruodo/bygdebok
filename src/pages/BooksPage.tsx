@@ -1,6 +1,6 @@
 import { Link, useSearchParams } from 'react-router';
 import {
-  type AreaGroup, bookCount, groupByRegion, regionAnchor, type RegionGroup,
+  areaAnchor, type AreaGroup, bookCount, groupByRegion, regionAnchor, type RegionGroup,
 } from '../../shared/areas.ts';
 import { compareTitles } from '../../shared/sorting.ts';
 import { BookList } from '../components/BookList.tsx';
@@ -57,7 +57,14 @@ function Region({ group }: { group: RegionGroup }) {
         <h2 id={id} tabIndex={-1}>{name}</h2>
         <span className="count">{countRegionBooks(bookCount(group))}</span>
       </header>
-      {areas.map((area) => <Area key={area.area ?? ''} group={area} heading="h3" />)}
+      {areas.map((group) => (
+        <Area
+          key={group.area ?? ''}
+          group={group}
+          heading="h3"
+          id={name && group.area && areaAnchor(name, group.area)}
+        />
+      ))}
     </section>
   );
 }
@@ -65,7 +72,7 @@ function Region({ group }: { group: RegionGroup }) {
 interface AreaProps {
   group: AreaGroup;
   heading: 'h2' | 'h3';
-  /** Only where the links at the top lead here. */
+  /** Only where links lead here, from the top of the page or from the front page. */
   id?: string;
 }
 

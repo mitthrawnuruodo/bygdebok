@@ -37,6 +37,9 @@ export const regionAnchor = (name: string) =>
     .replaceAll('æ', 'ae').replaceAll('ø', 'o').replaceAll('å', 'a')
     .replace(/[^a-z0-9]+/g, '-');
 
+/** The id of an area's heading. The region is included, since an area can be under two regions, or share its region's name. */
+export const areaAnchor = (region: string, area: string) => `${regionAnchor(region)}-${regionAnchor(area)}`;
+
 export const FAMILY_BOOKS = 'Slektsbøker';
 
 /** Regions, also those without books, and areas outside any region, together in Norwegian order. Then family books without
