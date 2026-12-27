@@ -1,0 +1,21 @@
+{
+  "id": "sandeid-1",
+  "title": "Heimar og folk i Sandeid 1: Sandeidsjøen, Håland og Kverven, Strand",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2023101048025",
+  "area": "Sandeid",
+  "author": "Kari Guttormsen Hempel, Arne Langhelle og Nils Olav Østrem",
+  "about": "Foreløpig er bare gårdene i tittelen registrert her, fordi boken krever tilgang hos nb.no.",
+  "yearReleased": 2021,
+  "restricted": true,
+  "farms": [
+    {
+      "name": "Håland"
+    },
+    {
+      "name": "Kverven"
+    },
+    {
+      "name": "Strand"
+    }
+  ]
+}

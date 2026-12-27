@@ -1,0 +1,24 @@
+{
+  "id": "sandeid-2",
+  "title": "Heimar og folk i Sandeid 2: Eide, Helgevoll og Helgeland, Ilsvåg",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2023101048024",
+  "area": "Sandeid",
+  "author": "Kari Guttormsen Hempel, Arne Langhelle og Nils Olav Østrem",
+  "about": "Foreløpig er bare gårdene i tittelen registrert her, fordi boken krever tilgang hos nb.no.",
+  "yearReleased": 2021,
+  "restricted": true,
+  "farms": [
+    {
+      "name": "Eide"
+    },
+    {
+      "name": "Helgevoll"
+    },
+    {
+      "name": "Helgeland"
+    },
+    {
+      "name": "Ilsvåg"
+    }
+  ]
+}

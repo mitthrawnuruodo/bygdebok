@@ -1,0 +1,15 @@
+{
+  "id": "vikedal-1",
+  "title": "Heimar og folk i Vikedal 1: Vikedalsosen, Hogganvik",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2020070748607",
+  "area": "Vikedal",
+  "author": "Kari Guttormsen Hempel, Arne Langhelle og Nils Olav Østrem",
+  "about": "Dekker gårdsnummer 43 og 65-68 ved Vikedalsosen, og 69 Hogganvik. Foreløpig er bare Hogganvik registrert her, fordi boken krever tilgang hos nb.no.",
+  "yearReleased": 2019,
+  "restricted": true,
+  "farms": [
+    {
+      "name": "Hogganvik"
+    }
+  ]
+}
