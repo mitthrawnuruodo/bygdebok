@@ -1,0 +1,76 @@
+{
+  "id": "olen-3",
+  "title": "Bygdebok for Ølen 3: Gardar og ætter på Bjoa",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018030748058",
+  "area": "Ølen",
+  "author": "Toralf Tvedt",
+  "about": "Manuskriptet ble avsluttet omkring 1970, og har lite om tiden etter 1960-65. Kart står på s. 8, og forklaring på forkortelser på s. 381. Registre over plasser og personer står i bind 1B.",
+  "yearReleased": 1986,
+  "coverageFrom": 1600,
+  "coverageTo": 1965,
+  "coverageNote": "omtrentlig",
+  "indexPage": 10,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Hauge",
+      "pageNumber": 13
+    },
+    {
+      "name": "Lien",
+      "pageNumber": 61
+    },
+    {
+      "name": "Romsa",
+      "pageNumber": 69
+    },
+    {
+      "name": "Grunnavåg",
+      "pageNumber": 93
+    },
+    {
+      "name": "Apalvik",
+      "pageNumber": 105
+    },
+    {
+      "name": "Hetland",
+      "pageNumber": 113
+    },
+    {
+      "name": "Eikås",
+      "pageNumber": 135
+    },
+    {
+      "name": "Rotvoll",
+      "pageNumber": 143
+    },
+    {
+      "name": "Dalen",
+      "pageNumber": 149
+    },
+    {
+      "name": "Steinsland",
+      "pageNumber": 171
+    },
+    {
+      "name": "Innbjoa",
+      "pageNumber": 185
+    },
+    {
+      "name": "Utbjoa",
+      "pageNumber": 273
+    },
+    {
+      "name": "Svolland",
+      "pageNumber": 321
+    },
+    {
+      "name": "Sandvik",
+      "pageNumber": 351
+    },
+    {
+      "name": "Åsbø",
+      "pageNumber": 367
+    }
+  ]
+}

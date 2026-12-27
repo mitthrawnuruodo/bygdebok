@@ -1,0 +1,89 @@
+{
+  "id": "olen-2",
+  "title": "Bygdebok for Ølen 2: Gardar og ætter i Vågen",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018030748051",
+  "area": "Ølen",
+  "author": "Anders Haugland",
+  "about": "Lenkene går til delen om folket på hver gård. Historien om selve gården står på sidene rett foran. Kart står på s. 8. Registre over plasser og personer står i bind 1B.",
+  "yearReleased": 1986,
+  "coverageFrom": 1600,
+  "coverageTo": 1986,
+  "coverageNote": "omtrentlig",
+  "indexPage": 10,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Gjerdavik",
+      "pageNumber": 30
+    },
+    {
+      "name": "Vågen",
+      "pageNumber": 74
+    },
+    {
+      "name": "Espeland",
+      "pageNumber": 115
+    },
+    {
+      "name": "Frønsdal",
+      "pageNumber": 143
+    },
+    {
+      "name": "Favnabø",
+      "pageNumber": 167
+    },
+    {
+      "name": "Viland",
+      "pageNumber": 182
+    },
+    {
+      "name": "Hetland",
+      "pageNumber": 210
+    },
+    {
+      "name": "Dueland",
+      "pageNumber": 230
+    },
+    {
+      "name": "Kolbeinshaug",
+      "pageNumber": 247
+    },
+    {
+      "name": "Ørland",
+      "pageNumber": 264
+    },
+    {
+      "name": "Bersvåg",
+      "pageNumber": 284
+    },
+    {
+      "name": "Berge",
+      "pageNumber": 307
+    },
+    {
+      "name": "Lunde",
+      "pageNumber": 345
+    },
+    {
+      "name": "Kåta",
+      "pageNumber": 373
+    },
+    {
+      "name": "Ulvanes",
+      "pageNumber": 392
+    },
+    {
+      "name": "Vaka",
+      "pageNumber": 418
+    },
+    {
+      "name": "Kjellasvik",
+      "pageNumber": 468
+    },
+    {
+      "name": "Stavanes",
+      "about": "under Kjellasvik",
+      "pageNumber": 487
+    }
+  ]
+}

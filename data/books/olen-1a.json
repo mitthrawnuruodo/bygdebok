@@ -1,0 +1,76 @@
+{
+  "id": "olen-1a",
+  "title": "Ølen. Gard og ætt 1A: Ølen skulekrins",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2008111404109",
+  "area": "Ølen",
+  "author": "Anders Haugland",
+  "about": "Resten av Ølen skulekrins står i bind 1B, sammen med registre over plasser og personer for alle bindene. Brukerveiledning står på s. 11, og kart fra s. 380.",
+  "yearReleased": 2001,
+  "coverageFrom": 1600,
+  "coverageTo": 2000,
+  "coverageNote": "omtrentlig",
+  "indexPage": 5,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Dreganes",
+      "pageNumber": 17
+    },
+    {
+      "name": "Hamre",
+      "pageNumber": 35
+    },
+    {
+      "name": "Kåtabø",
+      "pageNumber": 65
+    },
+    {
+      "name": "Stongaland",
+      "pageNumber": 77
+    },
+    {
+      "name": "Roa",
+      "pageNumber": 113
+    },
+    {
+      "name": "Haugen",
+      "pageNumber": 135
+    },
+    {
+      "name": "Ryo",
+      "pageNumber": 161
+    },
+    {
+      "name": "Heggjo",
+      "pageNumber": 177
+    },
+    {
+      "name": "Hiksdal",
+      "pageNumber": 203
+    },
+    {
+      "name": "Lio",
+      "pageNumber": 225
+    },
+    {
+      "name": "Oppheim",
+      "pageNumber": 241
+    },
+    {
+      "name": "Rødno",
+      "pageNumber": 269
+    },
+    {
+      "name": "Hustveit",
+      "pageNumber": 289
+    },
+    {
+      "name": "Tveit",
+      "pageNumber": 309
+    },
+    {
+      "name": "Dørheim",
+      "pageNumber": 325
+    }
+  ]
+}

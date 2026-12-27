@@ -1,0 +1,51 @@
+{
+  "id": "olen-1b",
+  "title": "Ølen. Gard og ætt 1B: Ølen skulekrins",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2008111700045",
+  "area": "Ølen",
+  "author": "Anders Haugland",
+  "about": "Resten av Ølen skulekrins står i bind 1A. Har registre for alle bindene: plasser på s. 344 og personer på s. 349. Brukerveiledning står på s. 11, og kart fra s. 428.",
+  "yearReleased": 2001,
+  "coverageFrom": 1600,
+  "coverageTo": 2000,
+  "coverageNote": "omtrentlig",
+  "indexPage": 5,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Nerheim",
+      "pageNumber": 17
+    },
+    {
+      "name": "Eio",
+      "pageNumber": 129
+    },
+    {
+      "name": "Klungland",
+      "pageNumber": 213
+    },
+    {
+      "name": "Haugland",
+      "pageNumber": 237
+    },
+    {
+      "name": "Økland",
+      "pageNumber": 259
+    },
+    {
+      "name": "Stumo",
+      "pageNumber": 275
+    },
+    {
+      "name": "Myrabø",
+      "pageNumber": 305
+    },
+    {
+      "name": "Heiabø",
+      "otherNames": [
+        "Heggebø"
+      ],
+      "pageNumber": 315
+    }
+  ]
+}
