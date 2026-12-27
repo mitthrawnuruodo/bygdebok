@@ -61,17 +61,17 @@
     },
     {
       "name": "Storetveit",
-      "pageNumber": 82
-    },
-    {
-      "name": "Paradis",
-      "about": "bruk under Storetveit",
-      "pageNumber": 88
-    },
-    {
-      "name": "Wergeland",
-      "about": "bruk under Storetveit",
-      "pageNumber": 90
+      "pageNumber": 82,
+      "parts": [
+        {
+          "label": "Paradis",
+          "pageNumber": 88
+        },
+        {
+          "label": "Wergeland",
+          "pageNumber": 90
+        }
+      ]
     },
     {
       "name": "Gamlehaugen",
