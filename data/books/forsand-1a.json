@@ -1,0 +1,326 @@
+{
+  "id": "forsand-1a",
+  "title": "Forsandboka: Gards- og ættesoge 1, del 1",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018030748105",
+  "area": "Forsand",
+  "author": "Sigleif Engen",
+  "about": "Dekker Kålabygdå, Oanesbygd og nordsiden av Lysefjorden. Del 1 og 2 har til sammen gårdsnummer 1-32.",
+  "yearReleased": 1981,
+  "indexPage": 6,
+  "pageOffset": 1,
+  "farms": [
+    {
+      "name": "Berge",
+      "about": "i Kålabygdå",
+      "pageNumber": 32,
+      "parts": [
+        {
+          "label": "Stykkjet",
+          "pageNumber": 50
+        }
+      ]
+    },
+    {
+      "name": "Bergsvik",
+      "pageNumber": 55
+    },
+    {
+      "name": "Nordland",
+      "pageNumber": 63,
+      "parts": [
+        {
+          "label": "Hetledalen",
+          "pageNumber": 83
+        },
+        {
+          "label": "Urå",
+          "pageNumber": 84
+        },
+        {
+          "label": "Kåsahagen",
+          "pageNumber": 85
+        }
+      ]
+    },
+    {
+      "name": "Steidn",
+      "pageNumber": 93
+    },
+    {
+      "name": "Meling",
+      "pageNumber": 102,
+      "parts": [
+        {
+          "label": "Melingsvigjå",
+          "pageNumber": 127
+        },
+        {
+          "label": "Kregjen",
+          "pageNumber": 129
+        }
+      ]
+    },
+    {
+      "name": "Brekke",
+      "pageNumber": 132,
+      "parts": [
+        {
+          "label": "BrekkeDalen",
+          "pageNumber": 146
+        }
+      ]
+    },
+    {
+      "name": "Lerang",
+      "pageNumber": 149
+    },
+    {
+      "name": "Ytre Skeivik",
+      "pageNumber": 174
+    },
+    {
+      "name": "Erevik",
+      "pageNumber": 184,
+      "parts": [
+        {
+          "label": "Sjuraplasset",
+          "pageNumber": 207
+        }
+      ]
+    },
+    {
+      "name": "Indre Skeivik",
+      "pageNumber": 210,
+      "parts": [
+        {
+          "label": "Gannvik",
+          "pageNumber": 216
+        }
+      ]
+    },
+    {
+      "name": "Oanes",
+      "pageNumber": 232,
+      "parts": [
+        {
+          "label": "Lunden",
+          "pageNumber": 256
+        },
+        {
+          "label": "Hagen",
+          "pageNumber": 258
+        },
+        {
+          "label": "Strandteigen",
+          "pageNumber": 261
+        }
+      ]
+    },
+    {
+      "name": "Levik",
+      "pageNumber": 268,
+      "parts": [
+        {
+          "label": "Hagen",
+          "pageNumber": 281
+        },
+        {
+          "label": "LevikØygarden (Øygarden)",
+          "pageNumber": 281
+        },
+        {
+          "label": "Torsteinshuset",
+          "pageNumber": 288
+        }
+      ]
+    },
+    {
+      "name": "Høllesli",
+      "pageNumber": 294,
+      "parts": [
+        {
+          "label": "Neverdalen",
+          "pageNumber": 312
+        },
+        {
+          "label": "Skåleheiå",
+          "pageNumber": 314
+        },
+        {
+          "label": "Hagen",
+          "pageNumber": 315
+        }
+      ]
+    },
+    {
+      "name": "HøllesliHeiå",
+      "otherNames": [
+        "Heiå"
+      ],
+      "pageNumber": 318
+    },
+    {
+      "name": "Torsnes",
+      "pageNumber": 323
+    },
+    {
+      "name": "Habn",
+      "pageNumber": 327
+    },
+    {
+      "name": "Bratteli",
+      "pageNumber": 344,
+      "parts": [
+        {
+          "label": "Øvre Bratteli",
+          "pageNumber": 357
+        },
+        {
+          "label": "BratteliMyrå (Myrå)",
+          "pageNumber": 360
+        },
+        {
+          "label": "Steinberg",
+          "pageNumber": 360
+        },
+        {
+          "label": "Mellomsta Bratteli",
+          "pageNumber": 368
+        }
+      ]
+    },
+    {
+      "name": "Hengjane",
+      "pageNumber": 371
+    },
+    {
+      "name": "Songesand",
+      "pageNumber": 378,
+      "parts": [
+        {
+          "label": "SongesandsHagen (Hagen)",
+          "pageNumber": 393
+        }
+      ]
+    },
+    {
+      "name": "SongesandsBakken",
+      "otherNames": [
+        "Bakken"
+      ],
+      "pageNumber": 400
+    },
+    {
+      "name": "Hetleskog",
+      "pageNumber": 420,
+      "parts": [
+        {
+          "label": "Bakken",
+          "pageNumber": 433
+        },
+        {
+          "label": "Sørevoll",
+          "pageNumber": 435
+        },
+        {
+          "label": "Krånå",
+          "pageNumber": 437
+        }
+      ]
+    },
+    {
+      "name": "HetleskogMoen",
+      "otherNames": [
+        "Moen"
+      ],
+      "pageNumber": 439
+    },
+    {
+      "name": "Sønnmork",
+      "pageNumber": 449
+    },
+    {
+      "name": "Helmikstølen",
+      "pageNumber": 459,
+      "parts": [
+        {
+          "label": "Senabakken",
+          "pageNumber": 467
+        }
+      ]
+    },
+    {
+      "name": "SongeDalen",
+      "otherNames": [
+        "Dalen"
+      ],
+      "pageNumber": 469,
+      "parts": [
+        {
+          "label": "Lynghammar",
+          "pageNumber": 486
+        }
+      ]
+    },
+    {
+      "name": "Kåsen",
+      "pageNumber": 488,
+      "parts": [
+        {
+          "label": "Skjerliå",
+          "pageNumber": 498
+        },
+        {
+          "label": "Tuptene",
+          "pageNumber": 498
+        }
+      ]
+    },
+    {
+      "name": "Kallastein",
+      "pageNumber": 501,
+      "parts": [
+        {
+          "label": "Djube dalen",
+          "pageNumber": 513
+        },
+        {
+          "label": "Knudahagen",
+          "pageNumber": 515
+        }
+      ]
+    },
+    {
+      "name": "Håheller",
+      "pageNumber": 516,
+      "parts": [
+        {
+          "label": "Lyngsnes",
+          "pageNumber": 530
+        },
+        {
+          "label": "HåhellerLiå (Liå)",
+          "pageNumber": 531
+        },
+        {
+          "label": "HåhellerNeset (Neset)",
+          "pageNumber": 532
+        }
+      ]
+    },
+    {
+      "name": "SaBakken",
+      "pageNumber": 534,
+      "parts": [
+        {
+          "label": "Dyrablod",
+          "pageNumber": 542
+        }
+      ]
+    },
+    {
+      "name": "Fyljesdalen",
+      "pageNumber": 544
+    }
+  ]
+}

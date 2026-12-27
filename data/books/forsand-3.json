@@ -1,0 +1,232 @@
+{
+  "id": "forsand-3",
+  "title": "Forsandboka: Gards- og ættesoge 3",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2016090948156",
+  "area": "Forsand",
+  "author": "Sigleif Engen",
+  "about": "Dekker gårdene fra Rossavik til Espedal, fra gårdsnummer 42. Har også rettelser til bind 1 og 2, s. 568.",
+  "yearReleased": 1989,
+  "indexPage": 5,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Nedre Rossavik",
+      "pageNumber": 21
+    },
+    {
+      "name": "Øvre Rossavik",
+      "pageNumber": 53,
+      "parts": [
+        {
+          "label": "Haugen (Hauen)",
+          "pageNumber": 70
+        },
+        {
+          "label": "Myrå",
+          "pageNumber": 70
+        },
+        {
+          "label": "Døså",
+          "pageNumber": 78
+        },
+        {
+          "label": "Eikly",
+          "pageNumber": 79
+        },
+        {
+          "label": "Ryggjatun",
+          "pageNumber": 79
+        },
+        {
+          "label": "Hiljan Tun",
+          "pageNumber": 80
+        },
+        {
+          "label": "Vedlene",
+          "pageNumber": 81
+        },
+        {
+          "label": "Brådane",
+          "pageNumber": 84
+        }
+      ]
+    },
+    {
+      "name": "Helle",
+      "pageNumber": 89,
+      "parts": [
+        {
+          "label": "Osaheiå",
+          "pageNumber": 123
+        },
+        {
+          "label": "Dalbuvigjå",
+          "pageNumber": 128
+        }
+      ]
+    },
+    {
+      "name": "Skogabakka",
+      "pageNumber": 141
+    },
+    {
+      "name": "Mele",
+      "otherNames": [
+        "Mæle"
+      ],
+      "pageNumber": 151,
+      "parts": [
+        {
+          "label": "Kalvgarden (Kalgaren)",
+          "pageNumber": 223
+        },
+        {
+          "label": "MelsOsen",
+          "pageNumber": 244
+        }
+      ]
+    },
+    {
+      "name": "Kleppa",
+      "pageNumber": 259,
+      "parts": [
+        {
+          "label": "Nedre Kleppa",
+          "pageNumber": 261
+        },
+        {
+          "label": "Øvre Kleppa",
+          "pageNumber": 264
+        }
+      ]
+    },
+    {
+      "name": "Nygård",
+      "pageNumber": 271
+    },
+    {
+      "name": "Byrkjeland",
+      "pageNumber": 277,
+      "parts": [
+        {
+          "label": "Golhaug",
+          "pageNumber": 290
+        },
+        {
+          "label": "Hagen",
+          "pageNumber": 293
+        },
+        {
+          "label": "Våga-parten",
+          "pageNumber": 304
+        },
+        {
+          "label": "Skiftunstykkjet (Skiftustykkjet)",
+          "pageNumber": 305
+        }
+      ]
+    },
+    {
+      "name": "Brunnabakka",
+      "pageNumber": 313,
+      "parts": [
+        {
+          "label": "BrunnabakkHagen",
+          "pageNumber": 318
+        }
+      ]
+    },
+    {
+      "name": "Eikeland",
+      "pageNumber": 319,
+      "parts": [
+        {
+          "label": "Skallen",
+          "pageNumber": 339
+        },
+        {
+          "label": "EikelandsHagen",
+          "pageNumber": 342
+        },
+        {
+          "label": "Kjelmen",
+          "pageNumber": 344
+        },
+        {
+          "label": "Kvednabakkjen",
+          "pageNumber": 346
+        }
+      ]
+    },
+    {
+      "name": "Drivflåt",
+      "pageNumber": 350
+    },
+    {
+      "name": "Løland",
+      "pageNumber": 359,
+      "parts": [
+        {
+          "label": "Folgestovå",
+          "pageNumber": 381
+        },
+        {
+          "label": "Lunden",
+          "pageNumber": 381
+        }
+      ]
+    },
+    {
+      "name": "Nedre Espedal",
+      "pageNumber": 393
+    },
+    {
+      "name": "Kjærholmen",
+      "pageNumber": 428,
+      "parts": [
+        {
+          "label": "Aunå",
+          "pageNumber": 433
+        }
+      ]
+    },
+    {
+      "name": "Øvre Espedal",
+      "pageNumber": 445,
+      "parts": [
+        {
+          "label": "Espedalstølen",
+          "pageNumber": 451
+        },
+        {
+          "label": "Vinddal",
+          "pageNumber": 453
+        },
+        {
+          "label": "Ryssdalen",
+          "pageNumber": 455
+        },
+        {
+          "label": "Gjerdet",
+          "pageNumber": 511
+        },
+        {
+          "label": "Fredheim",
+          "pageNumber": 513
+        },
+        {
+          "label": "Tore-parten",
+          "pageNumber": 515
+        },
+        {
+          "label": "Hestevod'l",
+          "pageNumber": 522
+        },
+        {
+          "label": "Ljødeplasset (Bygselbruket)",
+          "pageNumber": 527
+        }
+      ]
+    }
+  ]
+}

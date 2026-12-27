@@ -1,0 +1,210 @@
+{
+  "id": "forsand-1b",
+  "title": "Forsandboka: Gards- og ættesoge 1, del 2",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2017072107047",
+  "area": "Forsand",
+  "author": "Sigleif Engen",
+  "about": "Dekker Lyselandet og sørsiden av Lysefjorden. Del 1 og 2 har til sammen gårdsnummer 1-32, og sidetallene fortsetter fra del 1.",
+  "yearReleased": 1981,
+  "indexPage": 6,
+  "indexPageOffsetOverride": 3,
+  "pageOffset": -541,
+  "farms": [
+    {
+      "name": "Store Nerabø",
+      "pageNumber": 561,
+      "parts": [
+        {
+          "label": "Sjøbrådet",
+          "pageNumber": 586
+        }
+      ]
+    },
+    {
+      "name": "Litle Nerabø",
+      "otherNames": [
+        "Øygarden"
+      ],
+      "pageNumber": 589,
+      "parts": [
+        {
+          "label": "Moen",
+          "pageNumber": 605
+        }
+      ]
+    },
+    {
+      "name": "Lyse",
+      "pageNumber": 609,
+      "parts": [
+        {
+          "label": "Hagen",
+          "pageNumber": 669
+        },
+        {
+          "label": "Ådneshaugen",
+          "pageNumber": 670
+        },
+        {
+          "label": "Frauå",
+          "pageNumber": 672
+        },
+        {
+          "label": "Årgådå",
+          "pageNumber": 673
+        }
+      ]
+    },
+    {
+      "name": "Auklend",
+      "pageNumber": 677,
+      "parts": [
+        {
+          "label": "Banstaflåtet",
+          "pageNumber": 697
+        }
+      ]
+    },
+    {
+      "name": "Tangen",
+      "pageNumber": 700,
+      "parts": [
+        {
+          "label": "Levinshaugen",
+          "pageNumber": 711
+        }
+      ]
+    },
+    {
+      "name": "Flørli",
+      "pageNumber": 717,
+      "parts": [
+        {
+          "label": "FlørliHolmen (Holmen)",
+          "pageNumber": 724
+        }
+      ]
+    },
+    {
+      "name": "Kallali",
+      "pageNumber": 729,
+      "parts": [
+        {
+          "label": "Urnes",
+          "pageNumber": 744
+        }
+      ]
+    },
+    {
+      "name": "Giskasedet",
+      "pageNumber": 749
+    },
+    {
+      "name": "Mulen",
+      "pageNumber": 752,
+      "parts": [
+        {
+          "label": "Mulekåsen",
+          "pageNumber": 754
+        }
+      ]
+    },
+    {
+      "name": "Fossmork",
+      "pageNumber": 755,
+      "parts": [
+        {
+          "label": "Myrane",
+          "pageNumber": 785
+        },
+        {
+          "label": "Aslakskårå",
+          "pageNumber": 788
+        },
+        {
+          "label": "Løybakken",
+          "pageNumber": 788
+        }
+      ]
+    },
+    {
+      "name": "Øvre Eiane",
+      "pageNumber": 793,
+      "parts": [
+        {
+          "label": "Neset",
+          "pageNumber": 821
+        },
+        {
+          "label": "Myrhaug",
+          "pageNumber": 821
+        },
+        {
+          "label": "Øvrevoll",
+          "pageNumber": 822
+        },
+        {
+          "label": "Gullurdalen",
+          "pageNumber": 822
+        }
+      ]
+    },
+    {
+      "name": "Holte",
+      "about": "under Øvre Eiane",
+      "pageNumber": 828
+    },
+    {
+      "name": "Nedre Eiane",
+      "pageNumber": 833,
+      "parts": [
+        {
+          "label": "Pannevik",
+          "pageNumber": 848
+        },
+        {
+          "label": "Pålaplasset",
+          "pageNumber": 851
+        },
+        {
+          "label": "Holte",
+          "pageNumber": 852
+        }
+      ]
+    },
+    {
+      "name": "Vika",
+      "pageNumber": 857,
+      "parts": [
+        {
+          "label": "Dørvik",
+          "pageNumber": 872
+        },
+        {
+          "label": "VikaSjøen",
+          "pageNumber": 873
+        },
+        {
+          "label": "VikaDalen (Dalen)",
+          "pageNumber": 873
+        },
+        {
+          "label": "VikaVigjå",
+          "pageNumber": 877
+        },
+        {
+          "label": "VikaNeset (Neset)",
+          "pageNumber": 879
+        },
+        {
+          "label": "Haugen",
+          "pageNumber": 881
+        }
+      ]
+    },
+    {
+      "name": "Vassbotn",
+      "pageNumber": 884
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "id": "forsand-2",
+  "title": "Forsandboka: Gards- og ættesoge 2",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2016021608139",
+  "area": "Forsand",
+  "author": "Sigleif Engen",
+  "about": "Dekker Forsandbygda, gårdsnummer 33-41. Åpner med et kapittel om Lagmannsætta fra Sør-Talgje, s. 13-101.",
+  "yearReleased": 1985,
+  "indexPage": 6,
+  "pageOffset": 7,
+  "farms": [
+    {
+      "name": "UnderBerge",
+      "otherNames": [
+        "Berge",
+        "U-Berge"
+      ],
+      "about": "i Forsandbygda",
+      "pageNumber": 109,
+      "parts": [
+        {
+          "label": "Rasmusparten",
+          "pageNumber": 124
+        },
+        {
+          "label": "Toreparten",
+          "pageNumber": 176
+        },
+        {
+          "label": "Øygarden",
+          "pageNumber": 208
+        },
+        {
+          "label": "Bergeliå",
+          "pageNumber": 208
+        },
+        {
+          "label": "GiskaliNeset",
+          "pageNumber": 209
+        },
+        {
+          "label": "Kvednavik",
+          "pageNumber": 212
+        },
+        {
+          "label": "Lunden",
+          "pageNumber": 213
+        },
+        {
+          "label": "Bergevik",
+          "pageNumber": 214
+        },
+        {
+          "label": "Bergevikstrand",
+          "pageNumber": 214
+        },
+        {
+          "label": "Nordkjeldå",
+          "pageNumber": 215
+        },
+        {
+          "label": "Turkeplassane",
+          "pageNumber": 218
+        },
+        {
+          "label": "Store sjøhuset",
+          "pageNumber": 221
+        },
+        {
+          "label": "Farmanes",
+          "pageNumber": 226
+        },
+        {
+          "label": "BergeRyggen (Ryggen)",
+          "pageNumber": 229
+        },
+        {
+          "label": "BergeHagen (Hagen)",
+          "pageNumber": 236
+        },
+        {
+          "label": "Bergekleivå",
+          "pageNumber": 239
+        }
+      ]
+    },
+    {
+      "name": "BergsHolmen",
+      "pageNumber": 252
+    },
+    {
+      "name": "Enighetens gruver",
+      "otherNames": [
+        "Lastabotn"
+      ],
+      "pageNumber": 264
+    },
+    {
+      "name": "Gøysa",
+      "pageNumber": 271,
+      "parts": [
+        {
+          "label": "Gøysavik",
+          "pageNumber": 300
+        },
+        {
+          "label": "GøysaRyggen (Ryggen)",
+          "pageNumber": 309
+        }
+      ]
+    },
+    {
+      "name": "Forsand",
+      "pageNumber": 315,
+      "parts": [
+        {
+          "label": "Forsandlandet",
+          "pageNumber": 374
+        },
+        {
+          "label": "ForsandØyren (Øyren)",
+          "pageNumber": 387
+        },
+        {
+          "label": "ForsandBakken",
+          "pageNumber": 394
+        },
+        {
+          "label": "Krogstø",
+          "pageNumber": 400
+        },
+        {
+          "label": "ForsandRyggen (Ryggen)",
+          "pageNumber": 401
+        },
+        {
+          "label": "Stykkjet",
+          "pageNumber": 407
+        },
+        {
+          "label": "Myrbakken",
+          "pageNumber": 409
+        },
+        {
+          "label": "ForsandHagen (Hagen)",
+          "pageNumber": 412
+        }
+      ]
+    },
+    {
+      "name": "ForsandMoen",
+      "pageNumber": 437
+    },
+    {
+      "name": "Hestamoen",
+      "pageNumber": 437
+    },
+    {
+      "name": "Grøndal",
+      "pageNumber": 473
+    },
+    {
+      "name": "Haukali",
+      "pageNumber": 480,
+      "parts": [
+        {
+          "label": "Osen",
+          "pageNumber": 507
+        },
+        {
+          "label": "Gryde",
+          "pageNumber": 509
+        },
+        {
+          "label": "Kvednaveien",
+          "pageNumber": 512
+        }
+      ]
+    },
+    {
+      "name": "Oaland",
+      "pageNumber": 517,
+      "parts": [
+        {
+          "label": "Bekkjadalen",
+          "pageNumber": 538
+        }
+      ]
+    },
+    {
+      "name": "Rettedal",
+      "pageNumber": 542
+    }
+  ]
+}
