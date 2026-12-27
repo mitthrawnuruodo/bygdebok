@@ -1,0 +1,63 @@
+{
+  "id": "bokn-1",
+  "title": "Bokn. Gard og ætt 1",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2008112004053",
+  "area": "Bokn",
+  "author": "Birger Lindanger",
+  "about": "Personregister og rettelser står i bind 2, på s. 1094 og 1136 der.",
+  "yearReleased": 2001,
+  "coverageFrom": 1600,
+  "coverageTo": 2001,
+  "coverageNote": "omtrentlig",
+  "indexPage": 3,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Ogn",
+      "otherNames": [
+        "Ognøy"
+      ],
+      "pageNumber": 23
+    },
+    {
+      "name": "Kro",
+      "pageNumber": 44
+    },
+    {
+      "name": "Øvrabø",
+      "pageNumber": 82
+    },
+    {
+      "name": "Nerabø",
+      "pageNumber": 130
+    },
+    {
+      "name": "Aksdal",
+      "pageNumber": 170
+    },
+    {
+      "name": "Nora Våga",
+      "pageNumber": 192
+    },
+    {
+      "name": "Søra Våga",
+      "pageNumber": 227
+    },
+    {
+      "name": "Nautøy",
+      "pageNumber": 283
+    },
+    {
+      "name": "Sæbø",
+      "pageNumber": 289
+    },
+    {
+      "name": "Boknaberg",
+      "pageNumber": 361
+    },
+    {
+      "name": "Alvestad",
+      "pageNumber": 423
+    }
+  ]
+}

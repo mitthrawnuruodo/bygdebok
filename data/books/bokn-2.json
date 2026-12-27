@@ -1,0 +1,80 @@
+{
+  "id": "bokn-2",
+  "title": "Bokn. Gard og ætt 2",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2011060308058",
+  "area": "Bokn",
+  "author": "Birger Lindanger",
+  "about": "Sidetallene fortsetter fra bind 1. Personregister for begge bind står på s. 1094, og rettelser til bind 1 på s. 1136.",
+  "yearReleased": 2002,
+  "coverageFrom": 1600,
+  "coverageTo": 2002,
+  "coverageNote": "omtrentlig",
+  "indexPage": 523,
+  "pageOffset": -517,
+  "farms": [
+    {
+      "name": "Håland",
+      "pageNumber": 527
+    },
+    {
+      "name": "Vatnaland",
+      "pageNumber": 559
+    },
+    {
+      "name": "Trælhaug",
+      "pageNumber": 601
+    },
+    {
+      "name": "Laupland",
+      "pageNumber": 613
+    },
+    {
+      "name": "Are",
+      "pageNumber": 650
+    },
+    {
+      "name": "Hognaland",
+      "pageNumber": 689
+    },
+    {
+      "name": "Loden",
+      "pageNumber": 727
+    },
+    {
+      "name": "Jøsen",
+      "pageNumber": 751
+    },
+    {
+      "name": "Sunnaland",
+      "pageNumber": 803
+    },
+    {
+      "name": "Søra Grønnestad",
+      "pageNumber": 843
+    },
+    {
+      "name": "Nora Grønnestad",
+      "pageNumber": 871
+    },
+    {
+      "name": "Trosnavåg",
+      "pageNumber": 907
+    },
+    {
+      "name": "Gunnarstad",
+      "pageNumber": 950
+    },
+    {
+      "name": "Torland",
+      "pageNumber": 986
+    },
+    {
+      "name": "Dagsland",
+      "pageNumber": 1011
+    },
+    {
+      "name": "Økland",
+      "pageNumber": 1053
+    }
+  ]
+}
