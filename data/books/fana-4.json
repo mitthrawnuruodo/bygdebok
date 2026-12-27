@@ -111,7 +111,13 @@
     },
     {
       "name": "Nedre Fyllingen",
-      "pageNumber": 148
+      "pageNumber": 148,
+      "parts": [
+        {
+          "label": "Lauvåsen",
+          "pageNumber": 153
+        }
+      ]
     },
     {
       "name": "Lynghaugen",
