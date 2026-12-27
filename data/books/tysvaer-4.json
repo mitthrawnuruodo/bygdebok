@@ -1,0 +1,525 @@
+{
+  "id": "tysvaer-4",
+  "title": "Tysvær. Gard og ætt 4: Skjoldastraumen",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2010082720001",
+  "area": "Tysvær",
+  "author": "Nils Olav Østrem",
+  "about": "Gnr. 81-90, 114-132 og 200. Kapittelet om Breidal er skrevet av Nils Dybdal-Holthe. Kart står fra s. 636. Bruks- og plassnavn og personregister står i bind 5, på s. 580 og 583 der.",
+  "yearReleased": 1999,
+  "coverageFrom": 1600,
+  "coverageTo": 1999,
+  "coverageNote": "omtrentlig",
+  "indexPage": 5,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Svinali nedra",
+      "otherNames": [
+        "Svinelie"
+      ],
+      "pageNumber": 17,
+      "parts": [
+        {
+          "label": "Liå",
+          "pageNumber": 29
+        }
+      ]
+    },
+    {
+      "name": "Svinali øvra",
+      "otherNames": [
+        "Svinelie"
+      ],
+      "pageNumber": 31,
+      "parts": [
+        {
+          "label": "Sjoareholå",
+          "pageNumber": 40
+        }
+      ]
+    },
+    {
+      "name": "Romsaland",
+      "pageNumber": 43,
+      "parts": [
+        {
+          "label": "Flåtå",
+          "pageNumber": 66
+        },
+        {
+          "label": "Pikhaug",
+          "pageNumber": 67
+        },
+        {
+          "label": "Rotten",
+          "pageNumber": 66
+        },
+        {
+          "label": "Treet",
+          "pageNumber": 67
+        }
+      ]
+    },
+    {
+      "name": "Apalvik",
+      "pageNumber": 69
+    },
+    {
+      "name": "Klubben",
+      "pageNumber": 79
+    },
+    {
+      "name": "Straum",
+      "pageNumber": 89,
+      "parts": [
+        {
+          "label": "Henrikshuset",
+          "pageNumber": 126
+        },
+        {
+          "label": "Holmen",
+          "pageNumber": 121
+        },
+        {
+          "label": "Holå",
+          "pageNumber": 127
+        },
+        {
+          "label": "Skjøljavikjå",
+          "pageNumber": 122
+        },
+        {
+          "label": "Skjøljavikjå",
+          "pageNumber": 123
+        },
+        {
+          "label": "Skjøljavikjå",
+          "pageNumber": 124
+        },
+        {
+          "label": "Straumen",
+          "pageNumber": 127
+        },
+        {
+          "label": "Treet",
+          "pageNumber": 125
+        },
+        {
+          "label": "Vegenden",
+          "pageNumber": 127
+        }
+      ]
+    },
+    {
+      "name": "Dueland",
+      "pageNumber": 131
+    },
+    {
+      "name": "Gaupås",
+      "pageNumber": 145,
+      "parts": [
+        {
+          "label": "Bekken",
+          "pageNumber": 169
+        },
+        {
+          "label": "Berg",
+          "pageNumber": 168
+        },
+        {
+          "label": "Linahuset",
+          "pageNumber": 170
+        },
+        {
+          "label": "Smidjeurå",
+          "pageNumber": 168
+        },
+        {
+          "label": "Treet",
+          "pageNumber": 169
+        }
+      ]
+    },
+    {
+      "name": "Erland",
+      "pageNumber": 173,
+      "parts": [
+        {
+          "label": "Stølsneset",
+          "pageNumber": 205
+        },
+        {
+          "label": "Treet",
+          "pageNumber": 205
+        },
+        {
+          "label": "Veien",
+          "pageNumber": 206
+        }
+      ]
+    },
+    {
+      "name": "Bjoland",
+      "pageNumber": 209,
+      "parts": [
+        {
+          "label": "Klakjen",
+          "pageNumber": 236
+        },
+        {
+          "label": "Torgjer",
+          "pageNumber": 235
+        }
+      ]
+    },
+    {
+      "name": "Sponavik",
+      "pageNumber": 239,
+      "parts": [
+        {
+          "label": "Nausthaugen",
+          "pageNumber": 252
+        },
+        {
+          "label": "Treet",
+          "pageNumber": 251
+        }
+      ]
+    },
+    {
+      "name": "Saga",
+      "pageNumber": 255
+    },
+    {
+      "name": "Ikdal",
+      "pageNumber": 267,
+      "parts": [
+        {
+          "label": "Dalastykkje",
+          "pageNumber": 295
+        },
+        {
+          "label": "Kleivå",
+          "pageNumber": 294
+        },
+        {
+          "label": "Legene",
+          "pageNumber": 300
+        },
+        {
+          "label": "Neset",
+          "pageNumber": 299
+        },
+        {
+          "label": "Straumen",
+          "pageNumber": 291
+        },
+        {
+          "label": "Straumen",
+          "pageNumber": 293
+        },
+        {
+          "label": "Straumen",
+          "pageNumber": 300
+        },
+        {
+          "label": "Veien",
+          "pageNumber": 297
+        }
+      ]
+    },
+    {
+      "name": "Munkhus",
+      "pageNumber": 303,
+      "parts": [
+        {
+          "label": "Loen",
+          "pageNumber": 318
+        }
+      ]
+    },
+    {
+      "name": "Øygarden",
+      "pageNumber": 319,
+      "parts": [
+        {
+          "label": "Krekjen",
+          "pageNumber": 332
+        }
+      ]
+    },
+    {
+      "name": "Finshus",
+      "pageNumber": 335,
+      "parts": [
+        {
+          "label": "Klovsteidn",
+          "pageNumber": 350
+        },
+        {
+          "label": "Torvmyrå",
+          "pageNumber": 349
+        }
+      ]
+    },
+    {
+      "name": "Mehus",
+      "pageNumber": 351,
+      "parts": [
+        {
+          "label": "Bakken",
+          "pageNumber": 375
+        },
+        {
+          "label": "Haberg",
+          "pageNumber": 374
+        },
+        {
+          "label": "Straumen",
+          "pageNumber": 373
+        }
+      ]
+    },
+    {
+      "name": "Håland",
+      "pageNumber": 377,
+      "parts": [
+        {
+          "label": "Bakken",
+          "pageNumber": 393
+        }
+      ]
+    },
+    {
+      "name": "Østenstad",
+      "pageNumber": 395,
+      "parts": [
+        {
+          "label": "Hauatreet",
+          "pageNumber": 419
+        },
+        {
+          "label": "Sirikaien",
+          "pageNumber": 419
+        }
+      ]
+    },
+    {
+      "name": "Bådsvik",
+      "pageNumber": 421
+    },
+    {
+      "name": "Hesthammar",
+      "pageNumber": 437
+    },
+    {
+      "name": "Lindanger",
+      "pageNumber": 449,
+      "parts": [
+        {
+          "label": "Gravene",
+          "pageNumber": 490
+        },
+        {
+          "label": "Halvfjordingen",
+          "pageNumber": 495
+        },
+        {
+          "label": "Hatten",
+          "pageNumber": 485
+        },
+        {
+          "label": "Husvigen",
+          "pageNumber": 483
+        },
+        {
+          "label": "Kvednadalen",
+          "pageNumber": 497
+        },
+        {
+          "label": "Litla Håland",
+          "pageNumber": 491
+        },
+        {
+          "label": "Naustbøen",
+          "pageNumber": 489
+        },
+        {
+          "label": "Nedvikjå",
+          "pageNumber": 496
+        },
+        {
+          "label": "Ommundsvikjå",
+          "pageNumber": 492
+        },
+        {
+          "label": "Petraplasset",
+          "pageNumber": 495
+        },
+        {
+          "label": "Pinskår",
+          "pageNumber": 494
+        },
+        {
+          "label": "Sali",
+          "pageNumber": 497
+        },
+        {
+          "label": "Sjurskar",
+          "pageNumber": 493
+        },
+        {
+          "label": "Skare",
+          "pageNumber": 496
+        },
+        {
+          "label": "Valvikjå",
+          "pageNumber": 488
+        },
+        {
+          "label": "Vikjå",
+          "pageNumber": 483
+        }
+      ]
+    },
+    {
+      "name": "Kreppene nordre",
+      "pageNumber": 503,
+      "parts": [
+        {
+          "label": "Kvednadalen",
+          "pageNumber": 511
+        }
+      ]
+    },
+    {
+      "name": "Kreppene midtre",
+      "pageNumber": 513,
+      "parts": [
+        {
+          "label": "Sjurskar",
+          "pageNumber": 511
+        }
+      ]
+    },
+    {
+      "name": "Kreppene søre",
+      "pageNumber": 523
+    },
+    {
+      "name": "Yrkje",
+      "pageNumber": 533,
+      "parts": [
+        {
+          "label": "Holå",
+          "pageNumber": 565
+        },
+        {
+          "label": "Kaien",
+          "pageNumber": 567
+        },
+        {
+          "label": "Kalvhagen",
+          "pageNumber": 559
+        },
+        {
+          "label": "Neset",
+          "pageNumber": 563
+        },
+        {
+          "label": "Skogen",
+          "pageNumber": 566
+        },
+        {
+          "label": "Stølane",
+          "pageNumber": 562
+        },
+        {
+          "label": "Underborstrandå",
+          "pageNumber": 565
+        },
+        {
+          "label": "Vikane",
+          "pageNumber": 559
+        },
+        {
+          "label": "Vikane",
+          "pageNumber": 562
+        },
+        {
+          "label": "Vågen",
+          "pageNumber": 565
+        }
+      ]
+    },
+    {
+      "name": "Yrkjevågen",
+      "pageNumber": 571
+    },
+    {
+      "name": "Austerli",
+      "pageNumber": 583,
+      "parts": [
+        {
+          "label": "Doven",
+          "pageNumber": 600
+        },
+        {
+          "label": "Eianeset",
+          "pageNumber": 598
+        },
+        {
+          "label": "Eide",
+          "pageNumber": 596
+        },
+        {
+          "label": "Treet",
+          "pageNumber": 599
+        },
+        {
+          "label": "Trettemyrå",
+          "pageNumber": 600
+        }
+      ]
+    },
+    {
+      "name": "Stølsvik",
+      "pageNumber": 605,
+      "parts": [
+        {
+          "label": "Gjerde",
+          "pageNumber": 612
+        }
+      ]
+    },
+    {
+      "name": "Breidal",
+      "otherNames": [
+        "Bredal"
+      ],
+      "pageNumber": 613,
+      "parts": [
+        {
+          "label": "Humravikjå",
+          "pageNumber": 620
+        },
+        {
+          "label": "Laukavikjå",
+          "pageNumber": 621
+        },
+        {
+          "label": "Lerdalen, Gjerde",
+          "pageNumber": 623
+        },
+        {
+          "label": "Moen",
+          "pageNumber": 622
+        },
+        {
+          "label": "Sagholå, Saholå",
+          "pageNumber": 622
+        }
+      ]
+    }
+  ]
+}

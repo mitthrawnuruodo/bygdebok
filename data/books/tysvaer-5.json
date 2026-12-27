@@ -1,0 +1,445 @@
+{
+  "id": "tysvaer-5",
+  "title": "Tysvær. Gard og ætt 5: Grinde",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2010082403046",
+  "area": "Tysvær",
+  "author": "Nils Olav Østrem",
+  "about": "Gnr. 91-113. Bruks- og plassnavn står på s. 580 og personregister på s. 583, begge også for bind 4. Kart står fra s. 618.",
+  "yearReleased": 1999,
+  "coverageFrom": 1600,
+  "coverageTo": 1999,
+  "coverageNote": "omtrentlig",
+  "indexPage": 5,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Vårå",
+      "pageNumber": 17,
+      "parts": [
+        {
+          "label": "Kvednavikjå",
+          "pageNumber": 42
+        },
+        {
+          "label": "Neset",
+          "pageNumber": 42
+        },
+        {
+          "label": "Århaugen",
+          "pageNumber": 41
+        }
+      ]
+    },
+    {
+      "name": "Nes",
+      "pageNumber": 45,
+      "parts": [
+        {
+          "label": "Kalvhagen",
+          "pageNumber": 61
+        },
+        {
+          "label": "Naustneset",
+          "pageNumber": 61
+        },
+        {
+          "label": "Treet",
+          "pageNumber": 62
+        }
+      ]
+    },
+    {
+      "name": "Nesheim",
+      "pageNumber": 63,
+      "parts": [
+        {
+          "label": "Ekrå",
+          "pageNumber": 79
+        },
+        {
+          "label": "Kalvhagen",
+          "pageNumber": 79
+        }
+      ]
+    },
+    {
+      "name": "Fikstveit",
+      "pageNumber": 81,
+      "parts": [
+        {
+          "label": "Kalvhagen",
+          "pageNumber": 99
+        },
+        {
+          "label": "Nordbø",
+          "pageNumber": 102
+        },
+        {
+          "label": "Plasset",
+          "pageNumber": 103
+        }
+      ]
+    },
+    {
+      "name": "Steinbru",
+      "pageNumber": 107
+    },
+    {
+      "name": "Vatland",
+      "pageNumber": 123,
+      "parts": [
+        {
+          "label": "Rabben",
+          "pageNumber": 143
+        },
+        {
+          "label": "Stølen",
+          "pageNumber": 143
+        }
+      ]
+    },
+    {
+      "name": "Stakland",
+      "pageNumber": 147,
+      "parts": [
+        {
+          "label": "Bakken",
+          "pageNumber": 170
+        },
+        {
+          "label": "Gjerdingjå",
+          "pageNumber": 171
+        },
+        {
+          "label": "Halsteinsete",
+          "pageNumber": 170
+        },
+        {
+          "label": "Haugen",
+          "pageNumber": 172
+        },
+        {
+          "label": "Slåttehaugen",
+          "pageNumber": 171
+        }
+      ]
+    },
+    {
+      "name": "Aukland",
+      "pageNumber": 175,
+      "parts": [
+        {
+          "label": "Kjestina-stykkje",
+          "pageNumber": 208
+        },
+        {
+          "label": "Notten",
+          "pageNumber": 206
+        },
+        {
+          "label": "Notten",
+          "pageNumber": 207
+        },
+        {
+          "label": "Smågje",
+          "pageNumber": 207
+        }
+      ]
+    },
+    {
+      "name": "Brattestø",
+      "pageNumber": 211,
+      "parts": [
+        {
+          "label": "Heiå",
+          "pageNumber": 227
+        },
+        {
+          "label": "Skare",
+          "pageNumber": 228
+        }
+      ]
+    },
+    {
+      "name": "Søvik",
+      "pageNumber": 229,
+      "parts": [
+        {
+          "label": "Bergedalen",
+          "pageNumber": 251
+        },
+        {
+          "label": "Grovå",
+          "pageNumber": 250
+        },
+        {
+          "label": "Krekane",
+          "pageNumber": 251
+        },
+        {
+          "label": "Liå",
+          "pageNumber": 249
+        },
+        {
+          "label": "Øspedalen",
+          "pageNumber": 250
+        }
+      ]
+    },
+    {
+      "name": "Ådnanes",
+      "pageNumber": 253
+    },
+    {
+      "name": "Bakken",
+      "otherNames": [
+        "Vaggli"
+      ],
+      "pageNumber": 267
+    },
+    {
+      "name": "Litlaskog",
+      "pageNumber": 279,
+      "parts": [
+        {
+          "label": "Svartops",
+          "pageNumber": 294
+        }
+      ]
+    },
+    {
+      "name": "Grinde",
+      "pageNumber": 297,
+      "parts": [
+        {
+          "label": "Gardhaugstre",
+          "pageNumber": 348
+        },
+        {
+          "label": "Grovå",
+          "pageNumber": 347
+        },
+        {
+          "label": "Hansastovå",
+          "pageNumber": 348
+        },
+        {
+          "label": "Hiindenæs",
+          "pageNumber": 346
+        },
+        {
+          "label": "Klaudinestovå",
+          "pageNumber": 349
+        },
+        {
+          "label": "Mariastovå",
+          "pageNumber": 349
+        },
+        {
+          "label": "Rindå",
+          "pageNumber": 350
+        },
+        {
+          "label": "Sanden",
+          "pageNumber": 346
+        },
+        {
+          "label": "Stykkje",
+          "pageNumber": 349
+        },
+        {
+          "label": "Utmarkjå",
+          "pageNumber": 348
+        },
+        {
+          "label": "Åsen",
+          "pageNumber": 348
+        }
+      ]
+    },
+    {
+      "name": "Halleland",
+      "pageNumber": 353,
+      "parts": [
+        {
+          "label": "Urå",
+          "pageNumber": 384
+        }
+      ]
+    },
+    {
+      "name": "Kringeland",
+      "pageNumber": 387,
+      "parts": [
+        {
+          "label": "Bjønnsneset",
+          "pageNumber": 408
+        },
+        {
+          "label": "Sevritre",
+          "pageNumber": 408
+        }
+      ]
+    },
+    {
+      "name": "Kvitanes",
+      "pageNumber": 411
+    },
+    {
+      "name": "Årek",
+      "pageNumber": 425,
+      "parts": [
+        {
+          "label": "Kvednateigen",
+          "pageNumber": 445
+        },
+        {
+          "label": "Rudlehaugen",
+          "pageNumber": 445
+        },
+        {
+          "label": "Serdal",
+          "pageNumber": 444
+        },
+        {
+          "label": "Treet",
+          "pageNumber": 444
+        }
+      ]
+    },
+    {
+      "name": "Aursland",
+      "pageNumber": 449,
+      "parts": [
+        {
+          "label": "Bakken",
+          "pageNumber": 464
+        },
+        {
+          "label": "Fjedle",
+          "pageNumber": 464
+        },
+        {
+          "label": "Husbakken",
+          "pageNumber": 466
+        },
+        {
+          "label": "Skokkjen",
+          "pageNumber": 465
+        }
+      ]
+    },
+    {
+      "name": "Våg",
+      "pageNumber": 469,
+      "parts": [
+        {
+          "label": "Eikjevikjå",
+          "pageNumber": 485
+        },
+        {
+          "label": "Vågsneset",
+          "pageNumber": 484
+        },
+        {
+          "label": "Øvrabø",
+          "pageNumber": 486
+        }
+      ]
+    },
+    {
+      "name": "Tveit indra",
+      "pageNumber": 487,
+      "parts": [
+        {
+          "label": "Goabakka",
+          "pageNumber": 509
+        },
+        {
+          "label": "Søljehaugen",
+          "pageNumber": 508
+        },
+        {
+          "label": "Tordalen",
+          "pageNumber": 507
+        },
+        {
+          "label": "Treet",
+          "pageNumber": 510
+        },
+        {
+          "label": "Tårhaugen",
+          "pageNumber": 506
+        }
+      ]
+    },
+    {
+      "name": "Sundfør",
+      "pageNumber": 513,
+      "parts": [
+        {
+          "label": "Bakken",
+          "pageNumber": 553
+        },
+        {
+          "label": "Bårdastykkje",
+          "pageNumber": 553
+        },
+        {
+          "label": "Glette",
+          "pageNumber": 548
+        },
+        {
+          "label": "Glettetre",
+          "pageNumber": 553
+        },
+        {
+          "label": "Inngjerdå",
+          "pageNumber": 549
+        },
+        {
+          "label": "Kleivå",
+          "pageNumber": 551
+        },
+        {
+          "label": "Komlehaugen",
+          "pageNumber": 551
+        },
+        {
+          "label": "Morkjå",
+          "pageNumber": 553
+        },
+        {
+          "label": "Storaleite",
+          "pageNumber": 549
+        },
+        {
+          "label": "Stølen",
+          "pageNumber": 552
+        },
+        {
+          "label": "Svehaugen",
+          "pageNumber": 552
+        }
+      ]
+    },
+    {
+      "name": "Lilland",
+      "pageNumber": 557,
+      "parts": [
+        {
+          "label": "Grunnavåg",
+          "pageNumber": 567
+        },
+        {
+          "label": "Svebakken",
+          "pageNumber": 567
+        },
+        {
+          "label": "Treet",
+          "pageNumber": 566
+        }
+      ]
+    }
+  ]
+}
