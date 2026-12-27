@@ -1,4 +1,4 @@
-import { fold, type FarmMatch } from './search.ts';
+import { fold, SEPARATORS, type FarmMatch } from './search.ts';
 import { compareNames } from './sorting.ts';
 import type { IndexFarm } from './types.ts';
 
@@ -23,7 +23,7 @@ const startsWith = (word: string, typed: string): boolean =>
 const sameWord = (word: string, typed: string): boolean =>
   word.length === typed.length && startsWith(word, typed);
 
-const split = (s: string): string[] => s.normalize('NFC').split(/[\s,-]+/).filter(Boolean);
+const split = (s: string): string[] => s.normalize('NFC').split(SEPARATORS).filter(Boolean);
 
 interface Match {
   /** The words of the name that matched, so that Ytre Østhus gives Østhus. */

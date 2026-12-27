@@ -194,7 +194,7 @@ Put this in `shared/` with tests. It has been tried against the cases below.
 const fold = (s: string) =>
   s.normalize('NFC').trim().toLocaleLowerCase('nb').replaceAll('aa', 'å');
 
-const words = (s: string) => fold(s).split(/[\s-]+/).filter(Boolean);
+const words = (s: string) => fold(s).split(/[\s,()/-]+/).filter(Boolean);
 
 function matchesName(query: string, name: string, groups: string[][]): boolean {
   const q = words(query);

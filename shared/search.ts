@@ -5,8 +5,13 @@ import type { AliasGroups, Farm, FarmPart, IndexFarm } from './types.ts';
 export const fold = (s: string): string =>
   s.normalize('NFC').trim().toLocaleLowerCase('nb').replaceAll('aa', 'å');
 
-// The comma lets "Haugland, Indre" find Indre Haugland
-export const words = (s: string): string[] => fold(s).split(/[\s,-]+/).filter(Boolean);
+/**
+ * What stands between words. The comma lets "Haugland, Indre" find Indre Haugland, and the brackets
+ * and slash let Notaplassen find "Notsete (Notaplassen)".
+ */
+export const SEPARATORS = /[\s,()/-]+/;
+
+export const words = (s: string): string[] => fold(s).split(SEPARATORS).filter(Boolean);
 
 /**
  * A folded word with regular old spellings made modern, so that Sandvig and Sandvik are equal,
@@ -67,7 +72,7 @@ export interface NamePart {
 export function splitMatches(query: string, name: string, groups: AliasGroups): NamePart[] {
   const tests = wordTests(query, groups);
   return name
-    .split(/([\s,-]+)/)
+    .split(new RegExp(`(${SEPARATORS.source})`))
     .filter(Boolean)
     .map((text) => ({ text, hit: tests.some((matches) => matches(fold(text))) }));
 }

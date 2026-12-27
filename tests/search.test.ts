@@ -29,6 +29,9 @@ test.each([
   ['Å', ['Å', 'Aa', 'Åse'], ['Arvik']],
   ['A\u030A', ['Å', 'Aa', 'Åse'], ['Arvik']],
   ['Ostby', [], ['Østby']],
+  ['Notaplassen', ['Notsete (Notaplassen)'], ['Notsete']],
+  ['Notsete', ['Notsete (Notaplassen)'], []],
+  ['Purkegjerdet', ['Skorpa/Purkegjerdet'], ['Skorpa']],
   ['', [], ['Hauge']],
   ['   ', [], ['Hauge']],
 ])('query "%s"', (query, found, notFound) => {
@@ -134,4 +137,11 @@ test('a farm is found by its places only when nothing else about it matches', ()
     ['Berg', 'place', ['Indre Hagen', 'Ytre Hagen'], true],
     ['Dal', 'place', ['Hagenes'], false],
   ]);
+});
+
+test('a name in brackets is highlighted without the brackets', () => {
+  expect(splitMatches('Notaplassen', 'Notsete (Notaplassen)', []).filter(({ hit }) => hit))
+    .toEqual([{ text: 'Notaplassen', hit: true }]);
+  expect(splitMatches('Notaplassen', 'Notsete (Notaplassen)', []).map(({ text }) => text).join(''))
+    .toBe('Notsete (Notaplassen)');
 });
