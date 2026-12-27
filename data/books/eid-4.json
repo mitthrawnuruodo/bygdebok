@@ -1,0 +1,18 @@
+{
+  "id": "eid-4",
+  "title": "Bygdebok for Eid 4: Øvre Høynes - Indre Rød. Gardsnummer 68-96",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2025022448066",
+  "area": "Eid",
+  "author": "Truls Songstad",
+  "about": "Foreløpig er bare de to gårdene i tittelen registrert her, fordi boken krever tilgang hos nb.no.",
+  "yearReleased": 2024,
+  "restricted": true,
+  "farms": [
+    {
+      "name": "Øvre Høynes"
+    },
+    {
+      "name": "Indre Rød"
+    }
+  ]
+}

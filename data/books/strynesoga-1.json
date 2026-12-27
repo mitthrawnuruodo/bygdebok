@@ -1,0 +1,21 @@
+{
+  "id": "strynesoga-1",
+  "title": "Strynesoga 1: Randabygda - Hopland, Blakset - Fjelli, Markane - Faleide",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2023011048035",
+  "area": "Innvik",
+  "author": "Gaute Losnegård",
+  "about": "Foreløpig er bare tre av gårdene i tittelen registrert her, fordi boken krever tilgang hos nb.no.",
+  "yearReleased": 2022,
+  "restricted": true,
+  "farms": [
+    {
+      "name": "Hopland"
+    },
+    {
+      "name": "Blakset"
+    },
+    {
+      "name": "Faleide"
+    }
+  ]
+}

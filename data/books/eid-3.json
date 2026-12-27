@@ -1,0 +1,18 @@
+{
+  "id": "eid-3",
+  "title": "Bygdebok for Eid 3: Sørsida, frå Skauset til Torheim. Gardsnummer 1-18, 61-65, 97-98",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2026020248012",
+  "area": "Eid",
+  "author": "Karin Walen Rindal og Anne-Lise Wik",
+  "about": "Foreløpig er bare de to gårdene i tittelen registrert her, fordi boken krever tilgang hos nb.no.",
+  "yearReleased": 2025,
+  "restricted": true,
+  "farms": [
+    {
+      "name": "Skauset"
+    },
+    {
+      "name": "Torheim"
+    }
+  ]
+}
