@@ -1,0 +1,157 @@
+{
+  "id": "sauda-1",
+  "title": "Soga om Sauda 1: Gardar og ætter, gnr. 1 - gnr. 27",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2012033008068",
+  "area": "Sauda",
+  "author": "Arnvid Lillehammer",
+  "about": "Kapitlene om gårdene slutter med lister over brukere og husmenn. Ordforklaringer og forkortelser står i bind 2, på s. 790 og 791 der.",
+  "yearReleased": 1973,
+  "coverageFrom": 1600,
+  "coverageTo": 1900,
+  "coverageNote": "omtrentlig",
+  "indexPage": 5,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Hustveit",
+      "pageNumber": 17
+    },
+    {
+      "name": "Storskjer",
+      "pageNumber": 53
+    },
+    {
+      "name": "Haugen",
+      "pageNumber": 68
+    },
+    {
+      "name": "Nygård",
+      "pageNumber": 68
+    },
+    {
+      "name": "Honganvik",
+      "pageNumber": 87
+    },
+    {
+      "name": "Varstad",
+      "pageNumber": 104
+    },
+    {
+      "name": "Øye",
+      "pageNumber": 110
+    },
+    {
+      "name": "Eikesås",
+      "pageNumber": 145
+    },
+    {
+      "name": "Kjerringtveit",
+      "pageNumber": 168
+    },
+    {
+      "name": "Djuv",
+      "pageNumber": 188
+    },
+    {
+      "name": "Svandal",
+      "pageNumber": 205,
+      "parts": [
+        {
+          "label": "Randvolljord",
+          "pageNumber": 212
+        },
+        {
+          "label": "Østhus",
+          "pageNumber": 212
+        },
+        {
+          "label": "Svandal vestre",
+          "pageNumber": 220
+        },
+        {
+          "label": "Svandal østre",
+          "pageNumber": 220
+        }
+      ]
+    },
+    {
+      "name": "Kvamen",
+      "pageNumber": 242
+    },
+    {
+      "name": "Øygarden",
+      "pageNumber": 242
+    },
+    {
+      "name": "Lindvoll",
+      "pageNumber": 269
+    },
+    {
+      "name": "Mosbakka",
+      "pageNumber": 299
+    },
+    {
+      "name": "Veka",
+      "pageNumber": 327
+    },
+    {
+      "name": "Saua",
+      "pageNumber": 357
+    },
+    {
+      "name": "Hedlot",
+      "pageNumber": 391
+    },
+    {
+      "name": "Hovland",
+      "pageNumber": 415,
+      "parts": [
+        {
+          "label": "Bordvik",
+          "pageNumber": 415
+        }
+      ]
+    },
+    {
+      "name": "Risvoll",
+      "pageNumber": 464
+    },
+    {
+      "name": "Nes",
+      "pageNumber": 502,
+      "parts": [
+        {
+          "label": "Ytre Nes",
+          "pageNumber": 508
+        },
+        {
+          "label": "Indre Nes",
+          "pageNumber": 511
+        }
+      ]
+    },
+    {
+      "name": "Fosstveit",
+      "pageNumber": 543
+    },
+    {
+      "name": "Litlarød",
+      "pageNumber": 562
+    },
+    {
+      "name": "Amdalstveit",
+      "pageNumber": 579
+    },
+    {
+      "name": "Amdal",
+      "pageNumber": 596
+    },
+    {
+      "name": "Amdalsrød",
+      "otherNames": [
+        "Tjødnarød"
+      ],
+      "pageNumber": 628
+    }
+  ]
+}

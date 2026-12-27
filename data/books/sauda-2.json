@@ -1,0 +1,223 @@
+{
+  "id": "sauda-2",
+  "title": "Soga om Sauda 2: Gardar og ætter, gnr. 28 - gnr. 54",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2012052224023",
+  "area": "Sauda",
+  "author": "Arnvid Lillehammer",
+  "about": "Kapitlene om gårdene slutter med lister over brukere og husmenn. Ordforklaringer står på s. 790 og forkortelser på s. 791.",
+  "yearReleased": 1974,
+  "coverageFrom": 1600,
+  "coverageTo": 1900,
+  "coverageNote": "omtrentlig",
+  "indexPage": 5,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Fløgstad",
+      "pageNumber": 11,
+      "parts": [
+        {
+          "label": "Kalhagen",
+          "pageNumber": 10
+        },
+        {
+          "label": "Skei",
+          "pageNumber": 10
+        },
+        {
+          "label": "Fløgstadvikjå",
+          "pageNumber": 10
+        },
+        {
+          "label": "Haugen",
+          "pageNumber": 11
+        },
+        {
+          "label": "Ytra Treå",
+          "pageNumber": 11
+        },
+        {
+          "label": "Indra Treå",
+          "pageNumber": 11
+        },
+        {
+          "label": "Neset",
+          "pageNumber": 11
+        },
+        {
+          "label": "Stråndå",
+          "pageNumber": 11
+        },
+        {
+          "label": "Havnabakken",
+          "pageNumber": 11
+        },
+        {
+          "label": "Moen",
+          "pageNumber": 11
+        },
+        {
+          "label": "Øyrå",
+          "pageNumber": 61
+        }
+      ]
+    },
+    {
+      "name": "Hølland",
+      "pageNumber": 78
+    },
+    {
+      "name": "Espeland",
+      "pageNumber": 124
+    },
+    {
+      "name": "Bakka",
+      "pageNumber": 161
+    },
+    {
+      "name": "Åbø",
+      "pageNumber": 191,
+      "parts": [
+        {
+          "label": "Knutagarden",
+          "pageNumber": 197
+        },
+        {
+          "label": "Torbjørnsgarden",
+          "pageNumber": 197
+        },
+        {
+          "label": "Mortensgarden",
+          "pageNumber": 197
+        }
+      ]
+    },
+    {
+      "name": "Brekke",
+      "pageNumber": 254
+    },
+    {
+      "name": "Teig",
+      "pageNumber": 295
+    },
+    {
+      "name": "Gunnarsrød",
+      "otherNames": [
+        "Rød"
+      ],
+      "pageNumber": 317
+    },
+    {
+      "name": "Herheim",
+      "pageNumber": 347
+    },
+    {
+      "name": "Austarheim",
+      "pageNumber": 390
+    },
+    {
+      "name": "Fiveland",
+      "pageNumber": 429
+    },
+    {
+      "name": "Løyning",
+      "pageNumber": 452
+    },
+    {
+      "name": "Storli",
+      "pageNumber": 472
+    },
+    {
+      "name": "Øverland",
+      "pageNumber": 479
+    },
+    {
+      "name": "Årtun",
+      "pageNumber": 499
+    },
+    {
+      "name": "Handeland",
+      "pageNumber": 548
+    },
+    {
+      "name": "Indre Birkeland",
+      "pageNumber": 578
+    },
+    {
+      "name": "Ytre Birkeland",
+      "pageNumber": 593
+    },
+    {
+      "name": "Søndenå",
+      "pageNumber": 625
+    },
+    {
+      "name": "Ramsnes",
+      "pageNumber": 688
+    },
+    {
+      "name": "Solheim",
+      "pageNumber": 688
+    },
+    {
+      "name": "Kviå",
+      "pageNumber": 695
+    },
+    {
+      "name": "Maldal",
+      "pageNumber": 700
+    },
+    {
+      "name": "Vetrhus",
+      "pageNumber": 724
+    },
+    {
+      "name": "Indre Molla",
+      "pageNumber": 738
+    },
+    {
+      "name": "Ytre Molla",
+      "pageNumber": 753,
+      "parts": [
+        {
+          "label": "Berget",
+          "pageNumber": 766
+        },
+        {
+          "label": "Skepaskard",
+          "pageNumber": 766
+        },
+        {
+          "label": "Storehaug",
+          "pageNumber": 766
+        }
+      ]
+    },
+    {
+      "name": "Mollatveit",
+      "pageNumber": 767,
+      "parts": [
+        {
+          "label": "Tveit",
+          "pageNumber": 767
+        },
+        {
+          "label": "Kro",
+          "pageNumber": 767
+        },
+        {
+          "label": "Grave",
+          "pageNumber": 767
+        },
+        {
+          "label": "Berget",
+          "pageNumber": 767
+        },
+        {
+          "label": "Liå",
+          "pageNumber": 767
+        }
+      ]
+    }
+  ]
+}
