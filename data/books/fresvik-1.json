@@ -4,33 +4,46 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2020121148035",
   "area": "Vik",
   "author": "Anne Marie Bøtun Øyri",
-  "about": "Gårdene i Fresvik er hentet fra tittelen, og sidetallene mangler, fordi boken krever tilgang hos nb.no.",
+  "about": "Om bygda Fresvik og navnet står på s. 3. Sjøarskråna og Gyrje er omtalt i samme kapittel, om strandsittermiljøet langs sjøen. Det begynner på s. 5, ikke på s. 4 som det står i innholdslisten.",
   "yearReleased": 2020,
+  "coverageFrom": 1600,
+  "coverageTo": 2020,
+  "coverageNote": "omtrentlig",
   "restricted": true,
+  "indexPage": 1,
+  "pageOffset": 3,
   "farms": [
     {
-      "name": "Sjøarskråna"
+      "name": "Sjøarskråna",
+      "pageNumber": 5
     },
     {
-      "name": "Gyrje"
+      "name": "Gyrje",
+      "pageNumber": 5
     },
     {
-      "name": "Holum"
+      "name": "Holum",
+      "pageNumber": 79
     },
     {
-      "name": "Grundeland"
+      "name": "Grundeland",
+      "pageNumber": 127
     },
     {
-      "name": "Skau"
+      "name": "Ulriksborg",
+      "pageNumber": 153
     },
     {
-      "name": "Bjørnetun"
+      "name": "Skau",
+      "pageNumber": 167
     },
     {
-      "name": "Ulriksborg"
+      "name": "Bjørnetun",
+      "pageNumber": 202
     },
     {
-      "name": "Høgheim"
+      "name": "Høgheim",
+      "pageNumber": 250
     }
   ]
 }

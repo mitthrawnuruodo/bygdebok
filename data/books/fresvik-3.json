@@ -4,36 +4,150 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2023011648049",
   "area": "Vik",
   "author": "Anne Marie Bøtun Øyri",
-  "about": "Gårdene i Fresvik er hentet fra tittelen, og sidetallene mangler, fordi boken krever tilgang hos nb.no.",
+  "about": "Siste bind av gardssoga. Kapitlene om Bøtun, Flæte, Breilid og Otterhjell er delt etter bruk.",
   "yearReleased": 2022,
+  "coverageFrom": 1600,
+  "coverageTo": 2022,
+  "coverageNote": "omtrentlig",
   "restricted": true,
+  "indexPage": 2,
+  "pageOffset": 5,
   "farms": [
     {
-      "name": "Bøtun"
+      "name": "Bøtun",
+      "pageNumber": 3,
+      "parts": [
+        {
+          "label": "Mikkjelgarden",
+          "pageNumber": 19
+        },
+        {
+          "label": "Sjurgarden",
+          "pageNumber": 29
+        },
+        {
+          "label": "Bøtungarden",
+          "pageNumber": 48
+        },
+        {
+          "label": "Lassegarden og Monsgarden",
+          "pageNumber": 81
+        },
+        {
+          "label": "Monsgarden",
+          "pageNumber": 82
+        },
+        {
+          "label": "Lassegarden",
+          "pageNumber": 100
+        },
+        {
+          "label": "Bendikgarden",
+          "pageNumber": 106
+        },
+        {
+          "label": "Skrivargarden",
+          "pageNumber": 110
+        },
+        {
+          "label": "Teigen",
+          "pageNumber": 114
+        },
+        {
+          "label": "JakobPer-garden",
+          "pageNumber": 136
+        }
+      ]
     },
     {
-      "name": "Flæte"
+      "name": "Flæte",
+      "pageNumber": 147,
+      "parts": [
+        {
+          "label": "Bruk 1",
+          "pageNumber": 160
+        },
+        {
+          "label": "Skinteigen",
+          "pageNumber": 178
+        }
+      ]
     },
     {
-      "name": "Breilid"
+      "name": "Breilid",
+      "pageNumber": 194,
+      "parts": [
+        {
+          "label": "Ivarli (Øvre Breilid)",
+          "pageNumber": 216
+        },
+        {
+          "label": "Nedre Breilid",
+          "pageNumber": 227
+        },
+        {
+          "label": "Eirikane",
+          "pageNumber": 232
+        },
+        {
+          "label": "Bruavollen",
+          "pageNumber": 241
+        },
+        {
+          "label": "Lassane",
+          "pageNumber": 248
+        },
+        {
+          "label": "Ivarane",
+          "pageNumber": 253
+        },
+        {
+          "label": "Heiggjehaugen",
+          "pageNumber": 260
+        },
+        {
+          "label": "Dalheim",
+          "pageNumber": 268
+        },
+        {
+          "label": "Breilidbakken",
+          "pageNumber": 271
+        }
+      ]
     },
     {
-      "name": "Nilsagjerdet"
+      "name": "Nilsagjerdet",
+      "pageNumber": 273
     },
     {
-      "name": "Elvheim"
+      "name": "Elvheim",
+      "pageNumber": 279
     },
     {
-      "name": "Otterhjell"
+      "name": "Otterhjell",
+      "pageNumber": 284,
+      "parts": [
+        {
+          "label": "Bruk 1",
+          "pageNumber": 291
+        },
+        {
+          "label": "Jogarden",
+          "pageNumber": 302
+        }
+      ]
     },
     {
-      "name": "Grønli"
+      "name": "Grønli",
+      "pageNumber": 322
     },
     {
-      "name": "Svea"
+      "name": "Svea",
+      "pageNumber": 345
     },
     {
-      "name": "Simlenes"
+      "name": "Simlenes",
+      "pageNumber": 366
     }
   ]
 }

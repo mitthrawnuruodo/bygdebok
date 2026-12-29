@@ -4,8 +4,110 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2020100107553",
   "area": "Vik",
   "author": "Fresvik sogelag",
-  "about": "Gårdene er ikke registrert her ennå, fordi boken krever tilgang hos nb.no.",
+  "about": "Om folket på gårdene i Fresvik. Mer om selve gårdene står i Gardssoge for Fresvik. Slik finner du fram i boka står på s. 3, og register over fornavn står fra s. 266. Straumsnes, Tretteteig, Ulriksborg, Vigdal og Øyri begynner en side tidligere enn det står i innholdslisten. Andre sidetall i listen kan også være litt feil.",
   "yearReleased": 2015,
+  "coverageFrom": 1600,
+  "coverageTo": 2015,
+  "coverageNote": "omtrentlig",
   "restricted": true,
-  "farms": []
+  "indexPage": 1,
+  "pageOffset": 5,
+  "farms": [
+    {
+      "name": "Bjørnetun",
+      "pageNumber": 4
+    },
+    {
+      "name": "Nedre Breilid",
+      "pageNumber": 21
+    },
+    {
+      "name": "Øvre Breilid",
+      "pageNumber": 34
+    },
+    {
+      "name": "Bøtun",
+      "pageNumber": 36
+    },
+    {
+      "name": "Djupevik",
+      "pageNumber": 97
+    },
+    {
+      "name": "Flæte",
+      "pageNumber": 108
+    },
+    {
+      "name": "Grundeland",
+      "pageNumber": 120
+    },
+    {
+      "name": "Nedre Hatleli",
+      "pageNumber": 127
+    },
+    {
+      "name": "Øvre Hatleli",
+      "pageNumber": 135
+    },
+    {
+      "name": "Haukanes",
+      "pageNumber": 143
+    },
+    {
+      "name": "Holum",
+      "pageNumber": 148
+    },
+    {
+      "name": "Hov",
+      "pageNumber": 169
+    },
+    {
+      "name": "Høgheim",
+      "pageNumber": 190
+    },
+    {
+      "name": "Kolåsen",
+      "pageNumber": 211
+    },
+    {
+      "name": "Otterhjell",
+      "pageNumber": 213
+    },
+    {
+      "name": "Simlenes",
+      "pageNumber": 218
+    },
+    {
+      "name": "Skau",
+      "pageNumber": 227
+    },
+    {
+      "name": "Snytta",
+      "pageNumber": 237
+    },
+    {
+      "name": "Straumsnes",
+      "pageNumber": 237
+    },
+    {
+      "name": "Svea",
+      "pageNumber": 241
+    },
+    {
+      "name": "Tretteteig",
+      "pageNumber": 243
+    },
+    {
+      "name": "Ulriksborg",
+      "pageNumber": 249
+    },
+    {
+      "name": "Vigdal",
+      "pageNumber": 251
+    },
+    {
+      "name": "Øyri",
+      "pageNumber": 257
+    }
+  ]
 }

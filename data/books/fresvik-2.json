@@ -4,42 +4,64 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2021121748153",
   "area": "Vik",
   "author": "Anne Marie Bøtun Øyri",
-  "about": "Gårdene i Fresvik er hentet fra tittelen, og sidetallene mangler, fordi boken krever tilgang hos nb.no.",
+  "about": "Om strandsittere og husmenn på Øyri og Hovsøyri står på s. 200. Tretteteig begynner på s. 361, ikke på s. 360 som det står i innholdslisten. Andre sidetall i listen kan også være litt feil.",
   "yearReleased": 2021,
+  "coverageFrom": 1600,
+  "coverageTo": 2021,
+  "coverageNote": "omtrentlig",
   "restricted": true,
+  "indexPage": 2,
+  "pageOffset": 3,
   "farms": [
     {
-      "name": "Straumsnes"
+      "name": "Straumsnes",
+      "pageNumber": 3
     },
     {
-      "name": "Snytta"
+      "name": "Snytta",
+      "pageNumber": 33
     },
     {
-      "name": "Storfjordteigane"
+      "name": "Storfjordteigane",
+      "pageNumber": 51
     },
     {
-      "name": "Vigdal"
+      "name": "Vigdal",
+      "pageNumber": 57
     },
     {
-      "name": "Kolåsen"
+      "name": "Kolåsen",
+      "pageNumber": 93
     },
     {
-      "name": "Djupevik"
+      "name": "Djupevik",
+      "pageNumber": 110
     },
     {
-      "name": "Haukanes"
+      "name": "Haukanes",
+      "pageNumber": 150
     },
     {
-      "name": "Øyri"
+      "name": "Øyri",
+      "pageNumber": 175,
+      "parts": [
+        {
+          "label": "Hovsøyri (strandsitjarar og husmenn)",
+          "pageNumber": 200
+        }
+      ]
     },
     {
-      "name": "Hov"
+      "name": "Hov",
+      "pageNumber": 210
     },
     {
-      "name": "Hatlelid"
+      "name": "Hatlelid",
+      "pageNumber": 299
     },
     {
-      "name": "Tretteteig"
+      "name": "Tretteteig",
+      "pageNumber": 361
     }
   ]
 }
