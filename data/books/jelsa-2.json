@@ -4,76 +4,466 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018020548122",
   "area": "Jelsa",
   "author": "Ernst Berge Drange",
-  "about": "Dekker gårdsnummer 17-36 i Jelsa og 105-106 i Imsland. Boken krever tilgang hos nb.no, så sidetallene mangler, og gårdene er hentet fra tittelen og Jelsa-boka fra 1967. Imsland-gårdene i bind 2 og 3 er Anvikjå, Brattland, Ersdalen, Drengsti, Finnaland, Finnvik, Rossei, indre og ytre Rødne og Torsteinbu, men de er ikke registrert ennå, siden vi ikke vet hvilke som står i hvilket bind.",
+  "about": "Dekker gårdsnummer 17-36 i Jelsa og 105-106 i Imsland, som er Brattland og Finnaland. Lenkene går til delen om folket på hver gård. Historien om selve gården står foran, og har egen lenke under gården. Sidetallene fortsetter fra bind 1. En liste over alle gårdene i de tre Jelsa-bøkene står på s. 1350.",
   "yearReleased": 2013,
+  "coverageFrom": 1600,
+  "coverageTo": 2013,
+  "coverageNote": "omtrentlig",
   "restricted": true,
+  "indexPage": 653,
+  "pageOffset": -645,
   "farms": [
     {
-      "name": "Kjølvik"
+      "name": "Indra-Høyvikjå",
+      "pageNumber": 705,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 657
+        },
+        {
+          "label": "Husmenn",
+          "pageNumber": 718
+        },
+        {
+          "label": "Israelsneset",
+          "pageNumber": 718
+        },
+        {
+          "label": "Katthabn",
+          "pageNumber": 719
+        },
+        {
+          "label": "Skreddarneset",
+          "pageNumber": 720
+        },
+        {
+          "label": "Bergjet",
+          "pageNumber": 722
+        },
+        {
+          "label": "Tre",
+          "pageNumber": 722
+        },
+        {
+          "label": "Lonnen (Lund)",
+          "pageNumber": 725
+        },
+        {
+          "label": "Rotå",
+          "pageNumber": 725
+        },
+        {
+          "label": "Dalen",
+          "pageNumber": 725
+        },
+        {
+          "label": "Tyskabergjet",
+          "pageNumber": 726
+        }
+      ]
     },
     {
-      "name": "Gryte"
+      "name": "Ottøynå",
+      "pageNumber": 730,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 657
+        }
+      ]
+    },
+    {
+      "name": "Ytra-Høyvikjå",
+      "pageNumber": 735,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 657
+        }
+      ]
+    },
+    {
+      "name": "Ytra-Jårvikjå",
+      "pageNumber": 755,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 739
+        },
+        {
+          "label": "Husmenn",
+          "pageNumber": 758
+        }
+      ]
+    },
+    {
+      "name": "Indra-Jårvikjå",
+      "pageNumber": 760,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 739
+        },
+        {
+          "label": "Husmenn",
+          "pageNumber": 764
+        }
+      ]
+    },
+    {
+      "name": "Indra-Åsarøynå",
+      "pageNumber": 819,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 790
+        },
+        {
+          "label": "Husmenn",
+          "pageNumber": 826
+        }
+      ]
+    },
+    {
+      "name": "Ytra-Åsarøynå",
+      "pageNumber": 830,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 790
+        },
+        {
+          "label": "Husmenn",
+          "pageNumber": 833
+        }
+      ]
+    },
+    {
+      "name": "Øvrabø",
+      "pageNumber": 836,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 790
+        }
+      ]
+    },
+    {
+      "name": "Marvik",
+      "pageNumber": 888,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 843
+        },
+        {
+          "label": "Husmenn",
+          "pageNumber": 897
+        },
+        {
+          "label": "Issvikjå",
+          "pageNumber": 898
+        },
+        {
+          "label": "Ressegrå",
+          "pageNumber": 900
+        },
+        {
+          "label": "Stølen",
+          "pageNumber": 901
+        },
+        {
+          "label": "Beitå",
+          "pageNumber": 902
+        },
+        {
+          "label": "Hauen (Bøgdahauen)",
+          "pageNumber": 903
+        },
+        {
+          "label": "Sahauen",
+          "pageNumber": 904
+        },
+        {
+          "label": "Øygaren",
+          "pageNumber": 905
+        },
+        {
+          "label": "Kallhagen",
+          "pageNumber": 905
+        },
+        {
+          "label": "Slåttå",
+          "pageNumber": 906
+        },
+        {
+          "label": "Hammaren",
+          "pageNumber": 907
+        },
+        {
+          "label": "Marviksjøen",
+          "pageNumber": 907
+        },
+        {
+          "label": "Øygaren",
+          "pageNumber": 910
+        },
+        {
+          "label": "Toll(skilling)støkkje",
+          "pageNumber": 911
+        }
+      ]
+    },
+    {
+      "name": "Hedlevikjå",
+      "pageNumber": 923,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 843
+        }
+      ]
+    },
+    {
+      "name": "Solland",
+      "pageNumber": 952,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 929
+        },
+        {
+          "label": "Husmenn",
+          "pageNumber": 965
+        }
+      ]
+    },
+    {
+      "name": "Fjetland",
+      "pageNumber": 1000,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 968
+        }
+      ]
+    },
+    {
+      "name": "Brattland",
+      "pageNumber": 1033,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 1010
+        }
+      ]
+    },
+    {
+      "name": "Finnaland",
+      "pageNumber": 1056,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 1040
+        }
+      ]
+    },
+    {
+      "name": "Li",
+      "pageNumber": 1074,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 1060
+        }
+      ]
+    },
+    {
+      "name": "Skimleim",
+      "pageNumber": 1097,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 1082
+        }
+      ]
+    },
+    {
+      "name": "Haug",
+      "pageNumber": 1146,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 1105
+        },
+        {
+          "label": "Husmenn",
+          "pageNumber": 1156
+        }
+      ]
+    },
+    {
+      "name": "Kleppa",
+      "pageNumber": 1159,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 1105
+        },
+        {
+          "label": "Husmenn",
+          "pageNumber": 1161
+        }
+      ]
+    },
+    {
+      "name": "Kallvikjå",
+      "pageNumber": 1182,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 1163
+        },
+        {
+          "label": "Husmenn",
+          "pageNumber": 1187
+        }
+      ]
     },
     {
       "name": "Vatland",
-      "about": "i Refsbygda"
-    },
-    {
-      "name": "Kalvik"
-    },
-    {
-      "name": "Haug"
-    },
-    {
-      "name": "Kleppa"
-    },
-    {
-      "name": "Skimling"
-    },
-    {
-      "name": "Li"
-    },
-    {
-      "name": "Fjetland"
-    },
-    {
-      "name": "Soland"
-    },
-    {
-      "name": "Marvik"
-    },
-    {
-      "name": "Hellevik"
-    },
-    {
-      "name": "Ytre Åserød",
-      "otherNames": [
-        "Ytre Åsarøy"
+      "pageNumber": 1230,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 1192
+        },
+        {
+          "label": "Husmenn",
+          "pageNumber": 1243
+        },
+        {
+          "label": "Sagjå",
+          "pageNumber": 1243
+        },
+        {
+          "label": "Vågjen",
+          "pageNumber": 1247
+        },
+        {
+          "label": "Sillaliå",
+          "pageNumber": 1247
+        },
+        {
+          "label": "Slåttå",
+          "pageNumber": 1248
+        },
+        {
+          "label": "Skåtavikjå",
+          "pageNumber": 1250
+        },
+        {
+          "label": "Myrå (Tømmermyrå)",
+          "pageNumber": 1250
+        },
+        {
+          "label": "Brønnmyrå",
+          "pageNumber": 1250
+        },
+        {
+          "label": "Brurabakkjen",
+          "pageNumber": 1251
+        },
+        {
+          "label": "Leite",
+          "pageNumber": 1251
+        },
+        {
+          "label": "Vassbøen",
+          "pageNumber": 1251
+        },
+        {
+          "label": "Bergjå",
+          "pageNumber": 1252
+        },
+        {
+          "label": "Vågjen",
+          "pageNumber": 1253
+        }
       ]
     },
     {
-      "name": "Øvrebø"
-    },
-    {
-      "name": "Indre Åserød",
-      "otherNames": [
-        "Indre Åsarøy"
+      "name": "Kjølvik",
+      "pageNumber": 1324,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 1277
+        },
+        {
+          "label": "Kjølvik sagbruk",
+          "pageNumber": 1263
+        },
+        {
+          "label": "Husmenn",
+          "pageNumber": 1333
+        },
+        {
+          "label": "Sagjå",
+          "pageNumber": 1333
+        },
+        {
+          "label": "Kloppå",
+          "pageNumber": 1334
+        },
+        {
+          "label": "Higraneset",
+          "pageNumber": 1335
+        },
+        {
+          "label": "Strannå",
+          "pageNumber": 1335
+        },
+        {
+          "label": "Ørestrannå",
+          "pageNumber": 1336
+        },
+        {
+          "label": "Jektabergjet",
+          "pageNumber": 1336
+        },
+        {
+          "label": "Jupevik",
+          "pageNumber": 1337
+        },
+        {
+          "label": "Vintravikjå",
+          "pageNumber": 1337
+        },
+        {
+          "label": "Roligheden - Hauen",
+          "pageNumber": 1338
+        },
+        {
+          "label": "Naustvikjå",
+          "pageNumber": 1340
+        }
       ]
     },
     {
-      "name": "Indre Jårvik"
-    },
-    {
-      "name": "Ytre Jårvik"
-    },
-    {
-      "name": "Ottøy"
-    },
-    {
-      "name": "Indre Høyvik"
-    },
-    {
-      "name": "Ytre Høyvik"
+      "name": "Gryte",
+      "pageNumber": 1345,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 1277
+        },
+        {
+          "label": "Husmenn",
+          "pageNumber": 1347
+        }
+      ]
     }
   ]
 }

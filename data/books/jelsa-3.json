@@ -4,7 +4,7 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018030748154",
   "area": "Jelsa",
   "author": "Ernst Berge Drange",
-  "about": "Dekker gårdsnummer 11-16 i Jelsa, 38-42 i Vikedal og 100-104 og 107-109 i Imsland. Boken krever tilgang hos nb.no, så sidetallene mangler, og gårdene er hentet fra tittelen, Jelsa-boka fra 1967 og en liste i bind 1. Imsland-gårdene i bind 2 og 3 er Anvikjå, Brattland, Ersdalen, Drengsti, Finnaland, Finnvik, Rossei, indre og ytre Rødne og Torsteinbu, men de er ikke registrert ennå, siden vi ikke vet hvilke som står i hvilket bind.",
+  "about": "Dekker gårdsnummer 11-16 i Jelsa, 38-42 i Vikedal og 100-104 og 107-109 i Imsland. Boken krever tilgang hos nb.no, så sidetallene mangler, og gårdene er hentet fra tittelen, Jelsa-boka fra 1967 og en liste i bind 1.",
   "yearReleased": 2014,
   "restricted": true,
   "farms": [
@@ -48,6 +48,30 @@
     },
     {
       "name": "Østabø"
+    },
+    {
+      "name": "Anvikjå"
+    },
+    {
+      "name": "Ersdalen"
+    },
+    {
+      "name": "Drengsti"
+    },
+    {
+      "name": "Finnvik"
+    },
+    {
+      "name": "Rossei"
+    },
+    {
+      "name": "Indre Rødne"
+    },
+    {
+      "name": "Ytre Rødne"
+    },
+    {
+      "name": "Torsteinbu"
     }
   ]
 }
