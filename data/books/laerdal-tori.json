@@ -4,17 +4,20 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2016031548002",
   "area": "Lærdal",
   "author": "Hans H. Thyri",
-  "about": "Erindringer fra én gård. Boken krever tilgang hos nb.no, så sidetall er ikke registrert her.",
+  "about": "Erindringer fra én gård, mest om slåttonn og annet gårdsarbeid. Familien på Tøri står fra s. 12.",
   "yearReleased": 2013,
   "kind": "history",
   "restricted": true,
+  "indexPage": 3,
+  "pageOffset": 3,
   "farms": [
     {
       "name": "Tøri",
       "otherNames": [
         "Thyri"
       ],
-      "about": "i Erdal"
+      "about": "i Erdal",
+      "pageNumber": 7
     }
   ]
 }

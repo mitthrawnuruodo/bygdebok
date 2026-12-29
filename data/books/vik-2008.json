@@ -4,8 +4,720 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018030748046",
   "area": "Vik",
   "author": "Gudmund Balvoll, med Arne Inge Sæbø og Rune Lee",
-  "about": "Ny utgave av fem hefter fra 2002-2006. Hefte 1-4 kan leses på nett. Gårdene er ikke registrert her ennå, fordi boken krever tilgang hos nb.no.",
+  "about": "Ny utgave av fem hefter fra 2002-2006. Hefte 1-4 kan leses på nett. Seljadalen fra s. 15, Ovrisdalen fra s. 41, Bøadalen fra s. 65, Flatbygdi fra s. 103, Vikøyri og Vetleøyri fra s. 203, Arnafjord sokn fra s. 301 og Vangsnes sokn fra s. 393. Innholdslisten stemmer ikke helt: Fra Tråna til Gotevik begynner kapitlene tre til fem sider senere enn det står der, og det er rettet her.",
   "yearReleased": 2008,
+  "coverageFrom": 1600,
+  "coverageTo": 2008,
+  "coverageNote": "omtrentlig",
   "restricted": true,
-  "farms": []
+  "indexPage": 7,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Fosse",
+      "pageNumber": 15
+    },
+    {
+      "name": "Store-Nummedal",
+      "pageNumber": 18
+    },
+    {
+      "name": "Vetle-Nummedal",
+      "pageNumber": 23
+    },
+    {
+      "name": "Grønsberg",
+      "pageNumber": 25
+    },
+    {
+      "name": "Seljestø",
+      "pageNumber": 26
+    },
+    {
+      "name": "Turvoll",
+      "pageNumber": 27
+    },
+    {
+      "name": "Øvstedal",
+      "pageNumber": 30
+    },
+    {
+      "name": "Hola",
+      "about": "under Vange",
+      "pageNumber": 33
+    },
+    {
+      "name": "Myrkaskog",
+      "pageNumber": 34
+    },
+    {
+      "name": "Bruavoll",
+      "pageNumber": 35
+    },
+    {
+      "name": "Åse",
+      "about": "på Seljadalen",
+      "pageNumber": 37
+    },
+    {
+      "name": "Orvedal",
+      "pageNumber": 41
+    },
+    {
+      "name": "Huglagjerde",
+      "pageNumber": 44
+    },
+    {
+      "name": "Teigum",
+      "pageNumber": 44
+    },
+    {
+      "name": "Gullteigane",
+      "pageNumber": 46
+    },
+    {
+      "name": "Rislåg",
+      "pageNumber": 47
+    },
+    {
+      "name": "Kinni",
+      "pageNumber": 51
+    },
+    {
+      "name": "Karevoll",
+      "pageNumber": 51
+    },
+    {
+      "name": "Refsdal",
+      "pageNumber": 52
+    },
+    {
+      "name": "Undi",
+      "pageNumber": 56
+    },
+    {
+      "name": "Stedje",
+      "pageNumber": 58
+    },
+    {
+      "name": "Hallrynjo",
+      "pageNumber": 59
+    },
+    {
+      "name": "Ovri",
+      "pageNumber": 61
+    },
+    {
+      "name": "Brekke",
+      "pageNumber": 65
+    },
+    {
+      "name": "Hagen",
+      "about": "på Bøadalen",
+      "pageNumber": 70
+    },
+    {
+      "name": "Tistel",
+      "pageNumber": 71
+    },
+    {
+      "name": "Espesete",
+      "pageNumber": 73
+    },
+    {
+      "name": "Rosheim",
+      "pageNumber": 75
+    },
+    {
+      "name": "Brennene",
+      "pageNumber": 76
+    },
+    {
+      "name": "Furehaug",
+      "pageNumber": 77
+    },
+    {
+      "name": "Fjærestad",
+      "pageNumber": 78
+    },
+    {
+      "name": "Midlang",
+      "pageNumber": 81
+    },
+    {
+      "name": "Prestteigen",
+      "about": "på Midlang",
+      "pageNumber": 85
+    },
+    {
+      "name": "Balvoll",
+      "pageNumber": 86
+    },
+    {
+      "name": "Bø",
+      "pageNumber": 88
+    },
+    {
+      "name": "Tryti",
+      "pageNumber": 93
+    },
+    {
+      "name": "Trytisøyna",
+      "pageNumber": 99
+    },
+    {
+      "name": "Sæbø",
+      "pageNumber": 103,
+      "parts": [
+        {
+          "label": "Lnr 1+4",
+          "pageNumber": 107
+        },
+        {
+          "label": "Røysavegen-Sæbø",
+          "pageNumber": 109
+        },
+        {
+          "label": "Husmannsplassar utanom Røysane",
+          "pageNumber": 110
+        }
+      ]
+    },
+    {
+      "name": "Røysane-Sæbø",
+      "pageNumber": 111
+    },
+    {
+      "name": "Røysane-Vange",
+      "pageNumber": 116
+    },
+    {
+      "name": "Vange",
+      "pageNumber": 118,
+      "parts": [
+        {
+          "label": "Husmenn på Vange",
+          "pageNumber": 124
+        },
+        {
+          "label": "Vange-aust",
+          "pageNumber": 125
+        }
+      ]
+    },
+    {
+      "name": "Seim",
+      "pageNumber": 126
+    },
+    {
+      "name": "Tenål",
+      "pageNumber": 131,
+      "parts": [
+        {
+          "label": "Seljestokkane",
+          "pageNumber": 141
+        }
+      ]
+    },
+    {
+      "name": "Føli",
+      "pageNumber": 142
+    },
+    {
+      "name": "Stadheim",
+      "pageNumber": 147
+    },
+    {
+      "name": "Åsen",
+      "pageNumber": 155
+    },
+    {
+      "name": "Hagen-Hove",
+      "pageNumber": 155
+    },
+    {
+      "name": "Hove",
+      "pageNumber": 156
+    },
+    {
+      "name": "Moane-Hove",
+      "pageNumber": 167
+    },
+    {
+      "name": "Voll",
+      "pageNumber": 169,
+      "parts": [
+        {
+          "label": "Vollareina",
+          "pageNumber": 172
+        }
+      ]
+    },
+    {
+      "name": "Hønsi",
+      "pageNumber": 172
+    },
+    {
+      "name": "Holstad",
+      "pageNumber": 176
+    },
+    {
+      "name": "Skjørvo",
+      "pageNumber": 178
+    },
+    {
+      "name": "Hatlekolo",
+      "pageNumber": 183
+    },
+    {
+      "name": "Hopperstad",
+      "pageNumber": 186
+    },
+    {
+      "name": "Kålhagen",
+      "pageNumber": 195
+    },
+    {
+      "name": "Heimdal",
+      "pageNumber": 195
+    },
+    {
+      "name": "Gildhus",
+      "pageNumber": 196,
+      "parts": [
+        {
+          "label": "Bustadfelt i Gildhus",
+          "pageNumber": 197
+        }
+      ]
+    },
+    {
+      "name": "Moane-Grov",
+      "pageNumber": 199
+    },
+    {
+      "name": "Vikøyri",
+      "pageNumber": 247,
+      "parts": [
+        {
+          "label": "Alfabetisk system",
+          "pageNumber": 204
+        },
+        {
+          "label": "Lnr 1+4 Sæbø",
+          "pageNumber": 248
+        },
+        {
+          "label": "Gjestgjeveriet",
+          "pageNumber": 250
+        },
+        {
+          "label": "Vikøyri-vest",
+          "pageNumber": 251
+        },
+        {
+          "label": "Vikøyri-Sæbø",
+          "pageNumber": 254
+        },
+        {
+          "label": "Vikøyri-Sjøtun",
+          "pageNumber": 258
+        },
+        {
+          "label": "Vikøyri-søraust",
+          "pageNumber": 261
+        },
+        {
+          "label": "Allmenningen",
+          "pageNumber": 262
+        },
+        {
+          "label": "Tomtebu",
+          "pageNumber": 263
+        }
+      ]
+    },
+    {
+      "name": "Vetleøyri",
+      "pageNumber": 265,
+      "parts": [
+        {
+          "label": "Alfabetisk system",
+          "pageNumber": 240
+        }
+      ]
+    },
+    {
+      "name": "Hopperstadmarki",
+      "pageNumber": 270
+    },
+    {
+      "name": "Grov",
+      "pageNumber": 272,
+      "parts": [
+        {
+          "label": "Prestar i Vik",
+          "pageNumber": 272
+        },
+        {
+          "label": "Paktarar av Grov",
+          "pageNumber": 275
+        },
+        {
+          "label": "Prestegardstunet",
+          "pageNumber": 276
+        },
+        {
+          "label": "Galilea",
+          "pageNumber": 276
+        }
+      ]
+    },
+    {
+      "name": "Skulen-Grov",
+      "pageNumber": 277
+    },
+    {
+      "name": "Øyane",
+      "pageNumber": 278,
+      "parts": [
+        {
+          "label": "Øyane-Grov",
+          "pageNumber": 278
+        },
+        {
+          "label": "Øyane-Sjøtun",
+          "pageNumber": 278
+        }
+      ]
+    },
+    {
+      "name": "Prestberget",
+      "pageNumber": 279
+    },
+    {
+      "name": "Skulejordi-Sæbø",
+      "pageNumber": 282
+    },
+    {
+      "name": "Sjøtun",
+      "pageNumber": 283,
+      "parts": [
+        {
+          "label": "Klokkargarden",
+          "pageNumber": 283
+        },
+        {
+          "label": "Klokkarar i Vik",
+          "pageNumber": 283
+        },
+        {
+          "label": "Lnr 127 Sjøtun",
+          "pageNumber": 283
+        },
+        {
+          "label": "Villastrøket-Sjøtun",
+          "pageNumber": 284
+        },
+        {
+          "label": "Sjøtuntunet",
+          "pageNumber": 287
+        },
+        {
+          "label": "Sjøtunvegen",
+          "pageNumber": 288
+        }
+      ]
+    },
+    {
+      "name": "Hamnen",
+      "pageNumber": 289
+    },
+    {
+      "name": "Hovsviki",
+      "pageNumber": 290
+    },
+    {
+      "name": "Liktvorane",
+      "pageNumber": 291
+    },
+    {
+      "name": "Svardal",
+      "pageNumber": 292
+    },
+    {
+      "name": "Svolsvik",
+      "pageNumber": 293
+    },
+    {
+      "name": "Røyrvik",
+      "pageNumber": 295
+    },
+    {
+      "name": "Limmesand",
+      "pageNumber": 296
+    },
+    {
+      "name": "Nissestad",
+      "pageNumber": 301
+    },
+    {
+      "name": "Bungum",
+      "pageNumber": 303
+    },
+    {
+      "name": "Hola",
+      "about": "i Arnafjord",
+      "pageNumber": 305
+    },
+    {
+      "name": "Holane",
+      "pageNumber": 307,
+      "parts": [
+        {
+          "label": "Husmenn under Holane",
+          "pageNumber": 310
+        }
+      ]
+    },
+    {
+      "name": "Flete",
+      "pageNumber": 313
+    },
+    {
+      "name": "Le",
+      "pageNumber": 315
+    },
+    {
+      "name": "Dale",
+      "pageNumber": 318,
+      "parts": [
+        {
+          "label": "Husmenn",
+          "pageNumber": 323
+        }
+      ]
+    },
+    {
+      "name": "Sandbakken",
+      "pageNumber": 324
+    },
+    {
+      "name": "Hellane",
+      "pageNumber": 325
+    },
+    {
+      "name": "Dalsver",
+      "pageNumber": 326
+    },
+    {
+      "name": "Valsvik",
+      "pageNumber": 328,
+      "parts": [
+        {
+          "label": "Husmenn i Valsvik",
+          "pageNumber": 334
+        }
+      ]
+    },
+    {
+      "name": "Ådlane",
+      "pageNumber": 335
+    },
+    {
+      "name": "Åse",
+      "about": "i Arnafjord",
+      "pageNumber": 338
+    },
+    {
+      "name": "Åsberget",
+      "pageNumber": 341
+    },
+    {
+      "name": "Hallsete",
+      "pageNumber": 344
+    },
+    {
+      "name": "Kjelven",
+      "pageNumber": 346
+    },
+    {
+      "name": "Frettheim",
+      "pageNumber": 347,
+      "parts": [
+        {
+          "label": "Husmannsplassar",
+          "pageNumber": 349
+        }
+      ]
+    },
+    {
+      "name": "Tenne",
+      "pageNumber": 350
+    },
+    {
+      "name": "Morki",
+      "pageNumber": 350
+    },
+    {
+      "name": "Nese",
+      "pageNumber": 351,
+      "parts": [
+        {
+          "label": "Klubben",
+          "pageNumber": 361
+        },
+        {
+          "label": "Husmenn på Nese",
+          "pageNumber": 362
+        }
+      ]
+    },
+    {
+      "name": "Otterskreda",
+      "pageNumber": 365
+    },
+    {
+      "name": "Geithus",
+      "pageNumber": 367,
+      "parts": [
+        {
+          "label": "Hustavenes",
+          "pageNumber": 368
+        },
+        {
+          "label": "Husmenn",
+          "pageNumber": 369
+        }
+      ]
+    },
+    {
+      "name": "Finnen",
+      "pageNumber": 370,
+      "parts": [
+        {
+          "label": "Husmenn",
+          "pageNumber": 373
+        }
+      ]
+    },
+    {
+      "name": "Finnabotnen",
+      "pageNumber": 374,
+      "parts": [
+        {
+          "label": "Husmenn",
+          "pageNumber": 376
+        }
+      ]
+    },
+    {
+      "name": "Vollavik",
+      "pageNumber": 376
+    },
+    {
+      "name": "Kyrkjeteig",
+      "pageNumber": 378
+    },
+    {
+      "name": "Sylvarnes",
+      "pageNumber": 379,
+      "parts": [
+        {
+          "label": "Husmenn",
+          "pageNumber": 381
+        }
+      ]
+    },
+    {
+      "name": "Hanekam",
+      "pageNumber": 382
+    },
+    {
+      "name": "Stavedal",
+      "pageNumber": 383
+    },
+    {
+      "name": "Vetlesand",
+      "pageNumber": 385
+    },
+    {
+      "name": "Alrek",
+      "pageNumber": 386,
+      "parts": [
+        {
+          "label": "Husmenn",
+          "pageNumber": 390
+        }
+      ]
+    },
+    {
+      "name": "Vangsnes",
+      "pageNumber": 393,
+      "parts": [
+        {
+          "label": "Plassar på Vangsnes",
+          "pageNumber": 431
+        }
+      ]
+    },
+    {
+      "name": "Indre Vangsnes",
+      "pageNumber": 396
+    },
+    {
+      "name": "Midttun",
+      "pageNumber": 407
+    },
+    {
+      "name": "Ytre Vangsnes",
+      "pageNumber": 418
+    },
+    {
+      "name": "Tråna",
+      "about": "byggefelt på Vangsnes",
+      "pageNumber": 427
+    },
+    {
+      "name": "Krossen",
+      "pageNumber": 429
+    },
+    {
+      "name": "Kalviki",
+      "pageNumber": 429
+    },
+    {
+      "name": "Sinklesteinsviki",
+      "pageNumber": 430
+    },
+    {
+      "name": "Salbu",
+      "about": "på Vangsnes",
+      "pageNumber": 430
+    },
+    {
+      "name": "Hanken",
+      "pageNumber": 437
+    },
+    {
+      "name": "Tveit",
+      "pageNumber": 437
+    },
+    {
+      "name": "Øksdal",
+      "pageNumber": 438
+    },
+    {
+      "name": "Hovland",
+      "pageNumber": 440
+    },
+    {
+      "name": "Juvik",
+      "pageNumber": 442
+    },
+    {
+      "name": "Gotevik",
+      "pageNumber": 445
+    }
+  ]
 }

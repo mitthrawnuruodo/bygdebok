@@ -4,10 +4,341 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2020020748046",
   "area": "Aurland",
   "author": "Åsmund Ohnstad",
-  "about": "Fortsetter ætteboken fra 1964. Gårdene er ikke registrert her ennå, fordi boken krever tilgang hos nb.no.",
+  "about": "Om folket på gårdene i Aurland, ordnet etter sokn: Vangen fra s. 3, Flåm fra s. 167, Undredal fra s. 263 og Nærøy fra s. 289. De andre navneformene er familienavn fra en liste foran i boken, som følger eldre skrivemåter av gårdsnavnene. Fortsetter boken om 1600-1900.",
   "yearReleased": 2011,
   "coverageFrom": 1901,
   "coverageTo": 2010,
   "restricted": true,
-  "farms": []
+  "indexPage": 11,
+  "indexPageOffsetOverride": 3,
+  "pageOffset": 15,
+  "farms": [
+    {
+      "name": "Aurdal",
+      "otherNames": [
+        "Prestegard"
+      ],
+      "pageNumber": 91
+    },
+    {
+      "name": "Bakka",
+      "otherNames": [
+        "Bakke"
+      ],
+      "pageNumber": 312
+    },
+    {
+      "name": "Belle",
+      "otherNames": [
+        "Bjelde"
+      ],
+      "pageNumber": 129
+    },
+    {
+      "name": "Berekvam",
+      "otherNames": [
+        "Bergkvam"
+      ],
+      "pageNumber": 228
+    },
+    {
+      "name": "Bjørgo",
+      "otherNames": [
+        "Bjørgum"
+      ],
+      "pageNumber": 87
+    },
+    {
+      "name": "Breisnes",
+      "pageNumber": 287
+    },
+    {
+      "name": "Brekke",
+      "pageNumber": 233
+    },
+    {
+      "name": "Dalsbotn",
+      "otherNames": [
+        "Dalsbotten"
+      ],
+      "pageNumber": 218
+    },
+    {
+      "name": "Dyrdal",
+      "pageNumber": 317
+    },
+    {
+      "name": "Drægo",
+      "otherNames": [
+        "Drege"
+      ],
+      "pageNumber": 320
+    },
+    {
+      "name": "Flåm",
+      "pageNumber": 196
+    },
+    {
+      "name": "Fretheim",
+      "pageNumber": 168
+    },
+    {
+      "name": "Geisme",
+      "otherNames": [
+        "Gjesme"
+      ],
+      "pageNumber": 217
+    },
+    {
+      "name": "Gjerlå",
+      "otherNames": [
+        "Gjerløw"
+      ],
+      "pageNumber": 27
+    },
+    {
+      "name": "Gudvangen",
+      "pageNumber": 302
+    },
+    {
+      "name": "Hemri",
+      "otherNames": [
+        "Hemre"
+      ],
+      "pageNumber": 301
+    },
+    {
+      "name": "Hjøllo",
+      "otherNames": [
+        "Hjellum"
+      ],
+      "pageNumber": 264
+    },
+    {
+      "name": "Holo",
+      "otherNames": [
+        "Hauglum"
+      ],
+      "pageNumber": 216
+    },
+    {
+      "name": "Høydalen",
+      "otherNames": [
+        "Høydal"
+      ],
+      "pageNumber": 11
+    },
+    {
+      "name": "Hylland",
+      "pageNumber": 299
+    },
+    {
+      "name": "Indreli",
+      "otherNames": [
+        "Indrelid"
+      ],
+      "pageNumber": 212
+    },
+    {
+      "name": "Kvam",
+      "pageNumber": 21
+    },
+    {
+      "name": "Kvitt",
+      "pageNumber": 159
+    },
+    {
+      "name": "Kårdal",
+      "pageNumber": 225
+    },
+    {
+      "name": "Li",
+      "otherNames": [
+        "Lie"
+      ],
+      "pageNumber": 152
+    },
+    {
+      "name": "Låvi",
+      "otherNames": [
+        "Loven"
+      ],
+      "pageNumber": 135
+    },
+    {
+      "name": "Melhus",
+      "pageNumber": 227
+    },
+    {
+      "name": "Myrdal",
+      "pageNumber": 244
+    },
+    {
+      "name": "Nedbergo",
+      "otherNames": [
+        "Nedberge"
+      ],
+      "pageNumber": 286
+    },
+    {
+      "name": "Onstad",
+      "otherNames": [
+        "Ohnstad"
+      ],
+      "pageNumber": 144
+    },
+    {
+      "name": "Ramsøy",
+      "pageNumber": 291
+    },
+    {
+      "name": "Ryo",
+      "otherNames": [
+        "Ryum"
+      ],
+      "pageNumber": 214
+    },
+    {
+      "name": "Skaim",
+      "otherNames": [
+        "Skahjem",
+        "Skeim"
+      ],
+      "pageNumber": 101
+    },
+    {
+      "name": "Skjerdal",
+      "pageNumber": 4
+    },
+    {
+      "name": "Skjerpi",
+      "otherNames": [
+        "Skjerping"
+      ],
+      "pageNumber": 295
+    },
+    {
+      "name": "Steine",
+      "pageNumber": 118
+    },
+    {
+      "name": "Stigen",
+      "otherNames": [
+        "Stegen"
+      ],
+      "pageNumber": 285
+    },
+    {
+      "name": "Stondalen",
+      "otherNames": [
+        "Stundal"
+      ],
+      "pageNumber": 134
+    },
+    {
+      "name": "Styvi",
+      "otherNames": [
+        "Styve"
+      ],
+      "pageNumber": 290
+    },
+    {
+      "name": "Tero",
+      "otherNames": [
+        "Terum"
+      ],
+      "pageNumber": 113
+    },
+    {
+      "name": "Tokvam",
+      "pageNumber": 142
+    },
+    {
+      "name": "Tufto",
+      "otherNames": [
+        "Tufte"
+      ],
+      "pageNumber": 315
+    },
+    {
+      "name": "Tunshelle",
+      "otherNames": [
+        "Thunshelle"
+      ],
+      "pageNumber": 222
+    },
+    {
+      "name": "Turli",
+      "otherNames": [
+        "Turlid"
+      ],
+      "pageNumber": 90
+    },
+    {
+      "name": "Ty",
+      "otherNames": [
+        "Thy"
+      ],
+      "pageNumber": 8
+    },
+    {
+      "name": "Undredal",
+      "otherNames": [
+        "Underdal"
+      ],
+      "pageNumber": 266
+    },
+    {
+      "name": "Upsete",
+      "pageNumber": 257
+    },
+    {
+      "name": "Vangen",
+      "otherNames": [
+        "Wangen"
+      ],
+      "pageNumber": 71
+    },
+    {
+      "name": "Veim",
+      "otherNames": [
+        "Veum"
+      ],
+      "pageNumber": 123
+    },
+    {
+      "name": "Vidme",
+      "pageNumber": 230
+    },
+    {
+      "name": "Vikesland",
+      "pageNumber": 165
+    },
+    {
+      "name": "Vinjane",
+      "otherNames": [
+        "Vinjum",
+        "Winjum"
+      ],
+      "pageNumber": 35
+    },
+    {
+      "name": "Øyo",
+      "otherNames": [
+        "Øyum"
+      ],
+      "pageNumber": 120
+    },
+    {
+      "name": "Ås",
+      "pageNumber": 19
+    },
+    {
+      "name": "Åtnes",
+      "otherNames": [
+        "Otternes"
+      ],
+      "pageNumber": 161
+    }
+  ]
 }
