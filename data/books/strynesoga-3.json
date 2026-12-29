@@ -4,8 +4,160 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2026072748043",
   "area": "Innvik",
   "author": "Gaute Losnegård",
-  "about": "Gårdene er ikke registrert her ennå, fordi boken krever tilgang hos nb.no.",
+  "about": "Hver bygd har først en bygdesoge og så slektene fra ca. 1850, ordnet etter gård og bruk. Olden står fra s. 9 og Oldedalen fra s. 445. Lenkene går til slektene. For eldre tid viser boken til Aaland, og Innvik er med her i utgaven fra 1974.",
   "yearReleased": 2026,
+  "coverageFrom": 1850,
+  "coverageTo": 2026,
+  "coverageNote": "omtrentlig",
   "restricted": true,
-  "farms": []
+  "indexPage": 4,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Avlein",
+      "pageNumber": 135
+    },
+    {
+      "name": "Muri",
+      "pageNumber": 172
+    },
+    {
+      "name": "Øyra",
+      "otherNames": [
+        "Oldøyra"
+      ],
+      "pageNumber": 229
+    },
+    {
+      "name": "Brynestad",
+      "pageNumber": 240
+    },
+    {
+      "name": "Melein",
+      "otherNames": [
+        "Melheim"
+      ],
+      "pageNumber": 267
+    },
+    {
+      "name": "Solheim",
+      "pageNumber": 282
+    },
+    {
+      "name": "Eide",
+      "pageNumber": 286
+    },
+    {
+      "name": "Sandnes",
+      "pageNumber": 308
+    },
+    {
+      "name": "Håheim",
+      "pageNumber": 310
+    },
+    {
+      "name": "Strand",
+      "pageNumber": 316
+    },
+    {
+      "name": "Gjerde",
+      "pageNumber": 321
+    },
+    {
+      "name": "Sunde",
+      "pageNumber": 326
+    },
+    {
+      "name": "Floten",
+      "pageNumber": 342
+    },
+    {
+      "name": "Mindresunde",
+      "pageNumber": 345
+    },
+    {
+      "name": "Beinnes",
+      "pageNumber": 354
+    },
+    {
+      "name": "Lauki",
+      "pageNumber": 363
+    },
+    {
+      "name": "Bruvoll",
+      "pageNumber": 375
+    },
+    {
+      "name": "Indre Skarstein",
+      "pageNumber": 380
+    },
+    {
+      "name": "Ytre Skarstein",
+      "pageNumber": 404
+    },
+    {
+      "name": "Gildestad",
+      "pageNumber": 416
+    },
+    {
+      "name": "Heggestad",
+      "pageNumber": 421
+    },
+    {
+      "name": "Vangberg",
+      "pageNumber": 426
+    },
+    {
+      "name": "Agjeld",
+      "pageNumber": 439
+    },
+    {
+      "name": "Kvame",
+      "pageNumber": 518
+    },
+    {
+      "name": "Åberg",
+      "pageNumber": 536
+    },
+    {
+      "name": "Åbrekke",
+      "pageNumber": 540
+    },
+    {
+      "name": "Briksdalen",
+      "pageNumber": 547
+    },
+    {
+      "name": "Melkevoll",
+      "pageNumber": 551
+    },
+    {
+      "name": "Myklebust",
+      "pageNumber": 555
+    },
+    {
+      "name": "Høgalmane",
+      "pageNumber": 566
+    },
+    {
+      "name": "Mykløy",
+      "pageNumber": 577
+    },
+    {
+      "name": "Rustøyane",
+      "pageNumber": 582
+    },
+    {
+      "name": "Indre Yri",
+      "pageNumber": 593
+    },
+    {
+      "name": "Bakyri",
+      "pageNumber": 599
+    },
+    {
+      "name": "Gytri",
+      "pageNumber": 609
+    }
+  ]
 }

@@ -4,30 +4,119 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2020070748607",
   "area": "Vikedal",
   "author": "Kari Guttormsen Hempel, Arne Langhelle og Nils Olav Østrem",
-  "about": "Dekker gårdsnummer 43 og 65-68 ved Vikedalsosen, og 69 Hogganvik. Gårdene er hentet fra innholdslisten i bind 2, og sidetallene mangler foreløpig.",
+  "about": "Dekker gårdsnummer 43 og 65-68 ved Vikedalsosen, og 69 Hogganvik. Husmannsplassene ved Vikedalsosen er hentet fra en liste foran i boken uten sidetall, og lenker til starten av kapittelet om gården. Bind 2 fortsetter sidetallene.",
   "yearReleased": 2019,
+  "coverageFrom": 1600,
+  "coverageTo": 2019,
+  "coverageNote": "omtrentlig",
   "restricted": true,
+  "indexPage": 5,
+  "pageOffset": 3,
   "farms": [
     {
-      "name": "Oppsal"
+      "name": "Oppsal",
+      "pageNumber": 51,
+      "parts": [
+        {
+          "label": "Haugen (Kråkhaug)",
+          "pageNumber": 51
+        }
+      ]
     },
     {
-      "name": "Øvra Hallingstad"
+      "name": "Øvra Hallingstad",
+      "pageNumber": 201
     },
     {
       "name": "Nedra Hallingstad",
       "otherNames": [
         "Prestegarden"
+      ],
+      "pageNumber": 234,
+      "parts": [
+        {
+          "label": "Kalhagen",
+          "pageNumber": 234
+        },
+        {
+          "label": "Osen",
+          "pageNumber": 234
+        },
+        {
+          "label": "Risfjordingen (Urebøen)",
+          "pageNumber": 234
+        },
+        {
+          "label": "Holmen",
+          "pageNumber": 234
+        }
       ]
     },
     {
-      "name": "Sønnanå"
+      "name": "Sønnanå",
+      "pageNumber": 415,
+      "parts": [
+        {
+          "label": "Bruerbakken",
+          "pageNumber": 415
+        }
+      ]
     },
     {
-      "name": "Holte"
+      "name": "Holte",
+      "pageNumber": 573,
+      "parts": [
+        {
+          "label": "Nytorvet",
+          "pageNumber": 573
+        },
+        {
+          "label": "Auren",
+          "pageNumber": 573
+        },
+        {
+          "label": "Sandbulengden",
+          "pageNumber": 573
+        }
+      ]
     },
     {
-      "name": "Hogganvik"
+      "name": "Hogganvik",
+      "pageNumber": 640,
+      "parts": [
+        {
+          "label": "Hesthagen (Øykhagen)",
+          "pageNumber": 641
+        },
+        {
+          "label": "Nygård",
+          "pageNumber": 641
+        },
+        {
+          "label": "Hedlå",
+          "pageNumber": 641
+        },
+        {
+          "label": "Holmen",
+          "pageNumber": 641
+        },
+        {
+          "label": "Gjerde",
+          "pageNumber": 641
+        },
+        {
+          "label": "Eikjeberg",
+          "pageNumber": 641
+        },
+        {
+          "label": "Flåten",
+          "pageNumber": 642
+        },
+        {
+          "label": "Lishaug",
+          "pageNumber": 642
+        }
+      ]
     }
   ]
 }

@@ -148,7 +148,8 @@
       "Sætre",
       "Setre",
       "Seter",
-      "Sætra"
+      "Sætra",
+      "Sætren"
     ],
     [
       "Landrøien",
@@ -1876,7 +1877,8 @@
     [
       "Løken",
       "Løkjo",
-      "Løkja"
+      "Løkja",
+      "Lauki"
     ],
     [
       "Egdetveit",
@@ -2127,7 +2129,8 @@
     ],
     [
       "Brigsdal",
-      "Briksdal"
+      "Briksdal",
+      "Briksdalen"
     ],
     [
       "Hatleim",
@@ -2842,7 +2845,8 @@
     ],
     [
       "Mælheim",
-      "Melheim"
+      "Melheim",
+      "Melein"
     ],
     [
       "Brekka",
@@ -3721,6 +3725,38 @@
     [
       "Gulteig",
       "Gullteigane"
+    ],
+    [
+      "Auflem",
+      "Avlein"
+    ],
+    [
+      "Fænn",
+      "Fen"
+    ],
+    [
+      "Åbrekk",
+      "Åbrekke"
+    ],
+    [
+      "Høgalmen",
+      "Høgalmane"
+    ],
+    [
+      "Mykløen",
+      "Mykløy"
+    ],
+    [
+      "Rustøen",
+      "Rustøyane"
+    ],
+    [
+      "Flåten",
+      "Floten"
+    ],
+    [
+      "Vanberg",
+      "Vangberg"
     ]
   ]
 }

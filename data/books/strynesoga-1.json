@@ -4,18 +4,178 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2023011048035",
   "area": "Innvik",
   "author": "Gaute Losnegård",
-  "about": "Foreløpig er bare tre av gårdene i tittelen registrert her, fordi boken krever tilgang hos nb.no.",
+  "about": "Hver bygd har først en bygdesoge og så slektene fra ca. 1850, ordnet etter gård og bruk. Randabygda og Hopland står fra s. 9, Blakset og Fjelli fra s. 157 og Markane og Faleide fra s. 419. Lenkene går til slektene. For eldre tid viser boken til Aaland, og Innvik og Stryn er med her i utgavene fra 1973 og 1974.",
   "yearReleased": 2022,
+  "coverageFrom": 1850,
+  "coverageTo": 2022,
+  "coverageNote": "omtrentlig",
   "restricted": true,
+  "indexPage": 4,
+  "pageOffset": 3,
   "farms": [
     {
-      "name": "Hopland"
+      "name": "Hopland",
+      "pageNumber": 67
     },
     {
-      "name": "Blakset"
+      "name": "Åland",
+      "pageNumber": 101
     },
     {
-      "name": "Faleide"
+      "name": "Rand",
+      "pageNumber": 115
+    },
+    {
+      "name": "Skrede",
+      "pageNumber": 134
+    },
+    {
+      "name": "Hammar",
+      "pageNumber": 142
+    },
+    {
+      "name": "Tvinnereim",
+      "pageNumber": 145
+    },
+    {
+      "name": "Nos",
+      "pageNumber": 245
+    },
+    {
+      "name": "Gald",
+      "pageNumber": 247
+    },
+    {
+      "name": "Fjellkårstad",
+      "pageNumber": 253
+    },
+    {
+      "name": "Lida",
+      "pageNumber": 267
+    },
+    {
+      "name": "Sølvberg",
+      "pageNumber": 272
+    },
+    {
+      "name": "Bergset",
+      "pageNumber": 294
+    },
+    {
+      "name": "Ulvedal",
+      "pageNumber": 321
+    },
+    {
+      "name": "Roset",
+      "pageNumber": 338
+    },
+    {
+      "name": "Øyestad",
+      "pageNumber": 359
+    },
+    {
+      "name": "Blakset",
+      "pageNumber": 366
+    },
+    {
+      "name": "Hatleim",
+      "pageNumber": 383
+    },
+    {
+      "name": "Nygård",
+      "pageNumber": 388
+    },
+    {
+      "name": "Steinsåker",
+      "pageNumber": 392
+    },
+    {
+      "name": "Teigen",
+      "pageNumber": 407
+    },
+    {
+      "name": "Dokset",
+      "pageNumber": 411
+    },
+    {
+      "name": "Øvre Robjørgane",
+      "pageNumber": 477
+    },
+    {
+      "name": "Nedre Robjørgane",
+      "pageNumber": 485
+    },
+    {
+      "name": "Haugen",
+      "pageNumber": 491
+    },
+    {
+      "name": "Sætra",
+      "pageNumber": 493
+    },
+    {
+      "name": "Nybø",
+      "pageNumber": 500
+    },
+    {
+      "name": "Flore",
+      "pageNumber": 503
+    },
+    {
+      "name": "Sindre",
+      "pageNumber": 509
+    },
+    {
+      "name": "Indre Haugen",
+      "pageNumber": 513
+    },
+    {
+      "name": "Maurhaugen",
+      "pageNumber": 516
+    },
+    {
+      "name": "Langeset",
+      "pageNumber": 521
+    },
+    {
+      "name": "Faleide",
+      "pageNumber": 529
+    },
+    {
+      "name": "Svarstad",
+      "pageNumber": 550
+    },
+    {
+      "name": "Svingeset",
+      "pageNumber": 566
+    },
+    {
+      "name": "Djupvoll",
+      "pageNumber": 571
+    },
+    {
+      "name": "Fen",
+      "pageNumber": 574
+    },
+    {
+      "name": "Dale",
+      "pageNumber": 580
+    },
+    {
+      "name": "Hatledal",
+      "pageNumber": 585
+    },
+    {
+      "name": "Maurset Innigard",
+      "pageNumber": 595
+    },
+    {
+      "name": "Maurset Utigard",
+      "pageNumber": 600
+    },
+    {
+      "name": "Øyane",
+      "pageNumber": 610
     }
   ]
 }
