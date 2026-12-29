@@ -4,15 +4,86 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018101107092",
   "area": "Radøy",
   "author": "Anders Haugland",
-  "about": "Dekker gårdsnummer 63-88. Foreløpig er bare de to gårdene i tittelen registrert her, fordi boken krever tilgang hos nb.no.",
+  "about": "Dekker gårdsnummer 63-88. Navneregister står på s. 815.",
   "yearReleased": 2012,
+  "coverageFrom": 1600,
+  "coverageTo": 2012,
+  "coverageNote": "omtrentlig",
   "restricted": true,
+  "indexPage": 5,
+  "pageOffset": 3,
   "farms": [
     {
-      "name": "Marås"
+      "name": "Marås",
+      "pageNumber": 15
     },
     {
-      "name": "Sæbø"
+      "name": "Haugstad",
+      "pageNumber": 39
+    },
+    {
+      "name": "Frotaule",
+      "pageNumber": 61
+    },
+    {
+      "name": "Brattaule",
+      "pageNumber": 89
+    },
+    {
+      "name": "Namtveit",
+      "pageNumber": 125
+    },
+    {
+      "name": "Askeland",
+      "pageNumber": 157
+    },
+    {
+      "name": "Vågstaule",
+      "pageNumber": 207
+    },
+    {
+      "name": "Lunde",
+      "pageNumber": 241
+    },
+    {
+      "name": "Taule",
+      "pageNumber": 265
+    },
+    {
+      "name": "Dale",
+      "pageNumber": 315
+    },
+    {
+      "name": "Tolleshaug",
+      "pageNumber": 337
+    },
+    {
+      "name": "Olsvoll",
+      "pageNumber": 369
+    },
+    {
+      "name": "Solheim",
+      "pageNumber": 421
+    },
+    {
+      "name": "Tjore",
+      "pageNumber": 473
+    },
+    {
+      "name": "Storheim",
+      "pageNumber": 533
+    },
+    {
+      "name": "Haukeland",
+      "pageNumber": 589
+    },
+    {
+      "name": "Vetås",
+      "pageNumber": 643
+    },
+    {
+      "name": "Sæbø",
+      "pageNumber": 723
     }
   ]
 }

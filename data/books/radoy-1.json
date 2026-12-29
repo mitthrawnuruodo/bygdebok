@@ -4,15 +4,78 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2014071106022",
   "area": "Radøy",
   "author": "Anders Haugland",
-  "about": "Dekker gårdsnummer 14-26. Foreløpig er bare de to gårdene i tittelen registrert her, fordi boken krever tilgang hos nb.no.",
+  "about": "Dekker gårdsnummer 14-26. Lenkene går til delen om folket på hver gård. Historien om selve gården står på sidene rett foran. Navneregister står på s. 765.",
   "yearReleased": 2006,
+  "coverageFrom": 1600,
+  "coverageTo": 2006,
+  "coverageNote": "omtrentlig",
   "restricted": true,
+  "indexPage": 5,
+  "pageOffset": 3,
   "farms": [
     {
-      "name": "Soltveit"
+      "name": "Soltveit",
+      "pageNumber": 29
     },
     {
-      "name": "Listveiten"
+      "name": "Nordanger",
+      "pageNumber": 123
+    },
+    {
+      "name": "Mjøs",
+      "pageNumber": 182
+    },
+    {
+      "name": "Rossneset",
+      "pageNumber": 242
+    },
+    {
+      "name": "Villanger",
+      "pageNumber": 271
+    },
+    {
+      "name": "Risnes",
+      "pageNumber": 330
+    },
+    {
+      "name": "Sylta",
+      "pageNumber": 369,
+      "parts": [
+        {
+          "label": "Utsylta",
+          "pageNumber": 369
+        },
+        {
+          "label": "Innsylta",
+          "pageNumber": 403
+        }
+      ]
+    },
+    {
+      "name": "Rikstad",
+      "pageNumber": 451
+    },
+    {
+      "name": "Marøy",
+      "pageNumber": 505
+    },
+    {
+      "name": "Bø",
+      "pageNumber": 588
+    },
+    {
+      "name": "Haugland",
+      "pageNumber": 674
+    },
+    {
+      "name": "Listveiten",
+      "otherNames": [
+        "Lilletveit",
+        "Lilletveiten",
+        "Lilletvedten",
+        "Tveit"
+      ],
+      "pageNumber": 743
     }
   ]
 }

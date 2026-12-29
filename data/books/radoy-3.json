@@ -4,15 +4,85 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018030648538",
   "area": "Radøy",
   "author": "Anders Haugland",
-  "about": "Dekker gårdsnummer 42-62. Foreløpig er bare de to gårdene i tittelen registrert her, fordi boken krever tilgang hos nb.no.",
+  "about": "Dekker gårdsnummer 42-62. Navneregister står på s. 833.",
   "yearReleased": 2010,
+  "coverageFrom": 1600,
+  "coverageTo": 2010,
+  "coverageNote": "omtrentlig",
   "restricted": true,
+  "indexPage": 5,
+  "pageOffset": 3,
   "farms": [
     {
-      "name": "Flone"
+      "name": "Flone",
+      "otherNames": [
+        "Floen"
+      ],
+      "pageNumber": 15
     },
     {
-      "name": "Kolås"
+      "name": "Toska",
+      "pageNumber": 43
+    },
+    {
+      "name": "Mangersneset",
+      "pageNumber": 121
+    },
+    {
+      "name": "Manger",
+      "pageNumber": 167
+    },
+    {
+      "name": "Solend",
+      "pageNumber": 341
+    },
+    {
+      "name": "Nøttveit",
+      "pageNumber": 393
+    },
+    {
+      "name": "Morken",
+      "pageNumber": 447
+    },
+    {
+      "name": "Kolstad",
+      "pageNumber": 507
+    },
+    {
+      "name": "Boga",
+      "pageNumber": 555
+    },
+    {
+      "name": "Ulvatn",
+      "pageNumber": 597
+    },
+    {
+      "name": "Kartveit",
+      "pageNumber": 633
+    },
+    {
+      "name": "Li",
+      "pageNumber": 675
+    },
+    {
+      "name": "Lervik",
+      "pageNumber": 705
+    },
+    {
+      "name": "Kjeset",
+      "pageNumber": 721
+    },
+    {
+      "name": "Halland",
+      "pageNumber": 743
+    },
+    {
+      "name": "Sævdal",
+      "pageNumber": 781
+    },
+    {
+      "name": "Kolås",
+      "pageNumber": 809
     }
   ]
 }

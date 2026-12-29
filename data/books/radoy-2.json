@@ -4,15 +4,58 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2014092438003",
   "area": "Radøy",
   "author": "Anders Haugland",
-  "about": "Dekker gårdsnummer 27-41. Foreløpig er bare de to gårdene i tittelen registrert her, fordi boken krever tilgang hos nb.no.",
+  "about": "Dekker gårdsnummer 27-41. Navneregister står på s. 708.",
   "yearReleased": 2008,
+  "coverageFrom": 1600,
+  "coverageTo": 2008,
+  "coverageNote": "omtrentlig",
   "restricted": true,
+  "indexPage": 5,
+  "pageOffset": 3,
   "farms": [
     {
-      "name": "Kvalheim"
+      "name": "Kvalheim",
+      "pageNumber": 14
     },
     {
-      "name": "Børkjeland"
+      "name": "Vågenes",
+      "pageNumber": 118
+    },
+    {
+      "name": "Håland",
+      "pageNumber": 212
+    },
+    {
+      "name": "Hella",
+      "pageNumber": 242
+    },
+    {
+      "name": "Grindheim",
+      "pageNumber": 374
+    },
+    {
+      "name": "Myking",
+      "pageNumber": 426
+    },
+    {
+      "name": "Sætre",
+      "pageNumber": 460
+    },
+    {
+      "name": "Dalland",
+      "pageNumber": 494
+    },
+    {
+      "name": "Helland",
+      "pageNumber": 536
+    },
+    {
+      "name": "Tveiten",
+      "pageNumber": 604
+    },
+    {
+      "name": "Børkjeland",
+      "pageNumber": 650
     }
   ]
 }

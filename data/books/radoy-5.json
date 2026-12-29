@@ -4,15 +4,78 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2020112407627",
   "area": "Radøy",
   "author": "Anders Haugland",
-  "about": "Dekker gårdsnummer 89-103. Foreløpig er bare de to gårdene i tittelen registrert her, fordi boken krever tilgang hos nb.no.",
+  "about": "Dekker gårdsnummer 89-103. Har felles register for alle fem bind: gårder og emner fra s. 502, og navn fra s. 510. Tillegg og rettelser står på s. 498.",
   "yearReleased": 2014,
+  "coverageFrom": 1600,
+  "coverageTo": 2014,
+  "coverageNote": "omtrentlig",
   "restricted": true,
+  "indexPage": 5,
+  "pageOffset": 3,
   "farms": [
     {
-      "name": "Kvamme"
+      "name": "Kvamme",
+      "pageNumber": 15
     },
     {
-      "name": "Rådmannsøy"
+      "name": "Hole",
+      "pageNumber": 49
+    },
+    {
+      "name": "Kviste",
+      "pageNumber": 79
+    },
+    {
+      "name": "Fesøy",
+      "pageNumber": 111
+    },
+    {
+      "name": "Straume",
+      "pageNumber": 117
+    },
+    {
+      "name": "Bognøy",
+      "pageNumber": 169
+    },
+    {
+      "name": "Sletta",
+      "pageNumber": 183
+    },
+    {
+      "name": "Nesbø",
+      "pageNumber": 183
+    },
+    {
+      "name": "Pletten",
+      "pageNumber": 211
+    },
+    {
+      "name": "Instebø",
+      "pageNumber": 235
+    },
+    {
+      "name": "Mellingen",
+      "pageNumber": 275
+    },
+    {
+      "name": "Ystebø",
+      "pageNumber": 341
+    },
+    {
+      "name": "Gjerde",
+      "pageNumber": 415
+    },
+    {
+      "name": "Skjelvik",
+      "pageNumber": 451
+    },
+    {
+      "name": "Vallersneset",
+      "pageNumber": 461
+    },
+    {
+      "name": "Rådmannsøy",
+      "pageNumber": 475
     }
   ]
 }
