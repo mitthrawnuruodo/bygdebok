@@ -4,74 +4,280 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018030748154",
   "area": "Jelsa",
   "author": "Ernst Berge Drange",
-  "about": "Dekker gårdsnummer 11-16 i Jelsa, 38-42 i Vikedal og 100-104 og 107-109 i Imsland. Boken krever tilgang hos nb.no, så sidetallene mangler, og gårdene er hentet fra tittelen, Jelsa-boka fra 1967 og en liste i bind 1.",
+  "about": "Dekker gårdsnummer 11-16 i Jelsa, 38-42 i Vikedal og 100-104 og 107-109 i Imsland. Lenkene går til delen om folket på hver gård. Historien om selve gården står foran, og har egen lenke under gården. Sidetallene fortsetter fra bind 2. Navneregister for alle tre bindene står på s. 2039, rettelser og tillegg til Erfjord 1-2 og Jelsa 1-2 på s. 2083, og en liste over alle gårdene i de tre Jelsa-bøkene på s. 2094.",
   "yearReleased": 2014,
+  "coverageFrom": 1600,
+  "coverageTo": 2014,
+  "coverageNote": "omtrentlig",
   "restricted": true,
+  "indexPage": 1355,
+  "pageOffset": -1347,
   "farms": [
     {
-      "name": "Foldøy",
+      "name": "Østhus",
       "otherNames": [
-        "Folløynå"
+        "Østhusbygdå",
+        "Bjørklund"
+      ],
+      "about": "i Bygda",
+      "pageNumber": 1409,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 1359
+        },
+        {
+          "label": "Bjødland",
+          "pageNumber": 1409
+        },
+        {
+          "label": "Husmenn",
+          "pageNumber": 1416
+        }
       ]
-    },
-    {
-      "name": "Askvik"
-    },
-    {
-      "name": "Hebnes"
-    },
-    {
-      "name": "Tveita"
     },
     {
       "name": "Mehus",
-      "about": "i Bygda"
-    },
-    {
-      "name": "Østhus",
-      "about": "i Bygda"
-    },
-    {
-      "name": "Dysja"
-    },
-    {
-      "name": "Hedland",
       "otherNames": [
-        "Helland"
+        "Mehusbygdå"
+      ],
+      "about": "i Bygda",
+      "pageNumber": 1429,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 1359
+        }
       ]
     },
     {
-      "name": "Kråkenes"
+      "name": "Tveita",
+      "pageNumber": 1467,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 1437
+        },
+        {
+          "label": "Husmenn",
+          "pageNumber": 1481
+        }
+      ]
     },
     {
-      "name": "Vormestrand"
+      "name": "Foldøy",
+      "otherNames": [
+        "Folløynå",
+        "Folløy"
+      ],
+      "pageNumber": 1548,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 1490
+        },
+        {
+          "label": "Husmenn",
+          "pageNumber": 1553
+        }
+      ]
     },
     {
-      "name": "Østabø"
+      "name": "Hebnes",
+      "otherNames": [
+        "Hibnes"
+      ],
+      "pageNumber": 1666,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 1585
+        },
+        {
+          "label": "Husmenn",
+          "pageNumber": 1692
+        }
+      ]
     },
     {
-      "name": "Anvikjå"
+      "name": "Askvik",
+      "otherNames": [
+        "Askvikjå"
+      ],
+      "pageNumber": 1740,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 1714
+        },
+        {
+          "label": "Husmenn",
+          "pageNumber": 1749
+        }
+      ]
     },
     {
-      "name": "Ersdalen"
+      "name": "Østabø",
+      "otherNames": [
+        "Østebø"
+      ],
+      "pageNumber": 1774,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 1754
+        },
+        {
+          "label": "Husmenn",
+          "pageNumber": 1780
+        }
+      ]
     },
     {
-      "name": "Drengsti"
+      "name": "Døsja",
+      "pageNumber": 1800,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 1783
+        }
+      ]
     },
     {
-      "name": "Finnvik"
+      "name": "Vormestrand",
+      "pageNumber": 1838,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 1805
+        },
+        {
+          "label": "Husmenn",
+          "pageNumber": 1846
+        }
+      ]
     },
     {
-      "name": "Rossei"
+      "name": "Helland",
+      "otherNames": [
+        "Hedland"
+      ],
+      "pageNumber": 1870,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 1850
+        },
+        {
+          "label": "Husmenn",
+          "pageNumber": 1873
+        }
+      ]
     },
     {
-      "name": "Indre Rødne"
+      "name": "Kråkenes",
+      "pageNumber": 1877,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 1850
+        }
+      ]
     },
     {
-      "name": "Ytre Rødne"
+      "name": "Ytra-Rødne",
+      "otherNames": [
+        "Ytre Rødne"
+      ],
+      "pageNumber": 1896,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 1878
+        }
+      ]
     },
     {
-      "name": "Torsteinbu"
+      "name": "Indra-Rødne",
+      "otherNames": [
+        "Indre Rødne"
+      ],
+      "pageNumber": 1901,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 1878
+        }
+      ]
+    },
+    {
+      "name": "Rosseid",
+      "pageNumber": 1916,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 1904
+        }
+      ]
+    },
+    {
+      "name": "Finnvik",
+      "pageNumber": 1948,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 1920
+        }
+      ]
+    },
+    {
+      "name": "Tosteinbu",
+      "otherNames": [
+        "Torsteinbø"
+      ],
+      "pageNumber": 1974,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 1956
+        }
+      ]
+    },
+    {
+      "name": "Ersdalen",
+      "pageNumber": 1997,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 1984
+        }
+      ]
+    },
+    {
+      "name": "Anvik",
+      "otherNames": [
+        "Anvikjå"
+      ],
+      "pageNumber": 2015,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 2000
+        }
+      ]
+    },
+    {
+      "name": "Drengsti",
+      "otherNames": [
+        "Drengstig"
+      ],
+      "pageNumber": 2032,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 2021
+        }
+      ]
     }
   ]
 }
