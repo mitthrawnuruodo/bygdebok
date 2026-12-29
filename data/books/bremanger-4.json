@@ -4,8 +4,105 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2012070605020",
   "area": "Bremanger",
   "author": "Årstein Svihus",
-  "about": "Dekker gårdsnummer 96-117. Gårdene er ikke registrert her ennå, fordi boken krever tilgang hos nb.no.",
+  "about": "Dekker gårdsnummer 96-117. De tre Isane-gårdene har felles kapittel. En liste over gårdene i alle fire bindene står på s. 7.",
   "yearReleased": 2006,
+  "coverageFrom": 1600,
+  "coverageTo": 2006,
+  "coverageNote": "omtrentlig",
   "restricted": true,
-  "farms": []
+  "indexPage": 6,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Endal",
+      "pageNumber": 21
+    },
+    {
+      "name": "Askeland",
+      "pageNumber": 55
+    },
+    {
+      "name": "Daviknes",
+      "pageNumber": 79
+    },
+    {
+      "name": "Ekornbakke",
+      "pageNumber": 107
+    },
+    {
+      "name": "Hausle",
+      "pageNumber": 121
+    },
+    {
+      "name": "Lida",
+      "pageNumber": 137
+    },
+    {
+      "name": "Åsane",
+      "pageNumber": 149
+    },
+    {
+      "name": "Hamre",
+      "pageNumber": 159
+    },
+    {
+      "name": "Ytredavik",
+      "pageNumber": 177
+    },
+    {
+      "name": "Prestegarden",
+      "pageNumber": 211
+    },
+    {
+      "name": "Indredavik",
+      "pageNumber": 237
+    },
+    {
+      "name": "Dombestein",
+      "pageNumber": 277
+    },
+    {
+      "name": "Ytre Isane",
+      "pageNumber": 307
+    },
+    {
+      "name": "Midtre Isane",
+      "pageNumber": 307
+    },
+    {
+      "name": "Indre Isane",
+      "pageNumber": 307
+    },
+    {
+      "name": "Isehaug",
+      "otherNames": [
+        "Haugen"
+      ],
+      "pageNumber": 345
+    },
+    {
+      "name": "Englestad",
+      "pageNumber": 353
+    },
+    {
+      "name": "Askevik",
+      "pageNumber": 361
+    },
+    {
+      "name": "Vik",
+      "pageNumber": 369
+    },
+    {
+      "name": "Myklebust",
+      "pageNumber": 395
+    },
+    {
+      "name": "Sigdestad",
+      "pageNumber": 447
+    },
+    {
+      "name": "Førde",
+      "pageNumber": 467
+    }
+  ]
 }

@@ -4,8 +4,139 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2013062406021",
   "area": "Bremanger",
   "author": "Årstein Svihus",
-  "about": "Dekker gårdsnummer 25-54. Gårdene er ikke registrert her ennå, fordi boken krever tilgang hos nb.no.",
+  "about": "Dekker gårdsnummer 25-54. De tre gårdene i Botnane har felles kapittel fra s. 661, og lenkene til hver av dem går til folket på gården. En liste over gårdene i alle fire bindene står på s. 7.",
   "yearReleased": 2006,
+  "coverageFrom": 1600,
+  "coverageTo": 2006,
+  "coverageNote": "omtrentlig",
   "restricted": true,
-  "farms": []
+  "indexPage": 6,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Eikeset",
+      "pageNumber": 21
+    },
+    {
+      "name": "Ryland",
+      "pageNumber": 47
+    },
+    {
+      "name": "Myra",
+      "pageNumber": 79
+    },
+    {
+      "name": "Nødset",
+      "pageNumber": 99
+    },
+    {
+      "name": "Bakke",
+      "pageNumber": 121
+    },
+    {
+      "name": "Bremnes",
+      "pageNumber": 139
+    },
+    {
+      "name": "Kjerpeset",
+      "pageNumber": 157
+    },
+    {
+      "name": "Smørhamn",
+      "pageNumber": 179
+    },
+    {
+      "name": "Vågane",
+      "pageNumber": 199
+    },
+    {
+      "name": "Rylandsholmen",
+      "pageNumber": 213
+    },
+    {
+      "name": "Nesbø",
+      "pageNumber": 225
+    },
+    {
+      "name": "Dyrstad",
+      "pageNumber": 255
+    },
+    {
+      "name": "Sande",
+      "pageNumber": 279
+    },
+    {
+      "name": "Rise",
+      "pageNumber": 311
+    },
+    {
+      "name": "Eikeland",
+      "pageNumber": 385
+    },
+    {
+      "name": "Birkeli",
+      "pageNumber": 409
+    },
+    {
+      "name": "Kjelkenes",
+      "pageNumber": 419
+    },
+    {
+      "name": "Sandvik",
+      "pageNumber": 443
+    },
+    {
+      "name": "Ytrehus",
+      "pageNumber": 459
+    },
+    {
+      "name": "Indrehus",
+      "pageNumber": 493
+    },
+    {
+      "name": "Myklebust",
+      "pageNumber": 525
+    },
+    {
+      "name": "Vindspollen",
+      "pageNumber": 555
+    },
+    {
+      "name": "Muleli",
+      "pageNumber": 575
+    },
+    {
+      "name": "Mulehamn",
+      "pageNumber": 595
+    },
+    {
+      "name": "Sørgulen",
+      "pageNumber": 609
+    },
+    {
+      "name": "Almenning",
+      "pageNumber": 635
+    },
+    {
+      "name": "Gulestø",
+      "pageNumber": 649
+    },
+    {
+      "name": "Botnane",
+      "about": "felles kapittel for Nordbotten, Øvrebotten og Sørbotten",
+      "pageNumber": 661
+    },
+    {
+      "name": "Nordbotten",
+      "pageNumber": 678
+    },
+    {
+      "name": "Øvrebotten",
+      "pageNumber": 700
+    },
+    {
+      "name": "Sørbotten",
+      "pageNumber": 708
+    }
+  ]
 }

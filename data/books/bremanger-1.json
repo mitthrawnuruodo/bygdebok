@@ -4,8 +4,119 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2013062406020",
   "area": "Bremanger",
   "author": "Årstein Svihus",
-  "about": "Dekker gårdsnummer 1-24. Gårdene er ikke registrert her ennå, fordi boken krever tilgang hos nb.no.",
+  "about": "Dekker gårdsnummer 1-24. Frøyen-gårdene og Frøynes har felles kapittel, og det har også Vetvik og Solheim, og de to Grotle-gårdene. En liste over gårdene i alle fire bindene står på s. 7.",
   "yearReleased": 2006,
+  "coverageFrom": 1600,
+  "coverageTo": 2006,
+  "coverageNote": "omtrentlig",
   "restricted": true,
-  "farms": []
+  "indexPage": 6,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Liset",
+      "pageNumber": 26
+    },
+    {
+      "name": "Steinset",
+      "pageNumber": 63
+    },
+    {
+      "name": "Ytre Frøyen",
+      "pageNumber": 73
+    },
+    {
+      "name": "Nedre Frøyen",
+      "pageNumber": 73
+    },
+    {
+      "name": "Øvre Frøyen",
+      "pageNumber": 73
+    },
+    {
+      "name": "Frøynes",
+      "pageNumber": 73
+    },
+    {
+      "name": "Ånnevik",
+      "pageNumber": 195
+    },
+    {
+      "name": "Nesje",
+      "pageNumber": 211
+    },
+    {
+      "name": "Vetvik",
+      "pageNumber": 227
+    },
+    {
+      "name": "Solheim",
+      "pageNumber": 227
+    },
+    {
+      "name": "Ytre Grotle",
+      "pageNumber": 251
+    },
+    {
+      "name": "Indre Grotle",
+      "pageNumber": 251
+    },
+    {
+      "name": "Igland",
+      "pageNumber": 327
+    },
+    {
+      "name": "Torvanger",
+      "pageNumber": 363
+    },
+    {
+      "name": "Holmen",
+      "pageNumber": 399,
+      "parts": [
+        {
+          "label": "Grolsberget",
+          "pageNumber": 399
+        }
+      ]
+    },
+    {
+      "name": "Hauge",
+      "pageNumber": 411
+    },
+    {
+      "name": "Svarstad",
+      "pageNumber": 475
+    },
+    {
+      "name": "Varpe",
+      "pageNumber": 501
+    },
+    {
+      "name": "Klungreset",
+      "pageNumber": 527
+    },
+    {
+      "name": "Dalsbotten",
+      "pageNumber": 545
+    },
+    {
+      "name": "Senneset",
+      "pageNumber": 557
+    },
+    {
+      "name": "Førde",
+      "pageNumber": 579
+    },
+    {
+      "name": "Fossane",
+      "pageNumber": 619
+    },
+    {
+      "name": "Løviknes",
+      "otherNames": [
+        "Løvik"
+      ],
+      "pageNumber": 631
+    }
+  ]
 }

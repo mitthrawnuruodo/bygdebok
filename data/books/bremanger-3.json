@@ -4,8 +4,184 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2013062406022",
   "area": "Bremanger",
   "author": "Årstein Svihus",
-  "about": "Dekker gårdsnummer 56-95. Gårdene er ikke registrert her ennå, fordi boken krever tilgang hos nb.no.",
+  "about": "Dekker gårdsnummer 56-95. Vingen og Vingelva har felles kapittel, og det har også Hesjevågbakke og Hesjevåg. En liste over gårdene i alle fire bindene står på s. 7.",
   "yearReleased": 2006,
+  "coverageFrom": 1600,
+  "coverageTo": 2006,
+  "coverageNote": "omtrentlig",
   "restricted": true,
-  "farms": []
+  "indexPage": 6,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Bjørnøy",
+      "pageNumber": 21
+    },
+    {
+      "name": "Oldeide",
+      "pageNumber": 29
+    },
+    {
+      "name": "Svoren",
+      "pageNumber": 51
+    },
+    {
+      "name": "Lågeide",
+      "pageNumber": 61
+    },
+    {
+      "name": "Klubben",
+      "pageNumber": 71
+    },
+    {
+      "name": "Hunskår",
+      "pageNumber": 89
+    },
+    {
+      "name": "Skorpen",
+      "pageNumber": 107
+    },
+    {
+      "name": "Syrhellar",
+      "pageNumber": 117
+    },
+    {
+      "name": "Hamnen",
+      "pageNumber": 125
+    },
+    {
+      "name": "Nygård",
+      "pageNumber": 139
+    },
+    {
+      "name": "Gloføk",
+      "pageNumber": 155
+    },
+    {
+      "name": "Haukedal",
+      "pageNumber": 167
+    },
+    {
+      "name": "Hestevik",
+      "pageNumber": 179
+    },
+    {
+      "name": "Liset",
+      "pageNumber": 197,
+      "parts": [
+        {
+          "label": "Murvik",
+          "pageNumber": 197
+        }
+      ]
+    },
+    {
+      "name": "Indre Hauge",
+      "pageNumber": 215
+    },
+    {
+      "name": "Ødegård",
+      "pageNumber": 229
+    },
+    {
+      "name": "Berle",
+      "pageNumber": 241
+    },
+    {
+      "name": "Lillehauge",
+      "pageNumber": 267
+    },
+    {
+      "name": "Ytrehauge",
+      "pageNumber": 279
+    },
+    {
+      "name": "Skarstein",
+      "pageNumber": 305
+    },
+    {
+      "name": "Hennøy",
+      "pageNumber": 327
+    },
+    {
+      "name": "Vingelva",
+      "pageNumber": 353
+    },
+    {
+      "name": "Vingen",
+      "pageNumber": 353
+    },
+    {
+      "name": "Marøy",
+      "pageNumber": 371
+    },
+    {
+      "name": "Bortneskår",
+      "pageNumber": 375
+    },
+    {
+      "name": "Bortne",
+      "pageNumber": 389
+    },
+    {
+      "name": "Mjånes",
+      "pageNumber": 411
+    },
+    {
+      "name": "Lofnes",
+      "pageNumber": 419
+    },
+    {
+      "name": "Blålida",
+      "pageNumber": 441
+    },
+    {
+      "name": "Leirgulen",
+      "pageNumber": 459
+    },
+    {
+      "name": "Kolset",
+      "pageNumber": 483
+    },
+    {
+      "name": "Krakevik",
+      "pageNumber": 497
+    },
+    {
+      "name": "Olsbø",
+      "pageNumber": 503
+    },
+    {
+      "name": "Strømmen",
+      "pageNumber": 525
+    },
+    {
+      "name": "Øyna",
+      "otherNames": [
+        "Storøy",
+        "Litløy"
+      ],
+      "pageNumber": 543
+    },
+    {
+      "name": "Rugsund",
+      "pageNumber": 551
+    },
+    {
+      "name": "Hesjevågbakke",
+      "pageNumber": 571
+    },
+    {
+      "name": "Hesjevåg",
+      "pageNumber": 571
+    },
+    {
+      "name": "Elde",
+      "pageNumber": 593
+    },
+    {
+      "name": "Otteren",
+      "pageNumber": 615
+    }
+  ]
 }
