@@ -1879,7 +1879,8 @@
     [
       "Engeland",
       "Engjaland",
-      "England"
+      "England",
+      "Engjeland"
     ],
     [
       "Gjelbakken",
@@ -2734,7 +2735,8 @@
     ],
     [
       "Vedvik",
-      "Vedviki"
+      "Vedviki",
+      "Vedvika"
     ],
     [
       "Drægni",
@@ -3446,7 +3448,8 @@
     ],
     [
       "Leivdal",
-      "Lefdal"
+      "Lefdal",
+      "Leivdalen"
     ],
     [
       "Leivdalsneset",
@@ -3475,6 +3478,107 @@
     [
       "Hjellhamaren",
       "Gilleshammer"
+    ],
+    [
+      "Rindal",
+      "Rindane"
+    ],
+    [
+      "Reinene",
+      "Reinane"
+    ],
+    [
+      "Lindvik",
+      "Lindvika"
+    ],
+    [
+      "Åsebøstø",
+      "Åsstøda"
+    ],
+    [
+      "Furefjerdingane",
+      "Furefjerdingen"
+    ],
+    [
+      "Holmøyvik",
+      "Holmøyvika"
+    ],
+    [
+      "Nesbakk",
+      "Nesbakken",
+      "Nesbakke"
+    ],
+    [
+      "Nordnes",
+      "Nornes"
+    ],
+    [
+      "Åshamar",
+      "Åshammaren"
+    ],
+    [
+      "Setrebakke",
+      "Sætrebakke"
+    ],
+    [
+      "Hundeide",
+      "Hundeidet"
+    ],
+    [
+      "Hundvik",
+      "Hundvika"
+    ],
+    [
+      "Hamnnes",
+      "Hamnes"
+    ],
+    [
+      "Botn",
+      "Botnen"
+    ],
+    [
+      "Stårheimsæter",
+      "Stårheimssætra"
+    ],
+    [
+      "Turrvik",
+      "Turrvika"
+    ],
+    [
+      "Reme",
+      "Remme"
+    ],
+    [
+      "Verås",
+      "Veråsen"
+    ],
+    [
+      "Havsås",
+      "Hafsås"
+    ],
+    [
+      "Vevelset",
+      "Vollset"
+    ],
+    [
+      "Ryst",
+      "Rysta"
+    ],
+    [
+      "Grøthaug",
+      "Grøthaugen"
+    ],
+    [
+      "Smørdal",
+      "Smørdalen"
+    ],
+    [
+      "Hallsteinslid",
+      "Halsteinslida"
+    ],
+    [
+      "Seljebakke",
+      "Seljebakken"
     ]
   ]
 }

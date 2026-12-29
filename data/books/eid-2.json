@@ -4,15 +4,69 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2024012948016",
   "area": "Eid",
   "author": "Steinar Furnes",
-  "about": "Foreløpig er bare de to gårdene i tittelen registrert her, fordi boken krever tilgang hos nb.no.",
+  "about": "Dekker gårdsnummer 123-135. Lenkene går til delen om folket på hver gård. Historien om selve gården står på sidene rett foran. Rettelser til bind 1 står på s. 654, og register over eiere og festere i bind 1 og 2 på s. 657.",
   "yearReleased": 2023,
+  "coverageFrom": 1600,
+  "coverageTo": 2023,
+  "coverageNote": "omtrentlig",
   "restricted": true,
+  "indexPage": 5,
+  "pageOffset": 3,
   "farms": [
     {
-      "name": "Frislid"
+      "name": "Frislid",
+      "pageNumber": 40
     },
     {
-      "name": "Skrede"
+      "name": "Heggja",
+      "pageNumber": 95
+    },
+    {
+      "name": "Melheim",
+      "pageNumber": 182
+    },
+    {
+      "name": "Sandnes",
+      "pageNumber": 227
+    },
+    {
+      "name": "Hatlelid",
+      "pageNumber": 249
+    },
+    {
+      "name": "Grimslid",
+      "pageNumber": 282
+    },
+    {
+      "name": "Ytre Furefjerdingen",
+      "pageNumber": 297
+    },
+    {
+      "name": "Indre Furefjerdingen",
+      "pageNumber": 318
+    },
+    {
+      "name": "Navelsaker",
+      "pageNumber": 352
+    },
+    {
+      "name": "Holmøyvika",
+      "pageNumber": 415
+    },
+    {
+      "name": "Holmøy",
+      "otherNames": [
+        "Holmøyane"
+      ],
+      "pageNumber": 489
+    },
+    {
+      "name": "Rognnes",
+      "pageNumber": 553
+    },
+    {
+      "name": "Skrede",
+      "pageNumber": 589
     }
   ]
 }

@@ -4,15 +4,174 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2023022848086",
   "area": "Eid",
   "author": "Trygve Espe",
-  "about": "Foreløpig er bare de to gårdene i tittelen registrert her, fordi boken krever tilgang hos nb.no.",
+  "about": "Dekker gårdsnummer 19-40. Lenkene går til delen om folket på hver gård. Historien om selve gården står på sidene rett foran. Om vegen over Brekka står på s. 250.",
   "yearReleased": 2022,
+  "coverageFrom": 1600,
+  "coverageTo": 2022,
+  "coverageNote": "omtrentlig",
   "restricted": true,
+  "indexPage": 5,
+  "pageOffset": 3,
   "farms": [
     {
-      "name": "Løken"
+      "name": "Løken",
+      "pageNumber": 29,
+      "parts": [
+        {
+          "label": "Skrivargarden (bnr. 1)",
+          "pageNumber": 29
+        },
+        {
+          "label": "Eid verft",
+          "pageNumber": 78
+        },
+        {
+          "label": "Løkjastranda bustadfelt",
+          "pageNumber": 82
+        }
+      ]
     },
     {
-      "name": "Øvrelid"
+      "name": "Naustdal",
+      "pageNumber": 99
+    },
+    {
+      "name": "Rysta",
+      "pageNumber": 147
+    },
+    {
+      "name": "Grøthaugen",
+      "pageNumber": 165
+    },
+    {
+      "name": "Bjørhovde",
+      "pageNumber": 177
+    },
+    {
+      "name": "Hjelmeland",
+      "pageNumber": 277
+    },
+    {
+      "name": "Bakke",
+      "otherNames": [
+        "Bakkane",
+        "Hjelmelandsbakke"
+      ],
+      "about": "kalt Hjelmelandsbakke i bygdeboken fra 1953",
+      "pageNumber": 319
+    },
+    {
+      "name": "Tjørstad",
+      "otherNames": [
+        "Kjørstad"
+      ],
+      "pageNumber": 338,
+      "parts": [
+        {
+          "label": "Hjelmelandsdalen skule",
+          "pageNumber": 359
+        },
+        {
+          "label": "Solvang grendahus",
+          "pageNumber": 361
+        },
+        {
+          "label": "Harpefossområdet",
+          "pageNumber": 369
+        }
+      ]
+    },
+    {
+      "name": "Nesbakken",
+      "otherNames": [
+        "Nesbakkane"
+      ],
+      "pageNumber": 376
+    },
+    {
+      "name": "Espe",
+      "pageNumber": 397
+    },
+    {
+      "name": "Dalset",
+      "pageNumber": 416
+    },
+    {
+      "name": "Smørdalen",
+      "pageNumber": 434,
+      "parts": [
+        {
+          "label": "Harpefossen hyttegrend og skisenter",
+          "pageNumber": 457
+        }
+      ]
+    },
+    {
+      "name": "Engjeland",
+      "pageNumber": 471
+    },
+    {
+      "name": "Sevland",
+      "pageNumber": 489
+    },
+    {
+      "name": "Balsnes",
+      "pageNumber": 525
+    },
+    {
+      "name": "Halsteinslida",
+      "pageNumber": 541
+    },
+    {
+      "name": "Lidene",
+      "pageNumber": 563
+    },
+    {
+      "name": "Haugen",
+      "pageNumber": 606,
+      "parts": [
+        {
+          "label": "Vårtun",
+          "pageNumber": 621
+        },
+        {
+          "label": "Ørna",
+          "pageNumber": 626
+        }
+      ]
+    },
+    {
+      "name": "Åsen",
+      "pageNumber": 633
+    },
+    {
+      "name": "Haugland",
+      "otherNames": [
+        "Tippa"
+      ],
+      "pageNumber": 655,
+      "parts": [
+        {
+          "label": "Haugen skule",
+          "pageNumber": 698
+        },
+        {
+          "label": "Klenkarberget idrettsplass",
+          "pageNumber": 705
+        },
+        {
+          "label": "Haugen bedehus",
+          "pageNumber": 715
+        }
+      ]
+    },
+    {
+      "name": "Seljebakken",
+      "pageNumber": 730
+    },
+    {
+      "name": "Øvrelid",
+      "pageNumber": 746
     }
   ]
 }

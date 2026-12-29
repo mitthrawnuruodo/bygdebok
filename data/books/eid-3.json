@@ -4,15 +4,134 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2026020248012",
   "area": "Eid",
   "author": "Karin Walen Rindal og Anne-Lise Wik",
-  "about": "Foreløpig er bare de to gårdene i tittelen registrert her, fordi boken krever tilgang hos nb.no.",
+  "about": "Dekker gårdsnummer 1-18, 61-65 og 97-98. Lenkene går til delen om folket på hver gård. Historien om selve gården står på sidene rett foran, for Hundeidet samlet på s. 565 og for Torheim på s. 773. Sætre og Sætrebakke har felles kapittel.",
   "yearReleased": 2025,
+  "coverageFrom": 1600,
+  "coverageTo": 2025,
+  "coverageNote": "omtrentlig",
   "restricted": true,
+  "indexPage": 5,
+  "pageOffset": 3,
   "farms": [
     {
-      "name": "Skauset"
+      "name": "Skauset",
+      "otherNames": [
+        "Skaugset"
+      ],
+      "pageNumber": 18
     },
     {
-      "name": "Torheim"
+      "name": "Nes",
+      "pageNumber": 49
+    },
+    {
+      "name": "Nesbakken",
+      "pageNumber": 91
+    },
+    {
+      "name": "Nor",
+      "pageNumber": 120
+    },
+    {
+      "name": "Kviene",
+      "pageNumber": 170
+    },
+    {
+      "name": "Nornes",
+      "pageNumber": 182
+    },
+    {
+      "name": "Bjørlo",
+      "pageNumber": 206
+    },
+    {
+      "name": "Roti",
+      "pageNumber": 285
+    },
+    {
+      "name": "Rotihaugen",
+      "otherNames": [
+        "Rotihaug"
+      ],
+      "pageNumber": 362
+    },
+    {
+      "name": "Skipenes",
+      "pageNumber": 373
+    },
+    {
+      "name": "Os",
+      "pageNumber": 423
+    },
+    {
+      "name": "Åshammaren",
+      "pageNumber": 471
+    },
+    {
+      "name": "Taklo",
+      "pageNumber": 488
+    },
+    {
+      "name": "Stranda",
+      "otherNames": [
+        "Taklostrand"
+      ],
+      "about": "kalt Taklostrand i bygdeboken fra 1953",
+      "pageNumber": 531
+    },
+    {
+      "name": "Sætre",
+      "pageNumber": 545
+    },
+    {
+      "name": "Sætrebakke",
+      "pageNumber": 545
+    },
+    {
+      "name": "Indre Hundeidet",
+      "pageNumber": 576
+    },
+    {
+      "name": "Ytre Hundeidet",
+      "pageNumber": 611
+    },
+    {
+      "name": "Hundvika",
+      "pageNumber": 649
+    },
+    {
+      "name": "Haugstad",
+      "pageNumber": 693
+    },
+    {
+      "name": "Sørland",
+      "pageNumber": 707
+    },
+    {
+      "name": "Skareide",
+      "pageNumber": 738
+    },
+    {
+      "name": "Vollset",
+      "pageNumber": 753
+    },
+    {
+      "name": "Hamnes",
+      "pageNumber": 763,
+      "parts": [
+        {
+          "label": "Teigen (Kyrkjeteigen)",
+          "pageNumber": 772
+        }
+      ]
+    },
+    {
+      "name": "Ytre Torheim",
+      "pageNumber": 780
+    },
+    {
+      "name": "Indre Torheim",
+      "pageNumber": 810
     }
   ]
 }

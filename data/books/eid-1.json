@@ -4,15 +4,282 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2024041248048",
   "area": "Eid",
   "author": "Steinar Furnes",
-  "about": "Foreløpig er bare de to gårdene i tittelen registrert her, fordi boken krever tilgang hos nb.no.",
+  "about": "Dekker gårdsnummer 50-60. Lenkene går til delen om folket på hver gård. Historien om selve gården står på sidene rett foran. Rettelser og register over eiere og festere er i bind 2.",
   "yearReleased": 2021,
+  "coverageFrom": 1600,
+  "coverageTo": 2021,
+  "coverageNote": "omtrentlig",
   "restricted": true,
+  "indexPage": 5,
+  "pageOffset": 3,
   "farms": [
     {
-      "name": "Alsåker"
+      "name": "Alsåker",
+      "pageNumber": 35,
+      "parts": [
+        {
+          "label": "Grønhogen (bnr. 1)",
+          "pageNumber": 35
+        },
+        {
+          "label": "Erkebruket (bnr. 2)",
+          "pageNumber": 42
+        },
+        {
+          "label": "Samuelbruket (bnr. 3)",
+          "pageNumber": 50
+        },
+        {
+          "label": "Einhogen (bnr. 4)",
+          "pageNumber": 60
+        },
+        {
+          "label": "Haldorshogen (bnr. 5)",
+          "pageNumber": 65
+        },
+        {
+          "label": "Seljehogen (bnr. 6)",
+          "pageNumber": 74
+        },
+        {
+          "label": "Gjerdane (bnr. 7)",
+          "pageNumber": 77
+        },
+        {
+          "label": "Bakkane (Lambøybakkane, bnr. 8)",
+          "pageNumber": 86
+        },
+        {
+          "label": "Bjørklund (Lunden, bnr. 9)",
+          "pageNumber": 89
+        }
+      ]
     },
     {
-      "name": "Åsebøen"
+      "name": "Hildenes",
+      "pageNumber": 104,
+      "parts": [
+        {
+          "label": "Bnr. 1",
+          "pageNumber": 104
+        },
+        {
+          "label": "Nymark (bnr. 4)",
+          "pageNumber": 112
+        }
+      ]
+    },
+    {
+      "name": "Hjelle",
+      "pageNumber": 128,
+      "parts": [
+        {
+          "label": "Kristenbruket (Bøen, bnr. 1)",
+          "pageNumber": 128
+        },
+        {
+          "label": "Nyland (bnr. 2)",
+          "pageNumber": 139
+        },
+        {
+          "label": "Øyane (bnr. 3)",
+          "pageNumber": 141
+        },
+        {
+          "label": "Vollen (Bentbruket, bnr. 4)",
+          "pageNumber": 143
+        },
+        {
+          "label": "Erkebruket (bnr. 5)",
+          "pageNumber": 152
+        },
+        {
+          "label": "Storeneset (bnr. 6)",
+          "pageNumber": 163
+        },
+        {
+          "label": "Jobruket (bnr. 7)",
+          "pageNumber": 168
+        },
+        {
+          "label": "Gardsbruket (Med garden, bnr. 8)",
+          "pageNumber": 176
+        },
+        {
+          "label": "Hesjevollen (bnr. 9)",
+          "pageNumber": 185
+        },
+        {
+          "label": "Bakkebruket (bnr. 10)",
+          "pageNumber": 190
+        },
+        {
+          "label": "Øyane (bnr. 11)",
+          "pageNumber": 199
+        },
+        {
+          "label": "Eliasbruket (bnr. 12)",
+          "pageNumber": 202
+        },
+        {
+          "label": "Flotane (bnr. 13)",
+          "pageNumber": 214
+        },
+        {
+          "label": "Åstebruket (Tunet, bnr. 14)",
+          "pageNumber": 217
+        },
+        {
+          "label": "Bjørkeneset (bnr. 15)",
+          "pageNumber": 225
+        },
+        {
+          "label": "Østmark (Hellegota, bnr. 16)",
+          "pageNumber": 229
+        }
+      ]
+    },
+    {
+      "name": "Rindane",
+      "pageNumber": 263,
+      "parts": [
+        {
+          "label": "Inn i stovene (bnr. 1)",
+          "pageNumber": 263
+        },
+        {
+          "label": "Ut i stovene (bnr. 2)",
+          "pageNumber": 271
+        }
+      ]
+    },
+    {
+      "name": "Reinane",
+      "pageNumber": 283,
+      "parts": [
+        {
+          "label": "Bnr. 1",
+          "pageNumber": 283
+        },
+        {
+          "label": "Fredheim (Gjølet, bnr. 2)",
+          "pageNumber": 290
+        }
+      ]
+    },
+    {
+      "name": "Moen",
+      "pageNumber": 301
+    },
+    {
+      "name": "Leivdalen",
+      "pageNumber": 327,
+      "parts": [
+        {
+          "label": "Baltsergarden (bnr. 1)",
+          "pageNumber": 327
+        },
+        {
+          "label": "Simagarden (bnr. 2)",
+          "pageNumber": 337
+        },
+        {
+          "label": "Toregarden (bnr. 3)",
+          "pageNumber": 347
+        },
+        {
+          "label": "Jogarden (bnr. 4)",
+          "pageNumber": 356
+        },
+        {
+          "label": "Bakken (bnr. 5)",
+          "pageNumber": 363
+        },
+        {
+          "label": "Haldorgarden (bnr. 6)",
+          "pageNumber": 372
+        },
+        {
+          "label": "Monsgarden (Didrikgarden, bnr. 7)",
+          "pageNumber": 383
+        },
+        {
+          "label": "Myrvang (bnr. 8)",
+          "pageNumber": 391
+        },
+        {
+          "label": "Furuland (Jaren, bnr. 9)",
+          "pageNumber": 394
+        }
+      ]
+    },
+    {
+      "name": "Vedvika",
+      "pageNumber": 461,
+      "parts": [
+        {
+          "label": "Bnr. 1",
+          "pageNumber": 461
+        },
+        {
+          "label": "Bnr. 2",
+          "pageNumber": 471
+        }
+      ]
+    },
+    {
+      "name": "Lindvika",
+      "pageNumber": 524,
+      "parts": [
+        {
+          "label": "Martinsbruket (bnr. 1)",
+          "pageNumber": 524
+        },
+        {
+          "label": "Iverbruket (bnr. 2)",
+          "pageNumber": 533
+        },
+        {
+          "label": "Knutebruket (bnr. 3)",
+          "pageNumber": 540
+        }
+      ]
+    },
+    {
+      "name": "Åsstøda",
+      "pageNumber": 550,
+      "parts": [
+        {
+          "label": "Bnr. 1",
+          "pageNumber": 550
+        },
+        {
+          "label": "Flatene (bnr. 3)",
+          "pageNumber": 561
+        }
+      ]
+    },
+    {
+      "name": "Åsebøen",
+      "pageNumber": 576,
+      "parts": [
+        {
+          "label": "Bøen (bnr. 1)",
+          "pageNumber": 576
+        },
+        {
+          "label": "Perbruket (Håvardbruket, bnr. 2)",
+          "pageNumber": 582
+        },
+        {
+          "label": "Øyane (bnr. 3)",
+          "pageNumber": 591
+        },
+        {
+          "label": "Johansbruket (bnr. 4)",
+          "pageNumber": 597
+        }
+      ]
     }
   ]
 }

@@ -4,15 +4,142 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2025022448066",
   "area": "Eid",
   "author": "Truls Songstad",
-  "about": "Foreløpig er bare de to gårdene i tittelen registrert her, fordi boken krever tilgang hos nb.no.",
+  "about": "Dekker gårdsnummer 68-96. Lenkene går til delen om folket på hver gård. Historien om selve gården står på sidene rett foran, for Høynes og Botnen samlet på s. 13 og for Rafshol på s. 165. Om Remmedalen står på s. 509.",
   "yearReleased": 2024,
+  "coverageFrom": 1600,
+  "coverageTo": 2024,
+  "coverageNote": "omtrentlig",
   "restricted": true,
+  "indexPage": 5,
+  "pageOffset": 3,
   "farms": [
     {
-      "name": "Øvre Høynes"
+      "name": "Øvre Høynes",
+      "pageNumber": 14
     },
     {
-      "name": "Indre Rød"
+      "name": "Nedre Høynes",
+      "pageNumber": 35
+    },
+    {
+      "name": "Botnen",
+      "pageNumber": 57
+    },
+    {
+      "name": "Ytre Rød",
+      "pageNumber": 69
+    },
+    {
+      "name": "Bakken",
+      "otherNames": [
+        "Orheimsbakke"
+      ],
+      "about": "kalt Orheimsbakke i bygdeboken fra 1953",
+      "pageNumber": 88
+    },
+    {
+      "name": "Orheim",
+      "pageNumber": 105
+    },
+    {
+      "name": "Øvre Rafshol",
+      "pageNumber": 167
+    },
+    {
+      "name": "Nedre Rafshol",
+      "pageNumber": 191
+    },
+    {
+      "name": "Stårheimsvik",
+      "pageNumber": 211
+    },
+    {
+      "name": "Vollen",
+      "otherNames": [
+        "Slettevollen"
+      ],
+      "about": "kalt Slettevoll i bygdeboken fra 1953",
+      "pageNumber": 252
+    },
+    {
+      "name": "Hola",
+      "otherNames": [
+        "Heimdal"
+      ],
+      "about": "kalt Heimdal i bygdeboken fra 1953",
+      "pageNumber": 265
+    },
+    {
+      "name": "Berget",
+      "pageNumber": 284
+    },
+    {
+      "name": "Stårheimssætra",
+      "pageNumber": 300
+    },
+    {
+      "name": "Åre",
+      "pageNumber": 324
+    },
+    {
+      "name": "Rygg",
+      "pageNumber": 333
+    },
+    {
+      "name": "Stårheim",
+      "pageNumber": 343
+    },
+    {
+      "name": "Myrold",
+      "pageNumber": 429
+    },
+    {
+      "name": "Turrvika",
+      "pageNumber": 487
+    },
+    {
+      "name": "Nygård",
+      "pageNumber": 518
+    },
+    {
+      "name": "Ytre Remme",
+      "pageNumber": 530
+    },
+    {
+      "name": "Indre Remme",
+      "pageNumber": 541
+    },
+    {
+      "name": "Myrstad",
+      "pageNumber": 559
+    },
+    {
+      "name": "Hanebrekke",
+      "pageNumber": 574
+    },
+    {
+      "name": "Mannset",
+      "pageNumber": 608
+    },
+    {
+      "name": "Veråsen",
+      "pageNumber": 634
+    },
+    {
+      "name": "Føllesdal",
+      "pageNumber": 647
+    },
+    {
+      "name": "Ytre Hafsås",
+      "pageNumber": 661
+    },
+    {
+      "name": "Indre Hafsås",
+      "pageNumber": 677
+    },
+    {
+      "name": "Indre Rød",
+      "pageNumber": 702
     }
   ]
 }
