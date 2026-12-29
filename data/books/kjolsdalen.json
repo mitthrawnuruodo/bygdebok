@@ -4,8 +4,114 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2014012338012",
   "area": "Eid",
   "author": "Astrid Gilleshammer",
-  "about": "Gårdene er ikke registrert her ennå, fordi boken krever tilgang hos nb.no.",
+  "about": "Dekker gårdsnummer 99-122 og 67 i Eid. Utvandring til USA og Canada står på s. 653.",
   "yearReleased": 2010,
+  "coverageFrom": 1600,
+  "coverageTo": 2010,
+  "coverageNote": "omtrentlig",
   "restricted": true,
-  "farms": []
+  "indexPage": 5,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Lefdalsnes",
+      "pageNumber": 71
+    },
+    {
+      "name": "Lefdalsbakke",
+      "pageNumber": 81
+    },
+    {
+      "name": "Lefdalshjelle",
+      "pageNumber": 93
+    },
+    {
+      "name": "Lefdal",
+      "pageNumber": 103
+    },
+    {
+      "name": "Midthjell",
+      "pageNumber": 132
+    },
+    {
+      "name": "Etterdal",
+      "pageNumber": 155
+    },
+    {
+      "name": "Ramnefjell",
+      "pageNumber": 160
+    },
+    {
+      "name": "Haus",
+      "pageNumber": 169
+    },
+    {
+      "name": "Gillesdal",
+      "pageNumber": 212
+    },
+    {
+      "name": "Ervik",
+      "pageNumber": 224
+    },
+    {
+      "name": "Erviksæter",
+      "pageNumber": 257
+    },
+    {
+      "name": "Gilleshammer",
+      "pageNumber": 266
+    },
+    {
+      "name": "Kjøllesdal",
+      "pageNumber": 280
+    },
+    {
+      "name": "Berstad",
+      "pageNumber": 342
+    },
+    {
+      "name": "Hatlegjerde",
+      "pageNumber": 368
+    },
+    {
+      "name": "Eikås",
+      "pageNumber": 376
+    },
+    {
+      "name": "Bugjerde",
+      "pageNumber": 396
+    },
+    {
+      "name": "Sundal",
+      "pageNumber": 408
+    },
+    {
+      "name": "Horn",
+      "pageNumber": 435
+    },
+    {
+      "name": "Humborstad",
+      "pageNumber": 445
+    },
+    {
+      "name": "Årdal",
+      "pageNumber": 544
+    },
+    {
+      "name": "Tømmerstøl",
+      "pageNumber": 569
+    },
+    {
+      "name": "Reksnes",
+      "pageNumber": 587
+    },
+    {
+      "name": "Indre Reksnes",
+      "pageNumber": 605
+    },
+    {
+      "name": "Lund",
+      "pageNumber": 625
+    }
+  ]
 }

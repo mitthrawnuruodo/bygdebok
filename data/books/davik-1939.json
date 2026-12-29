@@ -163,6 +163,11 @@
     },
     {
       "name": "Eitråna",
+      "otherNames": [
+        "Etterdal",
+        "Eiterdal",
+        "Erterdahl"
+      ],
       "about": "i Davik sokn",
       "pageNumber": 140
     },
@@ -193,6 +198,9 @@
     },
     {
       "name": "Hjellhamaren",
+      "otherNames": [
+        "Gildehammer"
+      ],
       "about": "i Davik sokn",
       "pageNumber": 159
     },
