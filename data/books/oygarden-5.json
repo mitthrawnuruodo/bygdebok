@@ -4,33 +4,52 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_pliktmonografi_000066458",
   "area": "Øygarden",
   "author": "Kjell Alvheim, Kenneth Bratland og Yngve Nedrebø",
-  "about": "Dekker gårdsnummer 247-254, Alvheim krins. Gårdene er hentet fra omtalen hos nb.no, og sidetallene mangler, fordi boken krever tilgang der.",
+  "about": "Dekker gårdsnummer 247-254. Lenkene går til delen om folket på hver gård. Historien om selve gården står på sidene rett foran. Personregister står på s. 448.",
   "yearReleased": 2025,
+  "coverageFrom": 1600,
+  "coverageTo": 2025,
+  "coverageNote": "omtrentlig",
   "restricted": true,
+  "indexPage": 7,
+  "pageOffset": 1,
   "farms": [
     {
-      "name": "Alvheim"
+      "name": "Heggholmen",
+      "pageNumber": 29,
+      "parts": [
+        {
+          "label": "Jordholmen (Joholmen)",
+          "pageNumber": 29
+        }
+      ]
     },
     {
-      "name": "Tjeldstø"
+      "name": "Heggøy",
+      "pageNumber": 65
     },
     {
-      "name": "Heggholmen"
+      "name": "Dåvøy",
+      "pageNumber": 117
     },
     {
-      "name": "Heggøyna"
+      "name": "Eide",
+      "pageNumber": 155
     },
     {
-      "name": "Dåvøyna"
+      "name": "Harkestad",
+      "pageNumber": 181
     },
     {
-      "name": "Eide"
+      "name": "Tjeldstø",
+      "pageNumber": 239
     },
     {
-      "name": "Harkestad"
+      "name": "Alvheim",
+      "pageNumber": 366
     },
     {
-      "name": "Naustdal"
+      "name": "Naustdalen",
+      "pageNumber": 442
     }
   ]
 }

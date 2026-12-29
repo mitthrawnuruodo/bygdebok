@@ -4,8 +4,38 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_pliktmonografi_000036712",
   "area": "Øygarden",
   "author": "Kjell Alvheim, Kenneth Bratland og Yngve Nedrebø",
-  "about": "Dekker gårdsnummer 208-213. Gårdene er ikke registrert her ennå, fordi boken krever tilgang hos nb.no.",
+  "about": "Dekker gårdsnummer 208-213. Lenkene går til delen om folket på hver gård. Historien om selve gården står på sidene rett foran. Personregister står på s. 444.",
   "yearReleased": 2024,
+  "coverageFrom": 1522,
+  "coverageTo": 2024,
+  "coverageNote": "omtrentlig",
   "restricted": true,
-  "farms": []
+  "indexPage": 7,
+  "pageOffset": 1,
+  "farms": [
+    {
+      "name": "Hjelme",
+      "pageNumber": 40
+    },
+    {
+      "name": "Hellesund",
+      "pageNumber": 101
+    },
+    {
+      "name": "Lyngøy",
+      "pageNumber": 197
+    },
+    {
+      "name": "Hernar",
+      "pageNumber": 278
+    },
+    {
+      "name": "Sanden",
+      "pageNumber": 399
+    },
+    {
+      "name": "Nordøy",
+      "pageNumber": 433
+    }
+  ]
 }

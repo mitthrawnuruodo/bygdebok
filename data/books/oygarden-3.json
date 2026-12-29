@@ -3,9 +3,53 @@
   "title": "Øygarden bygdebok 3: Gard og slekt, gardsnummer 201-207",
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_pliktmonografi_000029251",
   "area": "Øygarden",
-  "author": "Kjell Alvheim, Yngve Nedrebø og Kenneth Bratland",
-  "about": "Dekker gårdsnummer 201-207. Gårdene er ikke registrert her ennå, fordi boken krever tilgang hos nb.no.",
+  "author": "Kjell Alvheim, Kenneth Bratland og Yngve Nedrebø",
+  "about": "Dekker gårdsnummer 201-207. Lenkene går til delen om folket på hver gård. Historien om selve gården står på sidene rett foran. Personregister står på s. 433.",
   "yearReleased": 2023,
+  "coverageFrom": 1519,
+  "coverageTo": 2023,
+  "coverageNote": "omtrentlig",
   "restricted": true,
-  "farms": []
+  "indexPage": 7,
+  "pageOffset": 1,
+  "farms": [
+    {
+      "name": "Skjold",
+      "pageNumber": 32
+    },
+    {
+      "name": "Stura",
+      "pageNumber": 73
+    },
+    {
+      "name": "Hatten",
+      "pageNumber": 146
+    },
+    {
+      "name": "Hovden",
+      "pageNumber": 176
+    },
+    {
+      "name": "Nordvik",
+      "pageNumber": 196
+    },
+    {
+      "name": "Nautnes",
+      "pageNumber": 233
+    },
+    {
+      "name": "Nordre Sæle",
+      "pageNumber": 323,
+      "parts": [
+        {
+          "label": "Bakken",
+          "pageNumber": 323
+        },
+        {
+          "label": "Svellingen",
+          "pageNumber": 323
+        }
+      ]
+    }
+  ]
 }
