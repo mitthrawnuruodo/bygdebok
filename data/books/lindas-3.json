@@ -4,8 +4,393 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2014081405087",
   "area": "Lindås",
   "author": "Arvid Skogseth",
-  "about": "Dekker gårdsnummer 87-108. Gårdene er ikke registrert her ennå, fordi boken krever tilgang hos nb.no.",
+  "about": "Dekker gårdsnummer 87-108. Etternavnsregister står på s. 669, og anetavler på s. 690. Felles fornavnsregister og rettelser er i bind 4.",
   "yearReleased": 2008,
+  "coverageFrom": 1550,
+  "coverageTo": 2008,
+  "coverageNote": "omtrentlig",
   "restricted": true,
-  "farms": []
+  "indexPage": 6,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Spjeldneset",
+      "pageNumber": 11
+    },
+    {
+      "name": "Marås",
+      "pageNumber": 25
+    },
+    {
+      "name": "Haugsmyr",
+      "otherNames": [
+        "Øyjorda"
+      ],
+      "pageNumber": 42,
+      "parts": [
+        {
+          "label": "Telemarka",
+          "pageNumber": 51
+        }
+      ]
+    },
+    {
+      "name": "Hauge",
+      "pageNumber": 57
+    },
+    {
+      "name": "Brunnsland",
+      "pageNumber": 74,
+      "parts": [
+        {
+          "label": "Nymark",
+          "pageNumber": 85
+        }
+      ]
+    },
+    {
+      "name": "Træland",
+      "pageNumber": 99,
+      "parts": [
+        {
+          "label": "Lia",
+          "pageNumber": 117
+        }
+      ]
+    },
+    {
+      "name": "Hetlehovda",
+      "otherNames": [
+        "Litlehovda"
+      ],
+      "pageNumber": 121
+    },
+    {
+      "name": "Nedre Skodvin",
+      "pageNumber": 135,
+      "parts": [
+        {
+          "label": "Skodvin skule",
+          "pageNumber": 149
+        }
+      ]
+    },
+    {
+      "name": "Revsdalen",
+      "otherNames": [
+        "Dalen"
+      ],
+      "pageNumber": 150
+    },
+    {
+      "name": "Øvre Skodvin",
+      "pageNumber": 160,
+      "parts": [
+        {
+          "label": "Rimsneset",
+          "pageNumber": 175
+        }
+      ]
+    },
+    {
+      "name": "Løtveit",
+      "pageNumber": 179
+    },
+    {
+      "name": "Gaulen",
+      "pageNumber": 199
+    },
+    {
+      "name": "Våge",
+      "pageNumber": 212,
+      "parts": [
+        {
+          "label": "Vågseidet",
+          "pageNumber": 226
+        }
+      ]
+    },
+    {
+      "name": "Fjellsenda",
+      "pageNumber": 240
+    },
+    {
+      "name": "Lindneset",
+      "otherNames": [
+        "Vadbuneset"
+      ],
+      "pageNumber": 264
+    },
+    {
+      "name": "Vadbu",
+      "pageNumber": 273,
+      "parts": [
+        {
+          "label": "Jonasplasset",
+          "pageNumber": 286
+        },
+        {
+          "label": "Bjørneplasset",
+          "pageNumber": 290
+        },
+        {
+          "label": "Bjørnestø",
+          "pageNumber": 293
+        }
+      ]
+    },
+    {
+      "name": "Fjellanger",
+      "pageNumber": 304,
+      "parts": [
+        {
+          "label": "Myra",
+          "pageNumber": 314
+        },
+        {
+          "label": "Træet",
+          "pageNumber": 318
+        },
+        {
+          "label": "Hålo",
+          "pageNumber": 324
+        },
+        {
+          "label": "Søre Haugen",
+          "pageNumber": 327
+        },
+        {
+          "label": "Øvre Haugen",
+          "pageNumber": 331
+        },
+        {
+          "label": "Myra",
+          "pageNumber": 334
+        },
+        {
+          "label": "Leitet",
+          "pageNumber": 337
+        },
+        {
+          "label": "Dalen",
+          "pageNumber": 339
+        }
+      ]
+    },
+    {
+      "name": "Haukås",
+      "pageNumber": 344,
+      "parts": [
+        {
+          "label": "Haugane",
+          "pageNumber": 351
+        },
+        {
+          "label": "Parken",
+          "pageNumber": 370
+        },
+        {
+          "label": "Prestbrubakken",
+          "pageNumber": 370
+        },
+        {
+          "label": "Presthaugen",
+          "pageNumber": 372
+        },
+        {
+          "label": "Gryteneset",
+          "pageNumber": 374
+        },
+        {
+          "label": "Grønebakken",
+          "pageNumber": 374
+        },
+        {
+          "label": "Pålshytta",
+          "pageNumber": 375
+        },
+        {
+          "label": "Haugatun",
+          "pageNumber": 376
+        }
+      ]
+    },
+    {
+      "name": "Holmås",
+      "pageNumber": 382,
+      "parts": [
+        {
+          "label": "Langåna",
+          "pageNumber": 403
+        },
+        {
+          "label": "Lynget",
+          "pageNumber": 403
+        }
+      ]
+    },
+    {
+      "name": "Fonnebost",
+      "pageNumber": 405,
+      "parts": [
+        {
+          "label": "Halteidhaugen",
+          "pageNumber": 416
+        },
+        {
+          "label": "Neset",
+          "pageNumber": 416
+        },
+        {
+          "label": "Storneset",
+          "pageNumber": 421
+        },
+        {
+          "label": "Austebakken",
+          "pageNumber": 431
+        },
+        {
+          "label": "Hagelia",
+          "pageNumber": 437
+        },
+        {
+          "label": "Neset",
+          "pageNumber": 437
+        },
+        {
+          "label": "Haugen",
+          "pageNumber": 440
+        },
+        {
+          "label": "Nystykket",
+          "pageNumber": 442
+        },
+        {
+          "label": "Lundberg",
+          "pageNumber": 444
+        },
+        {
+          "label": "Storneset",
+          "pageNumber": 454
+        }
+      ]
+    },
+    {
+      "name": "Kolås",
+      "pageNumber": 469
+    },
+    {
+      "name": "Lindås prestegard",
+      "otherNames": [
+        "Prestegarden"
+      ],
+      "pageNumber": 508,
+      "parts": [
+        {
+          "label": "Apalbakken",
+          "pageNumber": 528
+        },
+        {
+          "label": "Skulehuset",
+          "pageNumber": 529
+        },
+        {
+          "label": "Apalbakken",
+          "pageNumber": 538
+        },
+        {
+          "label": "Tinghuset",
+          "pageNumber": 540
+        },
+        {
+          "label": "Apalbakken",
+          "pageNumber": 541
+        },
+        {
+          "label": "Apalbakken",
+          "pageNumber": 546
+        },
+        {
+          "label": "Stølen",
+          "pageNumber": 551
+        },
+        {
+          "label": "Munkeberget",
+          "pageNumber": 552
+        },
+        {
+          "label": "Kvalen",
+          "pageNumber": 557
+        },
+        {
+          "label": "Ådnevika",
+          "pageNumber": 559
+        },
+        {
+          "label": "Skogsenden",
+          "pageNumber": 562
+        },
+        {
+          "label": "Dokterbustad",
+          "pageNumber": 563
+        },
+        {
+          "label": "Rosenlund",
+          "pageNumber": 563
+        },
+        {
+          "label": "Stenekaien",
+          "pageNumber": 567
+        },
+        {
+          "label": "Stølen",
+          "pageNumber": 570
+        },
+        {
+          "label": "Fredheim",
+          "pageNumber": 578
+        },
+        {
+          "label": "Raunhaugen",
+          "pageNumber": 580
+        },
+        {
+          "label": "Dalen",
+          "pageNumber": 584
+        },
+        {
+          "label": "Kolåsdalen",
+          "pageNumber": 584
+        },
+        {
+          "label": "Træet",
+          "pageNumber": 590
+        },
+        {
+          "label": "Lindås meieri",
+          "pageNumber": 593
+        },
+        {
+          "label": "Kvalen",
+          "pageNumber": 602
+        },
+        {
+          "label": "Lindås kyrkje",
+          "pageNumber": 629
+        },
+        {
+          "label": "Lindås sparebank",
+          "pageNumber": 646
+        },
+        {
+          "label": "Dokterbustad",
+          "pageNumber": 647
+        },
+        {
+          "label": "Tuberkuloseheim",
+          "pageNumber": 651
+        }
+      ]
+    }
+  ]
 }

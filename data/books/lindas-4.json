@@ -4,8 +4,236 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2014112106069",
   "area": "Lindås",
   "author": "Arvid Skogseth",
-  "about": "Dekker gårdsnummer 109-127. Gårdene er ikke registrert her ennå, fordi boken krever tilgang hos nb.no.",
+  "about": "Dekker gårdsnummer 109-127. Etternavnsregister står på s. 596, felles fornavnsregister for alle fire bind på s. 611, og anetavler på s. 691. Rettelser til bind 3 står på s. 589.",
   "yearReleased": 2009,
+  "coverageFrom": 1550,
+  "coverageTo": 2009,
+  "coverageNote": "omtrentlig",
   "restricted": true,
-  "farms": []
+  "indexPage": 6,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Saltneset",
+      "pageNumber": 13,
+      "parts": [
+        {
+          "label": "Skjerje",
+          "pageNumber": 29
+        }
+      ]
+    },
+    {
+      "name": "Syslok",
+      "pageNumber": 35,
+      "parts": [
+        {
+          "label": "Magnehaugen",
+          "pageNumber": 53
+        },
+        {
+          "label": "Halvteighaugen",
+          "pageNumber": 59
+        }
+      ]
+    },
+    {
+      "name": "Skornes",
+      "pageNumber": 69,
+      "parts": [
+        {
+          "label": "Laberget",
+          "pageNumber": 79
+        },
+        {
+          "label": "Martinusholmen",
+          "pageNumber": 80
+        },
+        {
+          "label": "Naustdalen",
+          "pageNumber": 81
+        }
+      ]
+    },
+    {
+      "name": "Finnesbø",
+      "pageNumber": 85,
+      "parts": [
+        {
+          "label": "Lassevika",
+          "pageNumber": 96
+        }
+      ]
+    },
+    {
+      "name": "Sirset",
+      "pageNumber": 98,
+      "parts": [
+        {
+          "label": "Geitestigen",
+          "pageNumber": 112
+        }
+      ]
+    },
+    {
+      "name": "Verås",
+      "pageNumber": 116
+    },
+    {
+      "name": "Kårdalen",
+      "pageNumber": 135,
+      "parts": [
+        {
+          "label": "Skaret",
+          "pageNumber": 148
+        },
+        {
+          "label": "Merkesdalshaugen",
+          "pageNumber": 149
+        }
+      ]
+    },
+    {
+      "name": "Lauvås",
+      "pageNumber": 153,
+      "parts": [
+        {
+          "label": "Hålo",
+          "pageNumber": 169
+        },
+        {
+          "label": "Rabben",
+          "pageNumber": 184
+        },
+        {
+          "label": "Urhaugen",
+          "pageNumber": 184
+        }
+      ]
+    },
+    {
+      "name": "Rossnes",
+      "pageNumber": 197,
+      "parts": [
+        {
+          "label": "Træet",
+          "pageNumber": 215
+        }
+      ]
+    },
+    {
+      "name": "Tjukkhetla",
+      "pageNumber": 232
+    },
+    {
+      "name": "Sundsbø",
+      "pageNumber": 249,
+      "parts": [
+        {
+          "label": "Nordre Neset",
+          "pageNumber": 273
+        },
+        {
+          "label": "Træet",
+          "pageNumber": 273
+        }
+      ]
+    },
+    {
+      "name": "Tvibergneset",
+      "pageNumber": 276,
+      "parts": [
+        {
+          "label": "Tvibergøyna",
+          "pageNumber": 294
+        }
+      ]
+    },
+    {
+      "name": "Knarrvika",
+      "pageNumber": 301,
+      "parts": [
+        {
+          "label": "Kuphola",
+          "pageNumber": 318
+        },
+        {
+          "label": "Mongstad Sør",
+          "pageNumber": 337
+        }
+      ]
+    },
+    {
+      "name": "Hellestveit",
+      "pageNumber": 339
+    },
+    {
+      "name": "Risa",
+      "pageNumber": 353,
+      "parts": [
+        {
+          "label": "Træet",
+          "pageNumber": 378
+        }
+      ]
+    },
+    {
+      "name": "Keilegavlen",
+      "pageNumber": 396
+    },
+    {
+      "name": "Keilo",
+      "pageNumber": 412,
+      "parts": [
+        {
+          "label": "Halvteigen",
+          "pageNumber": 430
+        }
+      ]
+    },
+    {
+      "name": "Hope",
+      "pageNumber": 459,
+      "parts": [
+        {
+          "label": "Skogen",
+          "pageNumber": 465
+        },
+        {
+          "label": "Utgjerdet",
+          "pageNumber": 479
+        }
+      ]
+    },
+    {
+      "name": "Mongstad",
+      "pageNumber": 507,
+      "parts": [
+        {
+          "label": "Sveneset",
+          "pageNumber": 552
+        },
+        {
+          "label": "Håvarden",
+          "pageNumber": 554
+        },
+        {
+          "label": "Rotevika",
+          "pageNumber": 557
+        },
+        {
+          "label": "Rud",
+          "pageNumber": 561
+        },
+        {
+          "label": "Storebua",
+          "pageNumber": 565
+        },
+        {
+          "label": "Kvaløyna",
+          "pageNumber": 574
+        }
+      ]
+    }
+  ]
 }
