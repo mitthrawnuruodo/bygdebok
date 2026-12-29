@@ -3,61 +3,83 @@
   "title": "Fjell bygdebok 5: Gards- og slektshistoria for gardsnummer 42-58",
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018030748503",
   "area": "Fjell",
-  "author": "Halvor Skurtveit m.fl.",
-  "about": "Dekker gårdsnummer 42-58. Gårdene er hentet fra oversikten i bind 2, og sidetallene mangler, fordi boken krever tilgang hos nb.no.",
+  "author": "Halvor Skurtveit, Rune Hornnes, Nils Kolle, Frode Fyllingsnes og Gunnstein Akselberg",
+  "about": "Dekker gårdsnummer 42-58. Lenkene går til delen om folket på hver gård. Historien om selve gården står på sidene rett foran. Kart og liste over alle gårdene i Fjell står på innsiden av permen. Personregister står fra s. 658 og ordliste på s. 674.",
   "yearReleased": 2010,
+  "coverageFrom": 1600,
+  "coverageTo": 2010,
+  "coverageNote": "omtrentlig",
   "restricted": true,
+  "indexPage": 6,
+  "pageOffset": 3,
   "farms": [
     {
-      "name": "Brattholmen"
+      "name": "Brattholmen",
+      "pageNumber": 36
     },
     {
-      "name": "Snekkevika"
+      "name": "Snekkevika",
+      "pageNumber": 77
     },
     {
-      "name": "Gavlen"
+      "name": "Gavlen",
+      "pageNumber": 130
     },
     {
-      "name": "Ebbesvika"
+      "name": "Ebbesvika",
+      "pageNumber": 146
     },
     {
-      "name": "Nordre Ekrhovda"
+      "name": "Nordre Ekrhovda",
+      "pageNumber": 184
     },
     {
-      "name": "Søre Ekrhovda"
+      "name": "Søre Ekrhovda",
+      "pageNumber": 224
     },
     {
-      "name": "Li"
+      "name": "Li",
+      "pageNumber": 266
     },
     {
-      "name": "Liaskjeret"
+      "name": "Liaskjeret",
+      "pageNumber": 302
     },
     {
-      "name": "Nordre Bjorøyna"
+      "name": "Nordre Bjorøyna",
+      "pageNumber": 328
     },
     {
-      "name": "Søre Bjorøyna"
+      "name": "Søre Bjorøyna",
+      "pageNumber": 377
     },
     {
-      "name": "Haganes"
+      "name": "Haganes",
+      "pageNumber": 410
     },
     {
-      "name": "Tellnes"
+      "name": "Tellnes",
+      "pageNumber": 450
     },
     {
-      "name": "Dala"
+      "name": "Dala",
+      "pageNumber": 497
     },
     {
-      "name": "Dalseidet"
+      "name": "Dalseidet",
+      "pageNumber": 526
     },
     {
-      "name": "Søre Fjell"
+      "name": "Søre Fjell",
+      "pageNumber": 552
     },
     {
-      "name": "Midtre Fjell"
+      "name": "Midtre Fjell",
+      "pageNumber": 597
     },
     {
-      "name": "Nordre Fjell"
+      "name": "Nordre Fjell",
+      "pageNumber": 631
     }
   ]
 }
