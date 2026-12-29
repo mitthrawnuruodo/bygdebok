@@ -2153,7 +2153,8 @@
     ],
     [
       "Almenningen",
-      "Almenning"
+      "Almenning",
+      "Allmenning"
     ],
     [
       "Eikås",
@@ -3866,6 +3867,36 @@
     [
       "Ytre",
       "Ytra"
+    ],
+    [
+      "Underdal",
+      "Undredal"
+    ],
+    [
+      "Stegen",
+      "Stigen"
+    ],
+    [
+      "Hemre",
+      "Hemri"
+    ],
+    [
+      "Øvstegarden",
+      "Øvstegard",
+      "Øvstegård"
+    ],
+    [
+      "Midgarden",
+      "Midtgarden",
+      "Midtgård"
+    ],
+    [
+      "Leknes",
+      "Leiknes"
+    ],
+    [
+      "Grøtveit",
+      "Grøttveit"
     ]
   ]
 }

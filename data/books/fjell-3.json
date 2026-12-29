@@ -3,46 +3,63 @@
   "title": "Fjell bygdebok 3: Gards- og slektshistoria for gardsnummer 20-29 og 59-60",
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2014061308021",
   "area": "Fjell",
-  "author": "Halvor Skurtveit m.fl.",
-  "about": "Dekker gårdsnummer 20-29 og 59-60. Gårdene er hentet fra oversikten i bind 2, og sidetallene mangler, fordi boken krever tilgang hos nb.no.",
+  "author": "Halvor Skurtveit, Nils Kolle, Frode Fyllingsnes og Gunnstein Akselberg",
+  "about": "Dekker gårdsnummer 20-29 og 59-60. Lenkene går til delen om folket på hver gård. Historien om selve gården står på sidene rett foran. Kart og liste over alle gårdene i Fjell står på innsiden av permen. Personregister står fra s. 580 og ordliste på s. 598.",
   "yearReleased": 2006,
+  "coverageFrom": 1519,
+  "coverageTo": 2006,
+  "coverageNote": "omtrentlig",
   "restricted": true,
+  "indexPage": 6,
+  "pageOffset": 3,
   "farms": [
     {
-      "name": "Eide"
+      "name": "Eide",
+      "pageNumber": 29
     },
     {
-      "name": "Kårtveit"
+      "name": "Kårtveit",
+      "pageNumber": 73
     },
     {
-      "name": "Pollen"
+      "name": "Pollen",
+      "pageNumber": 100
     },
     {
-      "name": "Angeltveit"
+      "name": "Angeltveit",
+      "pageNumber": 118
     },
     {
-      "name": "Landro"
+      "name": "Landro",
+      "pageNumber": 166
     },
     {
-      "name": "Solsvika"
+      "name": "Solsvika",
+      "pageNumber": 246
     },
     {
-      "name": "Vindnes"
+      "name": "Misje",
+      "pageNumber": 325
     },
     {
-      "name": "Ågotnes"
+      "name": "Turøyna",
+      "pageNumber": 374
     },
     {
-      "name": "Spjeld"
+      "name": "Vindnes",
+      "pageNumber": 423
     },
     {
-      "name": "Fjæreide"
+      "name": "Ågotnes",
+      "pageNumber": 471
     },
     {
-      "name": "Misje"
+      "name": "Spjeld",
+      "pageNumber": 527
     },
     {
-      "name": "Turøyna"
+      "name": "Fjæreide",
+      "pageNumber": 560
     }
   ]
 }

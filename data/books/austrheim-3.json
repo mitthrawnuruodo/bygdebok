@@ -4,42 +4,452 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2014112507508",
   "area": "Austrheim",
   "author": "Arvid Skogseth",
-  "about": "Dekker gårdsnummer 156-166. Gårdene er hentet fra oversikten i bind 2, og sidetallene mangler, fordi boken krever tilgang hos nb.no.",
+  "about": "Dekker gårdsnummer 156-166. Stedene under gårdene er hentet fra den alfabetiske listen på s. 9, og er plassert etter sidetallene. Register over etternavn står på s. 733, og felles register over fornavn for alle bindene på s. 746.",
   "yearReleased": 2006,
+  "coverageFrom": 1600,
+  "coverageTo": 2006,
+  "coverageNote": "omtrentlig",
   "restricted": true,
+  "indexPage": 8,
+  "pageOffset": 3,
   "farms": [
     {
-      "name": "Austrheim"
+      "name": "Austrheim",
+      "pageNumber": 13,
+      "parts": [
+        {
+          "label": "Tuftene",
+          "pageNumber": 20
+        },
+        {
+          "label": "Bakken",
+          "pageNumber": 47
+        },
+        {
+          "label": "Strindane",
+          "pageNumber": 55
+        },
+        {
+          "label": "Råkhaugen",
+          "pageNumber": 62
+        },
+        {
+          "label": "Skråhaugen",
+          "pageNumber": 68
+        },
+        {
+          "label": "Lia",
+          "pageNumber": 72
+        },
+        {
+          "label": "Storstova",
+          "pageNumber": 81
+        },
+        {
+          "label": "Prestegarden",
+          "pageNumber": 83
+        },
+        {
+          "label": "Haugen",
+          "pageNumber": 86
+        },
+        {
+          "label": "Lia",
+          "pageNumber": 92
+        },
+        {
+          "label": "Vollen",
+          "pageNumber": 98
+        },
+        {
+          "label": "Råka",
+          "pageNumber": 103
+        },
+        {
+          "label": "Branden",
+          "pageNumber": 110
+        },
+        {
+          "label": "Træsbakken",
+          "pageNumber": 112
+        },
+        {
+          "label": "Austrheimsneset",
+          "pageNumber": 116
+        },
+        {
+          "label": "Lagmannsneset",
+          "pageNumber": 116
+        },
+        {
+          "label": "Nipo",
+          "pageNumber": 121
+        },
+        {
+          "label": "Nordgard",
+          "pageNumber": 121
+        },
+        {
+          "label": "Nothusvollen",
+          "pageNumber": 124
+        },
+        {
+          "label": "Børo",
+          "pageNumber": 126
+        },
+        {
+          "label": "Åsen",
+          "pageNumber": 128
+        },
+        {
+          "label": "Breivika",
+          "pageNumber": 138
+        },
+        {
+          "label": "Norebø",
+          "pageNumber": 141
+        },
+        {
+          "label": "Stølen",
+          "pageNumber": 148
+        },
+        {
+          "label": "Kyrkja",
+          "pageNumber": 159
+        },
+        {
+          "label": "Kuneset",
+          "pageNumber": 177
+        },
+        {
+          "label": "Heiane",
+          "pageNumber": 191
+        }
+      ]
     },
     {
-      "name": "Bergsvika"
+      "name": "Bergsvika",
+      "pageNumber": 200,
+      "parts": [
+        {
+          "label": "Veien",
+          "pageNumber": 211
+        },
+        {
+          "label": "Råka",
+          "pageNumber": 219
+        },
+        {
+          "label": "Prestsetet",
+          "pageNumber": 221
+        },
+        {
+          "label": "Lia",
+          "pageNumber": 227
+        },
+        {
+          "label": "Træshaugen",
+          "pageNumber": 243
+        },
+        {
+          "label": "Brekka",
+          "pageNumber": 245
+        },
+        {
+          "label": "Buholmen",
+          "pageNumber": 256
+        }
+      ]
     },
     {
-      "name": "Lerøyna"
+      "name": "Lerøyna",
+      "pageNumber": 268,
+      "parts": [
+        {
+          "label": "Kleiva",
+          "pageNumber": 277
+        },
+        {
+          "label": "Urane",
+          "pageNumber": 286
+        },
+        {
+          "label": "Haugen",
+          "pageNumber": 290
+        },
+        {
+          "label": "Brotet",
+          "pageNumber": 300
+        },
+        {
+          "label": "Stykket",
+          "pageNumber": 302
+        },
+        {
+          "label": "Storneset",
+          "pageNumber": 303
+        },
+        {
+          "label": "Pevika",
+          "pageNumber": 306
+        }
+      ]
     },
     {
-      "name": "Dyrneset"
+      "name": "Dyrneset",
+      "pageNumber": 316
     },
     {
-      "name": "Rebnor"
+      "name": "Rebnor",
+      "pageNumber": 337,
+      "parts": [
+        {
+          "label": "Under Haugen",
+          "pageNumber": 345
+        },
+        {
+          "label": "Suso",
+          "pageNumber": 358
+        },
+        {
+          "label": "Nedststølen",
+          "pageNumber": 364
+        },
+        {
+          "label": "Hatlane",
+          "pageNumber": 380
+        },
+        {
+          "label": "Bøneset",
+          "pageNumber": 384
+        },
+        {
+          "label": "Garden",
+          "pageNumber": 394
+        },
+        {
+          "label": "Bøneset",
+          "pageNumber": 397
+        },
+        {
+          "label": "Utgjerdet",
+          "pageNumber": 401
+        },
+        {
+          "label": "Myra",
+          "pageNumber": 408
+        },
+        {
+          "label": "Under Vardhaugen",
+          "pageNumber": 409
+        },
+        {
+          "label": "Bekken",
+          "pageNumber": 411
+        },
+        {
+          "label": "Bønesholmen",
+          "pageNumber": 413
+        },
+        {
+          "label": "Utgjerdet",
+          "pageNumber": 413
+        }
+      ]
     },
     {
-      "name": "Øksneset"
+      "name": "Øksneset",
+      "pageNumber": 428,
+      "parts": [
+        {
+          "label": "Austrebøen",
+          "pageNumber": 434
+        },
+        {
+          "label": "Reset",
+          "pageNumber": 434
+        },
+        {
+          "label": "Rongstølen",
+          "pageNumber": 443
+        },
+        {
+          "label": "Garden",
+          "pageNumber": 453
+        },
+        {
+          "label": "Neset",
+          "pageNumber": 456
+        },
+        {
+          "label": "Rongstølen",
+          "pageNumber": 466
+        },
+        {
+          "label": "Brotet",
+          "pageNumber": 469
+        },
+        {
+          "label": "Plasshaugen",
+          "pageNumber": 479
+        },
+        {
+          "label": "Med Garden",
+          "pageNumber": 484
+        },
+        {
+          "label": "Austrebøen",
+          "pageNumber": 489
+        },
+        {
+          "label": "Tiljeneset",
+          "pageNumber": 491
+        },
+        {
+          "label": "Tobakksstykket",
+          "pageNumber": 492
+        },
+        {
+          "label": "Haugklubben",
+          "pageNumber": 493
+        }
+      ]
     },
     {
-      "name": "Børilden"
+      "name": "Børilden",
+      "pageNumber": 502,
+      "parts": [
+        {
+          "label": "Utgjerdet",
+          "pageNumber": 518
+        },
+        {
+          "label": "Tangen",
+          "pageNumber": 520
+        },
+        {
+          "label": "Solhaugen",
+          "pageNumber": 534
+        },
+        {
+          "label": "Holmen",
+          "pageNumber": 537
+        },
+        {
+          "label": "Senga",
+          "pageNumber": 537
+        },
+        {
+          "label": "Kalveneset",
+          "pageNumber": 539
+        }
+      ]
     },
     {
-      "name": "Langøyna"
+      "name": "Langøyna",
+      "pageNumber": 543,
+      "parts": [
+        {
+          "label": "Hjeltholmen",
+          "pageNumber": 564
+        },
+        {
+          "label": "Purkholmen",
+          "pageNumber": 570
+        }
+      ]
     },
     {
-      "name": "Krossøyna"
+      "name": "Krossøyna",
+      "pageNumber": 574,
+      "parts": [
+        {
+          "label": "Husøyna",
+          "pageNumber": 589
+        },
+        {
+          "label": "Sundet",
+          "pageNumber": 589
+        },
+        {
+          "label": "Søre Kjerringa",
+          "pageNumber": 593
+        },
+        {
+          "label": "Kårøyna",
+          "pageNumber": 610
+        },
+        {
+          "label": "Sundet",
+          "pageNumber": 610
+        },
+        {
+          "label": "Selsøyna",
+          "pageNumber": 623
+        },
+        {
+          "label": "Sivertholmen",
+          "pageNumber": 623
+        },
+        {
+          "label": "Roteneset",
+          "pageNumber": 624
+        },
+        {
+          "label": "Kårøyna",
+          "pageNumber": 626
+        },
+        {
+          "label": "Lyngkjerringa",
+          "pageNumber": 628
+        },
+        {
+          "label": "Nordre Kjerringa",
+          "pageNumber": 628
+        },
+        {
+          "label": "Eidholmen",
+          "pageNumber": 630
+        },
+        {
+          "label": "Rotøyna",
+          "pageNumber": 630
+        },
+        {
+          "label": "Kuhovet",
+          "pageNumber": 635
+        }
+      ]
     },
     {
-      "name": "Rongeværet"
+      "name": "Rongeværet",
+      "pageNumber": 637,
+      "parts": [
+        {
+          "label": "Brattholmen",
+          "pageNumber": 649
+        },
+        {
+          "label": "Baløyna",
+          "pageNumber": 662
+        },
+        {
+          "label": "Slissholmen",
+          "pageNumber": 665
+        },
+        {
+          "label": "Skjeret",
+          "pageNumber": 666
+        },
+        {
+          "label": "Nesholmen",
+          "pageNumber": 669
+        }
+      ]
     },
     {
-      "name": "Sævrøyna"
+      "name": "Sævrøyna",
+      "pageNumber": 672
     }
   ]
 }

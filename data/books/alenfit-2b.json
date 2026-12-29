@@ -3,11 +3,83 @@
   "title": "Bygdebok for Alenfit 2B: Gards- og personhistorie for skulekrinsane Øvstegard og Isdal/Gjervik i tidlegare Hamre kommune i Hordaland frå kring 1814 til og med 2003",
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2016021608195",
   "area": "Hamre",
-  "about": "Ventes åpen på nb.no fra 2027. Gårdene legges inn da.",
+  "author": "Egil Hopsdal, Sverre Helland, Ragnvald Seim, Arvid Hagesether og Konrad Ulvatn",
+  "about": "Dekker gårdsnummer 185-201. Tiden før 1814 står i Bygdebok for Alenfit 1.",
   "yearReleased": 2007,
   "coverageFrom": 1814,
   "coverageTo": 2003,
   "coverageNote": "omtrentlig",
   "restricted": true,
-  "farms": []
+  "indexPage": 5,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Isdal",
+      "pageNumber": 23
+    },
+    {
+      "name": "Nore Åse",
+      "pageNumber": 57
+    },
+    {
+      "name": "Søre Åse",
+      "pageNumber": 69
+    },
+    {
+      "name": "Ytre Gjervik",
+      "pageNumber": 77
+    },
+    {
+      "name": "Indre Gjervik",
+      "pageNumber": 91
+    },
+    {
+      "name": "Grøttveit",
+      "pageNumber": 97
+    },
+    {
+      "name": "Nepstad",
+      "pageNumber": 109
+    },
+    {
+      "name": "Hopsdal",
+      "pageNumber": 125
+    },
+    {
+      "name": "Øvre Mundal",
+      "pageNumber": 139
+    },
+    {
+      "name": "Nere Mundal",
+      "pageNumber": 151
+    },
+    {
+      "name": "Leiknes",
+      "pageNumber": 169
+    },
+    {
+      "name": "Midtgård",
+      "pageNumber": 227
+    },
+    {
+      "name": "Øvstegård",
+      "pageNumber": 263
+    },
+    {
+      "name": "Hodnesdal",
+      "pageNumber": 275
+    },
+    {
+      "name": "Haukås",
+      "pageNumber": 285
+    },
+    {
+      "name": "Sjauset",
+      "pageNumber": 295
+    },
+    {
+      "name": "Setre",
+      "pageNumber": 311
+    }
+  ]
 }

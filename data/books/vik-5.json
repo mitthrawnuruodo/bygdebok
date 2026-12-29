@@ -4,18 +4,74 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2014052605103",
   "area": "Vik",
   "author": "Gudmund Balvoll",
-  "about": "Bare gårdene i tittelen er registrert, og sidetallene mangler, fordi boken krever tilgang hos nb.no. Gårdene i Vangsnes sokn står også i Balestrand: Bygd og ætter fra 1934.",
+  "about": "Gårdene mellom Vangsnes og Vetleøyri. Gårdene i Vangsnes sokn står også i Balestrand: Bygd og ætter fra 1934, og Juvik og Gotevik i Bygdabok for Vik i Sogn III. Dette heftet er ført fram til vår tid.",
   "yearReleased": 2006,
+  "coverageFrom": 1600,
+  "coverageTo": 2006,
+  "coverageNote": "omtrentlig",
   "restricted": true,
+  "indexPage": 3,
+  "pageOffset": 1,
   "farms": [
     {
-      "name": "Vangsnes"
+      "name": "Vangsnes",
+      "pageNumber": 6,
+      "parts": [
+        {
+          "label": "Lnr 84-98",
+          "pageNumber": 9
+        },
+        {
+          "label": "Plassar på Vangsnes",
+          "pageNumber": 38
+        }
+      ]
     },
     {
-      "name": "Juvik"
+      "name": "Tråna",
+      "about": "byggefelt på Vangsnes",
+      "pageNumber": 34
     },
     {
-      "name": "Gotevik"
+      "name": "Krossen",
+      "pageNumber": 36
+    },
+    {
+      "name": "Kalviki",
+      "pageNumber": 36
+    },
+    {
+      "name": "Sinklesteinsviki",
+      "pageNumber": 36
+    },
+    {
+      "name": "Salbu",
+      "about": "på Vangsnes",
+      "pageNumber": 37
+    },
+    {
+      "name": "Hanken",
+      "pageNumber": 43
+    },
+    {
+      "name": "Tveit",
+      "pageNumber": 44
+    },
+    {
+      "name": "Øksdal",
+      "pageNumber": 45
+    },
+    {
+      "name": "Hovland",
+      "pageNumber": 47
+    },
+    {
+      "name": "Juvik",
+      "pageNumber": 48
+    },
+    {
+      "name": "Gotevik",
+      "pageNumber": 51
     }
   ]
 }

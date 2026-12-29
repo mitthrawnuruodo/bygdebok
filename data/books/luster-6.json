@@ -4,69 +4,738 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2011072208058",
   "area": "Luster",
   "author": "Lars E. Øyane og Terje Mikael Hasle Joranger",
-  "about": "Joranger sokn, gårdsnummer 93-108, og fire gårder i Solvorn sokn, nr. 178-181. Navnene er hentet fra listen over alle gårdene i bind 11. Sidetallene er ikke registrert ennå, fordi boken krever tilgang hos nb.no.",
+  "about": "Joranger sokn, gårdsnummer 93-108, og fire gårder i Solvorn sokn, nr. 178-181. Hvert kapittel har et sammendrag på engelsk, og det er en liten ordliste på s. XIV. Kartene står fra s. 1022, med navn på bruk og husmannsplasser. Lenkene til disse stedene går til kartet, ikke til omtalen, bortsett fra tunene på Høgi. En alfabetisk liste over alle gårdene i Luster står på s. 1040.",
   "yearReleased": 2006,
+  "coverageFrom": 1600,
+  "coverageTo": 2006,
+  "coverageNote": "omtrentlig",
   "restricted": true,
+  "indexPage": 5,
+  "indexPageOffsetOverride": 3,
+  "pageOffset": 29,
   "farms": [
     {
-      "name": "La"
+      "name": "Ytre Eikum",
+      "otherNames": [
+        "Ytre Eikjo"
+      ],
+      "pageNumber": 1,
+      "parts": [
+        {
+          "label": "Laberg (bnr. 7)",
+          "pageNumber": 1023
+        },
+        {
+          "label": "Stuaflåten",
+          "pageNumber": 1023
+        },
+        {
+          "label": "Hilleren",
+          "pageNumber": 1023
+        },
+        {
+          "label": "Varden",
+          "pageNumber": 1023
+        },
+        {
+          "label": "Annastova",
+          "pageNumber": 1023
+        }
+      ]
     },
     {
-      "name": "Prestegård"
+      "name": "Vedvik",
+      "pageNumber": 47,
+      "parts": [
+        {
+          "label": "Hamaren (bnr. 3)",
+          "pageNumber": 1025
+        }
+      ]
     },
     {
-      "name": "Nedre Joranger"
+      "name": "Indre Eikum",
+      "pageNumber": 71,
+      "parts": [
+        {
+          "label": "Notedal (bnr. 2)",
+          "pageNumber": 1025
+        },
+        {
+          "label": "Nygård (bnr. 3)",
+          "pageNumber": 1025
+        },
+        {
+          "label": "Hagen",
+          "pageNumber": 1025
+        },
+        {
+          "label": "Kleivi",
+          "pageNumber": 1025
+        },
+        {
+          "label": "Bakken",
+          "pageNumber": 1025
+        }
+      ]
     },
     {
-      "name": "Øvre Joranger"
+      "name": "Notedal",
+      "pageNumber": 109
     },
     {
-      "name": "Opheim"
+      "name": "Dvergsdal",
+      "pageNumber": 125,
+      "parts": [
+        {
+          "label": "Garli (bnr. 2)",
+          "pageNumber": 1039
+        }
+      ]
     },
     {
-      "name": "Tørvi"
+      "name": "Ødejord",
+      "pageNumber": 147
     },
     {
-      "name": "Høgi"
+      "name": "Hundshammer",
+      "pageNumber": 155,
+      "parts": [
+        {
+          "label": "Tunet (bnr. 2)",
+          "pageNumber": 1039
+        },
+        {
+          "label": "Hagheim (bnr. 3)",
+          "pageNumber": 1039
+        },
+        {
+          "label": "Lauvhjellene",
+          "pageNumber": 1039
+        }
+      ]
     },
     {
-      "name": "Kjørlog"
+      "name": "Leirholen",
+      "pageNumber": 187,
+      "parts": [
+        {
+          "label": "Lunn (bnr. 2)",
+          "pageNumber": 1037
+        },
+        {
+          "label": "Sviggumsgård (bnr. 3)",
+          "pageNumber": 1037
+        },
+        {
+          "label": "Frydenberg (Smedhaugen, bnr. 4)",
+          "pageNumber": 1037
+        },
+        {
+          "label": "Nytun (bnr. 5)",
+          "pageNumber": 1037
+        },
+        {
+          "label": "Fagerlund (Tørvis Hotel, bnr. 7)",
+          "pageNumber": 1037
+        },
+        {
+          "label": "Marifjøra 1",
+          "pageNumber": 1037
+        },
+        {
+          "label": "Marifjøra 2",
+          "pageNumber": 1037
+        },
+        {
+          "label": "Marifjøra 3 (Skaffarstova)",
+          "pageNumber": 1037
+        }
+      ]
     },
     {
-      "name": "Sviggum"
+      "name": "Marifjøra Allmenning",
+      "pageNumber": 229,
+      "parts": [
+        {
+          "label": "Bakkheim (bnr. 2)",
+          "pageNumber": 1037
+        },
+        {
+          "label": "Heimly (bnr. 3)",
+          "pageNumber": 1037
+        },
+        {
+          "label": "Liheim (Marifjøra 11, Elenstova, bnr. 5)",
+          "pageNumber": 1037
+        },
+        {
+          "label": "Bakertun (Marifjøra 13, bnr. 6)",
+          "pageNumber": 1037
+        },
+        {
+          "label": "Øytun (Marifjøra 8, bnr. 8)",
+          "pageNumber": 1037
+        },
+        {
+          "label": "Sjølyst (bnr. 9)",
+          "pageNumber": 1037
+        },
+        {
+          "label": "Utsyn (Marifjøra 5, bnr. 10)",
+          "pageNumber": 1037
+        },
+        {
+          "label": "Marifjøra 7 (bnr. 12-13)",
+          "pageNumber": 1037
+        },
+        {
+          "label": "Bremerhagen",
+          "pageNumber": 1037
+        },
+        {
+          "label": "Marifjøra 1 (Ales-stova)",
+          "pageNumber": 1037
+        },
+        {
+          "label": "Marifjøra 2 (Skuggestova)",
+          "pageNumber": 1037
+        },
+        {
+          "label": "Marifjøra 3 (Astriknutstova, Snertestova)",
+          "pageNumber": 1037
+        },
+        {
+          "label": "Marifjøra 4 (Espestova)",
+          "pageNumber": 1037
+        },
+        {
+          "label": "Marifjøra 6 (Knolestova)",
+          "pageNumber": 1037
+        },
+        {
+          "label": "Marifjøra 9 (Bakarbui)",
+          "pageNumber": 1037
+        },
+        {
+          "label": "Marifjøra 10 (Fjøresmedstova)",
+          "pageNumber": 1037
+        },
+        {
+          "label": "Marifjøra 12 (Svenskestova)",
+          "pageNumber": 1037
+        },
+        {
+          "label": "Marifjøra 14 (Eikjastova)",
+          "pageNumber": 1037
+        },
+        {
+          "label": "Marifjøra 15 (Christistova)",
+          "pageNumber": 1037
+        }
+      ]
     },
     {
-      "name": "Marheim"
+      "name": "Marifjøra Sagvelte",
+      "pageNumber": 291,
+      "parts": [
+        {
+          "label": "Vonheim (bnr. 3)",
+          "pageNumber": 1037
+        },
+        {
+          "label": "Smestad (bnr. 4)",
+          "pageNumber": 1037
+        },
+        {
+          "label": "Fredly (bnr. 5)",
+          "pageNumber": 1037
+        }
+      ]
     },
     {
-      "name": "Marifjøra Almenning"
+      "name": "Marheim",
+      "pageNumber": 315,
+      "parts": [
+        {
+          "label": "Stølen (bnr. 2)",
+          "pageNumber": 1037
+        },
+        {
+          "label": "Øy (bnr. 3)",
+          "pageNumber": 1037
+        },
+        {
+          "label": "Gjerde (Grindhaug 2, bnr. 4)",
+          "pageNumber": 1037
+        },
+        {
+          "label": "Nedre Marheim (bnr. 5)",
+          "pageNumber": 1037
+        },
+        {
+          "label": "Grindhaug (Grindhaug 1, bnr. 6)",
+          "pageNumber": 1037
+        },
+        {
+          "label": "Valhall (bnr. 7)",
+          "pageNumber": 1037
+        },
+        {
+          "label": "Hals (Myri, Gurisvea, bnr. 9)",
+          "pageNumber": 1037
+        },
+        {
+          "label": "Nyberg (bnr. 10)",
+          "pageNumber": 1037
+        },
+        {
+          "label": "Doktorbustaden (bnr. 11)",
+          "pageNumber": 1037
+        },
+        {
+          "label": "Strandheim (bnr. 12)",
+          "pageNumber": 1037
+        },
+        {
+          "label": "Kårstoveplassen",
+          "pageNumber": 1037
+        },
+        {
+          "label": "Sagi (Belegjerdet)",
+          "pageNumber": 1037
+        },
+        {
+          "label": "Gjerde",
+          "pageNumber": 1037
+        },
+        {
+          "label": "Stolpen",
+          "pageNumber": 1037
+        },
+        {
+          "label": "Marifjøra 1 (Åbakkheimen)",
+          "pageNumber": 1037
+        },
+        {
+          "label": "Marifjøra 2 (Holeheimen)",
+          "pageNumber": 1037
+        }
+      ]
     },
     {
-      "name": "Marifjøra Sagvelte"
+      "name": "Sviggum",
+      "pageNumber": 404,
+      "parts": [
+        {
+          "label": "Teigen (Skogateigen 2, bnr. 3)",
+          "pageNumber": 1033
+        },
+        {
+          "label": "Øvreteigen (Skogateigen 1, bnr. 4)",
+          "pageNumber": 1033
+        },
+        {
+          "label": "Tuftene (Haugane 2, bnr. 5)",
+          "pageNumber": 1033
+        },
+        {
+          "label": "Bruflåten (bnr. 10)",
+          "pageNumber": 1033
+        },
+        {
+          "label": "Haugane (Haugane 1, bnr. 18)",
+          "pageNumber": 1033
+        },
+        {
+          "label": "Thune (bnr. 27)",
+          "pageNumber": 1033
+        },
+        {
+          "label": "Høgtun (bnr. 31)",
+          "pageNumber": 1033
+        },
+        {
+          "label": "Livdheim (Kleivi 2, bnr. 33)",
+          "pageNumber": 1033
+        },
+        {
+          "label": "Skogateigen 3",
+          "pageNumber": 1033
+        },
+        {
+          "label": "Maurehaug (Smedhaug)",
+          "pageNumber": 1033
+        },
+        {
+          "label": "Kleivi 1 (Janskleivi)",
+          "pageNumber": 1033
+        },
+        {
+          "label": "Kleivi 3 (Snertekleivi)",
+          "pageNumber": 1033
+        },
+        {
+          "label": "Øy",
+          "pageNumber": 1033
+        },
+        {
+          "label": "Olastova",
+          "pageNumber": 1033
+        },
+        {
+          "label": "Krististova",
+          "pageNumber": 1033
+        },
+        {
+          "label": "Elsastova",
+          "pageNumber": 1033
+        },
+        {
+          "label": "Prinsehaug (Furehaugen 3, bnr. 7)",
+          "pageNumber": 1035
+        },
+        {
+          "label": "Furuhaug (Furehaugen 2, bnr. 17)",
+          "pageNumber": 1035
+        },
+        {
+          "label": "Vad (bnr. 19)",
+          "pageNumber": 1035
+        },
+        {
+          "label": "Nyberg (bnr. 24)",
+          "pageNumber": 1035
+        },
+        {
+          "label": "Furehaugen 1 (Briktehaugen)",
+          "pageNumber": 1035
+        },
+        {
+          "label": "Tråhaugen 1 (Henrikhaugen)",
+          "pageNumber": 1035
+        },
+        {
+          "label": "Tråhaugen 2 (Jørnhaugen)",
+          "pageNumber": 1035
+        }
+      ]
     },
     {
-      "name": "Leirholen"
+      "name": "Kjørlog",
+      "pageNumber": 539,
+      "parts": [
+        {
+          "label": "Berget",
+          "pageNumber": 1031
+        },
+        {
+          "label": "Ødegården (bnr. 2)",
+          "pageNumber": 1033
+        },
+        {
+          "label": "Stokkebø (bnr. 3)",
+          "pageNumber": 1033
+        },
+        {
+          "label": "Hagen (bnr. 4)",
+          "pageNumber": 1033
+        },
+        {
+          "label": "Harberg (bnr. 5)",
+          "pageNumber": 1033
+        },
+        {
+          "label": "Klevvoll (bnr. 6)",
+          "pageNumber": 1033
+        },
+        {
+          "label": "Kråi (bnr. 7)",
+          "pageNumber": 1033
+        },
+        {
+          "label": "Livdheim skule (bnr. 8)",
+          "pageNumber": 1033
+        },
+        {
+          "label": "Nordre Kjørlaug (bnr. 11)",
+          "pageNumber": 1033
+        },
+        {
+          "label": "Berg (Vetleberg, bnr. 13)",
+          "pageNumber": 1033
+        },
+        {
+          "label": "Skogly (bnr. 15)",
+          "pageNumber": 1033
+        },
+        {
+          "label": "Heggly (bnr. 16)",
+          "pageNumber": 1033
+        },
+        {
+          "label": "Einehaug (bnr. 20)",
+          "pageNumber": 1033
+        },
+        {
+          "label": "Botlehaugen (bnr. 24)",
+          "pageNumber": 1033
+        },
+        {
+          "label": "Tussahaug (bnr. 25)",
+          "pageNumber": 1033
+        },
+        {
+          "label": "Gjelet 2",
+          "pageNumber": 1033
+        },
+        {
+          "label": "Lykkja",
+          "pageNumber": 1033
+        },
+        {
+          "label": "Storakleivi",
+          "pageNumber": 1033
+        },
+        {
+          "label": "Stampen",
+          "pageNumber": 1033
+        },
+        {
+          "label": "Fraasgård (bnr. 12)",
+          "pageNumber": 1037
+        }
+      ]
     },
     {
-      "name": "Hundshammer"
+      "name": "La",
+      "pageNumber": 643,
+      "parts": [
+        {
+          "label": "Fossheim (Broen, bnr. 2)",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Bjørkheim (bnr. 6)",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Raunheim (bnr. 7)",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Fjordglytt (bnr. 8)",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Bakken 1 (Ådneplassen)",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Bakken 2 (Jørgenplassen)",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Bakken 3 (Bakkeplassen)",
+          "pageNumber": 1027
+        }
+      ]
     },
     {
-      "name": "Ødejord"
+      "name": "Prestegård",
+      "pageNumber": 675,
+      "parts": [
+        {
+          "label": "Krististova",
+          "pageNumber": 1027
+        }
+      ]
     },
     {
-      "name": "Dvergsdal"
+      "name": "Nedre Joranger",
+      "pageNumber": 697,
+      "parts": [
+        {
+          "label": "Nyheim (bnr. 15)",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Haugen (bnr. 21)",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Nordre Joranger (bnr. 27)",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Tangen (bnr. 28)",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Nyheim 1 (bnr. 33)",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Leite (Bakstoveleite, bnr. 39)",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Troi (bnr. 47)",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Svartebekken 1 (bnr. 1)",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Svartebekken 2 (Bakken)",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Sendingen",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Stølsbakkane",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Hagen",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Margrethastova",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Gunnhildastova",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Hjellaplassen",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Tunplassen",
+          "pageNumber": 1027
+        }
+      ]
     },
     {
-      "name": "Ytre Eikum"
+      "name": "Øvre Joranger",
+      "pageNumber": 813,
+      "parts": [
+        {
+          "label": "Storteigen (bnr. 8)",
+          "pageNumber": 1029
+        },
+        {
+          "label": "Kroshaug (Krosshaug, bnr. 14)",
+          "pageNumber": 1029
+        },
+        {
+          "label": "Kvernolahaugen",
+          "pageNumber": 1029
+        },
+        {
+          "label": "Tunåkeren",
+          "pageNumber": 1029
+        },
+        {
+          "label": "Bakken 1 (Alsmogjerdet)",
+          "pageNumber": 1029
+        },
+        {
+          "label": "Bakken 2 (Andersplassen)",
+          "pageNumber": 1029
+        },
+        {
+          "label": "Bakken 3",
+          "pageNumber": 1029
+        }
+      ]
     },
     {
-      "name": "Vedvik"
+      "name": "Opheim",
+      "pageNumber": 869,
+      "parts": [
+        {
+          "label": "Svabø (bnr. 6)",
+          "pageNumber": 1029
+        },
+        {
+          "label": "Christiplassen",
+          "pageNumber": 1029
+        },
+        {
+          "label": "Urabekkplassen",
+          "pageNumber": 1029
+        }
+      ]
     },
     {
-      "name": "Indre Eikum"
+      "name": "Tørvi",
+      "pageNumber": 921,
+      "parts": [
+        {
+          "label": "Øvretun (bnr. 2)",
+          "pageNumber": 1029
+        },
+        {
+          "label": "Andersplassen",
+          "pageNumber": 1029
+        }
+      ]
     },
     {
-      "name": "Notedal"
+      "name": "Høgi",
+      "pageNumber": 945,
+      "parts": [
+        {
+          "label": "Urnagarden (bnr. 1)",
+          "pageNumber": 945
+        },
+        {
+          "label": "Briktegarden (bnr. 2)",
+          "pageNumber": 945
+        },
+        {
+          "label": "Einargarden (bnr. 3)",
+          "pageNumber": 945
+        },
+        {
+          "label": "Pergarden (bnr. 4)",
+          "pageNumber": 945
+        },
+        {
+          "label": "Bøtun (bnr. 5)",
+          "pageNumber": 1031
+        },
+        {
+          "label": "Skogly (bnr. 7)",
+          "pageNumber": 1031
+        },
+        {
+          "label": "Juso 1",
+          "pageNumber": 1031
+        },
+        {
+          "label": "Juso 2",
+          "pageNumber": 1031
+        },
+        {
+          "label": "Høgistre 1",
+          "pageNumber": 1031
+        },
+        {
+          "label": "Høgistre 2",
+          "pageNumber": 1031
+        },
+        {
+          "label": "Svadhaugen",
+          "pageNumber": 1031
+        }
+      ]
     }
   ]
 }

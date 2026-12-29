@@ -4,8 +4,102 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2017110248023",
   "area": "Aurland",
   "author": "Åsmund Ohnstad",
-  "about": "Gårdene er ikke registrert her ennå, fordi boken krever tilgang hos nb.no.",
+  "about": "Dekker gårdsnummer 50-51 og 53-69. Lenkene går til delen om folket på hver gård. Historien om selve gården står på sidene rett foran. Register står på s. 750.",
   "yearReleased": 2006,
+  "coverageFrom": 1600,
+  "coverageTo": 2006,
+  "coverageNote": "omtrentlig",
   "restricted": true,
-  "farms": []
+  "indexPage": 6,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Hjøllo",
+      "pageNumber": 35
+    },
+    {
+      "name": "Undredal",
+      "pageNumber": 143,
+      "parts": [
+        {
+          "label": "Stokko",
+          "pageNumber": 203
+        }
+      ]
+    },
+    {
+      "name": "Stigen",
+      "pageNumber": 229
+    },
+    {
+      "name": "Kappadal",
+      "pageNumber": 249
+    },
+    {
+      "name": "Nedbergo",
+      "pageNumber": 277
+    },
+    {
+      "name": "Horten",
+      "pageNumber": 290
+    },
+    {
+      "name": "Breisnes",
+      "pageNumber": 306,
+      "parts": [
+        {
+          "label": "Nordheimsdalen allmenning",
+          "pageNumber": 303
+        }
+      ]
+    },
+    {
+      "name": "Styvi",
+      "pageNumber": 343
+    },
+    {
+      "name": "Ramsøy",
+      "pageNumber": 380
+    },
+    {
+      "name": "Skjerpi",
+      "pageNumber": 422
+    },
+    {
+      "name": "Hylland",
+      "pageNumber": 451
+    },
+    {
+      "name": "Hemri",
+      "pageNumber": 480
+    },
+    {
+      "name": "Solbjørgo",
+      "pageNumber": 492
+    },
+    {
+      "name": "Gudvangen",
+      "pageNumber": 547
+    },
+    {
+      "name": "Bakka",
+      "pageNumber": 610
+    },
+    {
+      "name": "Tufto",
+      "pageNumber": 641
+    },
+    {
+      "name": "Dyrdal",
+      "pageNumber": 699
+    },
+    {
+      "name": "Arnehus",
+      "pageNumber": 724
+    },
+    {
+      "name": "Drægo",
+      "pageNumber": 741
+    }
+  ]
 }
