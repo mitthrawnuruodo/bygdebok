@@ -4,15 +4,38 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2014110407598",
   "area": "Aurland",
   "author": "Svein Indrelid",
-  "about": "Foreløpig er bare de to gårdene i tittelen registrert her, fordi boken krever tilgang hos nb.no.",
+  "about": "Dekker gårdsnummer 36 og 38-42. Lenkene går til delen om folket på hver gård. Historien om selve gården står på sidene rett foran. En oversikt over gårdene i Aurland kommune står på s. 15. Navneliste for dette bindet står i bind 2B, s. 1021.",
   "yearReleased": 2007,
+  "coverageFrom": 1600,
+  "coverageTo": 2007,
+  "coverageNote": "omtrentlig",
   "restricted": true,
+  "indexPage": 7,
+  "pageOffset": 3,
   "farms": [
     {
-      "name": "Fretheim"
+      "name": "Fretheim",
+      "pageNumber": 85
     },
     {
-      "name": "Geisme"
+      "name": "Flåm",
+      "pageNumber": 271
+    },
+    {
+      "name": "Indreli",
+      "pageNumber": 430
+    },
+    {
+      "name": "Ryo",
+      "pageNumber": 489
+    },
+    {
+      "name": "Holo",
+      "pageNumber": 525
+    },
+    {
+      "name": "Geisme",
+      "pageNumber": 559
     }
   ]
 }

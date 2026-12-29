@@ -4,15 +4,57 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2013072208188",
   "area": "Aurland",
   "author": "Svein Indrelid",
-  "about": "Foreløpig er bare de to gårdene i tittelen registrert her, fordi boken krever tilgang hos nb.no.",
+  "about": "Dekker gårdsnummer 43-49 og stasjonsstedene Myrdal og Upsete. Sidetallene fortsetter fra bind 2A. Lenkene går til delen om folket på hvert sted. Historien om selve gården eller stedet står på sidene rett foran. Navnelister står på s. 1021 for bind 2A og s. 1035 for bind 2B.",
   "yearReleased": 2009,
+  "coverageFrom": 1600,
+  "coverageTo": 2009,
+  "coverageNote": "omtrentlig",
   "restricted": true,
+  "indexPage": 7,
+  "indexPageOffsetOverride": 3,
+  "pageOffset": -549,
   "farms": [
     {
-      "name": "Dalsbotn"
+      "name": "Dalsbotn",
+      "pageNumber": 594
     },
     {
-      "name": "Upsete"
+      "name": "Tunshelle",
+      "pageNumber": 629
+    },
+    {
+      "name": "Kårdal",
+      "pageNumber": 671
+    },
+    {
+      "name": "Melhus",
+      "pageNumber": 709
+    },
+    {
+      "name": "Berekvam",
+      "pageNumber": 753
+    },
+    {
+      "name": "Vidme",
+      "pageNumber": 795
+    },
+    {
+      "name": "Brekke",
+      "pageNumber": 867
+    },
+    {
+      "name": "Myrdal",
+      "pageNumber": 961,
+      "parts": [
+        {
+          "label": "Vatnahalsen",
+          "pageNumber": 962
+        }
+      ]
+    },
+    {
+      "name": "Upsete",
+      "pageNumber": 996
     }
   ]
 }
