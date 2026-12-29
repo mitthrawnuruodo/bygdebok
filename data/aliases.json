@@ -2628,7 +2628,8 @@
     [
       "Baasaaker",
       "Baasaako",
-      "Buskåker"
+      "Buskåker",
+      "Buskaker"
     ],
     [
       "Ugulen",
@@ -2670,7 +2671,8 @@
     [
       "Josvanger",
       "Hjøsvang",
-      "Hjøsvongo"
+      "Hjøsvongo",
+      "Hjosvang"
     ],
     [
       "Kinserdal",
@@ -2702,7 +2704,8 @@
     ],
     [
       "Alfsteig",
-      "Alsteigen"
+      "Alsteigen",
+      "Alvsteigen"
     ],
     [
       "Notedal",
@@ -3579,6 +3582,35 @@
     [
       "Seljebakke",
       "Seljebakken"
+    ],
+    [
+      "Vetleskogo",
+      "Vetleskog"
+    ],
+    [
+      "Faivald",
+      "Feivald"
+    ],
+    [
+      "Kjerringnes",
+      "Kjeringnes"
+    ],
+    [
+      "Beim",
+      "Beheim"
+    ],
+    [
+      "Stutholmen",
+      "Stuttholmen"
+    ],
+    [
+      "Kilden",
+      "Kjelda"
+    ],
+    [
+      "Gården",
+      "Garden",
+      "Garen"
     ]
   ]
 }

@@ -4,12 +4,586 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2015052748020",
   "area": "Luster",
   "author": "Terje Mikael Hasle Joranger og Lars E. Øyane",
-  "about": "Foreløpig er bare Veitastrond registrert her, og ikke de enkelte gårdene, fordi boken krever tilgang hos nb.no.",
+  "about": "Veitastrond i Hafslo sokn, gårdsnummer 129-136. Hvert kapittel har et sammendrag på engelsk, og det er ordlister på s. XVII og XIX. Kartene står fra s. 712, med navn på bruk og husmannsplasser. Lenkene til disse stedene går til kartet, ikke til omtalen.",
   "yearReleased": 2008,
+  "coverageFrom": 1600,
+  "coverageTo": 2008,
+  "coverageNote": "omtrentlig",
   "restricted": true,
+  "indexPage": 5,
+  "indexPageOffsetOverride": 3,
+  "pageOffset": 31,
   "farms": [
     {
-      "name": "Veitastrond"
+      "name": "Veitastrond",
+      "about": "om hele dalføret",
+      "pageNumber": 1
+    },
+    {
+      "name": "Yngsdalen",
+      "pageNumber": 33,
+      "parts": [
+        {
+          "label": "Kveane (Haldortufti)",
+          "pageNumber": 713
+        }
+      ]
+    },
+    {
+      "name": "Kjeringnes",
+      "pageNumber": 77,
+      "parts": [
+        {
+          "label": "Bakken (Kjeringnesbakken)",
+          "pageNumber": 715
+        },
+        {
+          "label": "Jotebakken",
+          "pageNumber": 715
+        }
+      ]
+    },
+    {
+      "name": "Nordre Nes",
+      "otherNames": [
+        "Neset"
+      ],
+      "pageNumber": 105,
+      "parts": [
+        {
+          "label": "Lønset (bnr. 5)",
+          "pageNumber": 717
+        },
+        {
+          "label": "Stølen (Gamle-Larsplassen)",
+          "pageNumber": 717
+        },
+        {
+          "label": "Øiene (Ola i Nesetplassen, bnr. 2)",
+          "pageNumber": 719
+        },
+        {
+          "label": "Lille Neset (bnr. 4)",
+          "pageNumber": 719
+        },
+        {
+          "label": "Nytun (bnr. 6)",
+          "pageNumber": 719
+        },
+        {
+          "label": "Nesheim (bnr. 7)",
+          "pageNumber": 719
+        },
+        {
+          "label": "Sandtun (bnr. 9)",
+          "pageNumber": 719
+        },
+        {
+          "label": "Hammarvoll (Ola-Johansplassen, bnr. 10)",
+          "pageNumber": 719
+        },
+        {
+          "label": "Nesvoll (bnr. 11)",
+          "pageNumber": 719
+        },
+        {
+          "label": "Erikplassen",
+          "pageNumber": 719
+        },
+        {
+          "label": "Lage-Kariplassen",
+          "pageNumber": 719
+        },
+        {
+          "label": "Bakk-Olaplassen",
+          "pageNumber": 719
+        }
+      ]
+    },
+    {
+      "name": "Heggestad",
+      "pageNumber": 171,
+      "parts": [
+        {
+          "label": "Stølen (Stølen 2, Bakk-Olahaugen, bnr. 30)",
+          "pageNumber": 717
+        },
+        {
+          "label": "Bergtun (bnr. 71)",
+          "pageNumber": 717
+        },
+        {
+          "label": "Stølen 1",
+          "pageNumber": 717
+        },
+        {
+          "label": "Tangen (bnr. 11)",
+          "pageNumber": 719
+        },
+        {
+          "label": "Skogateigen (Øyna, bnr. 16)",
+          "pageNumber": 719
+        },
+        {
+          "label": "Storøynen (Sanden, bnr. 23)",
+          "pageNumber": 719
+        },
+        {
+          "label": "Bakken (Turtnebakken, bnr. 25)",
+          "pageNumber": 719
+        },
+        {
+          "label": "Tuftøynao (bnr. 49)",
+          "pageNumber": 719
+        },
+        {
+          "label": "Langeteigen (Teigen, bnr. 55)",
+          "pageNumber": 719
+        },
+        {
+          "label": "Brandøy (Øyna, bnr. 60)",
+          "pageNumber": 719
+        },
+        {
+          "label": "Nyvoll (bnr. 66)",
+          "pageNumber": 719
+        },
+        {
+          "label": "Store-Heggestad (bnr. 2 og 5)",
+          "pageNumber": 721
+        },
+        {
+          "label": "Midtheim (Reine-Annastova, bnr. 36)",
+          "pageNumber": 721
+        },
+        {
+          "label": "Johansplassen",
+          "pageNumber": 721
+        },
+        {
+          "label": "Kråi (bnr. 4)",
+          "pageNumber": 721
+        },
+        {
+          "label": "Øvretun II (bnr. 47)",
+          "pageNumber": 721
+        },
+        {
+          "label": "Øygarden (bnr. 6)",
+          "pageNumber": 721
+        },
+        {
+          "label": "Nedretun II (bnr. 45)",
+          "pageNumber": 721
+        },
+        {
+          "label": "Øvretun (bnr. 10)",
+          "pageNumber": 721
+        },
+        {
+          "label": "Haugen (Heggestadhaugen, bnr. 13)",
+          "pageNumber": 721
+        },
+        {
+          "label": "Nedretun I (bnr. 24)",
+          "pageNumber": 721
+        },
+        {
+          "label": "Tune (bnr. 29)",
+          "pageNumber": 721
+        },
+        {
+          "label": "Svorteløken (bnr. 32)",
+          "pageNumber": 721
+        },
+        {
+          "label": "Ola-Lasseplassen",
+          "pageNumber": 721
+        },
+        {
+          "label": "Trò-Erikplassen",
+          "pageNumber": 721
+        },
+        {
+          "label": "Vetle-Heggestad (bnr. 1)",
+          "pageNumber": 723
+        },
+        {
+          "label": "Øie (bnr. 8)",
+          "pageNumber": 723
+        },
+        {
+          "label": "Nordre Heggestad (Kråi, bnr. 9)",
+          "pageNumber": 723
+        },
+        {
+          "label": "Nystad (bnr. 61)",
+          "pageNumber": 723
+        },
+        {
+          "label": "Uri (Uraplassen)",
+          "pageNumber": 723
+        },
+        {
+          "label": "Uri 2 (Tufta-Perplassen)",
+          "pageNumber": 723
+        },
+        {
+          "label": "Uri 3 (Reineplassen)",
+          "pageNumber": 723
+        },
+        {
+          "label": "Tuftene 2 (Tuftaplassen)",
+          "pageNumber": 723
+        }
+      ]
+    },
+    {
+      "name": "Hilleren",
+      "pageNumber": 319,
+      "parts": [
+        {
+          "label": "Vårstølen (Stølen 2, Endreplassen, bnr. 3)",
+          "pageNumber": 717
+        },
+        {
+          "label": "Nystøl (Stølen 1, Larsaplassen, bnr. 16)",
+          "pageNumber": 717
+        },
+        {
+          "label": "Stølsvollen (bnr. 36)",
+          "pageNumber": 717
+        },
+        {
+          "label": "Flattun (bnr. 12)",
+          "pageNumber": 719
+        },
+        {
+          "label": "Kråi (bnr. 5 og 26)",
+          "pageNumber": 721
+        },
+        {
+          "label": "Fagereng (Veitastrond skule, bnr. 9)",
+          "pageNumber": 721
+        },
+        {
+          "label": "Flatland (bnr. 30)",
+          "pageNumber": 721
+        },
+        {
+          "label": "Hjørna (bnr. 43)",
+          "pageNumber": 721
+        },
+        {
+          "label": "Gamleskulen",
+          "pageNumber": 721
+        },
+        {
+          "label": "Nedre Hilleren (Sva, bnr. 4)",
+          "pageNumber": 723
+        },
+        {
+          "label": "Øvre Hilleren (bnr. 6 og 10)",
+          "pageNumber": 723
+        },
+        {
+          "label": "Vollum (bnr. 7)",
+          "pageNumber": 723
+        },
+        {
+          "label": "Sanden (Haugasanden, bnr. 15)",
+          "pageNumber": 723
+        },
+        {
+          "label": "Haugasanden (bnr. 25)",
+          "pageNumber": 723
+        },
+        {
+          "label": "Svahaugen (bnr. 29)",
+          "pageNumber": 723
+        },
+        {
+          "label": "Haugen 1",
+          "pageNumber": 723
+        },
+        {
+          "label": "Haugen 2 (Per-Johansplassen)",
+          "pageNumber": 723
+        },
+        {
+          "label": "Haugen 3 (Ola i Haugenplassen)",
+          "pageNumber": 723
+        },
+        {
+          "label": "Skreddar-Perplassen",
+          "pageNumber": 723
+        },
+        {
+          "label": "Tangaplassen",
+          "pageNumber": 723
+        },
+        {
+          "label": "Døleplassen (Øyane)",
+          "pageNumber": 723
+        },
+        {
+          "label": "Flatheim (Leiren 1, bnr. 8)",
+          "pageNumber": 725
+        },
+        {
+          "label": "Smestad (Leirene 3, bnr. 11)",
+          "pageNumber": 725
+        },
+        {
+          "label": "Nyheim (bnr. 13)",
+          "pageNumber": 725
+        },
+        {
+          "label": "Flatabø (Leirene 2, bnr. 18)",
+          "pageNumber": 725
+        },
+        {
+          "label": "Sandvoll (bnr. 19)",
+          "pageNumber": 725
+        }
+      ]
+    },
+    {
+      "name": "Søndre Nes",
+      "pageNumber": 413,
+      "parts": [
+        {
+          "label": "Volland (Rusten, bnr. 5)",
+          "pageNumber": 723
+        },
+        {
+          "label": "Flattun (bnr. 40)",
+          "pageNumber": 723
+        },
+        {
+          "label": "Skagen (bnr. 3)",
+          "pageNumber": 725
+        },
+        {
+          "label": "Ekrene (bnr. 4)",
+          "pageNumber": 725
+        },
+        {
+          "label": "Røysi (bnr. 11)",
+          "pageNumber": 725
+        },
+        {
+          "label": "Midtnes (Røyteviki 3, bnr. 15)",
+          "pageNumber": 725
+        },
+        {
+          "label": "Solnes (bnr. 20)",
+          "pageNumber": 725
+        },
+        {
+          "label": "Tune (bnr. 23)",
+          "pageNumber": 725
+        },
+        {
+          "label": "Hjellum II (Solnes 1, bnr. 26)",
+          "pageNumber": 725
+        },
+        {
+          "label": "Nesheim (bnr. 27)",
+          "pageNumber": 725
+        },
+        {
+          "label": "Nesgård (bnr. 28)",
+          "pageNumber": 725
+        },
+        {
+          "label": "Nesbø (bnr. 29)",
+          "pageNumber": 725
+        },
+        {
+          "label": "Fagerheim (bnr. 35)",
+          "pageNumber": 725
+        },
+        {
+          "label": "Fagernes (bnr. 36)",
+          "pageNumber": 725
+        },
+        {
+          "label": "Flaten (bnr. 41)",
+          "pageNumber": 725
+        },
+        {
+          "label": "Leirtun (bnr. 42)",
+          "pageNumber": 725
+        },
+        {
+          "label": "Vårly (bnr. 44)",
+          "pageNumber": 725
+        },
+        {
+          "label": "Odden (bnr. 45)",
+          "pageNumber": 725
+        },
+        {
+          "label": "Midttun (bnr. 50)",
+          "pageNumber": 725
+        },
+        {
+          "label": "Solly (bnr. 57)",
+          "pageNumber": 725
+        },
+        {
+          "label": "Fjordglytt (bnr. 58)",
+          "pageNumber": 725
+        },
+        {
+          "label": "Geili 1 og 2",
+          "pageNumber": 725
+        },
+        {
+          "label": "Augundstova",
+          "pageNumber": 725
+        },
+        {
+          "label": "Gamle-Andersstova",
+          "pageNumber": 725
+        },
+        {
+          "label": "Solnes 2",
+          "pageNumber": 725
+        },
+        {
+          "label": "Smedplassen",
+          "pageNumber": 725
+        },
+        {
+          "label": "Torsteinstova",
+          "pageNumber": 725
+        },
+        {
+          "label": "Røytevik 1 (Sølfest-Knutplassen)",
+          "pageNumber": 725
+        },
+        {
+          "label": "Røytevik 2 (Store-Johansplassen)",
+          "pageNumber": 725
+        },
+        {
+          "label": "Røyteviki 4 (Mollandsplassen)",
+          "pageNumber": 725
+        },
+        {
+          "label": "Røyteviki 5",
+          "pageNumber": 725
+        },
+        {
+          "label": "Røyteviki 6 (Sølfest-Nilsplassen)",
+          "pageNumber": 725
+        },
+        {
+          "label": "Røyteviki 7",
+          "pageNumber": 725
+        },
+        {
+          "label": "Flatane",
+          "pageNumber": 725
+        },
+        {
+          "label": "Leirene (Nils-Perkvéi)",
+          "pageNumber": 725
+        }
+      ]
+    },
+    {
+      "name": "Øvre Kvam",
+      "pageNumber": 551,
+      "parts": [
+        {
+          "label": "Bakkagjerde (Bakkagjerde 1, bnr. 18)",
+          "pageNumber": 727
+        },
+        {
+          "label": "Storager (bnr. 6)",
+          "pageNumber": 727
+        },
+        {
+          "label": "Øvretun (bnr. 7)",
+          "pageNumber": 727
+        },
+        {
+          "label": "Midtun (bnr. 8)",
+          "pageNumber": 727
+        },
+        {
+          "label": "Brengsnes (Breingsnes 1, bnr. 10)",
+          "pageNumber": 727
+        },
+        {
+          "label": "Tråi (Tròi, bnr. 11)",
+          "pageNumber": 727
+        },
+        {
+          "label": "Solvang (Kvam skule, bnr. 16)",
+          "pageNumber": 727
+        },
+        {
+          "label": "Brengsnes I (Breingsnes 2, bnr. 17)",
+          "pageNumber": 727
+        },
+        {
+          "label": "Fredheim (bnr. 20)",
+          "pageNumber": 727
+        },
+        {
+          "label": "Bergheim (bnr. 24)",
+          "pageNumber": 727
+        },
+        {
+          "label": "Solheim (bnr. 26)",
+          "pageNumber": 727
+        },
+        {
+          "label": "Vikasvoene",
+          "pageNumber": 727
+        },
+        {
+          "label": "Tròi 1, 2 og 3",
+          "pageNumber": 727
+        },
+        {
+          "label": "Dokki",
+          "pageNumber": 727
+        },
+        {
+          "label": "Haugen (Andershaugen, Simon-Einarplassen)",
+          "pageNumber": 727
+        },
+        {
+          "label": "Bakkagjerde 2",
+          "pageNumber": 727
+        },
+        {
+          "label": "Ryggjaplassen",
+          "pageNumber": 727
+        },
+        {
+          "label": "Augund-Larsstova",
+          "pageNumber": 727
+        }
+      ]
+    },
+    {
+      "name": "Ugulsvik",
+      "otherNames": [
+        "Viki"
+      ],
+      "pageNumber": 689,
+      "parts": [
+        {
+          "label": "Vikabakken",
+          "pageNumber": 729
+        }
+      ]
     }
   ]
 }

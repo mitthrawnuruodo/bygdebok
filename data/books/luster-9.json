@@ -4,8 +4,729 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018032048091",
   "area": "Luster",
   "author": "Terje Mikael Hasle Joranger og Lars E. Øyane",
-  "about": "Gårdene er ikke registrert her ennå, fordi boken krever tilgang hos nb.no.",
+  "about": "Første del av Hafslo sokn, gårdsnummer 128 og 137-147. Nr. 129-136 står i bind 8. Hvert kapittel har et sammendrag på engelsk, og det er ordlister på s. XII og XV. Kartene står fra s. 1022, med navn på bruk og husmannsplasser. Lenkene til disse stedene går til kartet, ikke til omtalen.",
   "yearReleased": 2012,
+  "coverageFrom": 1600,
+  "coverageTo": 2012,
+  "coverageNote": "omtrentlig",
   "restricted": true,
-  "farms": []
+  "indexPage": 5,
+  "indexPageOffsetOverride": 3,
+  "pageOffset": 29,
+  "farms": [
+    {
+      "name": "Oklevik",
+      "pageNumber": 1
+    },
+    {
+      "name": "Nedre Kvam",
+      "pageNumber": 21,
+      "parts": [
+        {
+          "label": "Kvamshaugen (bnr. 3)",
+          "pageNumber": 1023
+        },
+        {
+          "label": "Aspeholen (Ospehola, bnr. 5)",
+          "pageNumber": 1025
+        },
+        {
+          "label": "Klokkargarden (bnr. 6)",
+          "pageNumber": 1025
+        },
+        {
+          "label": "Moene (Jensahaugen, Moane 1, bnr. 10)",
+          "pageNumber": 1025
+        },
+        {
+          "label": "Flatland (Moane 3, Asbjørnsplassen, bnr. 16)",
+          "pageNumber": 1025
+        },
+        {
+          "label": "Moene (bnr. 17)",
+          "pageNumber": 1025
+        },
+        {
+          "label": "Bergtun (bnr. 19)",
+          "pageNumber": 1025
+        },
+        {
+          "label": "Uri (Tangen 1, Verhaug-Ivarplassen, bnr. 20)",
+          "pageNumber": 1025
+        },
+        {
+          "label": "Bergheim (Moane 2, bnr. 21)",
+          "pageNumber": 1025
+        },
+        {
+          "label": "Kvamsmoen (Tangen 2, Endrehaugen, bnr. 22)",
+          "pageNumber": 1025
+        },
+        {
+          "label": "Fjellrunn (bnr. 33)",
+          "pageNumber": 1025
+        },
+        {
+          "label": "Ebo (bnr. 34)",
+          "pageNumber": 1025
+        },
+        {
+          "label": "Skogstad (bnr. 36)",
+          "pageNumber": 1025
+        },
+        {
+          "label": "Heimly (bnr. 40)",
+          "pageNumber": 1025
+        },
+        {
+          "label": "Nesbu (Neshaugen, bnr. 43)",
+          "pageNumber": 1025
+        },
+        {
+          "label": "Røysum (bnr. 44)",
+          "pageNumber": 1025
+        },
+        {
+          "label": "Vika (bnr. 48)",
+          "pageNumber": 1025
+        },
+        {
+          "label": "Sagebakken",
+          "pageNumber": 1025
+        },
+        {
+          "label": "Grøvjen (Grøvjeplassen)",
+          "pageNumber": 1025
+        },
+        {
+          "label": "Løken (Vetlehagen)",
+          "pageNumber": 1025
+        },
+        {
+          "label": "Moane 6 (Olinastova)",
+          "pageNumber": 1025
+        },
+        {
+          "label": "Brubak (Brubakken, bnr. 7)",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Stein (bnr. 8)",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Reinen (Reina, bnr. 9)",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Kongsekren (Kongsekra, bnr. 11)",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Elvelund (bnr. 15)",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Klokkartun (bnr. 38)",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Skuledalen",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Verhaugen",
+          "pageNumber": 1027
+        }
+      ]
+    },
+    {
+      "name": "Buskaker",
+      "pageNumber": 207,
+      "parts": [
+        {
+          "label": "Båsåker (bnr. 1)",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Hamrun (Buskakerhaugen 3, Gløthaugen, bnr. 4)",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Ospesete (bnr. 5)",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Skansen (bnr. 7)",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Buskakerhaugen 1 og 2",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Klokkarbakken",
+          "pageNumber": 1027
+        }
+      ]
+    },
+    {
+      "name": "Skjerven",
+      "pageNumber": 245,
+      "parts": [
+        {
+          "label": "Augundane (Svaene, bnr. 1)",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Torbjørngarden (Hjelmesethaugen, Skjervebakken 1, bnr. 2)",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Aamundgarden (Jensane, bnr. 3)",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Hytta",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Bakken (bnr. 4)",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Buskåkeren (bnr. 5)",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Hillerane (Skjervebakken 2, bnr. 6)",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Reinene (bnr. 14)",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Elvedal (bnr. 17)",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Solbakken (Thomasane, bnr. 20)",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Bruhaug (bnr. 25)",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Skjervtun (bnr. 28)",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Svingen (bnr. 29)",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Hødne-Johannesstova",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Reinene",
+          "pageNumber": 1027
+        }
+      ]
+    },
+    {
+      "name": "Venjum",
+      "pageNumber": 313,
+      "parts": [
+        {
+          "label": "Stenehjem (bnr. 4)",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Bjørkum (bnr. 5)",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Kvitli (bnr. 10)",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Dalberg (bnr. 16)",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Svalheim (bnr. 17)",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Kvitli 2 (bnr. 20)",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Askheim (bnr. 23)",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Solvang (bnr. 25)",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Gjerde (bnr. 29)",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Tjønnerud (Tjønnene, Tjørni, bnr. 30)",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Almelund (bnr. 32)",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Svingen (bnr. 42)",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Skartun (bnr. 44)",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Fjellheim (bnr. 47)",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Turken (bnr. 68)",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Venjehola",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Bakkegjerde",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Venjeplassen",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Streten",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Bårheim (bnr. 3)",
+          "pageNumber": 1029
+        }
+      ]
+    },
+    {
+      "name": "Alme",
+      "pageNumber": 399,
+      "parts": [
+        {
+          "label": "Torstengarden (bnr. 2)",
+          "pageNumber": 1029
+        },
+        {
+          "label": "Nilsagarden (bnr. 8)",
+          "pageNumber": 1029
+        },
+        {
+          "label": "Tomasgarden (bnr. 9)",
+          "pageNumber": 1029
+        },
+        {
+          "label": "Nygård (bnr. 10)",
+          "pageNumber": 1029
+        },
+        {
+          "label": "Olagarden (bnr. 11)",
+          "pageNumber": 1029
+        },
+        {
+          "label": "Midtun (bnr. 12)",
+          "pageNumber": 1029
+        },
+        {
+          "label": "Øvretun (bnr. 45)",
+          "pageNumber": 1029
+        },
+        {
+          "label": "Hesjebakken (bnr. 13)",
+          "pageNumber": 1029
+        },
+        {
+          "label": "Smedegård (bnr. 14)",
+          "pageNumber": 1029
+        },
+        {
+          "label": "Øvregård (bnr. 21)",
+          "pageNumber": 1029
+        },
+        {
+          "label": "Høyum (bnr. 36)",
+          "pageNumber": 1029
+        },
+        {
+          "label": "Aker (bnr. 38)",
+          "pageNumber": 1029
+        },
+        {
+          "label": "Tune (Smedegard 7, Eggjestova, bnr. 42)",
+          "pageNumber": 1029
+        },
+        {
+          "label": "Smedegård II (Smedegard 1, bnr. 43)",
+          "pageNumber": 1029
+        },
+        {
+          "label": "Nordbø (bnr. 47)",
+          "pageNumber": 1029
+        },
+        {
+          "label": "Fjelltun (bnr. 48)",
+          "pageNumber": 1029
+        },
+        {
+          "label": "Steinbekk (bnr. 53)",
+          "pageNumber": 1029
+        },
+        {
+          "label": "Kårstova",
+          "pageNumber": 1029
+        },
+        {
+          "label": "Gutane",
+          "pageNumber": 1029
+        },
+        {
+          "label": "Løengi",
+          "pageNumber": 1029
+        },
+        {
+          "label": "Smedegard 1 (Løengi)",
+          "pageNumber": 1029
+        },
+        {
+          "label": "Smedegard 2, 3, 4 og 6",
+          "pageNumber": 1029
+        },
+        {
+          "label": "Smedegard 5 (Løengi)",
+          "pageNumber": 1029
+        }
+      ]
+    },
+    {
+      "name": "Lomheim",
+      "pageNumber": 513,
+      "parts": [
+        {
+          "label": "Nilsagarden (bnr. 1)",
+          "pageNumber": 1029
+        },
+        {
+          "label": "Hola 2 (bnr. 2)",
+          "pageNumber": 1029
+        },
+        {
+          "label": "Ingridgarden (bnr. 10)",
+          "pageNumber": 1029
+        },
+        {
+          "label": "Peregarden (bnr. 11)",
+          "pageNumber": 1029
+        },
+        {
+          "label": "Holen (Hola 1, bnr. 12)",
+          "pageNumber": 1029
+        },
+        {
+          "label": "Røysheim (bnr. 19)",
+          "pageNumber": 1029
+        },
+        {
+          "label": "Knutestova",
+          "pageNumber": 1029
+        }
+      ]
+    },
+    {
+      "name": "Holsete",
+      "pageNumber": 591,
+      "parts": [
+        {
+          "label": "Bårheimsbakken",
+          "pageNumber": 1029
+        },
+        {
+          "label": "Vennebu (bnr. 4)",
+          "pageNumber": 1031
+        },
+        {
+          "label": "Aoreli (bnr. 7)",
+          "pageNumber": 1031
+        },
+        {
+          "label": "Fjellheim (bnr. 8)",
+          "pageNumber": 1031
+        },
+        {
+          "label": "Nedrebø (bnr. 9)",
+          "pageNumber": 1031
+        },
+        {
+          "label": "Lindebu (bnr. 10)",
+          "pageNumber": 1031
+        },
+        {
+          "label": "Solhaug (bnr. 11)",
+          "pageNumber": 1031
+        },
+        {
+          "label": "Kårstova",
+          "pageNumber": 1031
+        },
+        {
+          "label": "Trondaplassen",
+          "pageNumber": 1031
+        },
+        {
+          "label": "Pausenplassen",
+          "pageNumber": 1031
+        }
+      ]
+    },
+    {
+      "name": "La",
+      "pageNumber": 653,
+      "parts": [
+        {
+          "label": "Labakken (Bakk-Ivarplassen)",
+          "pageNumber": 1031
+        },
+        {
+          "label": "Tuftagarden (bnr. 6a)",
+          "pageNumber": 1031
+        },
+        {
+          "label": "Grøt (bnr. 13)",
+          "pageNumber": 1031
+        },
+        {
+          "label": "Nyheim (bnr. 22)",
+          "pageNumber": 1031
+        },
+        {
+          "label": "Nysta (bnr. 25)",
+          "pageNumber": 1031
+        },
+        {
+          "label": "Skjervheim (bnr. 39)",
+          "pageNumber": 1031
+        },
+        {
+          "label": "Fagervoll (bnr. 40)",
+          "pageNumber": 1031
+        },
+        {
+          "label": "Skoglund (bnr. 41)",
+          "pageNumber": 1031
+        },
+        {
+          "label": "Hegge (bnr. 44)",
+          "pageNumber": 1031
+        },
+        {
+          "label": "Soget 2",
+          "pageNumber": 1031
+        },
+        {
+          "label": "Labakken 1 (Sarabakken)",
+          "pageNumber": 1031
+        },
+        {
+          "label": "Hansehola",
+          "pageNumber": 1031
+        },
+        {
+          "label": "Holestova (Tollestova)",
+          "pageNumber": 1031
+        },
+        {
+          "label": "Olinastova",
+          "pageNumber": 1031
+        },
+        {
+          "label": "Skjervheim",
+          "pageNumber": 1031
+        }
+      ]
+    },
+    {
+      "name": "Hafslo prestegard",
+      "pageNumber": 749,
+      "parts": [
+        {
+          "label": "Halseteig",
+          "pageNumber": 1027
+        },
+        {
+          "label": "Paktarbustaden (Borgstova, bnr. 1)",
+          "pageNumber": 1031
+        },
+        {
+          "label": "Hegglid (bnr. 2)",
+          "pageNumber": 1031
+        },
+        {
+          "label": "Steine (bnr. 3)",
+          "pageNumber": 1031
+        },
+        {
+          "label": "Krossvoll II (bnr. 4)",
+          "pageNumber": 1031
+        },
+        {
+          "label": "Hegglund (bnr. 9)",
+          "pageNumber": 1031
+        },
+        {
+          "label": "Solheimslid (bnr. 10)",
+          "pageNumber": 1031
+        },
+        {
+          "label": "Fredthun (bnr. 11)",
+          "pageNumber": 1031
+        },
+        {
+          "label": "Smedegard (Tøgegarden)",
+          "pageNumber": 1031
+        }
+      ]
+    },
+    {
+      "name": "Kalhagen",
+      "pageNumber": 843,
+      "parts": [
+        {
+          "label": "Hafslo skuleheim (bnr. 2)",
+          "pageNumber": 1031
+        },
+        {
+          "label": "Sørby (Strondi, bnr. 3)",
+          "pageNumber": 1031
+        },
+        {
+          "label": "Grøttum (bnr. 4)",
+          "pageNumber": 1031
+        },
+        {
+          "label": "Kalhagehaugen 1 (Smedhaugen)",
+          "pageNumber": 1031
+        },
+        {
+          "label": "Kalhagehaugen 2 (Torstenhaugen)",
+          "pageNumber": 1031
+        },
+        {
+          "label": "Kalhagehaugen 3",
+          "pageNumber": 1031
+        },
+        {
+          "label": "Brithstova (Jens-Olabrithastova)",
+          "pageNumber": 1031
+        },
+        {
+          "label": "Kalhagebakken",
+          "pageNumber": 1031
+        }
+      ]
+    },
+    {
+      "name": "Tang",
+      "pageNumber": 889,
+      "parts": [
+        {
+          "label": "Lingjerde (bnr. 2)",
+          "pageNumber": 1033
+        },
+        {
+          "label": "Rosenlund (bnr. 3)",
+          "pageNumber": 1033
+        },
+        {
+          "label": "Bakke (bnr. 4)",
+          "pageNumber": 1033
+        },
+        {
+          "label": "Finstad (bnr. 6)",
+          "pageNumber": 1033
+        },
+        {
+          "label": "Heimdal (Eikum Hotell, bnr. 7)",
+          "pageNumber": 1033
+        },
+        {
+          "label": "Tangsås (Fluga, Flugen 1, bnr. 9)",
+          "pageNumber": 1033
+        },
+        {
+          "label": "Tangsbøen (Flugen 2, Skreddarplassen, bnr. 10)",
+          "pageNumber": 1033
+        },
+        {
+          "label": "Dalhaug (Flugen 3, Arneplassen, bnr. 11)",
+          "pageNumber": 1033
+        },
+        {
+          "label": "Lindal (bnr. 12)",
+          "pageNumber": 1033
+        },
+        {
+          "label": "Bøytun (bnr. 13)",
+          "pageNumber": 1033
+        },
+        {
+          "label": "Tangsås 2 (bnr. 14)",
+          "pageNumber": 1033
+        },
+        {
+          "label": "Luster vidaregåande skule",
+          "pageNumber": 1033
+        },
+        {
+          "label": "Mokloppi (Kloppaplassen)",
+          "pageNumber": 1033
+        },
+        {
+          "label": "Siriplassen",
+          "pageNumber": 1033
+        },
+        {
+          "label": "Vatnehaugen",
+          "pageNumber": 1033
+        },
+        {
+          "label": "Tangstræ 1 (Abluhaugen, Jens-Olaplassen)",
+          "pageNumber": 1033
+        },
+        {
+          "label": "Tangstræ 2 (Tjørni, Hansaplassen)",
+          "pageNumber": 1033
+        },
+        {
+          "label": "Tangstræ 3 (Tangshaugane, Lageplassen)",
+          "pageNumber": 1033
+        },
+        {
+          "label": "Tangstræ 4 (Ådne-Ivarplassen, Guriplassen)",
+          "pageNumber": 1033
+        }
+      ]
+    }
+  ]
 }
