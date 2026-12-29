@@ -215,6 +215,7 @@ the start of an alias.
 Some old spellings are regular, and equal to the modern ones in search: the endings -vig and -vik,
 -næs and -nes, -tvedt or -tved and -tveit, and "houg" for "haug" anywhere in a word. They match
 whole words only, are labelled like an alias, and do not need to be listed in `aliases.json`.
+"Upp" and "opp" are equal at the start of a word, also in longer names, so that Uppheim finds Oppheimsvangen.
 
 | Query | Finds | Does not find |
 |---|---|---|

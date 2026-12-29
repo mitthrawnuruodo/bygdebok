@@ -13,12 +13,15 @@ export const SEPARATORS = /[\s,()/-]+/;
 
 export const words = (s: string): string[] => fold(s).split(SEPARATORS).filter(Boolean);
 
+/** "Upp" is an old form of "opp". They are equal while typing too, so that Uppheim finds Oppheimsvangen. */
+const modernStart = (word: string): string => word.replace(/^upp/, 'opp');
+
 /**
  * A folded word with regular old spellings made modern, so that Sandvig and Sandvik are equal,
  * and Houge and Hauge. Spellings that are not regular belong in data/aliases.json.
  */
 const modernise = (word: string): string =>
-  word.replaceAll('houg', 'haug')
+  modernStart(word).replaceAll('houg', 'haug')
     .replace(/vig$/, 'vik').replace(/næs$/, 'nes').replace(/tvedt?$/, 'tveit');
 
 /**
@@ -33,14 +36,15 @@ const findAliases = (typed: string, groups: AliasGroups): string[] =>
 
 /**
  * One test per word in the query, working on folded words. Typed text matches
- * the start of a word; aliases and old spellings match whole words only.
+ * the start of a word; aliases and old spellings match whole words only, apart from "upp".
  */
 function wordTests(query: string, groups: AliasGroups): ((word: string) => boolean)[] {
   return words(query).map((typed) => {
     const aliases = findAliases(typed, groups).map(fold);
     const modern = modernise(typed);
     return (word) =>
-      word.startsWith(typed) || aliases.includes(word) || modernise(word) === modern;
+      modernStart(word).startsWith(modernStart(typed))
+      || aliases.includes(word) || modernise(word) === modern;
   });
 }
 

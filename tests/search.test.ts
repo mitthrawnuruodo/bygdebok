@@ -20,6 +20,11 @@ test.each([
   ['Houge', ['Hauge', 'Nedre Hauge', 'Øvre Haug'], ['Haugland']],
   ['Hougland', ['Haugland', 'Indre Haugland'], ['Hauge']],
   ['Oustad', [], ['Austad']],
+  ['Uppheim', ['Uppheim', 'Nedre Oppheim', 'Oppheimsvangen'], ['Oppedal', 'Opheimshaug']],
+  ['Oppheim', ['Oppheim', 'Uppheim', 'Uppheimsvangen'], ['Uppigarden']],
+  ['Uppheimsv', ['Oppheimsvangen'], ['Oppheim']],
+  ['Uppigarden', ['Uppigarden', 'Granden (Oppigarden)'], ['Oppistova']],
+  ['Oppi', ['Oppigarden', 'Uppistova'], ['Upsete', 'Kuppi']],
   ['Hougstvedt', ['Haugstveit'], ['Haugsbø']],
   ['skje', ['Skjeie', 'Skeie'], ['Skeiene']],
   ['øvree', ['Øvreeide', 'Øvreide'], ['Øvredal']],
@@ -101,6 +106,7 @@ test('lists the spellings included through aliases', () => {
   expect(aliasSpellings('skje', fixed)).toEqual(['Skeie']);
   expect(aliasSpellings('hau', fixed)).toEqual([]);
   expect(aliasSpellings('Sandvig', fixed)).toEqual(['Sandvik']);
+  expect(aliasSpellings('Uppigarden', fixed)).toEqual(['Oppigarden']);
   expect(aliasSpellings('Tvedt', [['Tvedt', 'Tveit']])).toEqual(['Tveit']);
   expect(aliasSpellings('Lervig', [['Leirvik', 'Lervik']])).toEqual(['Leirvik', 'Lervik']);
 });
