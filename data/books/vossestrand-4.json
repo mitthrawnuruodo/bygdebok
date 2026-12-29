@@ -4,8 +4,393 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2017103048004",
   "area": "Vossestrand",
   "author": "Åsmund Ohnstad (red.)",
-  "about": "Gårdene er ikke registrert her ennå, fordi boken krever tilgang hos nb.no.",
+  "about": "Fører Ættebok for Vossestrand fra 1971 videre, fra rundt 1900. Delt i to: Vinje sokn (s. 13) og Oppheim sokn (s. 354).",
   "yearReleased": 2013,
+  "coverageFrom": 1900,
+  "coverageTo": 2013,
+  "coverageNote": "omtrentlig",
   "restricted": true,
-  "farms": []
+  "indexPage": 5,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Bidne",
+      "about": "i Vinje sokn, kalt \"Bidne V\" i boka",
+      "pageNumber": 13
+    },
+    {
+      "name": "Finne",
+      "pageNumber": 28
+    },
+    {
+      "name": "Lilletun",
+      "pageNumber": 32
+    },
+    {
+      "name": "Øvre Vinjo",
+      "pageNumber": 36
+    },
+    {
+      "name": "Nedre Vinjo",
+      "pageNumber": 47
+    },
+    {
+      "name": "Gjestgiveriet",
+      "pageNumber": 59
+    },
+    {
+      "name": "Draugsvoll",
+      "pageNumber": 60
+    },
+    {
+      "name": "Ulvundsøyni",
+      "pageNumber": 83
+    },
+    {
+      "name": "Ulvund",
+      "pageNumber": 84
+    },
+    {
+      "name": "Nesheim",
+      "pageNumber": 90
+    },
+    {
+      "name": "Flisram",
+      "pageNumber": 105
+    },
+    {
+      "name": "Bygd",
+      "pageNumber": 112
+    },
+    {
+      "name": "Årmot",
+      "pageNumber": 119
+    },
+    {
+      "name": "Bystølen",
+      "pageNumber": 123
+    },
+    {
+      "name": "Helgeland",
+      "pageNumber": 129
+    },
+    {
+      "name": "Myrland",
+      "pageNumber": 138
+    },
+    {
+      "name": "Overland",
+      "pageNumber": 141
+    },
+    {
+      "name": "Vetla Hyrt",
+      "pageNumber": 147
+    },
+    {
+      "name": "Stora Hyrt",
+      "pageNumber": 153
+    },
+    {
+      "name": "Mørkve",
+      "pageNumber": 157
+    },
+    {
+      "name": "Øvre Skjervheim",
+      "pageNumber": 176
+    },
+    {
+      "name": "Nedre Skjervheim",
+      "pageNumber": 182
+    },
+    {
+      "name": "Tveito",
+      "about": "i Myrkdalen",
+      "pageNumber": 190
+    },
+    {
+      "name": "Indre Sundve",
+      "pageNumber": 197
+    },
+    {
+      "name": "Ytre Sundve",
+      "pageNumber": 207
+    },
+    {
+      "name": "Gavle",
+      "pageNumber": 215
+    },
+    {
+      "name": "Sausjord",
+      "pageNumber": 220
+    },
+    {
+      "name": "Herheim",
+      "pageNumber": 233
+    },
+    {
+      "name": "Engjaland",
+      "pageNumber": 243
+    },
+    {
+      "name": "Gilbakken",
+      "pageNumber": 247
+    },
+    {
+      "name": "Tveito",
+      "about": "i Holbygdi",
+      "pageNumber": 250
+    },
+    {
+      "name": "Vetla Høn",
+      "pageNumber": 254
+    },
+    {
+      "name": "Stora Høn",
+      "pageNumber": 256
+    },
+    {
+      "name": "Haga",
+      "pageNumber": 259
+    },
+    {
+      "name": "Brattholo",
+      "pageNumber": 269
+    },
+    {
+      "name": "Straume",
+      "pageNumber": 275
+    },
+    {
+      "name": "Hydningen",
+      "pageNumber": 277
+    },
+    {
+      "name": "Øvre Meland",
+      "pageNumber": 280
+    },
+    {
+      "name": "Nedre Meland",
+      "pageNumber": 285
+    },
+    {
+      "name": "Holo",
+      "pageNumber": 290
+    },
+    {
+      "name": "Igdetveit",
+      "pageNumber": 297
+    },
+    {
+      "name": "Selje",
+      "pageNumber": 301
+    },
+    {
+      "name": "Arnetveit",
+      "pageNumber": 306
+    },
+    {
+      "name": "Hommedal",
+      "pageNumber": 309
+    },
+    {
+      "name": "Fjeli",
+      "pageNumber": 314
+    },
+    {
+      "name": "Lund",
+      "pageNumber": 320
+    },
+    {
+      "name": "Løkjo",
+      "pageNumber": 324
+    },
+    {
+      "name": "Njåtveit",
+      "pageNumber": 326
+    },
+    {
+      "name": "Rødno",
+      "pageNumber": 328
+    },
+    {
+      "name": "Hjellen",
+      "pageNumber": 333
+    },
+    {
+      "name": "Taulen",
+      "pageNumber": 335
+    },
+    {
+      "name": "Skogstad",
+      "pageNumber": 337
+    },
+    {
+      "name": "Ytre Kvormo",
+      "pageNumber": 338
+    },
+    {
+      "name": "Indre Kvormo",
+      "pageNumber": 344
+    },
+    {
+      "name": "Humlabrekke",
+      "pageNumber": 349
+    },
+    {
+      "name": "Bidne",
+      "about": "i Oppheim sokn, kalt \"Bidne S\" i boka",
+      "pageNumber": 354
+    },
+    {
+      "name": "Bidneshovden",
+      "pageNumber": 358
+    },
+    {
+      "name": "Sundsvål",
+      "pageNumber": 360
+    },
+    {
+      "name": "Oppheimsvangen",
+      "pageNumber": 379
+    },
+    {
+      "name": "Nedre Oppheim",
+      "pageNumber": 386
+    },
+    {
+      "name": "Øvre Oppheim",
+      "pageNumber": 400
+    },
+    {
+      "name": "Berge",
+      "pageNumber": 418
+    },
+    {
+      "name": "Vetleteigen",
+      "pageNumber": 420
+    },
+    {
+      "name": "Ure",
+      "pageNumber": 426
+    },
+    {
+      "name": "Løn",
+      "pageNumber": 431
+    },
+    {
+      "name": "Heggland",
+      "pageNumber": 438
+    },
+    {
+      "name": "Ettesvoll",
+      "pageNumber": 443
+    },
+    {
+      "name": "Kvamme",
+      "pageNumber": 445
+    },
+    {
+      "name": "Rygg",
+      "pageNumber": 452
+    },
+    {
+      "name": "Hauge",
+      "pageNumber": 458
+    },
+    {
+      "name": "Giljarhus",
+      "pageNumber": 471
+    },
+    {
+      "name": "Lunde",
+      "pageNumber": 475
+    },
+    {
+      "name": "Tveito",
+      "about": "i Oppheim sokn",
+      "pageNumber": 483
+    },
+    {
+      "name": "Slæn",
+      "pageNumber": 490
+    },
+    {
+      "name": "Stalheim",
+      "pageNumber": 499
+    },
+    {
+      "name": "Brekke",
+      "pageNumber": 516
+    },
+    {
+      "name": "Sivle",
+      "pageNumber": 521
+    },
+    {
+      "name": "Jordalen",
+      "pageNumber": 526
+    },
+    {
+      "name": "Stalheimsøy",
+      "pageNumber": 535
+    },
+    {
+      "name": "Nåsen",
+      "pageNumber": 537
+    },
+    {
+      "name": "Fyre",
+      "pageNumber": 542
+    },
+    {
+      "name": "Brandset",
+      "pageNumber": 548
+    },
+    {
+      "name": "Haugsstølen",
+      "pageNumber": 551
+    },
+    {
+      "name": "Selland",
+      "pageNumber": 552
+    },
+    {
+      "name": "Grindaland",
+      "pageNumber": 561
+    },
+    {
+      "name": "Teigen",
+      "pageNumber": 567
+    },
+    {
+      "name": "Stora Hemre",
+      "pageNumber": 570
+    },
+    {
+      "name": "Vetla Hemre",
+      "pageNumber": 572
+    },
+    {
+      "name": "Tjørnagard",
+      "pageNumber": 575
+    },
+    {
+      "name": "Markusteigen",
+      "pageNumber": 578,
+      "parts": [
+        {
+          "label": "Kvednahaugen/Utløbøen",
+          "pageNumber": 579
+        }
+      ]
+    },
+    {
+      "name": "Tufto",
+      "pageNumber": 581
+    },
+    {
+      "name": "Øyjordi",
+      "pageNumber": 582
+    }
+  ]
 }

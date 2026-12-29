@@ -4,15 +4,178 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_pliktmonografi_000017810",
   "area": "Voss",
   "author": "Åsmund Ohnstad (red.)",
-  "about": "Foreløpig er bare de to gårdene i tittelen registrert her, fordi boken krever tilgang hos nb.no.",
+  "about": "Dekker gårdsnummer 102-140.",
   "yearReleased": 2023,
+  "coverageFrom": 1600,
+  "coverageTo": 2023,
+  "coverageNote": "omtrentlig",
   "restricted": true,
+  "indexPage": 5,
+  "pageOffset": -1,
   "farms": [
     {
-      "name": "Repål"
+      "name": "Repål",
+      "pageNumber": 13
     },
     {
-      "name": "Skiple"
+      "name": "Nedre Kyte",
+      "pageNumber": 30
+    },
+    {
+      "name": "Øvre Kyte",
+      "pageNumber": 40
+    },
+    {
+      "name": "Nordheim",
+      "pageNumber": 113
+    },
+    {
+      "name": "Lemme",
+      "about": "gnr. 106",
+      "pageNumber": 136
+    },
+    {
+      "name": "Lemme",
+      "about": "gnr. 107",
+      "pageNumber": 150
+    },
+    {
+      "name": "Bø",
+      "about": "gnr. 108",
+      "pageNumber": 158
+    },
+    {
+      "name": "Bø",
+      "about": "gnr. 109",
+      "pageNumber": 178
+    },
+    {
+      "name": "Hylle",
+      "pageNumber": 195
+    },
+    {
+      "name": "Bakketun",
+      "pageNumber": 213
+    },
+    {
+      "name": "Ygre",
+      "pageNumber": 238
+    },
+    {
+      "name": "Osgjerd",
+      "pageNumber": 279
+    },
+    {
+      "name": "Øvre Grauo",
+      "pageNumber": 292
+    },
+    {
+      "name": "Nedre Grauo",
+      "pageNumber": 320
+    },
+    {
+      "name": "Tundal",
+      "pageNumber": 342
+    },
+    {
+      "name": "Kvarakvål",
+      "pageNumber": 350
+    },
+    {
+      "name": "Øvre Klyve",
+      "pageNumber": 367
+    },
+    {
+      "name": "Nedre Klyve",
+      "pageNumber": 378
+    },
+    {
+      "name": "Brattåker",
+      "pageNumber": 392
+    },
+    {
+      "name": "Røyrlii",
+      "pageNumber": 401
+    },
+    {
+      "name": "Kvitno",
+      "pageNumber": 412
+    },
+    {
+      "name": "Fagnastøl",
+      "pageNumber": 423
+    },
+    {
+      "name": "Urland",
+      "pageNumber": 436
+    },
+    {
+      "name": "Davidhaug",
+      "pageNumber": 444
+    },
+    {
+      "name": "Lassehaug",
+      "pageNumber": 451
+    },
+    {
+      "name": "Vetle Grove",
+      "pageNumber": 462
+    },
+    {
+      "name": "Store Grove",
+      "pageNumber": 470
+    },
+    {
+      "name": "Vålo",
+      "pageNumber": 485
+    },
+    {
+      "name": "Kolvien",
+      "pageNumber": 507
+    },
+    {
+      "name": "Kolve",
+      "pageNumber": 511
+    },
+    {
+      "name": "Bø",
+      "about": "gnr. 132",
+      "pageNumber": 538
+    },
+    {
+      "name": "Li",
+      "pageNumber": 554
+    },
+    {
+      "name": "Kvåle",
+      "pageNumber": 581
+    },
+    {
+      "name": "Øyafloten",
+      "pageNumber": 594
+    },
+    {
+      "name": "Framberde",
+      "otherNames": [
+        "Heimberde"
+      ],
+      "pageNumber": 606
+    },
+    {
+      "name": "Midtberde",
+      "pageNumber": 621
+    },
+    {
+      "name": "Sygnaberde",
+      "pageNumber": 633
+    },
+    {
+      "name": "Vetle Skiple",
+      "pageNumber": 640
+    },
+    {
+      "name": "Store Skiple",
+      "pageNumber": 646
     }
   ]
 }

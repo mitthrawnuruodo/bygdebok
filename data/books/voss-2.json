@@ -4,15 +4,122 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2021110348543",
   "area": "Voss",
   "author": "Åsmund Ohnstad (red.)",
-  "about": "Foreløpig er bare de to gårdene i tittelen registrert her, fordi boken krever tilgang hos nb.no.",
+  "about": "Dekker gårdsnummer 42-64. Områdene Skulestadmo og Skulestadvegen har egne kapitler, og står her under Skulestad. Skulestadmo hører også til Ringheim, og Skulestadvegen til Fitjo.",
   "yearReleased": 2019,
+  "coverageFrom": 1600,
+  "coverageTo": 2019,
+  "coverageNote": "omtrentlig",
   "restricted": true,
+  "indexPage": 5,
+  "pageOffset": 3,
   "farms": [
     {
-      "name": "Seim"
+      "name": "Seim",
+      "pageNumber": 15
     },
     {
-      "name": "Saue"
+      "name": "Finne",
+      "pageNumber": 32
+    },
+    {
+      "name": "Ullestad",
+      "about": "gnr. 44",
+      "pageNumber": 53
+    },
+    {
+      "name": "Ullestad",
+      "about": "gnr. 45",
+      "pageNumber": 68
+    },
+    {
+      "name": "Mølster",
+      "pageNumber": 86
+    },
+    {
+      "name": "Lekve",
+      "pageNumber": 108
+    },
+    {
+      "name": "Prestegarden",
+      "pageNumber": 123
+    },
+    {
+      "name": "Rogne",
+      "pageNumber": 141
+    },
+    {
+      "name": "Ringheim",
+      "about": "gnr. 50",
+      "pageNumber": 169
+    },
+    {
+      "name": "Ringheim",
+      "about": "gnr. 51",
+      "pageNumber": 209
+    },
+    {
+      "name": "Ringheim",
+      "about": "gnr. 52",
+      "pageNumber": 237
+    },
+    {
+      "name": "Ringheim",
+      "about": "gnr. 53",
+      "pageNumber": 261
+    },
+    {
+      "name": "Gjerde",
+      "pageNumber": 325
+    },
+    {
+      "name": "Trodo",
+      "pageNumber": 397
+    },
+    {
+      "name": "Skjerpe",
+      "pageNumber": 413
+    },
+    {
+      "name": "Grevle",
+      "pageNumber": 463
+    },
+    {
+      "name": "Skulestad",
+      "pageNumber": 478,
+      "parts": [
+        {
+          "label": "Skulestadmo",
+          "pageNumber": 273
+        },
+        {
+          "label": "Skulestadvegen",
+          "pageNumber": 508
+        }
+      ]
+    },
+    {
+      "name": "Fitjo",
+      "pageNumber": 522
+    },
+    {
+      "name": "Gjerdskvål",
+      "pageNumber": 545
+    },
+    {
+      "name": "Flatekvål",
+      "pageNumber": 569
+    },
+    {
+      "name": "Æn",
+      "pageNumber": 621
+    },
+    {
+      "name": "Nordrekvål",
+      "pageNumber": 652
+    },
+    {
+      "name": "Saue",
+      "pageNumber": 674
     }
   ]
 }

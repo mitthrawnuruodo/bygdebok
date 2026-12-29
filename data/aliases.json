@@ -1864,7 +1864,8 @@
     ],
     [
       "Kvarme",
-      "Kvårmo"
+      "Kvårmo",
+      "Kvormo"
     ],
     [
       "Løken",
@@ -1886,7 +1887,8 @@
     ],
     [
       "Bratthole",
-      "Brathole"
+      "Brathole",
+      "Brattholo"
     ],
     [
       "Kvassdalen",
@@ -1894,11 +1896,13 @@
     ],
     [
       "Humlebrekke",
-      "Homlabrekk"
+      "Homlabrekk",
+      "Humlabrekke"
     ],
     [
       "Ulvundsøyne",
-      "Ulvundsøien"
+      "Ulvundsøien",
+      "Ulvundsøyni"
     ],
     [
       "Årmot",
@@ -1952,7 +1956,8 @@
     [
       "Flògo",
       "Flogo",
-      "Flage"
+      "Flage",
+      "Flaga"
     ],
     [
       "Tròdo",
@@ -1971,7 +1976,8 @@
     ],
     [
       "Ukvitno",
-      "Ukvitne"
+      "Ukvitne",
+      "Oppkvitno"
     ],
     [
       "Nedkvitno",
@@ -1983,7 +1989,8 @@
     ],
     [
       "En",
-      "Een"
+      "Een",
+      "Æn"
     ],
     [
       "Saude",
@@ -2015,7 +2022,8 @@
     ],
     [
       "Graudo",
-      "Graue"
+      "Graue",
+      "Grauo"
     ],
     [
       "Gjerdåk",
@@ -2048,7 +2056,8 @@
     ],
     [
       "Røyrlidi",
-      "Røyrli"
+      "Røyrli",
+      "Røyrlii"
     ],
     [
       "Grønlidi",
@@ -3322,6 +3331,78 @@
     [
       "Kaldheim",
       "Kalheim"
+    ],
+    [
+      "Bergslidi",
+      "Bergslii"
+    ],
+    [
+      "Lisseim",
+      "Lissheim"
+    ],
+    [
+      "Seve",
+      "Sæve"
+    ],
+    [
+      "Gjukastein",
+      "Djukastein"
+    ],
+    [
+      "Hornve",
+      "Honve"
+    ],
+    [
+      "Norekvål",
+      "Nordrekvål"
+    ],
+    [
+      "Gjøastein",
+      "Gjøstein"
+    ],
+    [
+      "Alland",
+      "Almeland"
+    ],
+    [
+      "Bokkatun",
+      "Bakketun"
+    ],
+    [
+      "Fagnastølen",
+      "Fagnastøl"
+    ],
+    [
+      "Urdland",
+      "Urland"
+    ],
+    [
+      "Davidhaugen",
+      "Davidhaug"
+    ],
+    [
+      "Lassahaugen",
+      "Lassehaug"
+    ],
+    [
+      "Kolvidi",
+      "Kolvien"
+    ],
+    [
+      "Midberde",
+      "Midtberde"
+    ],
+    [
+      "Fliseram",
+      "Flisram"
+    ],
+    [
+      "Grindeland",
+      "Grindaland"
+    ],
+    [
+      "Kjønnegard",
+      "Tjørnagard"
     ]
   ]
 }

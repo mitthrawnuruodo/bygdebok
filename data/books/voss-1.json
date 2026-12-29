@@ -4,15 +4,185 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2021100148049",
   "area": "Voss",
   "author": "Åsmund Ohnstad (red.)",
-  "about": "Foreløpig er bare de to gårdene i tittelen registrert her, fordi boken krever tilgang hos nb.no.",
+  "about": "Dekker gårdsnummer 1-41. Gårdene er også med i den eldre Vossaboki 2.",
   "yearReleased": 2018,
+  "coverageFrom": 1600,
+  "coverageTo": 2018,
+  "coverageNote": "omtrentlig",
   "restricted": true,
+  "indexPage": 5,
+  "pageOffset": 3,
   "farms": [
     {
-      "name": "Kolle"
+      "name": "Kolle",
+      "pageNumber": 15
     },
     {
-      "name": "Raudstad"
+      "name": "Eide",
+      "pageNumber": 27
+    },
+    {
+      "name": "Oppheim",
+      "about": "i Vestbygdi",
+      "pageNumber": 45
+    },
+    {
+      "name": "Vestrheim",
+      "pageNumber": 68
+    },
+    {
+      "name": "Hovda",
+      "pageNumber": 84
+    },
+    {
+      "name": "Lissheim",
+      "pageNumber": 100
+    },
+    {
+      "name": "Berge",
+      "pageNumber": 120
+    },
+    {
+      "name": "Bergslii",
+      "pageNumber": 161
+    },
+    {
+      "name": "Bergshaugen",
+      "pageNumber": 167
+    },
+    {
+      "name": "Væte",
+      "pageNumber": 172
+    },
+    {
+      "name": "Ytre Flaga",
+      "pageNumber": 211
+    },
+    {
+      "name": "Indre Flaga",
+      "pageNumber": 221
+    },
+    {
+      "name": "Haga",
+      "pageNumber": 238
+    },
+    {
+      "name": "Vassenden",
+      "pageNumber": 250
+    },
+    {
+      "name": "Rekve",
+      "about": "gnr. 15",
+      "pageNumber": 273
+    },
+    {
+      "name": "Rekve",
+      "about": "gnr. 16",
+      "pageNumber": 303
+    },
+    {
+      "name": "Rekve",
+      "about": "gnr. 17",
+      "pageNumber": 317
+    },
+    {
+      "name": "Røte",
+      "about": "gnr. 18",
+      "pageNumber": 337
+    },
+    {
+      "name": "Røte",
+      "about": "gnr. 19",
+      "pageNumber": 356
+    },
+    {
+      "name": "Sæve",
+      "pageNumber": 373
+    },
+    {
+      "name": "Hæve",
+      "pageNumber": 392
+    },
+    {
+      "name": "Giljarhus",
+      "pageNumber": 408
+    },
+    {
+      "name": "Arhelleren",
+      "pageNumber": 420
+    },
+    {
+      "name": "Gjerstad",
+      "pageNumber": 425
+    },
+    {
+      "name": "Dolve",
+      "pageNumber": 457
+    },
+    {
+      "name": "Gjerme",
+      "pageNumber": 483
+    },
+    {
+      "name": "Veka",
+      "pageNumber": 505
+    },
+    {
+      "name": "Bø",
+      "pageNumber": 524
+    },
+    {
+      "name": "Byrkjo",
+      "pageNumber": 545
+    },
+    {
+      "name": "Yksnabjørg",
+      "pageNumber": 560
+    },
+    {
+      "name": "Djukastein",
+      "pageNumber": 569
+    },
+    {
+      "name": "Apeltun",
+      "pageNumber": 588
+    },
+    {
+      "name": "Vetla Honve",
+      "pageNumber": 594
+    },
+    {
+      "name": "Stora Honve",
+      "pageNumber": 601
+    },
+    {
+      "name": "Hellesnes",
+      "pageNumber": 617
+    },
+    {
+      "name": "Kvåle",
+      "pageNumber": 627
+    },
+    {
+      "name": "Lydvo",
+      "pageNumber": 664
+    },
+    {
+      "name": "Oppheim",
+      "about": "i Gullfjordungen",
+      "pageNumber": 704
+    },
+    {
+      "name": "Bauthus",
+      "pageNumber": 713
+    },
+    {
+      "name": "Brekke",
+      "pageNumber": 721
+    },
+    {
+      "name": "Raudstad",
+      "pageNumber": 739
     }
   ]
 }

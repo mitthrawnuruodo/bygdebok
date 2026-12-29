@@ -4,15 +4,168 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2023120648010",
   "area": "Voss",
   "author": "Åsmund Ohnstad (red.)",
-  "about": "Foreløpig er bare de to gårdene i tittelen registrert her, fordi boken krever tilgang hos nb.no.",
+  "about": "Dekker gårdsnummer 65-101.",
   "yearReleased": 2021,
+  "coverageFrom": 1600,
+  "coverageTo": 2021,
+  "coverageNote": "omtrentlig",
   "restricted": true,
+  "indexPage": 5,
+  "pageOffset": 3,
   "farms": [
     {
-      "name": "Staup"
+      "name": "Staup",
+      "pageNumber": 13
     },
     {
-      "name": "Tøn"
+      "name": "Vestre Løno",
+      "pageNumber": 24
+    },
+    {
+      "name": "Austre Løno",
+      "pageNumber": 33
+    },
+    {
+      "name": "Høyland",
+      "pageNumber": 74
+    },
+    {
+      "name": "Bergo",
+      "pageNumber": 89
+    },
+    {
+      "name": "Ytre Afdal",
+      "pageNumber": 95
+    },
+    {
+      "name": "Indre Afdal",
+      "pageNumber": 101
+    },
+    {
+      "name": "Tvinno",
+      "pageNumber": 108
+    },
+    {
+      "name": "Gjøstein",
+      "pageNumber": 127
+    },
+    {
+      "name": "Hustveit",
+      "pageNumber": 147
+    },
+    {
+      "name": "Leidal",
+      "about": "gnr. 75",
+      "pageNumber": 154
+    },
+    {
+      "name": "Leidal",
+      "about": "gnr. 76",
+      "pageNumber": 164
+    },
+    {
+      "name": "Hefte",
+      "pageNumber": 181
+    },
+    {
+      "name": "Fletre",
+      "pageNumber": 198
+    },
+    {
+      "name": "Grjotland",
+      "pageNumber": 210
+    },
+    {
+      "name": "Nesheim",
+      "pageNumber": 223
+    },
+    {
+      "name": "Oppkvitno",
+      "pageNumber": 235
+    },
+    {
+      "name": "Nedkvitno",
+      "pageNumber": 257
+    },
+    {
+      "name": "Hegle",
+      "pageNumber": 285
+    },
+    {
+      "name": "Almeland",
+      "pageNumber": 307
+    },
+    {
+      "name": "Dukstad",
+      "pageNumber": 320
+    },
+    {
+      "name": "Øvsthus",
+      "pageNumber": 359
+    },
+    {
+      "name": "Lofthus",
+      "pageNumber": 389
+    },
+    {
+      "name": "Lirhus",
+      "pageNumber": 402
+    },
+    {
+      "name": "Tvilde",
+      "pageNumber": 425
+    },
+    {
+      "name": "Gjerdåker",
+      "pageNumber": 452
+    },
+    {
+      "name": "Øvre Rykke",
+      "pageNumber": 495
+    },
+    {
+      "name": "Nedre Rykke",
+      "pageNumber": 546
+    },
+    {
+      "name": "Endeve",
+      "pageNumber": 572
+    },
+    {
+      "name": "Melve",
+      "pageNumber": 588
+    },
+    {
+      "name": "Kvåle",
+      "pageNumber": 599
+    },
+    {
+      "name": "Helleve",
+      "pageNumber": 608
+    },
+    {
+      "name": "Vinjo",
+      "about": "gnr. 97",
+      "pageNumber": 631
+    },
+    {
+      "name": "Vinjo",
+      "about": "gnr. 98",
+      "pageNumber": 647
+    },
+    {
+      "name": "Fjose",
+      "pageNumber": 659
+    },
+    {
+      "name": "Tøn",
+      "about": "gnr. 100",
+      "pageNumber": 670
+    },
+    {
+      "name": "Tøn",
+      "about": "gnr. 101",
+      "pageNumber": 678
     }
   ]
 }
