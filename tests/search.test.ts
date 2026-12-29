@@ -115,6 +115,7 @@ test('places are parts with a name of their own', () => {
     'Husmannsplassar', 'Husmannsplasser', 'Bruk', 'Støler', 'Tufter og småbruk',
     'Også omtalt', 'Bustader aust for Vangsvegen', 'Bustadfelt i Gildhus', 'Bustadtomt', 'Byborgarar og handelsmenn', 'Utan kjend bustad', 'Gastgjevarar', 'Øyrafolket',
     'Alfabetisk system', 'Lnr 127 Sjøtun', 'Prestar i Vik', 'Paktarar av Grov', 'Klokkarar i Vik', 'Garden', 'Plassane', 'Husmannsplassane', 'Plassar og nye heimar',
+    'Leiglendingar og plassfolk', 'Folket på garden', 'Plassfolka',
     'Husbakken', 'Brukarhaugen'];
   const parts = labels.map((label) => ({ label, pageNumber: 1 }));
   expect(placesOf({ parts })?.map(({ label }) => label)).toEqual(['Husbakken', 'Brukarhaugen']);

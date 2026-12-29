@@ -4,15 +4,183 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2020032748092",
   "area": "Sogndal",
   "author": "Jan Anders Timberlid, med Berit Selseng",
-  "about": "Foreløpig er bare de to gårdene i tittelen registrert her, fordi boken krever tilgang hos nb.no.",
+  "about": "Dekker Ålstunga, som var en del av Sogndal prestegard (gårdsnummer 21), og gårder i Kaupanger til og med gårdsnummer 104. Selve prestegården står i Sogndal bygdebok 2, Stedje sokn. Innledningen begynner på s. 11.",
   "yearReleased": 2012,
+  "coverageFrom": 1600,
+  "coverageTo": 2012,
+  "coverageNote": "omtrentlig",
   "restricted": true,
+  "indexPage": 5,
+  "pageOffset": 3,
   "farms": [
     {
-      "name": "Prestegarden"
+      "name": "Sogndal prestegard",
+      "otherNames": [
+        "Ålstunga"
+      ],
+      "pageNumber": 45,
+      "parts": [
+        {
+          "label": "Bakken",
+          "pageNumber": 50
+        },
+        {
+          "label": "Hola",
+          "pageNumber": 54
+        },
+        {
+          "label": "Ålsberg",
+          "pageNumber": 62
+        }
+      ]
     },
     {
-      "name": "Rudsvik"
+      "name": "Haugasida",
+      "pageNumber": 69,
+      "parts": [
+        {
+          "label": "Meisterplass",
+          "pageNumber": 80
+        },
+        {
+          "label": "Djupevik",
+          "pageNumber": 82
+        },
+        {
+          "label": "Langenes",
+          "pageNumber": 84
+        }
+      ]
+    },
+    {
+      "name": "Kyrkjeteig",
+      "pageNumber": 89,
+      "parts": [
+        {
+          "label": "Brennegjerdet",
+          "pageNumber": 100
+        },
+        {
+          "label": "Eidet",
+          "pageNumber": 101
+        }
+      ]
+    },
+    {
+      "name": "Valeberg",
+      "pageNumber": 107
+    },
+    {
+      "name": "Eidet",
+      "pageNumber": 127,
+      "parts": [
+        {
+          "label": "Eidet I",
+          "pageNumber": 137
+        },
+        {
+          "label": "Eidet II",
+          "pageNumber": 144
+        },
+        {
+          "label": "Eidet III",
+          "pageNumber": 146
+        }
+      ]
+    },
+    {
+      "name": "Engesete",
+      "pageNumber": 149,
+      "parts": [
+        {
+          "label": "Eidshaugen",
+          "pageNumber": 166
+        },
+        {
+          "label": "Kjelkastein",
+          "pageNumber": 169
+        }
+      ]
+    },
+    {
+      "name": "Vestreim",
+      "pageNumber": 171,
+      "parts": [
+        {
+          "label": "Hjellebø",
+          "pageNumber": 197
+        },
+        {
+          "label": "Ekrehaugen",
+          "pageNumber": 202
+        },
+        {
+          "label": "Kiparhaugen",
+          "pageNumber": 206
+        },
+        {
+          "label": "Nybø",
+          "pageNumber": 208
+        }
+      ]
+    },
+    {
+      "name": "Hovland",
+      "pageNumber": 211,
+      "parts": [
+        {
+          "label": "Hjelleflaten",
+          "pageNumber": 242
+        },
+        {
+          "label": "Dalen",
+          "pageNumber": 246
+        },
+        {
+          "label": "Holehaugen",
+          "pageNumber": 250
+        },
+        {
+          "label": "Hammarvoll",
+          "pageNumber": 255
+        }
+      ]
+    },
+    {
+      "name": "Vangestad",
+      "pageNumber": 263
+    },
+    {
+      "name": "Olstad",
+      "pageNumber": 285
+    },
+    {
+      "name": "Dalåker",
+      "pageNumber": 311
+    },
+    {
+      "name": "Hauståker",
+      "pageNumber": 337
+    },
+    {
+      "name": "Øygarden",
+      "pageNumber": 363
+    },
+    {
+      "name": "Bjørk",
+      "pageNumber": 377
+    },
+    {
+      "name": "Rud",
+      "pageNumber": 399
+    },
+    {
+      "name": "Haukåsen",
+      "pageNumber": 411
+    },
+    {
+      "name": "Rudsvik",
+      "pageNumber": 447
     }
   ]
 }

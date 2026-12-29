@@ -4,15 +4,250 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2020042248095",
   "area": "Sogndal",
   "author": "Jan Anders Timberlid, med Berit Selseng",
-  "about": "Foreløpig er bare de to gårdene i tittelen registrert her, fordi boken krever tilgang hos nb.no.",
+  "about": "Dekker gårdsnummer 105-108.",
   "yearReleased": 2012,
+  "coverageFrom": 1600,
+  "coverageTo": 2012,
+  "coverageNote": "omtrentlig",
   "restricted": true,
+  "indexPage": 5,
+  "pageOffset": 3,
   "farms": [
     {
-      "name": "Kaupanger"
+      "name": "Kaupanger",
+      "pageNumber": 6,
+      "parts": [
+        {
+          "label": "Leiglendingar og plassfolk",
+          "pageNumber": 66
+        },
+        {
+          "label": "Folket på garden",
+          "pageNumber": 120
+        },
+        {
+          "label": "Solheim",
+          "pageNumber": 120
+        },
+        {
+          "label": "Nedre Hatlebakken (Gjertbakken)",
+          "pageNumber": 120
+        },
+        {
+          "label": "Brekka",
+          "pageNumber": 121
+        },
+        {
+          "label": "Sva",
+          "pageNumber": 128
+        },
+        {
+          "label": "Bakken",
+          "pageNumber": 134
+        },
+        {
+          "label": "Eidshaugen",
+          "pageNumber": 137
+        },
+        {
+          "label": "Holen",
+          "pageNumber": 138
+        },
+        {
+          "label": "Øvre Havnen",
+          "pageNumber": 144
+        },
+        {
+          "label": "Hjellhaug",
+          "pageNumber": 151
+        },
+        {
+          "label": "Hagen",
+          "pageNumber": 155
+        },
+        {
+          "label": "Øvre Hagen",
+          "pageNumber": 162
+        },
+        {
+          "label": "Skollegardsteigen",
+          "pageNumber": 167
+        },
+        {
+          "label": "Hatlebakken",
+          "pageNumber": 169
+        },
+        {
+          "label": "Bruabakken",
+          "pageNumber": 172
+        },
+        {
+          "label": "Nedre Hagen",
+          "pageNumber": 177
+        },
+        {
+          "label": "Teigen",
+          "pageNumber": 185
+        },
+        {
+          "label": "Hansbu",
+          "pageNumber": 191
+        },
+        {
+          "label": "Uri",
+          "pageNumber": 201
+        },
+        {
+          "label": "Havnebakken",
+          "pageNumber": 209
+        },
+        {
+          "label": "Haugen ved Bjørk",
+          "pageNumber": 243
+        },
+        {
+          "label": "Nedre Havnen",
+          "pageNumber": 250
+        },
+        {
+          "label": "Holten",
+          "pageNumber": 254
+        },
+        {
+          "label": "Holm",
+          "pageNumber": 261
+        }
+      ]
     },
     {
-      "name": "Tingastad"
+      "name": "Øvre Amla",
+      "pageNumber": 264,
+      "parts": [
+        {
+          "label": "Plassfolka",
+          "pageNumber": 318
+        },
+        {
+          "label": "Bakketeig",
+          "pageNumber": 366
+        },
+        {
+          "label": "Eineteig",
+          "pageNumber": 375
+        },
+        {
+          "label": "Nygjerdet",
+          "pageNumber": 382
+        },
+        {
+          "label": "Nybø",
+          "pageNumber": 388
+        },
+        {
+          "label": "Nedste Nygjerdet",
+          "pageNumber": 395
+        },
+        {
+          "label": "Timberlidbakken",
+          "pageNumber": 399
+        },
+        {
+          "label": "Timberlid",
+          "pageNumber": 400
+        },
+        {
+          "label": "Furehaugen",
+          "pageNumber": 407
+        },
+        {
+          "label": "Løypestrand",
+          "pageNumber": 412
+        },
+        {
+          "label": "Løypet",
+          "pageNumber": 415
+        },
+        {
+          "label": "Plassen",
+          "pageNumber": 426
+        },
+        {
+          "label": "Hestahagen",
+          "pageNumber": 432
+        },
+        {
+          "label": "Sagebakken",
+          "pageNumber": 439
+        },
+        {
+          "label": "Amledalen",
+          "pageNumber": 445
+        },
+        {
+          "label": "Mannhiller",
+          "pageNumber": 452
+        },
+        {
+          "label": "Gjestgiveriet på Sanden",
+          "pageNumber": 456
+        },
+        {
+          "label": "Amlasanden",
+          "pageNumber": 461
+        },
+        {
+          "label": "Amlastranda",
+          "pageNumber": 464
+        }
+      ]
+    },
+    {
+      "name": "Nedre Amla",
+      "pageNumber": 470,
+      "parts": [
+        {
+          "label": "Neset",
+          "pageNumber": 502
+        },
+        {
+          "label": "Kollegjerdet",
+          "pageNumber": 508
+        },
+        {
+          "label": "Øvre Haugen",
+          "pageNumber": 508
+        },
+        {
+          "label": "Nedre Haugen",
+          "pageNumber": 511
+        },
+        {
+          "label": "Nystueplassen",
+          "pageNumber": 514
+        },
+        {
+          "label": "Hagen",
+          "pageNumber": 514
+        },
+        {
+          "label": "Nesateigen",
+          "pageNumber": 516
+        },
+        {
+          "label": "Pallane",
+          "pageNumber": 517
+        }
+      ]
+    },
+    {
+      "name": "Tingastad",
+      "pageNumber": 522,
+      "parts": [
+        {
+          "label": "Sleipi",
+          "pageNumber": 537
+        }
+      ]
     }
   ]
 }

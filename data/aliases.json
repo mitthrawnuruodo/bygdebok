@@ -1107,7 +1107,8 @@
     ],
     [
       "Engesæter",
-      "Engeseter"
+      "Engeseter",
+      "Engesete"
     ],
     [
       "Wergeland",
@@ -2910,7 +2911,8 @@
     ],
     [
       "Hunderi",
-      "Hundæri"
+      "Hundæri",
+      "Hundere"
     ],
     [
       "Skjær",
@@ -3625,6 +3627,10 @@
     [
       "Koltveit",
       "Kolltveit"
+    ],
+    [
+      "Vestrheim",
+      "Vestreim"
     ]
   ]
 }

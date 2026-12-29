@@ -4,16 +4,138 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2015062308107",
   "area": "Sogndal",
   "author": "Jan Anders Timberlid, med Berit Selseng",
-  "about": "Foreløpig er bare de to gårdene i tittelen registrert her, fordi boken krever tilgang hos nb.no.",
+  "about": "Dekker gårdsnummer 36-64, og 89 Hagen, som hørte til Kaupanger sokn fram til 1925. Kilder og litteratur står på s. 585.",
   "yearReleased": 2007,
+  "coverageFrom": 1600,
+  "coverageTo": 2007,
+  "coverageNote": "omtrentlig",
   "restricted": true,
+  "indexPage": 5,
+  "pageOffset": 3,
   "farms": [
     {
-      "name": "Elvagjeng"
+      "name": "Elvagjeng",
+      "pageNumber": 7
+    },
+    {
+      "name": "Hillestad",
+      "pageNumber": 31
+    },
+    {
+      "name": "Hundere",
+      "pageNumber": 45
+    },
+    {
+      "name": "Ruggesete",
+      "pageNumber": 73
+    },
+    {
+      "name": "Fretland",
+      "pageNumber": 87
+    },
+    {
+      "name": "Staveteig",
+      "pageNumber": 109
+    },
+    {
+      "name": "Hildeskor",
+      "pageNumber": 121
+    },
+    {
+      "name": "Legdsvoll",
+      "pageNumber": 135
+    },
+    {
+      "name": "Orrestad",
+      "pageNumber": 145
+    },
+    {
+      "name": "Litlabø",
+      "pageNumber": 163
+    },
+    {
+      "name": "Svedal",
+      "pageNumber": 175
+    },
+    {
+      "name": "Kvam",
+      "pageNumber": 191
+    },
+    {
+      "name": "Torstad",
+      "pageNumber": 209
+    },
+    {
+      "name": "Flatland",
+      "pageNumber": 227
+    },
+    {
+      "name": "Kalvskinn",
+      "pageNumber": 245
+    },
+    {
+      "name": "Selseng",
+      "pageNumber": 257
+    },
+    {
+      "name": "Gunvordal",
+      "pageNumber": 281
+    },
+    {
+      "name": "Vassli",
+      "pageNumber": 293
+    },
+    {
+      "name": "Hodlekve",
+      "pageNumber": 311
+    },
+    {
+      "name": "Reppen",
+      "pageNumber": 331
+    },
+    {
+      "name": "Tuftene",
+      "pageNumber": 355
+    },
+    {
+      "name": "Geirane",
+      "pageNumber": 377
+    },
+    {
+      "name": "Resaland",
+      "pageNumber": 391
+    },
+    {
+      "name": "Tylda",
+      "pageNumber": 409
+    },
+    {
+      "name": "Ospesete",
+      "pageNumber": 421
+    },
+    {
+      "name": "Lerheim",
+      "pageNumber": 435
+    },
+    {
+      "name": "Stigen",
+      "pageNumber": 469
+    },
+    {
+      "name": "Skjeldestad",
+      "pageNumber": 473
+    },
+    {
+      "name": "Stedje",
+      "pageNumber": 507
     },
     {
       "name": "Hagen",
-      "about": "i Vikane"
+      "otherNames": [
+        "Vikane",
+        "Hernesviki"
+      ],
+      "pageNumber": 575
     }
   ]
 }

@@ -90,7 +90,7 @@ export function aliasSpellings(query: string, groups: AliasGroups): string[] {
 
 /** Labels that say what a part is about, and are not names of places. */
 const GENERIC_LABEL =
-  /^(alfabetisk system|bnr\.|bruk|brukere|bustader|bustadfelt|bustadtomt|byborgarar|gastgjevarar|handelsmenn|øyrafolket|eiere|garden|husmenn|(?:husmanns)?plass(?:ane|ar|er)|klokkarar|lnr|oppsitjarar|også omtalt|paktarar|personlege kapellanar|prestar|skulehuset|sokneprestar|støler|tilsette|tufter og småbruk|utan kjend bustad)(?=\s|$)/i;
+  /^(alfabetisk system|bnr\.|bruk|brukere|bustader|bustadfelt|bustadtomt|byborgarar|gastgjevarar|handelsmenn|øyrafolket|eiere|folket på garden|garden|husmenn|(?:husmanns)?plass(?:ane|ar|er)|klokkarar|leiglendingar|lnr|oppsitjarar|også omtalt|paktarar|personlege kapellanar|plassfolka|prestar|skulehuset|sokneprestar|støler|tilsette|tufter og småbruk|utan kjend bustad)(?=\s|$)/i;
 
 /** The parts of a farm that search can find: named places, but not "Husmenn" or "Bnr. 1". */
 export function placesOf({ parts }: Pick<Farm, 'parts'>): FarmPart[] | undefined {

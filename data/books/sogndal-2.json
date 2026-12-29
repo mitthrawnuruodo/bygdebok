@@ -3,16 +3,87 @@
   "title": "Sogndal bygdebok 2: Gardar og folk, Stedje sokn. Sogndalsfjøra - Notsete",
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2020061948522",
   "area": "Sogndal",
-  "author": "Jan Anders Timberlid",
-  "about": "Foreløpig er bare de to stedene i tittelen registrert her, fordi boken krever tilgang hos nb.no.",
+  "author": "Jan Anders Timberlid, med Berit Selseng",
+  "about": "Dekker gårdsnummer 18-35.",
   "yearReleased": 2007,
+  "coverageFrom": 1600,
+  "coverageTo": 2007,
+  "coverageNote": "omtrentlig",
   "restricted": true,
+  "indexPage": 5,
+  "pageOffset": 3,
   "farms": [
     {
-      "name": "Sogndalsfjøra"
+      "name": "Sogndalsfjøra",
+      "pageNumber": 7
     },
     {
-      "name": "Notsete"
+      "name": "Foss",
+      "pageNumber": 109
+    },
+    {
+      "name": "Bahus",
+      "pageNumber": 141
+    },
+    {
+      "name": "Sogndal prestegard",
+      "pageNumber": 161
+    },
+    {
+      "name": "Rutlin",
+      "pageNumber": 219
+    },
+    {
+      "name": "Kvåle",
+      "pageNumber": 243
+    },
+    {
+      "name": "Haug",
+      "pageNumber": 301
+    },
+    {
+      "name": "Gorvin",
+      "pageNumber": 319
+    },
+    {
+      "name": "Bjedla",
+      "pageNumber": 341
+    },
+    {
+      "name": "Flugheim",
+      "pageNumber": 361
+    },
+    {
+      "name": "Stenehjem",
+      "pageNumber": 379
+    },
+    {
+      "name": "Eggja",
+      "pageNumber": 411
+    },
+    {
+      "name": "Hausa",
+      "pageNumber": 439
+    },
+    {
+      "name": "Hofslundsengi",
+      "pageNumber": 463
+    },
+    {
+      "name": "Ormalseng",
+      "pageNumber": 471
+    },
+    {
+      "name": "Vikheim",
+      "pageNumber": 497
+    },
+    {
+      "name": "Ugla",
+      "pageNumber": 519
+    },
+    {
+      "name": "Notsete",
+      "pageNumber": 547
     }
   ]
 }
