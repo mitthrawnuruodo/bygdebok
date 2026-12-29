@@ -4,8 +4,85 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2021011207725",
   "area": "Sund",
   "author": "Arvid Skogseth og Frode Fyllingsnes",
-  "about": "Dekker gårdsnummer 32-40. Gårdene er ikke registrert her ennå, fordi boken krever tilgang hos nb.no.",
+  "about": "Dekker gårdsnummer 32-40. Et eget kapittel om Telavåg-tragedien står på s. 11. Rettelser står på s. 754, og etternavnregister på s. 774. Fornavnregisteret for alle fem bind står i bind 5, s. 712.",
   "yearReleased": 2015,
+  "coverageFrom": 1550,
+  "coverageTo": 2015,
+  "coverageNote": "omtrentlig",
   "restricted": true,
-  "farms": []
+  "indexPage": 7,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Glesnesholmen",
+      "otherNames": [
+        "Glesvær",
+        "Holmen"
+      ],
+      "pageNumber": 17,
+      "parts": [
+        {
+          "label": "Margretavollen",
+          "pageNumber": 43
+        },
+        {
+          "label": "Vollen",
+          "pageNumber": 43
+        }
+      ]
+    },
+    {
+      "name": "Glesnes",
+      "pageNumber": 107,
+      "parts": [
+        {
+          "label": "Nordøyna",
+          "pageNumber": 219
+        }
+      ]
+    },
+    {
+      "name": "Øvre Golta",
+      "pageNumber": 286
+    },
+    {
+      "name": "Nedre Golta",
+      "pageNumber": 330
+    },
+    {
+      "name": "Selstøa",
+      "pageNumber": 371,
+      "parts": [
+        {
+          "label": "Asphaugen",
+          "pageNumber": 406
+        }
+      ]
+    },
+    {
+      "name": "Øvretveita",
+      "pageNumber": 424,
+      "parts": [
+        {
+          "label": "Stekholmen",
+          "pageNumber": 453
+        }
+      ]
+    },
+    {
+      "name": "Midttveita",
+      "pageNumber": 508
+    },
+    {
+      "name": "Telle",
+      "pageNumber": 589
+    },
+    {
+      "name": "Nipa",
+      "otherNames": [
+        "Nipen"
+      ],
+      "pageNumber": 693
+    }
+  ]
 }

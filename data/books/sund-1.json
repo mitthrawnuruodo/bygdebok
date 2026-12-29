@@ -4,8 +4,316 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018030648535",
   "area": "Sund",
   "author": "Arvid Skogseth og Frode Fyllingsnes",
-  "about": "Dekker gårdsnummer 1-12. Gårdene er ikke registrert her ennå, fordi boken krever tilgang hos nb.no.",
+  "about": "Dekker gårdsnummer 1-12. Etternavnregister står på s. 627. Fornavnregisteret for alle fem bind står i bind 5, s. 712.",
   "yearReleased": 2012,
+  "coverageFrom": 1550,
+  "coverageTo": 2012,
+  "coverageNote": "omtrentlig",
   "restricted": true,
-  "farms": []
+  "indexPage": 6,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Tyssøyna",
+      "pageNumber": 11,
+      "parts": [
+        {
+          "label": "Tyssøyhammaren",
+          "pageNumber": 81
+        }
+      ]
+    },
+    {
+      "name": "Bjelkarøyna",
+      "pageNumber": 92,
+      "parts": [
+        {
+          "label": "Grøningasund",
+          "pageNumber": 95
+        },
+        {
+          "label": "Bjelkarøyholmen",
+          "pageNumber": 137
+        },
+        {
+          "label": "Klomraholmen",
+          "pageNumber": 137
+        },
+        {
+          "label": "Store Kinna",
+          "pageNumber": 137
+        },
+        {
+          "label": "Litle Kinna",
+          "pageNumber": 138
+        }
+      ]
+    },
+    {
+      "name": "Bukken",
+      "pageNumber": 151,
+      "parts": [
+        {
+          "label": "Mariholmen",
+          "pageNumber": 168
+        },
+        {
+          "label": "Ølen",
+          "pageNumber": 168
+        },
+        {
+          "label": "Bukkholmen",
+          "pageNumber": 169
+        },
+        {
+          "label": "Peraskaget",
+          "pageNumber": 169
+        }
+      ]
+    },
+    {
+      "name": "Lerøyna",
+      "pageNumber": 171,
+      "parts": [
+        {
+          "label": "Svinøyna",
+          "pageNumber": 184
+        },
+        {
+          "label": "Lerøy fyr",
+          "pageNumber": 188
+        },
+        {
+          "label": "Seglbakken",
+          "pageNumber": 190
+        },
+        {
+          "label": "Lerøyhagen",
+          "pageNumber": 222
+        },
+        {
+          "label": "Dalstøa",
+          "pageNumber": 240
+        },
+        {
+          "label": "Kyrkjegardsdalen",
+          "pageNumber": 240
+        },
+        {
+          "label": "Ura",
+          "pageNumber": 240
+        },
+        {
+          "label": "Kverndalen",
+          "pageNumber": 241
+        },
+        {
+          "label": "Skurvholmen",
+          "pageNumber": 247
+        },
+        {
+          "label": "Brakholmen",
+          "pageNumber": 250
+        },
+        {
+          "label": "Bleikjena",
+          "pageNumber": 254
+        }
+      ]
+    },
+    {
+      "name": "Sund prestegard",
+      "pageNumber": 259,
+      "parts": [
+        {
+          "label": "Klokkarvik",
+          "pageNumber": 273
+        },
+        {
+          "label": "Solhaug",
+          "pageNumber": 278
+        },
+        {
+          "label": "Aurebekken",
+          "pageNumber": 294
+        },
+        {
+          "label": "Sundsjøen",
+          "pageNumber": 294
+        },
+        {
+          "label": "Sundsvika",
+          "pageNumber": 295
+        },
+        {
+          "label": "Kråa",
+          "pageNumber": 296
+        },
+        {
+          "label": "Sundsneset",
+          "pageNumber": 296
+        },
+        {
+          "label": "Flathaugen",
+          "pageNumber": 297
+        },
+        {
+          "label": "Bråtet",
+          "pageNumber": 299
+        },
+        {
+          "label": "Stølen",
+          "pageNumber": 299
+        },
+        {
+          "label": "Bessadalen",
+          "pageNumber": 300
+        },
+        {
+          "label": "Laksen",
+          "pageNumber": 306
+        },
+        {
+          "label": "Nordresjøen",
+          "pageNumber": 311
+        },
+        {
+          "label": "Eikhaugen",
+          "pageNumber": 316
+        },
+        {
+          "label": "Danielsplassen",
+          "pageNumber": 337
+        },
+        {
+          "label": "Plasset",
+          "pageNumber": 343
+        },
+        {
+          "label": "Skuleneset",
+          "pageNumber": 351
+        }
+      ]
+    },
+    {
+      "name": "Nygård",
+      "pageNumber": 366,
+      "parts": [
+        {
+          "label": "Buggamyra",
+          "pageNumber": 366
+        },
+        {
+          "label": "Daganeset",
+          "pageNumber": 376
+        },
+        {
+          "label": "Dalen",
+          "pageNumber": 378
+        },
+        {
+          "label": "Myra",
+          "pageNumber": 378
+        },
+        {
+          "label": "Fjordglytt",
+          "pageNumber": 387
+        }
+      ]
+    },
+    {
+      "name": "Limavågen",
+      "pageNumber": 395,
+      "parts": [
+        {
+          "label": "Austrevågen",
+          "pageNumber": 395
+        },
+        {
+          "label": "Kyrkjevågen",
+          "pageNumber": 404
+        },
+        {
+          "label": "Limavågshaugen",
+          "pageNumber": 405
+        }
+      ]
+    },
+    {
+      "name": "Børnesvågen",
+      "pageNumber": 406,
+      "parts": [
+        {
+          "label": "Vestrevågen",
+          "pageNumber": 406
+        },
+        {
+          "label": "Kyrkjevågen",
+          "pageNumber": 414
+        },
+        {
+          "label": "Sundsvågen",
+          "pageNumber": 415
+        }
+      ]
+    },
+    {
+      "name": "Nedre Børnes",
+      "pageNumber": 418,
+      "parts": [
+        {
+          "label": "Kuren",
+          "pageNumber": 448
+        },
+        {
+          "label": "Marihaugen",
+          "pageNumber": 448
+        },
+        {
+          "label": "Renda",
+          "pageNumber": 449
+        }
+      ]
+    },
+    {
+      "name": "Øvre Børnes",
+      "pageNumber": 463
+    },
+    {
+      "name": "Førde",
+      "pageNumber": 487,
+      "parts": [
+        {
+          "label": "Førdestraumen",
+          "pageNumber": 501
+        },
+        {
+          "label": "Keila",
+          "pageNumber": 509
+        },
+        {
+          "label": "Mjelkevika",
+          "pageNumber": 518
+        },
+        {
+          "label": "Førdesdalen",
+          "pageNumber": 533
+        }
+      ]
+    },
+    {
+      "name": "Høyland",
+      "pageNumber": 568,
+      "parts": [
+        {
+          "label": "Høylandssjøen",
+          "pageNumber": 584
+        },
+        {
+          "label": "Høylandsskjeret",
+          "pageNumber": 587
+        }
+      ]
+    }
+  ]
 }

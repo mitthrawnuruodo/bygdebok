@@ -4,8 +4,92 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018030648537",
   "area": "Sund",
   "author": "Arvid Skogseth og Frode Fyllingsnes",
-  "about": "Dekker gårdsnummer 23-31. Gårdene er ikke registrert her ennå, fordi boken krever tilgang hos nb.no.",
+  "about": "Dekker gårdsnummer 23-31. Rettelser står på s. 619, og etternavnregister på s. 635. Fornavnregisteret for alle fem bind står i bind 5, s. 712.",
   "yearReleased": 2014,
+  "coverageFrom": 1550,
+  "coverageTo": 2014,
+  "coverageNote": "omtrentlig",
   "restricted": true,
-  "farms": []
+  "indexPage": 7,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Toftatræet",
+      "otherNames": [
+        "Tofterå",
+        "Træet"
+      ],
+      "pageNumber": 11
+    },
+    {
+      "name": "Sørtofta",
+      "otherNames": [
+        "Søre Tofta",
+        "Toft"
+      ],
+      "pageNumber": 39
+    },
+    {
+      "name": "Nordtofta",
+      "otherNames": [
+        "Nordre Tofta",
+        "Toft"
+      ],
+      "pageNumber": 83,
+      "parts": [
+        {
+          "label": "Døscherholmen",
+          "pageNumber": 122
+        }
+      ]
+    },
+    {
+      "name": "Steinsland",
+      "pageNumber": 140,
+      "parts": [
+        {
+          "label": "Råka",
+          "pageNumber": 191
+        }
+      ]
+    },
+    {
+      "name": "Hamre",
+      "pageNumber": 234
+    },
+    {
+      "name": "Bakka",
+      "pageNumber": 292,
+      "parts": [
+        {
+          "label": "Bakkahagen",
+          "pageNumber": 294
+        }
+      ]
+    },
+    {
+      "name": "Berge",
+      "pageNumber": 360
+    },
+    {
+      "name": "Vorland",
+      "pageNumber": 412,
+      "parts": [
+        {
+          "label": "Eidesund",
+          "pageNumber": 438
+        }
+      ]
+    },
+    {
+      "name": "Kausland",
+      "pageNumber": 489,
+      "parts": [
+        {
+          "label": "Ramsholmen",
+          "pageNumber": 556
+        }
+      ]
+    }
+  ]
 }

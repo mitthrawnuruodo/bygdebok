@@ -4,8 +4,131 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018030648536",
   "area": "Sund",
   "author": "Arvid Skogseth og Frode Fyllingsnes",
-  "about": "Dekker gårdsnummer 13-22. Gårdene er ikke registrert her ennå, fordi boken krever tilgang hos nb.no.",
+  "about": "Dekker gårdsnummer 13-22. Rettelser til bind 1 står på s. 578, og etternavnregister på s. 592. Fornavnregisteret for alle fem bind står i bind 5, s. 712.",
   "yearReleased": 2013,
+  "coverageFrom": 1550,
+  "coverageTo": 2013,
+  "coverageNote": "omtrentlig",
   "restricted": true,
-  "farms": []
+  "indexPage": 7,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Kleppevik",
+      "otherNames": [
+        "Kleppestø"
+      ],
+      "pageNumber": 15
+    },
+    {
+      "name": "Kleppe",
+      "pageNumber": 41,
+      "parts": [
+        {
+          "label": "Kleppasjøen",
+          "pageNumber": 100
+        }
+      ]
+    },
+    {
+      "name": "Forland",
+      "pageNumber": 132,
+      "parts": [
+        {
+          "label": "Håkonsund",
+          "pageNumber": 150
+        },
+        {
+          "label": "Håkholmen",
+          "pageNumber": 222
+        },
+        {
+          "label": "Skarva",
+          "pageNumber": 225
+        },
+        {
+          "label": "Forlandsvågen",
+          "pageNumber": 243
+        },
+        {
+          "label": "Fløyte",
+          "pageNumber": 244
+        },
+        {
+          "label": "Jektefløyte",
+          "pageNumber": 244
+        }
+      ]
+    },
+    {
+      "name": "Sæle",
+      "pageNumber": 290
+    },
+    {
+      "name": "Hummelsund",
+      "pageNumber": 327,
+      "parts": [
+        {
+          "label": "Skiftesneset",
+          "pageNumber": 385
+        }
+      ]
+    },
+    {
+      "name": "Vikso",
+      "pageNumber": 398,
+      "parts": [
+        {
+          "label": "Nyvo",
+          "pageNumber": 419
+        }
+      ]
+    },
+    {
+      "name": "Vardøyna",
+      "pageNumber": 441,
+      "parts": [
+        {
+          "label": "Hundaneset",
+          "pageNumber": 474
+        }
+      ]
+    },
+    {
+      "name": "Opsøyna",
+      "pageNumber": 480
+    },
+    {
+      "name": "Tyrnevika",
+      "pageNumber": 489,
+      "parts": [
+        {
+          "label": "Narøyna",
+          "pageNumber": 520
+        },
+        {
+          "label": "Ura",
+          "pageNumber": 520
+        },
+        {
+          "label": "Krokvika",
+          "pageNumber": 522
+        },
+        {
+          "label": "Havtun",
+          "pageNumber": 532
+        }
+      ]
+    },
+    {
+      "name": "Trellevika",
+      "pageNumber": 535,
+      "parts": [
+        {
+          "label": "Risvika",
+          "pageNumber": 563
+        }
+      ]
+    }
+  ]
 }

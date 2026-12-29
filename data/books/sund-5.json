@@ -4,8 +4,84 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2020092207749",
   "area": "Sund",
   "author": "Arvid Skogseth og Frode Fyllingsnes",
-  "about": "Dekker gårdsnummer 41-50. Gårdene er ikke registrert her ennå, fordi boken krever tilgang hos nb.no.",
+  "about": "Dekker gårdsnummer 41-50. Felles fornavnregister for alle fem bind står på s. 712. Rettelser står på s. 640, og etternavnregister på s. 693.",
   "yearReleased": 2016,
+  "coverageFrom": 1550,
+  "coverageTo": 2016,
+  "coverageNote": "omtrentlig",
   "restricted": true,
-  "farms": []
+  "indexPage": 7,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Spilda",
+      "pageNumber": 11
+    },
+    {
+      "name": "Kåravika",
+      "pageNumber": 68
+    },
+    {
+      "name": "Eide",
+      "pageNumber": 107
+    },
+    {
+      "name": "Tveita",
+      "pageNumber": 153
+    },
+    {
+      "name": "Hammarsland",
+      "pageNumber": 182
+    },
+    {
+      "name": "Dommedal",
+      "otherNames": [
+        "Oppedal"
+      ],
+      "pageNumber": 260
+    },
+    {
+      "name": "Litle-Sangolt",
+      "pageNumber": 292
+    },
+    {
+      "name": "Store-Sangolt",
+      "pageNumber": 338,
+      "parts": [
+        {
+          "label": "Sangoltshopen",
+          "pageNumber": 399
+        },
+        {
+          "label": "Sangoltshella",
+          "pageNumber": 401
+        },
+        {
+          "label": "Grønavikskjeret",
+          "pageNumber": 404
+        },
+        {
+          "label": "Stordalen",
+          "pageNumber": 415
+        }
+      ]
+    },
+    {
+      "name": "Skaga",
+      "pageNumber": 459
+    },
+    {
+      "name": "Skoge",
+      "otherNames": [
+        "Skauge"
+      ],
+      "pageNumber": 514,
+      "parts": [
+        {
+          "label": "Angskotet",
+          "pageNumber": 534
+        }
+      ]
+    }
+  ]
 }

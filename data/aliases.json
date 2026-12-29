@@ -1755,7 +1755,8 @@
     ],
     [
       "Toft",
-      "Tuft"
+      "Tuft",
+      "Tofta"
     ],
     [
       "Myr",
@@ -3066,7 +3067,8 @@
     ],
     [
       "Spilde",
-      "Spildo"
+      "Spildo",
+      "Spilda"
     ],
     [
       "Kirkhus",
@@ -3267,6 +3269,34 @@
     [
       "Melingen",
       "Mellingen"
+    ],
+    [
+      "Tyssøy",
+      "Tyssøyna"
+    ],
+    [
+      "Bjelkarøy",
+      "Bjelkarøyna"
+    ],
+    [
+      "Viksøy",
+      "Vikso"
+    ],
+    [
+      "Varøy",
+      "Vardøyna"
+    ],
+    [
+      "Trellevik",
+      "Trellevika"
+    ],
+    [
+      "Kårevik",
+      "Kåravika"
+    ],
+    [
+      "Kleppevik",
+      "Kleppavika"
     ]
   ]
 }
