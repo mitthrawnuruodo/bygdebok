@@ -4,8 +4,165 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2020051248238",
   "area": "Vikebygd",
   "author": "Per Ivar Tautra, Kari Guttormsen Hempel og Arne Langhelle",
-  "about": "Dekker Austre Vikebygd, nå en del av Vindafjord. Vestre Vikebygd står i Sveio 3. Gårdene er ikke registrert her ennå, fordi boken krever tilgang hos nb.no.",
+  "about": "Dekker gårdsnummer 319-323 og 334-340 i Austre Vikebygd, nå en del av Vindafjord. Vestre Vikebygd står i Sveio 3. Sidetallene fortsetter fra bind 1. Husmannsplassene i Nordabygda er hentet fra en liste foran i boken uten sidetall, og lenker til starten av kapittelet om gården.",
   "yearReleased": 2018,
+  "coverageFrom": 1519,
+  "coverageTo": 2018,
+  "coverageNote": "omtrentlig",
   "restricted": true,
-  "farms": []
+  "indexPage": 701,
+  "pageOffset": -693,
+  "farms": [
+    {
+      "name": "Tindeland",
+      "otherNames": [
+        "Tilland"
+      ],
+      "pageNumber": 758,
+      "parts": [
+        {
+          "label": "Bakkjen",
+          "pageNumber": 758
+        },
+        {
+          "label": "Toredalen",
+          "pageNumber": 758
+        },
+        {
+          "label": "Øvra Toredalen",
+          "pageNumber": 758
+        },
+        {
+          "label": "Lesskleivå",
+          "pageNumber": 758
+        },
+        {
+          "label": "Rullesvikjå",
+          "pageNumber": 758
+        },
+        {
+          "label": "Tindelandsmyrå",
+          "pageNumber": 758
+        },
+        {
+          "label": "Kleivslettå/Kleivane",
+          "pageNumber": 758
+        },
+        {
+          "label": "Liå",
+          "pageNumber": 758
+        }
+      ]
+    },
+    {
+      "name": "Gongstø",
+      "pageNumber": 813,
+      "parts": [
+        {
+          "label": "Krabbahopen",
+          "pageNumber": 813
+        }
+      ]
+    },
+    {
+      "name": "Årvik",
+      "pageNumber": 831,
+      "parts": [
+        {
+          "label": "Tre (Årvik-Tre)",
+          "pageNumber": 831
+        },
+        {
+          "label": "Sagjå",
+          "pageNumber": 831
+        },
+        {
+          "label": "Markhus",
+          "pageNumber": 831
+        },
+        {
+          "label": "Haugen",
+          "pageNumber": 831
+        },
+        {
+          "label": "Nese",
+          "pageNumber": 831
+        },
+        {
+          "label": "Sahaugen",
+          "pageNumber": 831
+        }
+      ]
+    },
+    {
+      "name": "Fossøl",
+      "pageNumber": 890,
+      "parts": [
+        {
+          "label": "Bakkjen (Kvednabakkjen)",
+          "pageNumber": 890
+        },
+        {
+          "label": "Bleifosstødl",
+          "pageNumber": 890
+        },
+        {
+          "label": "Svevetjønnsmyrå",
+          "pageNumber": 890
+        }
+      ]
+    },
+    {
+      "name": "Skatland",
+      "otherNames": [
+        "Skartland"
+      ],
+      "pageNumber": 915,
+      "parts": [
+        {
+          "label": "Rabben",
+          "pageNumber": 915
+        },
+        {
+          "label": "Stien",
+          "pageNumber": 915
+        },
+        {
+          "label": "Bjørkhaug",
+          "pageNumber": 915
+        }
+      ]
+    },
+    {
+      "name": "Ulvebne",
+      "otherNames": [
+        "Ulvevne"
+      ],
+      "pageNumber": 990
+    },
+    {
+      "name": "Øvrabø",
+      "pageNumber": 1027
+    },
+    {
+      "name": "Svensbø",
+      "pageNumber": 1058
+    },
+    {
+      "name": "Svensbøøynå",
+      "pageNumber": 1098
+    },
+    {
+      "name": "Trovåg",
+      "pageNumber": 1110
+    },
+    {
+      "name": "Ytra Bjordal",
+      "pageNumber": 1170
+    },
+    {
+      "name": "Indra Bjordal",
+      "pageNumber": 1194
+    }
+  ]
 }

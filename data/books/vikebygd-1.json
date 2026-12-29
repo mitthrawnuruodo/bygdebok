@@ -4,8 +4,229 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2020051188006",
   "area": "Vikebygd",
   "author": "Per Ivar Tautra, Kari Guttormsen Hempel og Arne Langhelle",
-  "about": "Dekker Austre Vikebygd, nå en del av Vindafjord. Vestre Vikebygd står i Sveio 3. Gårdene er ikke registrert her ennå, fordi boken krever tilgang hos nb.no.",
+  "about": "Dekker gårdsnummer 324-333 i Austre Vikebygd, nå en del av Vindafjord. Vestre Vikebygd står i Sveio 3. Husmannsplassene er hentet fra en liste foran i boken uten sidetall, og lenker til starten av kapittelet om gården.",
   "yearReleased": 2018,
+  "coverageFrom": 1519,
+  "coverageTo": 2018,
+  "coverageNote": "omtrentlig",
   "restricted": true,
-  "farms": []
+  "indexPage": 7,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Kvame",
+      "pageNumber": 105,
+      "parts": [
+        {
+          "label": "Hamn (Guggehamn)",
+          "pageNumber": 105
+        },
+        {
+          "label": "Smogje",
+          "pageNumber": 105
+        },
+        {
+          "label": "Garhaugdalen",
+          "pageNumber": 105
+        },
+        {
+          "label": "Sjøteigen",
+          "pageNumber": 105
+        }
+      ]
+    },
+    {
+      "name": "Kvamstø",
+      "pageNumber": 155
+    },
+    {
+      "name": "Alna",
+      "pageNumber": 168,
+      "parts": [
+        {
+          "label": "Flesvikjå",
+          "pageNumber": 168
+        },
+        {
+          "label": "Gressvikjå",
+          "pageNumber": 168
+        },
+        {
+          "label": "Liå",
+          "pageNumber": 168
+        },
+        {
+          "label": "Ytra Liå",
+          "pageNumber": 168
+        },
+        {
+          "label": "Bakkjen",
+          "pageNumber": 168
+        },
+        {
+          "label": "Naustvikjå",
+          "pageNumber": 168
+        },
+        {
+          "label": "Strannå",
+          "pageNumber": 168
+        },
+        {
+          "label": "Gjerde/Eivindsplasset",
+          "pageNumber": 168
+        },
+        {
+          "label": "Kronå",
+          "pageNumber": 168
+        }
+      ]
+    },
+    {
+      "name": "Veastad",
+      "pageNumber": 276,
+      "parts": [
+        {
+          "label": "Broen",
+          "pageNumber": 276
+        },
+        {
+          "label": "Totlandshaugen",
+          "pageNumber": 276
+        },
+        {
+          "label": "Totlandshaugbakkjen/Hardingplasset",
+          "pageNumber": 276
+        },
+        {
+          "label": "Gjerde",
+          "pageNumber": 276
+        },
+        {
+          "label": "Grothaugen",
+          "pageNumber": 276
+        },
+        {
+          "label": "Torvtre",
+          "pageNumber": 276
+        },
+        {
+          "label": "Rishaug",
+          "pageNumber": 276
+        },
+        {
+          "label": "Grøngjerd",
+          "pageNumber": 276
+        },
+        {
+          "label": "Heiå",
+          "pageNumber": 276
+        }
+      ]
+    },
+    {
+      "name": "Børkjeland",
+      "pageNumber": 386,
+      "parts": [
+        {
+          "label": "Rabben",
+          "pageNumber": 386
+        }
+      ]
+    },
+    {
+      "name": "Vikevik",
+      "otherNames": [
+        "Plasset"
+      ],
+      "pageNumber": 463
+    },
+    {
+      "name": "Øvra Vik",
+      "pageNumber": 479,
+      "parts": [
+        {
+          "label": "Haugen",
+          "pageNumber": 479
+        },
+        {
+          "label": "Krokjen/Løkjå",
+          "pageNumber": 479
+        },
+        {
+          "label": "Rabben",
+          "pageNumber": 479
+        },
+        {
+          "label": "Trestølen",
+          "pageNumber": 479
+        }
+      ]
+    },
+    {
+      "name": "Nedra Vik",
+      "pageNumber": 540,
+      "parts": [
+        {
+          "label": "Vossaplasset",
+          "pageNumber": 540
+        },
+        {
+          "label": "Tre",
+          "pageNumber": 540
+        },
+        {
+          "label": "Djupavad",
+          "pageNumber": 540
+        },
+        {
+          "label": "Stødl",
+          "pageNumber": 540
+        },
+        {
+          "label": "Heiå",
+          "pageNumber": 540
+        }
+      ]
+    },
+    {
+      "name": "Nedra Dommasnes",
+      "pageNumber": 598,
+      "parts": [
+        {
+          "label": "Kolthaug",
+          "pageNumber": 598
+        },
+        {
+          "label": "Søre Bråtene (Bråtaplasset)",
+          "pageNumber": 598
+        },
+        {
+          "label": "Nygård (Leirhammar)",
+          "pageNumber": 598
+        },
+        {
+          "label": "Rotten (Grønhaug)",
+          "pageNumber": 598
+        }
+      ]
+    },
+    {
+      "name": "Øvra Dommasnes",
+      "pageNumber": 664,
+      "parts": [
+        {
+          "label": "Øvra Stølshaug",
+          "pageNumber": 664
+        },
+        {
+          "label": "Bråtene",
+          "pageNumber": 664
+        },
+        {
+          "label": "Nausthaugbakkjen (Nausthaugen)",
+          "pageNumber": 664
+        }
+      ]
+    }
+  ]
 }

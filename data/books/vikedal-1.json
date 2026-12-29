@@ -4,10 +4,28 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2020070748607",
   "area": "Vikedal",
   "author": "Kari Guttormsen Hempel, Arne Langhelle og Nils Olav Østrem",
-  "about": "Dekker gårdsnummer 43 og 65-68 ved Vikedalsosen, og 69 Hogganvik. Foreløpig er bare Hogganvik registrert her, fordi boken krever tilgang hos nb.no.",
+  "about": "Dekker gårdsnummer 43 og 65-68 ved Vikedalsosen, og 69 Hogganvik. Gårdene er hentet fra innholdslisten i bind 2, og sidetallene mangler foreløpig.",
   "yearReleased": 2019,
   "restricted": true,
   "farms": [
+    {
+      "name": "Oppsal"
+    },
+    {
+      "name": "Øvra Hallingstad"
+    },
+    {
+      "name": "Nedra Hallingstad",
+      "otherNames": [
+        "Prestegarden"
+      ]
+    },
+    {
+      "name": "Sønnanå"
+    },
+    {
+      "name": "Holte"
+    },
     {
       "name": "Hogganvik"
     }

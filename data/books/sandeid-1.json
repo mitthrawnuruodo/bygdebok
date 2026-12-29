@@ -4,18 +4,135 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2023101048025",
   "area": "Sandeid",
   "author": "Kari Guttormsen Hempel, Arne Langhelle og Nils Olav Østrem",
-  "about": "Foreløpig er bare gårdene i tittelen registrert her, fordi boken krever tilgang hos nb.no.",
+  "about": "Dekker gårdsnummer 8-13 ved Sandeidsjøen, 21-26 i Håland og Kverven, og 27-28 i Strand. Husmannsplassene under Vestbø og Østbø er hentet fra en liste foran i boken uten sidetall, og lenker til starten av kapittelet om gården. Navneregister står på s. 837.",
   "yearReleased": 2021,
+  "coverageFrom": 1600,
+  "coverageTo": 2021,
+  "coverageNote": "omtrentlig",
   "restricted": true,
+  "indexPage": 7,
+  "pageOffset": 3,
   "farms": [
     {
-      "name": "Håland"
+      "name": "Andatjønn",
+      "pageNumber": 56,
+      "parts": [
+        {
+          "label": "Leite",
+          "pageNumber": 57
+        }
+      ]
     },
     {
-      "name": "Kverven"
+      "name": "Østabø",
+      "pageNumber": 80
     },
     {
-      "name": "Strand"
+      "name": "Bjørkhaug",
+      "pageNumber": 145
+    },
+    {
+      "name": "Skeie",
+      "pageNumber": 166
+    },
+    {
+      "name": "Vestbø",
+      "pageNumber": 245,
+      "parts": [
+        {
+          "label": "Rabben",
+          "pageNumber": 245
+        },
+        {
+          "label": "Longhaug",
+          "pageNumber": 245
+        },
+        {
+          "label": "Moen",
+          "pageNumber": 245
+        },
+        {
+          "label": "Bala",
+          "pageNumber": 245
+        },
+        {
+          "label": "Kverk",
+          "pageNumber": 245
+        },
+        {
+          "label": "Asken",
+          "pageNumber": 245
+        },
+        {
+          "label": "Strondå",
+          "pageNumber": 245
+        },
+        {
+          "label": "Fredrikstad",
+          "pageNumber": 245
+        },
+        {
+          "label": "Kyrkjetongjen",
+          "pageNumber": 245
+        },
+        {
+          "label": "Tongjen",
+          "pageNumber": 245
+        }
+      ]
+    },
+    {
+      "name": "Østbø",
+      "pageNumber": 395,
+      "parts": [
+        {
+          "label": "Bastavikjå",
+          "pageNumber": 395
+        },
+        {
+          "label": "Treet",
+          "pageNumber": 395
+        },
+        {
+          "label": "Øyrå",
+          "pageNumber": 395
+        }
+      ]
+    },
+    {
+      "name": "Haukakvam",
+      "otherNames": [
+        "Høyekvam"
+      ],
+      "pageNumber": 610
+    },
+    {
+      "name": "Apeland",
+      "pageNumber": 625
+    },
+    {
+      "name": "Øvra Gjerde",
+      "pageNumber": 653
+    },
+    {
+      "name": "Tenninggjerde",
+      "pageNumber": 666
+    },
+    {
+      "name": "Norda Håland",
+      "pageNumber": 689
+    },
+    {
+      "name": "Søra Håland",
+      "pageNumber": 717
+    },
+    {
+      "name": "Strand",
+      "pageNumber": 772
+    },
+    {
+      "name": "Strandnes",
+      "pageNumber": 820
     }
   ]
 }

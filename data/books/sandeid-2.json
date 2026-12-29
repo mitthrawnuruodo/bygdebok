@@ -4,21 +4,212 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2023101048024",
   "area": "Sandeid",
   "author": "Kari Guttormsen Hempel, Arne Langhelle og Nils Olav Østrem",
-  "about": "Foreløpig er bare gårdene i tittelen registrert her, fordi boken krever tilgang hos nb.no.",
+  "about": "Dekker gårdsnummer 1-7 i Eide, 14-20 i Helgevoll og Helgeland, og 29-35 i Ilsvåg. Sidetallene fortsetter fra bind 1. De fleste husmannsplassene er hentet fra en liste over Eide, Helgevoll og Helgeland foran i boken uten sidetall, og lenker til starten av kapittelet om gården.",
   "yearReleased": 2021,
+  "coverageFrom": 1600,
+  "coverageTo": 2021,
+  "coverageNote": "omtrentlig",
   "restricted": true,
+  "indexPage": 893,
+  "pageOffset": -885,
   "farms": [
     {
-      "name": "Eide"
+      "name": "Hårå",
+      "pageNumber": 915,
+      "parts": [
+        {
+          "label": "Håråplasset",
+          "pageNumber": 916
+        }
+      ]
     },
     {
-      "name": "Helgevoll"
+      "name": "Stople",
+      "pageNumber": 952,
+      "parts": [
+        {
+          "label": "Myrå (Stoplemyrå)",
+          "pageNumber": 952
+        }
+      ]
     },
     {
-      "name": "Helgeland"
+      "name": "Steinsland",
+      "pageNumber": 989,
+      "parts": [
+        {
+          "label": "Kronå",
+          "pageNumber": 989
+        },
+        {
+          "label": "Myrå",
+          "pageNumber": 989
+        },
+        {
+          "label": "Hagen",
+          "pageNumber": 989
+        },
+        {
+          "label": "Kokkaplasset",
+          "pageNumber": 989
+        }
+      ]
     },
     {
-      "name": "Ilsvåg"
+      "name": "Sønnanå",
+      "pageNumber": 1042,
+      "parts": [
+        {
+          "label": "Krokane",
+          "pageNumber": 1042
+        }
+      ]
+    },
+    {
+      "name": "Helland",
+      "pageNumber": 1072,
+      "parts": [
+        {
+          "label": "Moen",
+          "pageNumber": 1072
+        }
+      ]
+    },
+    {
+      "name": "Homletveit",
+      "pageNumber": 1110
+    },
+    {
+      "name": "Lærdal",
+      "pageNumber": 1132,
+      "parts": [
+        {
+          "label": "Halvfjordingen",
+          "pageNumber": 1132
+        }
+      ]
+    },
+    {
+      "name": "Nedra Helgevoll",
+      "otherNames": [
+        "Tronsvoll"
+      ],
+      "pageNumber": 1170
+    },
+    {
+      "name": "Midt-Helgevoll",
+      "pageNumber": 1213
+    },
+    {
+      "name": "Øvra Helgevoll",
+      "pageNumber": 1263
+    },
+    {
+      "name": "Frøland",
+      "otherNames": [
+        "Frøyland"
+      ],
+      "pageNumber": 1294
+    },
+    {
+      "name": "Helgeland",
+      "otherNames": [
+        "Fjedle"
+      ],
+      "pageNumber": 1310,
+      "parts": [
+        {
+          "label": "Neset",
+          "pageNumber": 1310
+        },
+        {
+          "label": "Øygarden",
+          "pageNumber": 1310
+        },
+        {
+          "label": "Tveitane",
+          "pageNumber": 1310
+        },
+        {
+          "label": "Rausand (Rausan)",
+          "pageNumber": 1310
+        },
+        {
+          "label": "Hagen",
+          "pageNumber": 1310
+        },
+        {
+          "label": "Goangjerd",
+          "pageNumber": 1310
+        },
+        {
+          "label": "Stølen",
+          "pageNumber": 1310
+        },
+        {
+          "label": "Jensaplasset",
+          "pageNumber": 1310
+        },
+        {
+          "label": "Solli",
+          "pageNumber": 1310
+        },
+        {
+          "label": "Stykkje",
+          "pageNumber": 1310
+        },
+        {
+          "label": "Meinsgjerde",
+          "pageNumber": 1310
+        },
+        {
+          "label": "Åsvad",
+          "pageNumber": 1310
+        },
+        {
+          "label": "Legdene",
+          "pageNumber": 1310
+        }
+      ]
+    },
+    {
+      "name": "Litla Rødne",
+      "pageNumber": 1377
+    },
+    {
+      "name": "Stora Rødne",
+      "pageNumber": 1392
+    },
+    {
+      "name": "Årak",
+      "pageNumber": 1440
+    },
+    {
+      "name": "Viland",
+      "pageNumber": 1505
+    },
+    {
+      "name": "Ile",
+      "pageNumber": 1546
+    },
+    {
+      "name": "Torsnes",
+      "pageNumber": 1622
+    },
+    {
+      "name": "Skigelstrand",
+      "pageNumber": 1643
+    },
+    {
+      "name": "Lauvvik",
+      "pageNumber": 1692
+    },
+    {
+      "name": "Sandvik",
+      "otherNames": [
+        "Sandvikjå"
+      ],
+      "pageNumber": 1703
     }
   ]
 }

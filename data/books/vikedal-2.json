@@ -4,8 +4,225 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2020070748639",
   "area": "Vikedal",
   "author": "Kari Guttormsen Hempel, Arne Langhelle og Nils Olav Østrem",
-  "about": "Dekker gårdsnummer 44-50 og 59-64 i Midtbygda, og 51-58 i Fjellgardane. Gårdene er ikke registrert her ennå, fordi boken krever tilgang hos nb.no.",
+  "about": "Dekker gårdsnummer 44-50 og 59-64 i Midtbygda, og 51-58 i Fjellgardane. Sidetallene fortsetter fra bind 1. De fleste husmannsplassene er hentet fra en liste over Midtbygda foran i boken uten sidetall, og lenker til starten av kapittelet om gården.",
   "yearReleased": 2019,
+  "coverageFrom": 1600,
+  "coverageTo": 2019,
+  "coverageNote": "omtrentlig",
   "restricted": true,
-  "farms": []
+  "indexPage": 749,
+  "pageOffset": -741,
+  "farms": [
+    {
+      "name": "Nedra Vikedal",
+      "pageNumber": 772,
+      "parts": [
+        {
+          "label": "Staknes",
+          "pageNumber": 773
+        },
+        {
+          "label": "Nedre Bakken (Treshaugen)",
+          "pageNumber": 773
+        }
+      ]
+    },
+    {
+      "name": "Øvra Vikedal",
+      "pageNumber": 806,
+      "parts": [
+        {
+          "label": "Haugen",
+          "pageNumber": 806
+        }
+      ]
+    },
+    {
+      "name": "Nedra Espevoll",
+      "pageNumber": 828,
+      "parts": [
+        {
+          "label": "Hammaren/Solbrekk",
+          "pageNumber": 828
+        },
+        {
+          "label": "Løge",
+          "pageNumber": 828
+        }
+      ]
+    },
+    {
+      "name": "Øvra Espevoll",
+      "pageNumber": 900
+    },
+    {
+      "name": "Mo",
+      "pageNumber": 917,
+      "parts": [
+        {
+          "label": "Jensastykket",
+          "pageNumber": 917
+        },
+        {
+          "label": "Rishaug",
+          "pageNumber": 917
+        },
+        {
+          "label": "Rabben",
+          "pageNumber": 917
+        }
+      ]
+    },
+    {
+      "name": "Eikeland",
+      "pageNumber": 978,
+      "parts": [
+        {
+          "label": "Stølen",
+          "pageNumber": 978
+        },
+        {
+          "label": "Reset",
+          "pageNumber": 978
+        }
+      ]
+    },
+    {
+      "name": "Førland",
+      "pageNumber": 1016,
+      "parts": [
+        {
+          "label": "Bakken",
+          "pageNumber": 1016
+        },
+        {
+          "label": "Haugane",
+          "pageNumber": 1016
+        },
+        {
+          "label": "Haugen (Tjerandshaugen)",
+          "pageNumber": 1016
+        },
+        {
+          "label": "Reinene",
+          "pageNumber": 1016
+        },
+        {
+          "label": "Rindå",
+          "pageNumber": 1016
+        },
+        {
+          "label": "Groven/Grovå",
+          "pageNumber": 1016
+        }
+      ]
+    },
+    {
+      "name": "Fatland",
+      "otherNames": [
+        "Øvra Fatland"
+      ],
+      "pageNumber": 1063,
+      "parts": [
+        {
+          "label": "Bøen",
+          "pageNumber": 1063
+        }
+      ]
+    },
+    {
+      "name": "Nes",
+      "pageNumber": 1083,
+      "parts": [
+        {
+          "label": "Skyggen",
+          "pageNumber": 1083
+        },
+        {
+          "label": "Øvrabø",
+          "pageNumber": 1083
+        },
+        {
+          "label": "Skarhaugen/Skåhaug",
+          "pageNumber": 1083
+        }
+      ]
+    },
+    {
+      "name": "Kalheim",
+      "pageNumber": 1141,
+      "parts": [
+        {
+          "label": "Kvernahaugen",
+          "pageNumber": 1141
+        }
+      ]
+    },
+    {
+      "name": "Sørheim",
+      "pageNumber": 1159,
+      "parts": [
+        {
+          "label": "Skreddarbakken/Bøen",
+          "pageNumber": 1159
+        }
+      ]
+    },
+    {
+      "name": "Bala",
+      "pageNumber": 1178
+    },
+    {
+      "name": "Ørnes",
+      "pageNumber": 1190
+    },
+    {
+      "name": "Hundseid",
+      "otherNames": [
+        "Hundsa"
+      ],
+      "pageNumber": 1232
+    },
+    {
+      "name": "Litlaland",
+      "pageNumber": 1280
+    },
+    {
+      "name": "Roalkvam",
+      "pageNumber": 1303
+    },
+    {
+      "name": "Søre Bjørndalen",
+      "pageNumber": 1333
+    },
+    {
+      "name": "Stølen",
+      "otherNames": [
+        "Sjursstøl"
+      ],
+      "pageNumber": 1343
+    },
+    {
+      "name": "Stølsmark",
+      "pageNumber": 1347
+    },
+    {
+      "name": "Øvraland",
+      "pageNumber": 1371
+    },
+    {
+      "name": "Ulvavoll",
+      "pageNumber": 1411,
+      "parts": [
+        {
+          "label": "Koladalen",
+          "pageNumber": 1412
+        },
+        {
+          "label": "Juvet",
+          "pageNumber": 1412
+        }
+      ]
+    }
+  ]
 }
