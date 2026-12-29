@@ -4,45 +4,281 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2014051406043",
   "area": "Jelsa",
   "author": "Ernst Berge Drange",
-  "about": "Dekker gårdsnummer 37-47. Boken krever tilgang hos nb.no, så sidetallene mangler, og gårdene er hentet fra tittelen og Jelsa-boka fra 1967.",
+  "about": "Dekker gårdsnummer 37-47. Lenkene går til delen om folket på hver gård. Historien om selve gården står foran, og har egen lenke under gården. Historien om strandstaden begynner på s. 467. En liste over alle gårdene i de tre Jelsa-bøkene står på s. 647.",
   "yearReleased": 2010,
+  "coverageFrom": 1600,
+  "coverageTo": 2010,
+  "coverageNote": "omtrentlig",
   "restricted": true,
+  "indexPage": 5,
+  "pageOffset": 3,
   "farms": [
     {
-      "name": "Berakvam"
-    },
-    {
-      "name": "Jelsa"
-    },
-    {
-      "name": "Gjerde"
-    },
-    {
-      "name": "Prestegarden",
-      "otherNames": [
-        "Jelsa prestegård"
+      "name": "Landsnes",
+      "pageNumber": 40,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 18
+        },
+        {
+          "label": "Husmenn",
+          "pageNumber": 44
+        }
       ]
     },
     {
-      "name": "Barkeland"
+      "name": "Fuglastein",
+      "pageNumber": 98,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 52
+        },
+        {
+          "label": "Åsland",
+          "pageNumber": 102
+        },
+        {
+          "label": "Sørvikjå",
+          "pageNumber": 103
+        },
+        {
+          "label": "Hålå",
+          "pageNumber": 105
+        },
+        {
+          "label": "Eskjedalen",
+          "pageNumber": 107
+        },
+        {
+          "label": "Bergjå",
+          "pageNumber": 113
+        },
+        {
+          "label": "Kjellsvikjå",
+          "pageNumber": 116
+        },
+        {
+          "label": "Foreneset",
+          "pageNumber": 118
+        },
+        {
+          "label": "Kalvaskjeret",
+          "pageNumber": 123
+        },
+        {
+          "label": "Buflåtå",
+          "pageNumber": 124
+        },
+        {
+          "label": "Stuvikjå",
+          "pageNumber": 125
+        },
+        {
+          "label": "Hauane",
+          "pageNumber": 126
+        },
+        {
+          "label": "Sabergjet",
+          "pageNumber": 127
+        },
+        {
+          "label": "Saliå",
+          "pageNumber": 127
+        },
+        {
+          "label": "Kleivå",
+          "pageNumber": 128
+        },
+        {
+          "label": "Foreneset",
+          "pageNumber": 129
+        }
+      ]
     },
     {
-      "name": "Tveitarå"
+      "name": "Økstra",
+      "pageNumber": 200,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 154
+        },
+        {
+          "label": "Husmenn",
+          "pageNumber": 204
+        }
+      ]
     },
     {
-      "name": "Romsbotn"
+      "name": "Romsbotn",
+      "pageNumber": 212,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 154
+        },
+        {
+          "label": "Husmenn",
+          "pageNumber": 215
+        }
+      ]
     },
     {
-      "name": "Lovraslåtta"
+      "name": "Lovraslåttå",
+      "pageNumber": 224,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 222
+        }
+      ]
     },
     {
-      "name": "Økstra"
+      "name": "Barkeland",
+      "pageNumber": 281,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 227
+        },
+        {
+          "label": "Grønnevik (Grønnevikjå)",
+          "pageNumber": 227
+        },
+        {
+          "label": "Husmenn",
+          "pageNumber": 286
+        }
+      ]
     },
     {
-      "name": "Fuglestein"
+      "name": "Tveitarånå",
+      "pageNumber": 300,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 227
+        },
+        {
+          "label": "Husmenn",
+          "pageNumber": 303
+        }
+      ]
     },
     {
-      "name": "Landsnes"
+      "name": "Jelsa",
+      "pageNumber": 410,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 305
+        },
+        {
+          "label": "Husmenn",
+          "pageNumber": 426
+        }
+      ]
+    },
+    {
+      "name": "Gjerde",
+      "pageNumber": 431,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 305
+        }
+      ]
+    },
+    {
+      "name": "Jelsa prestegard",
+      "otherNames": [
+        "Prestagaren"
+      ],
+      "pageNumber": 433,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 305
+        },
+        {
+          "label": "Paktarar",
+          "pageNumber": 443
+        },
+        {
+          "label": "Nådland (Presta-Nådland)",
+          "pageNumber": 447
+        },
+        {
+          "label": "Husmenn",
+          "pageNumber": 454
+        }
+      ]
+    },
+    {
+      "name": "Jelsa strandstad",
+      "pageNumber": 527,
+      "parts": [
+        {
+          "label": "Noresjøen på 1600-talet",
+          "pageNumber": 527
+        },
+        {
+          "label": "Sandane (Søresjøen)",
+          "pageNumber": 530
+        },
+        {
+          "label": "Gjestgjevariet",
+          "pageNumber": 530
+        },
+        {
+          "label": "Klokkarplasset",
+          "pageNumber": 535
+        },
+        {
+          "label": "Sørnes",
+          "pageNumber": 554
+        },
+        {
+          "label": "Noresjøen frametter 1700-talet",
+          "pageNumber": 560
+        },
+        {
+          "label": "Nornes",
+          "pageNumber": 571
+        },
+        {
+          "label": "Jelsasjøen",
+          "pageNumber": 594
+        },
+        {
+          "label": "Skandsen",
+          "pageNumber": 598
+        },
+        {
+          "label": "Sandaneset",
+          "pageNumber": 600
+        },
+        {
+          "label": "Svehaugane",
+          "pageNumber": 606
+        }
+      ]
+    },
+    {
+      "name": "Berakvam",
+      "pageNumber": 635,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 613
+        },
+        {
+          "label": "Husmenn",
+          "pageNumber": 640
+        }
+      ]
     }
   ]
 }

@@ -117,7 +117,8 @@
       "Prestgaren",
       "Prestegarden",
       "Prestagarden",
-      "Prestgarden"
+      "Prestgarden",
+      "Prestagaren"
     ],
     [
       "Mjøvatne",
@@ -914,7 +915,8 @@
     [
       "Kleiva",
       "Kleive",
-      "Kleiven"
+      "Kleiven",
+      "Kleivå"
     ],
     [
       "Tveita",
@@ -1480,7 +1482,8 @@
     [
       "Sørvik",
       "Sørvika",
-      "Sørvikjo"
+      "Sørvikjo",
+      "Sørvikjå"
     ],
     [
       "Nordvik",
@@ -2324,7 +2327,8 @@
     ],
     [
       "Kallvik",
-      "Kalvik"
+      "Kalvik",
+      "Kallvikjå"
     ],
     [
       "Flesje",
@@ -3242,7 +3246,8 @@
     ],
     [
       "Foldøy",
-      "Folløynå"
+      "Folløynå",
+      "Folløy"
     ],
     [
       "Åserød",
@@ -3631,6 +3636,71 @@
     [
       "Vestrheim",
       "Vestreim"
+    ],
+    [
+      "Fuglestein",
+      "Fuglastein"
+    ],
+    [
+      "Lovraslåtta",
+      "Lovraslåttå"
+    ],
+    [
+      "Tveitarå",
+      "Tveitarånå"
+    ],
+    [
+      "Håla",
+      "Hålå"
+    ],
+    [
+      "Eskedalen",
+      "Eskjedalen"
+    ],
+    [
+      "Kjelsvik",
+      "Kjellsvik",
+      "Kjellsvikjå"
+    ],
+    [
+      "Kalveskjær",
+      "Kalvaskjeret"
+    ],
+    [
+      "Buflåta",
+      "Buflåtå"
+    ],
+    [
+      "Stuvik",
+      "Stuvikjå"
+    ],
+    [
+      "Haugane",
+      "Hauane"
+    ],
+    [
+      "Sagberget",
+      "Sabergjet"
+    ],
+    [
+      "Saglia",
+      "Saliå"
+    ],
+    [
+      "Skimling",
+      "Skimleim"
+    ],
+    [
+      "Soland",
+      "Solland"
+    ],
+    [
+      "Hellevik",
+      "Hedlevikjå"
+    ],
+    [
+      "Ottøy",
+      "Ottøynå"
     ]
   ]
 }
