@@ -2,7 +2,7 @@ import { Link } from 'react-router';
 import { ExternalLink } from '../components/ExternalLink.tsx';
 import { useIndex } from '../store.ts';
 import {
-  ACCESS_URL, BOOK_SUBJECT, countBooks, countFarms, ERROR_SUBJECT, ISSUES_URL, mailLink,
+  ACCESS_URL, BOOK_SUBJECT, countBooks, ERROR_SUBJECT, ISSUES_URL, mailLink,
 } from '../text.ts';
 import { useHeadingInAddress } from '../useHeadingInAddress.ts';
 import { usePageMeta } from '../usePageMeta.ts';
@@ -14,6 +14,7 @@ function MailLink({ email, subject }: { email: string; subject: string }) {
 
 export function AboutPage() {
   const { site, books, farms } = useIndex();
+  const nameCount = farms.reduce((sum, { places }) => sum + 1 + (places?.length ?? 0), 0);
   usePageMeta('Om', 'Om registeret over gårder i bygdebøker fra Vestlandet: feil og forslag til bøker, tilgang hos Nasjonalbiblioteket og hvem som står bak.');
   useHeadingInAddress();
   return (
@@ -31,7 +32,7 @@ export function AboutPage() {
         <h2 id="arbeid">Under arbeid</h2>
         <p>
           Dette er et hobbyprosjekt under arbeid, og nye bygdebøker legges til etter hvert. Så langt
-          er {countFarms(farms.length)} fra {countBooks(books.length)} lagt inn.
+          er {nameCount.toLocaleString('nb')} gårds- og stedsnavn fra {countBooks(books.length)} lagt inn.
         </p>
         <p>
           Det kan være feil i navn og sidetall. Finner du noe, send meg gjerne en e-post
