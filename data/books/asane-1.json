@@ -1,0 +1,273 @@
+{
+  "id": "asane-1",
+  "title": "Åsane - i fortid og nåtid 1",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2012071238018",
+  "area": "Åsane",
+  "author": "Frode Fyllingsnes",
+  "about": "Gårdshistorien, med ett kapittel om hver gård. Slektshistorien for de samme gårdene står i bind 2-5. Register står på s. 392.",
+  "yearReleased": 2007,
+  "coverageTo": 2007,
+  "coverageNote": "fra forhistorisk tid",
+  "restricted": true,
+  "indexPage": 7,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Eidsvåg",
+      "pageNumber": 22
+    },
+    {
+      "name": "Øvre-Eide",
+      "pageNumber": 48
+    },
+    {
+      "name": "Jordal",
+      "pageNumber": 57,
+      "parts": [
+        {
+          "label": "Vinddalen",
+          "pageNumber": 61
+        }
+      ]
+    },
+    {
+      "name": "Øvre Selvik",
+      "pageNumber": 63,
+      "parts": [
+        {
+          "label": "Høyen",
+          "pageNumber": 67
+        }
+      ]
+    },
+    {
+      "name": "Nedre Selvik",
+      "pageNumber": 69
+    },
+    {
+      "name": "Ervik",
+      "pageNumber": 74
+    },
+    {
+      "name": "Åstveit",
+      "pageNumber": 84,
+      "parts": [
+        {
+          "label": "Husmannsplasser",
+          "pageNumber": 91
+        },
+        {
+          "label": "Vikedalen",
+          "pageNumber": 96
+        },
+        {
+          "label": "Bjørnsløypet",
+          "pageNumber": 96
+        },
+        {
+          "label": "Blådalen",
+          "pageNumber": 98
+        }
+      ]
+    },
+    {
+      "name": "Storøen",
+      "otherNames": [
+        "Storøya"
+      ],
+      "pageNumber": 99
+    },
+    {
+      "name": "Rolland",
+      "pageNumber": 103
+    },
+    {
+      "name": "Tertnes",
+      "pageNumber": 110
+    },
+    {
+      "name": "Haukedal",
+      "pageNumber": 117,
+      "parts": [
+        {
+          "label": "Kvernevika",
+          "pageNumber": 121
+        }
+      ]
+    },
+    {
+      "name": "Morvik",
+      "pageNumber": 124
+    },
+    {
+      "name": "Hitland",
+      "pageNumber": 131
+    },
+    {
+      "name": "Baugtveit",
+      "otherNames": [
+        "Bogetveit"
+      ],
+      "pageNumber": 139
+    },
+    {
+      "name": "Søre Toppe",
+      "pageNumber": 145
+    },
+    {
+      "name": "Nordre Toppe",
+      "pageNumber": 150
+    },
+    {
+      "name": "Mjølkeråen",
+      "pageNumber": 156
+    },
+    {
+      "name": "Salhus",
+      "pageNumber": 168
+    },
+    {
+      "name": "Ulset",
+      "pageNumber": 188
+    },
+    {
+      "name": "Myrdal",
+      "pageNumber": 196
+    },
+    {
+      "name": "Saurås",
+      "pageNumber": 201,
+      "parts": [
+        {
+          "label": "Nyborg",
+          "pageNumber": 208
+        }
+      ]
+    },
+    {
+      "name": "Angeltveit",
+      "pageNumber": 210
+    },
+    {
+      "name": "Li",
+      "pageNumber": 216,
+      "parts": [
+        {
+          "label": "Åsamyrane",
+          "pageNumber": 220
+        }
+      ]
+    },
+    {
+      "name": "Flaktveit",
+      "pageNumber": 223
+    },
+    {
+      "name": "Hjortland",
+      "pageNumber": 230
+    },
+    {
+      "name": "Blindheim",
+      "otherNames": [
+        "Blinde"
+      ],
+      "pageNumber": 236
+    },
+    {
+      "name": "Hetlebakka",
+      "pageNumber": 243
+    },
+    {
+      "name": "Birkeland",
+      "pageNumber": 247
+    },
+    {
+      "name": "Eikås",
+      "pageNumber": 255
+    },
+    {
+      "name": "Sæterstøl",
+      "pageNumber": 260
+    },
+    {
+      "name": "Teigland",
+      "pageNumber": 266
+    },
+    {
+      "name": "Espelid",
+      "otherNames": [
+        "Espelen"
+      ],
+      "pageNumber": 271
+    },
+    {
+      "name": "Mellingen",
+      "otherNames": [
+        "Melingen"
+      ],
+      "pageNumber": 278
+    },
+    {
+      "name": "Vesterlid",
+      "pageNumber": 284
+    },
+    {
+      "name": "Brurås",
+      "pageNumber": 288
+    },
+    {
+      "name": "Breistein",
+      "pageNumber": 294
+    },
+    {
+      "name": "Haukås",
+      "pageNumber": 304
+    },
+    {
+      "name": "Almås",
+      "pageNumber": 313
+    },
+    {
+      "name": "Hylkje",
+      "pageNumber": 319
+    },
+    {
+      "name": "Tuft",
+      "pageNumber": 326
+    },
+    {
+      "name": "Steinestø",
+      "pageNumber": 332
+    },
+    {
+      "name": "Falkanger",
+      "pageNumber": 339
+    },
+    {
+      "name": "Sætre",
+      "pageNumber": 345
+    },
+    {
+      "name": "Indre Hordvik",
+      "pageNumber": 349
+    },
+    {
+      "name": "Midtre Hordvik",
+      "pageNumber": 355
+    },
+    {
+      "name": "Ytre Hordvik",
+      "pageNumber": 361,
+      "parts": [
+        {
+          "label": "Futegarden",
+          "pageNumber": 364
+        }
+      ]
+    },
+    {
+      "name": "Tellevik",
+      "pageNumber": 372
+    }
+  ]
+}
