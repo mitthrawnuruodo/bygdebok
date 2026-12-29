@@ -4,36 +4,113 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2020030507030",
   "area": "Åsane",
   "author": "Kenneth Bratland",
-  "about": "Gårdene er hentet fra tittelen, og sidetallene mangler, fordi boken krever tilgang hos nb.no.",
+  "about": "Dekker gårdsnummer 209-216. Husmannsplassene lenker til kartene over Åstveit og Eidsvåg omkring 1930, der de er tegnet inn. Rettelser til bind 4 og nye opplysninger til bind 1-4 står på s. 645, og register på s. 646.",
   "yearReleased": 2012,
+  "coverageFrom": 1518,
+  "coverageTo": 1960,
+  "coverageNote": "omtrentlig",
   "restricted": true,
+  "indexPage": 5,
+  "pageOffset": 3,
   "farms": [
     {
-      "name": "Åstveit"
+      "name": "Åstveit",
+      "pageNumber": 9,
+      "parts": [
+        {
+          "label": "Kudalen",
+          "pageNumber": 9
+        },
+        {
+          "label": "Sletten",
+          "pageNumber": 9
+        },
+        {
+          "label": "Toreplassen, Torehuset, Sjuraplassen",
+          "pageNumber": 9
+        }
+      ]
     },
     {
       "name": "Storøy",
       "otherNames": [
         "Storøen"
+      ],
+      "pageNumber": 133
+    },
+    {
+      "name": "Ervik",
+      "pageNumber": 140
+    },
+    {
+      "name": "Nedre Selvik",
+      "pageNumber": 187
+    },
+    {
+      "name": "Øvre Selvik",
+      "pageNumber": 213
+    },
+    {
+      "name": "Jordal",
+      "pageNumber": 245
+    },
+    {
+      "name": "Øvre Eide",
+      "pageNumber": 306
+    },
+    {
+      "name": "Eidsvåg",
+      "pageNumber": 338,
+      "parts": [
+        {
+          "label": "Fjærteigen",
+          "pageNumber": 338
+        },
+        {
+          "label": "Haugane",
+          "pageNumber": 338
+        },
+        {
+          "label": "Haugekleiven",
+          "pageNumber": 338
+        },
+        {
+          "label": "Indre Træet",
+          "pageNumber": 338
+        },
+        {
+          "label": "Jekteviken",
+          "pageNumber": 338
+        },
+        {
+          "label": "Koppervik",
+          "pageNumber": 338
+        },
+        {
+          "label": "Lillevågen",
+          "pageNumber": 338
+        },
+        {
+          "label": "Myrane",
+          "pageNumber": 338
+        },
+        {
+          "label": "Nedre Fagerdal",
+          "pageNumber": 338
+        },
+        {
+          "label": "Tømmervågen",
+          "pageNumber": 338
+        },
+        {
+          "label": "Ytre Træet",
+          "pageNumber": 338
+        },
+        {
+          "label": "Øvre Fagerdal",
+          "pageNumber": 338
+        }
       ]
-    },
-    {
-      "name": "Ervik"
-    },
-    {
-      "name": "Nedre Selvik"
-    },
-    {
-      "name": "Øvre Selvik"
-    },
-    {
-      "name": "Jordal"
-    },
-    {
-      "name": "Øvre Eide"
-    },
-    {
-      "name": "Eidsvåg"
     }
   ]
 }

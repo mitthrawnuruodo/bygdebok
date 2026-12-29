@@ -4,69 +4,94 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2013061808115",
   "area": "Åsane",
   "author": "Kenneth Bratland",
-  "about": "Gårdene er hentet fra tittelen, og sidetallene mangler, fordi boken krever tilgang hos nb.no.",
+  "about": "Dekker gårdsnummer 180-181, 183-184, 188-195 og 201-208. Nye opplysninger til bind 1 og 2 står på s. 608, og register på s. 611.",
   "yearReleased": 2009,
+  "coverageFrom": 1519,
+  "coverageTo": 1960,
+  "coverageNote": "omtrentlig",
   "restricted": true,
+  "indexPage": 7,
+  "pageOffset": 3,
   "farms": [
     {
-      "name": "Teigland"
+      "name": "Teigland",
+      "pageNumber": 9
     },
     {
-      "name": "Eikås"
+      "name": "Eikås",
+      "pageNumber": 33
     },
     {
-      "name": "Birkeland"
+      "name": "Birkeland",
+      "pageNumber": 73
     },
     {
-      "name": "Hetlebakke"
+      "name": "Hetlebakke",
+      "pageNumber": 115
     },
     {
-      "name": "Blindheim"
+      "name": "Blindheim",
+      "pageNumber": 140
     },
     {
-      "name": "Hjortland"
+      "name": "Hjortland",
+      "pageNumber": 192
     },
     {
-      "name": "Flaktveit"
+      "name": "Flaktveit",
+      "pageNumber": 217
     },
     {
-      "name": "Li"
+      "name": "Li",
+      "pageNumber": 256
     },
     {
-      "name": "Rolland"
+      "name": "Rolland",
+      "pageNumber": 278
     },
     {
-      "name": "Myrdal"
+      "name": "Myrdal",
+      "pageNumber": 340
     },
     {
-      "name": "Ulset"
+      "name": "Ulset",
+      "pageNumber": 360
     },
     {
-      "name": "Saurås"
+      "name": "Saurås",
+      "pageNumber": 391
     },
     {
-      "name": "Angeltveit"
+      "name": "Angeltveit",
+      "pageNumber": 424
     },
     {
-      "name": "Vesterlid"
+      "name": "Vesterlid",
+      "pageNumber": 460
     },
     {
-      "name": "Mellingen"
+      "name": "Mellingen",
+      "pageNumber": 467
     },
     {
-      "name": "Espelid"
+      "name": "Espelid",
+      "pageNumber": 484
     },
     {
-      "name": "Baugtveit"
+      "name": "Baugtveit",
+      "pageNumber": 510
     },
     {
-      "name": "Hitland"
+      "name": "Hitland",
+      "pageNumber": 528
     },
     {
-      "name": "Søre Toppe"
+      "name": "Søre Toppe",
+      "pageNumber": 557
     },
     {
-      "name": "Nordre Toppe"
+      "name": "Nordre Toppe",
+      "pageNumber": 578
     }
   ]
 }

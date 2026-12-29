@@ -4,24 +4,34 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2014071708118",
   "area": "Åsane",
   "author": "Kenneth Bratland",
-  "about": "Gårdene er hentet fra tittelen, og sidetallene mangler, fordi boken krever tilgang hos nb.no.",
+  "about": "Dekker gårdsnummer 177, 182 og 185-187. Kart over sentrale hus i Salhus omkring 1930 står på s. 8. Rettelser til bind 3 og nye opplysninger til bind 1-3 står på s. 567, og register på s. 570.",
   "yearReleased": 2010,
+  "coverageFrom": 1516,
+  "coverageTo": 1960,
+  "coverageNote": "omtrentlig",
   "restricted": true,
+  "indexPage": 7,
+  "pageOffset": 3,
   "farms": [
     {
-      "name": "Salhus"
+      "name": "Salhus",
+      "pageNumber": 8
     },
     {
-      "name": "Mjølkeråen"
+      "name": "Mjølkeråen",
+      "pageNumber": 218
     },
     {
-      "name": "Morvik"
+      "name": "Morvik",
+      "pageNumber": 318
     },
     {
-      "name": "Haukedal"
+      "name": "Haukedal",
+      "pageNumber": 384
     },
     {
-      "name": "Tertnes"
+      "name": "Tertnes",
+      "pageNumber": 419
     }
   ]
 }

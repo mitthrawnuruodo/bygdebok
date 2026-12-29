@@ -4,51 +4,70 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018041948061",
   "area": "Åsane",
   "author": "Kenneth Bratland",
-  "about": "Gårdene er hentet fra tittelen, og sidetallene mangler, fordi boken krever tilgang hos nb.no.",
+  "about": "Dekker gårdsnummer 170-176, 178-179 og 196-200. Nye opplysninger til bind 1 står på s. 506, og register på s. 507.",
   "yearReleased": 2008,
+  "coverageFrom": 1519,
+  "coverageTo": 1960,
+  "coverageNote": "omtrentlig",
   "restricted": true,
+  "indexPage": 9,
+  "pageOffset": 3,
   "farms": [
     {
-      "name": "Tellevik"
+      "name": "Tellevik",
+      "pageNumber": 11
     },
     {
-      "name": "Falkanger"
+      "name": "Falkanger",
+      "pageNumber": 60
     },
     {
-      "name": "Sætre"
+      "name": "Sætre",
+      "pageNumber": 78
     },
     {
-      "name": "Ytre Hordvik"
+      "name": "Ytre Hordvik",
+      "pageNumber": 97
     },
     {
-      "name": "Midtre Hordvik"
+      "name": "Midtre Hordvik",
+      "pageNumber": 155
     },
     {
-      "name": "Indre Hordvik"
+      "name": "Indre Hordvik",
+      "pageNumber": 175
     },
     {
-      "name": "Steinestø"
+      "name": "Steinestø",
+      "pageNumber": 209
     },
     {
-      "name": "Tuft"
+      "name": "Tuft",
+      "pageNumber": 231
     },
     {
-      "name": "Hylkje"
+      "name": "Hylkje",
+      "pageNumber": 287
     },
     {
-      "name": "Almås"
+      "name": "Almås",
+      "pageNumber": 307
     },
     {
-      "name": "Haukås"
+      "name": "Haukås",
+      "pageNumber": 344
     },
     {
-      "name": "Breistein"
+      "name": "Breistein",
+      "pageNumber": 396
     },
     {
-      "name": "Brurås"
+      "name": "Brurås",
+      "pageNumber": 465
     },
     {
-      "name": "Sæterstøl"
+      "name": "Sæterstøl",
+      "pageNumber": 481
     }
   ]
 }
