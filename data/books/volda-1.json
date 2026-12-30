@@ -1,0 +1,125 @@
+{
+  "id": "volda-1",
+  "title": "Volda-soga 1: Gardar og slekter",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2013091738017",
+  "area": "Volda",
+  "author": "Per Årviknes",
+  "yearReleased": 1970,
+  "coverageFrom": 1600,
+  "coverageTo": 1970,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Yksnøy",
+      "pageNumber": 11
+    },
+    {
+      "name": "Berkneset",
+      "pageNumber": 24
+    },
+    {
+      "name": "Lid ytre",
+      "pageNumber": 40
+    },
+    {
+      "name": "Lid indre",
+      "otherNames": [
+        "Midtlid"
+      ],
+      "pageNumber": 55
+    },
+    {
+      "name": "Eidheim",
+      "pageNumber": 65
+    },
+    {
+      "name": "Berkvika",
+      "otherNames": [
+        "Berkvik"
+      ],
+      "pageNumber": 77
+    },
+    {
+      "name": "Eikrem",
+      "pageNumber": 92
+    },
+    {
+      "name": "Håskoll nedre",
+      "otherNames": [
+        "Håskollane",
+        "Nedre Håskjold"
+      ],
+      "pageNumber": 111
+    },
+    {
+      "name": "Håskoll midtre",
+      "pageNumber": 118
+    },
+    {
+      "name": "Kleiva",
+      "otherNames": [
+        "Håskoll fremre",
+        "Øvre Håskoll"
+      ],
+      "pageNumber": 124
+    },
+    {
+      "name": "Ytrestøylen",
+      "otherNames": [
+        "Ytrestøyl",
+        "Jøsstøylen"
+      ],
+      "pageNumber": 130
+    },
+    {
+      "name": "Mork store",
+      "otherNames": [
+        "Storemork"
+      ],
+      "pageNumber": 139
+    },
+    {
+      "name": "Mork litle",
+      "otherNames": [
+        "Litlemork",
+        "Lillemork"
+      ],
+      "pageNumber": 151
+    },
+    {
+      "name": "Ekset",
+      "otherNames": [
+        "Egset"
+      ],
+      "pageNumber": 160
+    },
+    {
+      "name": "Liaskaret",
+      "pageNumber": 190
+    },
+    {
+      "name": "Strand",
+      "otherNames": [
+        "Øggaren"
+      ],
+      "pageNumber": 200
+    },
+    {
+      "name": "Nordalen",
+      "pageNumber": 210
+    },
+    {
+      "name": "Klepp",
+      "pageNumber": 214
+    },
+    {
+      "name": "Engeset",
+      "pageNumber": 245
+    },
+    {
+      "name": "Halkjelsvik",
+      "pageNumber": 293
+    }
+  ]
+}
