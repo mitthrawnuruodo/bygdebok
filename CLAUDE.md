@@ -179,6 +179,14 @@ The maintainer sends an nb.no link or a citation, and usually screenshots of the
    pages 32 and 48, 96 and 112, and so on. One known break then gives the next.
 6. Run the tests and the build, and give the links to try. Commit and push only when told to.
 
+Small print in a screenshot: enlarge it before entering names, one column or half a page at a time, about
+3 times. Pillow and ImageMagick are not installed, and `sips` cannot write its files in the sandbox. Write a
+short Swift script in the scratchpad instead, with ImageIO and CoreGraphics: `CGImageSourceCreateWithURL`
+(reads webp), `cropping(to:)`, draw in a larger `CGContext`, and save as PNG with `CGImageDestination`.
+Compile it once with `swiftc -module-cache-path <scratchpad>/mc`, which takes about half a minute, and use it
+for all the crops. The `xcrun_db` error from `swiftc` is harmless. Let the crops overlap a little, so that no
+line is lost.
+
 ## Norwegian text
 
 - Sort with `new Intl.Collator('nb')`, never plain `.sort()`. This gives Z, Æ, Ø, Å and also
