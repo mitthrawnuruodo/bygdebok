@@ -479,7 +479,8 @@
     ],
     [
       "Kråkenes",
-      "Kråkeneset"
+      "Kråkeneset",
+      "Krokenes"
     ],
     [
       "Kvåle",
@@ -3918,6 +3919,61 @@
     [
       "Hellebust",
       "Hellebost"
+    ],
+    [
+      "Rysten",
+      "Rusten"
+    ],
+    [
+      "Flugevågen",
+      "Flugevåg",
+      "Fluevåg",
+      "Fluevågen"
+    ],
+    [
+      "Kviebakken",
+      "Kviebakke"
+    ],
+    [
+      "Tue",
+      "Thue"
+    ],
+    [
+      "Ekrheim",
+      "Ekreim",
+      "Eikrem"
+    ],
+    [
+      "Ekrheimssæter",
+      "Ekremsæter"
+    ],
+    [
+      "Grofse",
+      "Grubse"
+    ],
+    [
+      "Gussdal",
+      "Gusdal"
+    ],
+    [
+      "Duestøylen",
+      "Duestøl"
+    ],
+    [
+      "Årstøylen",
+      "Årstøyl"
+    ],
+    [
+      "Åhaugen",
+      "Åhaug"
+    ],
+    [
+      "Lundehaugen",
+      "Lundehaug"
+    ],
+    [
+      "Vikebakken",
+      "Vikebakke"
     ]
   ]
 }

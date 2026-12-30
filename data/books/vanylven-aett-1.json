@@ -1,0 +1,116 @@
+{
+  "id": "vanylven-aett-1",
+  "title": "Ættesoge for Vanylven 1",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018030648512",
+  "area": "Vanylven",
+  "author": "R. Emil Sæter",
+  "about": "Gnr. 1-23, ordnet etter gård. Boka begynner med stoff om hele bygda (fra s. 14) og notlag i Vanylven (fra s. 87). En innledning om Nordstranda står på s. 128.",
+  "yearReleased": 1980,
+  "coverageFrom": 1600,
+  "coverageTo": 1980,
+  "coverageNote": "omtrentlig",
+  "indexPage": 436,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Krokedal",
+      "pageNumber": 133
+    },
+    {
+      "name": "Krokevik",
+      "pageNumber": 135
+    },
+    {
+      "name": "Flugevåg",
+      "otherNames": [
+        "Flugevågen",
+        "Fluevåg",
+        "Fluevågen"
+      ],
+      "pageNumber": 139
+    },
+    {
+      "name": "Brudevik",
+      "pageNumber": 149
+    },
+    {
+      "name": "Sighaug",
+      "pageNumber": 154
+    },
+    {
+      "name": "Hundsnes",
+      "pageNumber": 164
+    },
+    {
+      "name": "Ytre Myklebust",
+      "pageNumber": 178
+    },
+    {
+      "name": "Ytre Strand",
+      "pageNumber": 187
+    },
+    {
+      "name": "Indre Strand",
+      "pageNumber": 205
+    },
+    {
+      "name": "Tørlen",
+      "pageNumber": 223
+    },
+    {
+      "name": "Fiskå",
+      "pageNumber": 233
+    },
+    {
+      "name": "Nordre Årøy",
+      "pageNumber": 291
+    },
+    {
+      "name": "Nordre Rusten",
+      "pageNumber": 305
+    },
+    {
+      "name": "Storeide",
+      "pageNumber": 314
+    },
+    {
+      "name": "Lilleeide",
+      "pageNumber": 339
+    },
+    {
+      "name": "Ytre Tunheim",
+      "pageNumber": 348
+    },
+    {
+      "name": "Midt Tunheim",
+      "pageNumber": 374
+    },
+    {
+      "name": "Indre Tunheim",
+      "pageNumber": 388
+    },
+    {
+      "name": "Stranda",
+      "pageNumber": 399
+    },
+    {
+      "name": "Bakken",
+      "pageNumber": 409
+    },
+    {
+      "name": "Ytre Skjervheim",
+      "pageNumber": 415
+    },
+    {
+      "name": "Kviebakke",
+      "otherNames": [
+        "Kviebakken"
+      ],
+      "pageNumber": 422
+    },
+    {
+      "name": "Indre Skjervheim",
+      "pageNumber": 427
+    }
+  ]
+}

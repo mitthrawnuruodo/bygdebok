@@ -1,0 +1,225 @@
+{
+  "id": "vanylven-aett-2",
+  "title": "Ættesoge for Vanylven 2",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018050448111",
+  "area": "Vanylven",
+  "author": "R. Emil Sæter",
+  "about": "Gnr. 24-72, ordnet etter gård. Personregister til bind 1 står på s. 438, og til bind 2 på s. 457.",
+  "yearReleased": 1981,
+  "coverageFrom": 1600,
+  "coverageTo": 1981,
+  "coverageNote": "omtrentlig",
+  "indexPage": 494,
+  "pageOffset": 3,
+  "offsetChanges": [
+    {
+      "fromPage": 17,
+      "offset": 5
+    },
+    {
+      "fromPage": 33,
+      "offset": 7
+    }
+  ],
+  "farms": [
+    {
+      "name": "Vidnes",
+      "pageNumber": 10
+    },
+    {
+      "name": "Sylte",
+      "pageNumber": 25
+    },
+    {
+      "name": "Lundehaug",
+      "pageNumber": 43
+    },
+    {
+      "name": "Slåttelid",
+      "pageNumber": 50
+    },
+    {
+      "name": "Indre Myklebust",
+      "pageNumber": 55
+    },
+    {
+      "name": "Årstøyl",
+      "pageNumber": 61
+    },
+    {
+      "name": "Øvrebrekke",
+      "pageNumber": 66
+    },
+    {
+      "name": "Nedrebrekke",
+      "pageNumber": 67
+    },
+    {
+      "name": "Hatlebrekke",
+      "pageNumber": 73
+    },
+    {
+      "name": "Skalle",
+      "pageNumber": 81
+    },
+    {
+      "name": "Eikrem",
+      "pageNumber": 90
+    },
+    {
+      "name": "Haugen",
+      "pageNumber": 104
+    },
+    {
+      "name": "Morset",
+      "pageNumber": 111
+    },
+    {
+      "name": "Hatlenes",
+      "pageNumber": 116
+    },
+    {
+      "name": "Krokenes",
+      "pageNumber": 122
+    },
+    {
+      "name": "Indre Vik",
+      "pageNumber": 133
+    },
+    {
+      "name": "Rot",
+      "pageNumber": 137
+    },
+    {
+      "name": "Vikebakke",
+      "otherNames": [
+        "Vikebakk"
+      ],
+      "pageNumber": 140
+    },
+    {
+      "name": "Ytre Vik",
+      "pageNumber": 144
+    },
+    {
+      "name": "Slagnes",
+      "pageNumber": 152
+    },
+    {
+      "name": "Lille-Torvik",
+      "pageNumber": 177
+    },
+    {
+      "name": "Store-Torvik",
+      "pageNumber": 182
+    },
+    {
+      "name": "Åheim",
+      "pageNumber": 195
+    },
+    {
+      "name": "Årøy",
+      "pageNumber": 237
+    },
+    {
+      "name": "Løvoll",
+      "pageNumber": 245
+    },
+    {
+      "name": "Kriken",
+      "pageNumber": 260
+    },
+    {
+      "name": "Thue",
+      "pageNumber": 271
+    },
+    {
+      "name": "Skorge",
+      "pageNumber": 304
+    },
+    {
+      "name": "Berge",
+      "pageNumber": 319
+    },
+    {
+      "name": "Ekremsæter",
+      "pageNumber": 324
+    },
+    {
+      "name": "Søre Rusten",
+      "pageNumber": 331
+    },
+    {
+      "name": "Nordre Hellebust",
+      "pageNumber": 336
+    },
+    {
+      "name": "Nordre Kroken",
+      "pageNumber": 343
+    },
+    {
+      "name": "Store Almklov",
+      "pageNumber": 347
+    },
+    {
+      "name": "Lille-Almklov",
+      "pageNumber": 354
+    },
+    {
+      "name": "Åsen",
+      "pageNumber": 358
+    },
+    {
+      "name": "Duestøl",
+      "pageNumber": 365
+    },
+    {
+      "name": "Kassen",
+      "pageNumber": 367
+    },
+    {
+      "name": "Lien",
+      "pageNumber": 370
+    },
+    {
+      "name": "Søre Hellebust",
+      "pageNumber": 375
+    },
+    {
+      "name": "Gusdal",
+      "pageNumber": 384
+    },
+    {
+      "name": "Åhaug",
+      "pageNumber": 392
+    },
+    {
+      "name": "Sætrenes",
+      "pageNumber": 398
+    },
+    {
+      "name": "Grubse",
+      "pageNumber": 402
+    },
+    {
+      "name": "Sundal",
+      "pageNumber": 406
+    },
+    {
+      "name": "Gamlesæter",
+      "pageNumber": 418
+    },
+    {
+      "name": "Søre Kroken",
+      "pageNumber": 422
+    },
+    {
+      "name": "Skaret",
+      "pageNumber": 429
+    },
+    {
+      "name": "Halse",
+      "pageNumber": 432
+    }
+  ]
+}
