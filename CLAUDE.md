@@ -170,7 +170,9 @@ The maintainer sends an nb.no link or a citation, and usually screenshots of the
    Tell farms with the same name in one book apart by place in `about`, written "på Varaldsøy" or
    "i Mauranger": small first letter and no full stop, since it follows the name on the same line.
 5. Find `pageOffset` (Norwegian: "forskyvning"), and have the maintainer confirm it at the first and
-   the last farm. If the last one is off, test in between to find where it shifts, often at
+   the last farm. nb.no's page counter ("36-37/473") is one higher than `?page=`, so from a screenshot
+   the offset is the counter number of the page, minus the printed number, minus 1. In Vanylven 1,
+   printed page 1 is at counter 37, so the offset is 35. If the last farm is off, test in between to find where it shifts, often at
    unnumbered picture pages, and add it to `offsetChanges`. `pageOffsetOverride` is for single exceptions
    (Hjelmeland 1-3 and Askvoll 3 are older, and use it throughout). Colour
    sheets often shift it in pairs, 16 pages apart: in Hjelmeland 1 it grows by 2 after printed
