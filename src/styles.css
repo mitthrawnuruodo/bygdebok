@@ -157,6 +157,11 @@ main.column {
   color: var(--muted);
 }
 
+.version {
+  margin-top: 3rem;
+  color: var(--link);
+}
+
 .external,
 .action-link {
   display: inline-flex;

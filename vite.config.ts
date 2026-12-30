@@ -2,6 +2,7 @@ import { readFileSync } from 'node:fs';
 import react from '@vitejs/plugin-react';
 import { defineConfig, type Plugin } from 'vite';
 import site from './data/site.json' with { type: 'json' };
+import packageJson from './package.json' with { type: 'json' };
 import { robotsTxt, sitemapXml } from './shared/sitemap.ts';
 import type { SiteIndex } from './shared/types.ts';
 import { DESCRIPTION } from './src/text.ts';
@@ -26,4 +27,10 @@ const searchEngineFiles: Plugin = {
   },
 };
 
-export default defineConfig({ plugins: [react(), pageHead, searchEngineFiles] });
+/** Every push builds the site, so this is also the day the data was last changed. */
+const updated = new Date().toLocaleDateString('nb', { dateStyle: 'long', timeZone: 'Europe/Oslo' });
+
+export default defineConfig({
+  plugins: [react(), pageHead, searchEngineFiles],
+  define: { __VERSION__: JSON.stringify(packageJson.version), __UPDATED__: JSON.stringify(updated) },
+});
