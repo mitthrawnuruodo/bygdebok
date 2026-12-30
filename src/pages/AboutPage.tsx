@@ -2,7 +2,7 @@ import { Link } from 'react-router';
 import { ExternalLink } from '../components/ExternalLink.tsx';
 import { useIndex } from '../store.ts';
 import {
-  ACCESS_URL, BOOK_SUBJECT, countBooks, ERROR_SUBJECT, ISSUES_URL, mailLink,
+  ACCESS_URL, BOOK_SUBJECT, countBooks, ERROR_SUBJECT, ISSUES_URL, REPO_URL, mailLink,
 } from '../text.ts';
 import { useHeadingInAddress } from '../useHeadingInAddress.ts';
 import { usePageMeta } from '../usePageMeta.ts';
@@ -81,7 +81,10 @@ export function AboutPage() {
           Jeg har ingen tilknytning til Nasjonalbiblioteket eller til dem som har gitt ut bøkene.
         </p>
       </section>
-      <p className="meta version">Versjon {__VERSION__} - sist oppdatert {__UPDATED__}</p>
+      <p className="meta version">
+        Versjon {__VERSION__} - sist oppdatert {__UPDATED__} -{' '}
+        <ExternalLink href={REPO_URL} inText>kildekode på GitHub</ExternalLink>
+      </p>
     </>
   );
 }

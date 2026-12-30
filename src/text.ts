@@ -5,7 +5,8 @@ import type { IndexBook } from '../shared/types.ts';
 export const DESCRIPTION =
   'Søk etter gårdsnavn i bygdebøker fra Vestlandet, og gå rett til siden i den skannede boka hos Nasjonalbiblioteket.';
 
-export const ISSUES_URL = 'https://github.com/mitthrawnuruodo/bygdebok/issues/new';
+export const REPO_URL = 'https://github.com/mitthrawnuruodo/bygdebok';
+export const ISSUES_URL = `${REPO_URL}/issues/new`;
 export const ACCESS_URL = 'https://www.nb.no/tilgang/forskning-og-dokumentasjon/';
 
 export const ERROR_SUBJECT = 'Feil i registeret';
