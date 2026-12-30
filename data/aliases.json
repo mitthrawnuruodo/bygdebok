@@ -670,7 +670,9 @@
     [
       "Hammar",
       "Hamar",
-      "Hammer"
+      "Hammer",
+      "Hamaren",
+      "Hammaren"
     ],
     [
       "Kjelsnes",
@@ -3363,7 +3365,8 @@
     ],
     [
       "Opsal",
-      "Oppsal"
+      "Oppsal",
+      "Oppsalane"
     ],
     [
       "Kaldheim",
@@ -4257,6 +4260,78 @@
     [
       "Litlemork",
       "Lisjemork"
+    ],
+    [
+      "Rjånes",
+      "Rjåneset"
+    ],
+    [
+      "Grøvik",
+      "Grøvika"
+    ],
+    [
+      "Halse",
+      "Halsane"
+    ],
+    [
+      "Lianes",
+      "Lianeset"
+    ],
+    [
+      "Brungot",
+      "Brungota"
+    ],
+    [
+      "Brudevoll",
+      "Brudavollen"
+    ],
+    [
+      "Fyldal",
+      "Fyldalen"
+    ],
+    [
+      "Langstøyl",
+      "Langstøylen"
+    ],
+    [
+      "Årsæter",
+      "Årsætra"
+    ],
+    [
+      "Åmbø",
+      "Åmbøen"
+    ],
+    [
+      "Hovdenakk",
+      "Hovdenakken"
+    ],
+    [
+      "Bjørdalsbakke",
+      "Bjørdalsbakken"
+    ],
+    [
+      "Bjørdal",
+      "Bjørdalen"
+    ],
+    [
+      "Krøvel",
+      "Krøvelen"
+    ],
+    [
+      "Sporstøyl",
+      "Sporstøylen"
+    ],
+    [
+      "Nosen",
+      "Nosa"
+    ],
+    [
+      "Selbervik",
+      "Selbervika"
+    ],
+    [
+      "Ryste",
+      "Rystene"
     ]
   ]
 }

@@ -1,0 +1,353 @@
+{
+  "id": "orsta-1",
+  "title": "Ørstingar 1: Ættebok for Ørsta 1600-1900",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2008022104017",
+  "area": "Ørsta",
+  "author": "Bjørn Jonson Dale",
+  "about": "Slektshistorie ordnet etter gård, gårdsnummer 1-64. Boken har to innholdslister. De andre navneformene her er fra den andre listen, med nye navn vedtatt i 1995. Noen av dem ble senere endret, og bind 2 bruker de endelige.",
+  "yearReleased": 1995,
+  "coverageFrom": 1600,
+  "coverageTo": 1900,
+  "indexPage": 669,
+  "pageOffset": 19,
+  "farms": [
+    {
+      "name": "Rjånes",
+      "otherNames": [
+        "Rjåneset"
+      ],
+      "pageNumber": 17
+    },
+    {
+      "name": "Grøvik",
+      "otherNames": [
+        "Grøvika"
+      ],
+      "pageNumber": 21
+    },
+    {
+      "name": "Liadal",
+      "pageNumber": 27
+    },
+    {
+      "name": "Halse",
+      "otherNames": [
+        "Halsane"
+      ],
+      "pageNumber": 43
+    },
+    {
+      "name": "Håvoll",
+      "pageNumber": 49
+    },
+    {
+      "name": "Sandvik",
+      "otherNames": [
+        "Sandvika"
+      ],
+      "pageNumber": 55
+    },
+    {
+      "name": "Lianes",
+      "otherNames": [
+        "Lianeset"
+      ],
+      "pageNumber": 61
+    },
+    {
+      "name": "Lystad",
+      "pageNumber": 69
+    },
+    {
+      "name": "Oppsal",
+      "otherNames": [
+        "Oppsalane"
+      ],
+      "pageNumber": 77
+    },
+    {
+      "name": "Hagen",
+      "pageNumber": 83
+    },
+    {
+      "name": "Sætre",
+      "pageNumber": 91
+    },
+    {
+      "name": "Mork",
+      "pageNumber": 103
+    },
+    {
+      "name": "Vinjevoll",
+      "pageNumber": 113
+    },
+    {
+      "name": "Ørstavik",
+      "pageNumber": 123
+    },
+    {
+      "name": "Velle",
+      "pageNumber": 157
+    },
+    {
+      "name": "Engeset",
+      "pageNumber": 189
+    },
+    {
+      "name": "Nupen",
+      "pageNumber": 203
+    },
+    {
+      "name": "Mo",
+      "pageNumber": 209
+    },
+    {
+      "name": "Brekke",
+      "otherNames": [
+        "Brekka"
+      ],
+      "pageNumber": 247
+    },
+    {
+      "name": "Brungot",
+      "otherNames": [
+        "Brungota"
+      ],
+      "pageNumber": 261
+    },
+    {
+      "name": "Brudevoll",
+      "otherNames": [
+        "Brudavollen"
+      ],
+      "pageNumber": 273
+    },
+    {
+      "name": "Barstad",
+      "pageNumber": 277
+    },
+    {
+      "name": "Rebbestad",
+      "pageNumber": 289
+    },
+    {
+      "name": "Fyldal",
+      "otherNames": [
+        "Fyldalen"
+      ],
+      "pageNumber": 299
+    },
+    {
+      "name": "Langstøyl",
+      "otherNames": [
+        "Langstøylen"
+      ],
+      "pageNumber": 311
+    },
+    {
+      "name": "Årsæter",
+      "otherNames": [
+        "Årsætra"
+      ],
+      "pageNumber": 315
+    },
+    {
+      "name": "Kolås",
+      "otherNames": [
+        "Kolåsen"
+      ],
+      "pageNumber": 321
+    },
+    {
+      "name": "Øy",
+      "pageNumber": 325
+    },
+    {
+      "name": "Myklebust",
+      "pageNumber": 343
+    },
+    {
+      "name": "Follestad",
+      "pageNumber": 359
+    },
+    {
+      "name": "Moane",
+      "pageNumber": 379
+    },
+    {
+      "name": "Åmbø",
+      "otherNames": [
+        "Åmbøen"
+      ],
+      "pageNumber": 385
+    },
+    {
+      "name": "Ytre Åm",
+      "pageNumber": 389
+    },
+    {
+      "name": "Indre Åm",
+      "pageNumber": 409
+    },
+    {
+      "name": "Brautaset",
+      "pageNumber": 421
+    },
+    {
+      "name": "Hovdenakk",
+      "otherNames": [
+        "Hovdenakken"
+      ],
+      "pageNumber": 435
+    },
+    {
+      "name": "Bjørdalsbakke",
+      "otherNames": [
+        "Bjørdalsbakken"
+      ],
+      "pageNumber": 445
+    },
+    {
+      "name": "Bjørdal",
+      "otherNames": [
+        "Bjørdalen"
+      ],
+      "pageNumber": 449
+    },
+    {
+      "name": "Vatne",
+      "pageNumber": 471
+    },
+    {
+      "name": "Litje Krøvel",
+      "otherNames": [
+        "Krøvelen"
+      ],
+      "pageNumber": 485
+    },
+    {
+      "name": "Krøvel",
+      "otherNames": [
+        "Krøvelen"
+      ],
+      "pageNumber": 489
+    },
+    {
+      "name": "Haugen",
+      "pageNumber": 497
+    },
+    {
+      "name": "Årflot",
+      "pageNumber": 505
+    },
+    {
+      "name": "Sporstøyl",
+      "otherNames": [
+        "Sporstøylen"
+      ],
+      "pageNumber": 511
+    },
+    {
+      "name": "Nosen",
+      "otherNames": [
+        "Nosa"
+      ],
+      "pageNumber": 517
+    },
+    {
+      "name": "Mele",
+      "pageNumber": 523
+    },
+    {
+      "name": "Ose",
+      "pageNumber": 535
+    },
+    {
+      "name": "Osborg",
+      "pageNumber": 553
+    },
+    {
+      "name": "Sandvik Ryste",
+      "otherNames": [
+        "Sandvik-Rystene"
+      ],
+      "pageNumber": 557
+    },
+    {
+      "name": "Midt Ryste",
+      "otherNames": [
+        "Mid-Rystene"
+      ],
+      "pageNumber": 561
+    },
+    {
+      "name": "Ytre Ryste",
+      "otherNames": [
+        "Ytre-Rystene"
+      ],
+      "pageNumber": 565
+    },
+    {
+      "name": "Store Ryste",
+      "otherNames": [
+        "Store-Rystene"
+      ],
+      "pageNumber": 571
+    },
+    {
+      "name": "Indre Hovden",
+      "pageNumber": 577
+    },
+    {
+      "name": "Hamar",
+      "otherNames": [
+        "Hammaren"
+      ],
+      "pageNumber": 587
+    },
+    {
+      "name": "Fagerhol",
+      "pageNumber": 591
+    },
+    {
+      "name": "Åsen",
+      "pageNumber": 595
+    },
+    {
+      "name": "Ytrestøyl",
+      "about": "hørte tidligere til Ørsta",
+      "pageNumber": 599
+    },
+    {
+      "name": "Ytre Hovden",
+      "pageNumber": 603
+    },
+    {
+      "name": "Digernes",
+      "pageNumber": 621
+    },
+    {
+      "name": "Selbervik",
+      "otherNames": [
+        "Selbervika"
+      ],
+      "pageNumber": 631
+    },
+    {
+      "name": "Sørheim",
+      "pageNumber": 635
+    },
+    {
+      "name": "Indre Steinnes",
+      "pageNumber": 645
+    },
+    {
+      "name": "Ytre Steinnes",
+      "pageNumber": 653
+    },
+    {
+      "name": "Raudøya",
+      "pageNumber": 661
+    }
+  ]
+}

@@ -1,0 +1,271 @@
+{
+  "id": "orsta-2",
+  "title": "Ørstingar 2: Ættebok for Ørsta 1900-1998",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2008082701013",
+  "area": "Ørsta",
+  "author": "Bjørn Jonson Dale",
+  "about": "Slektshistorie ordnet etter gård, og en fortsettelse av bind 1. Dekker gårdsnummer 1-64, bortsett fra 57 Ytrestøyl. Navneformene er de endelig vedtatte, og noen er derfor ulike dem i bind 1. Et eget personregister kom i 2006, men krever tilgang hos nb.no.",
+  "yearReleased": 1999,
+  "coverageFrom": 1900,
+  "coverageTo": 1998,
+  "indexPage": 10,
+  "indexPageOffsetOverride": 3,
+  "pageOffset": 19,
+  "farms": [
+    {
+      "name": "Rjåneset",
+      "otherNames": [
+        "Rjånes"
+      ],
+      "pageNumber": 17
+    },
+    {
+      "name": "Grøvika",
+      "pageNumber": 19
+    },
+    {
+      "name": "Liadal",
+      "pageNumber": 25
+    },
+    {
+      "name": "Halse",
+      "pageNumber": 35
+    },
+    {
+      "name": "Håvoll",
+      "pageNumber": 39
+    },
+    {
+      "name": "Sandvika",
+      "pageNumber": 47
+    },
+    {
+      "name": "Lianeset",
+      "pageNumber": 51
+    },
+    {
+      "name": "Lystad",
+      "pageNumber": 55
+    },
+    {
+      "name": "Oppsal",
+      "pageNumber": 61
+    },
+    {
+      "name": "Hagen",
+      "pageNumber": 65
+    },
+    {
+      "name": "Sætre",
+      "pageNumber": 73
+    },
+    {
+      "name": "Mork",
+      "pageNumber": 87
+    },
+    {
+      "name": "Vinjevoll",
+      "pageNumber": 99
+    },
+    {
+      "name": "Ørstavik",
+      "pageNumber": 127
+    },
+    {
+      "name": "Velle",
+      "pageNumber": 235
+    },
+    {
+      "name": "Engeset",
+      "pageNumber": 355
+    },
+    {
+      "name": "Nupen",
+      "pageNumber": 385
+    },
+    {
+      "name": "Mo",
+      "pageNumber": 389
+    },
+    {
+      "name": "Brekke",
+      "pageNumber": 437
+    },
+    {
+      "name": "Brungot",
+      "pageNumber": 447
+    },
+    {
+      "name": "Brudavollen",
+      "pageNumber": 455
+    },
+    {
+      "name": "Barstad",
+      "pageNumber": 457
+    },
+    {
+      "name": "Rebbestad",
+      "pageNumber": 463
+    },
+    {
+      "name": "Fyldalen",
+      "pageNumber": 471
+    },
+    {
+      "name": "Langstøylen",
+      "pageNumber": 477
+    },
+    {
+      "name": "Årsætra",
+      "pageNumber": 479
+    },
+    {
+      "name": "Kolåsen",
+      "pageNumber": 483
+    },
+    {
+      "name": "Øy",
+      "pageNumber": 487
+    },
+    {
+      "name": "Myklebust",
+      "pageNumber": 497
+    },
+    {
+      "name": "Follestad",
+      "pageNumber": 507
+    },
+    {
+      "name": "Moane",
+      "pageNumber": 515
+    },
+    {
+      "name": "Åmbøen",
+      "pageNumber": 517
+    },
+    {
+      "name": "Ytre Åm",
+      "pageNumber": 521
+    },
+    {
+      "name": "Indre Åm",
+      "pageNumber": 539
+    },
+    {
+      "name": "Brautaset",
+      "pageNumber": 549
+    },
+    {
+      "name": "Hovdenakken",
+      "pageNumber": 563
+    },
+    {
+      "name": "Bjørdalsbakken",
+      "pageNumber": 573
+    },
+    {
+      "name": "Bjørdalen",
+      "pageNumber": 575
+    },
+    {
+      "name": "Vatne",
+      "pageNumber": 587
+    },
+    {
+      "name": "Litje Krøvelen",
+      "pageNumber": 601
+    },
+    {
+      "name": "Krøvelen",
+      "pageNumber": 603
+    },
+    {
+      "name": "Haugen",
+      "pageNumber": 611
+    },
+    {
+      "name": "Årflot",
+      "pageNumber": 615
+    },
+    {
+      "name": "Sporstøylen",
+      "pageNumber": 619
+    },
+    {
+      "name": "Nosa",
+      "pageNumber": 623
+    },
+    {
+      "name": "Mele",
+      "pageNumber": 627
+    },
+    {
+      "name": "Ose",
+      "pageNumber": 637
+    },
+    {
+      "name": "Osborg",
+      "pageNumber": 675
+    },
+    {
+      "name": "Sandvik Rystene",
+      "pageNumber": 679
+    },
+    {
+      "name": "Midt Rystene",
+      "pageNumber": 703
+    },
+    {
+      "name": "Ytre Rystene",
+      "pageNumber": 711
+    },
+    {
+      "name": "Store Rystene",
+      "pageNumber": 723
+    },
+    {
+      "name": "Indre Hovden",
+      "pageNumber": 735
+    },
+    {
+      "name": "Hamaren",
+      "pageNumber": 753
+    },
+    {
+      "name": "Fagerhol",
+      "pageNumber": 757
+    },
+    {
+      "name": "Åsen",
+      "pageNumber": 761
+    },
+    {
+      "name": "Ytre Hovden",
+      "pageNumber": 765
+    },
+    {
+      "name": "Digernes",
+      "pageNumber": 791
+    },
+    {
+      "name": "Selbervika",
+      "pageNumber": 799
+    },
+    {
+      "name": "Sørheim",
+      "pageNumber": 801
+    },
+    {
+      "name": "Indre Steinnes",
+      "pageNumber": 807
+    },
+    {
+      "name": "Ytre Steinnes",
+      "pageNumber": 809
+    },
+    {
+      "name": "Raudøya",
+      "pageNumber": 813
+    }
+  ]
+}
