@@ -285,7 +285,8 @@
       "Vikje",
       "Vikjæ",
       "Vikjo",
-      "Vikjå"
+      "Vikjå",
+      "Vigjå"
     ],
     [
       "Edna",
@@ -677,7 +678,8 @@
     ],
     [
       "Kjelsnes",
-      "Kjelsnese"
+      "Kjelsnese",
+      "Kjellsnes"
     ],
     [
       "Gjesdal",
@@ -1541,7 +1543,8 @@
     [
       "Voll",
       "Vodl",
-      "Vold"
+      "Vold",
+      "Vådl"
     ],
     [
       "Sandvik",
@@ -2317,7 +2320,9 @@
     ],
     [
       "Uren",
-      "Uro"
+      "Uro",
+      "Ura",
+      "Urå"
     ],
     [
       "Dyngen",
@@ -2354,7 +2359,8 @@
     ],
     [
       "Flesje",
-      "Flesjo"
+      "Flesjo",
+      "Flesjå"
     ],
     [
       "Hjelmervik",
@@ -3231,7 +3237,8 @@
     ],
     [
       "Backen",
-      "Bakken"
+      "Bakken",
+      "Bakkjen"
     ],
     [
       "Dahlen",
@@ -3412,7 +3419,8 @@
     ],
     [
       "Bokkatun",
-      "Bakketun"
+      "Bakketun",
+      "Bakkatun"
     ],
     [
       "Fagnastølen",
@@ -4380,6 +4388,121 @@
     [
       "Vikane",
       "Vigane"
+    ],
+    [
+      "Eikebøen",
+      "Eigebøen"
+    ],
+    [
+      "Rossøyna",
+      "Rossøynå"
+    ],
+    [
+      "Døvikjå",
+      "Døvigjå"
+    ],
+    [
+      "Tøge",
+      "Tøgje"
+    ],
+    [
+      "Ekrå",
+      "Egrå"
+    ],
+    [
+      "Måløyna",
+      "Måløynå"
+    ],
+    [
+      "Nedre",
+      "Nere"
+    ],
+    [
+      "Midtbakken",
+      "Midbakken"
+    ],
+    [
+      "Orrelunden",
+      "Orelunden"
+    ],
+    [
+      "Gjerde",
+      "Gjer'e",
+      "Gjere"
+    ],
+    [
+      "Kregen",
+      "Kregjen"
+    ],
+    [
+      "Kvilheim",
+      "Kvileheim"
+    ],
+    [
+      "Kroshaug",
+      "Krosshaug"
+    ],
+    [
+      "Nonhaug",
+      "Nonshaug"
+    ],
+    [
+      "Holene",
+      "Holane",
+      "Hålene"
+    ],
+    [
+      "Trekanten",
+      "Trikanten"
+    ],
+    [
+      "Eikelid",
+      "Eikeli"
+    ],
+    [
+      "Nordlid",
+      "Nordli"
+    ],
+    [
+      "Bjørkehaugen",
+      "Bjørkehauen"
+    ],
+    [
+      "Tångjen",
+      "Tongjen"
+    ],
+    [
+      "Svinehagen",
+      "Svinhagen",
+      "Svineshagen"
+    ],
+    [
+      "Skoglid",
+      "Skogli"
+    ],
+    [
+      "Hagalid",
+      "Hagali"
+    ],
+    [
+      "Nyvold",
+      "Nyvoll"
+    ],
+    [
+      "Bjørnestad",
+      "Bjørnstad"
+    ],
+    [
+      "Torvflåt",
+      "Torflåt"
+    ],
+    [
+      "Solsæter",
+      "Solseter"
+    ],
+    [
+      "Lundheim",
+      "Lunheim"
     ]
   ]
 }

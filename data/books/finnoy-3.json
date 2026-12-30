@@ -1,0 +1,374 @@
+{
+  "id": "finnoy-3",
+  "title": "Finnøy. Gard og ætt 3: Gardane på Fogn, Talgje og Fisterøyane",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018030748100",
+  "area": "Finnøy",
+  "author": "Halvard Bjørkvik",
+  "about": "Felles innledninger står på s. 194 for Eie, s. 384 for Bokn, s. 408 for Halsnøy og s. 411 for Eike. Husmannsplassene er listet på s. 496.",
+  "yearReleased": 1997,
+  "coverageFrom": 1520,
+  "coverageTo": 1997,
+  "coverageNote": "omtrentlig",
+  "indexPage": 4,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Langeland",
+      "pageNumber": 12,
+      "parts": [
+        {
+          "label": "Bøen (Langelandsbøen, Dalen)",
+          "pageNumber": 23
+        },
+        {
+          "label": "Myrå (Langelandsmyrå, Langelandshagen)",
+          "pageNumber": 23
+        }
+      ]
+    },
+    {
+      "name": "Opsal",
+      "pageNumber": 26,
+      "parts": [
+        {
+          "label": "Haugen",
+          "pageNumber": 36
+        }
+      ]
+    },
+    {
+      "name": "Bø",
+      "pageNumber": 38,
+      "parts": [
+        {
+          "label": "Bakkjen",
+          "pageNumber": 65
+        },
+        {
+          "label": "Gjellarvik",
+          "pageNumber": 65
+        },
+        {
+          "label": "Kleivå",
+          "pageNumber": 65
+        },
+        {
+          "label": "Flekkjarvigjå",
+          "pageNumber": 67
+        },
+        {
+          "label": "Sjurabakkjen",
+          "pageNumber": 67
+        },
+        {
+          "label": "Ystihagen",
+          "pageNumber": 67
+        }
+      ]
+    },
+    {
+      "name": "Sæbø",
+      "pageNumber": 70,
+      "parts": [
+        {
+          "label": "Sæbøvågen",
+          "pageNumber": 93
+        },
+        {
+          "label": "Albrektplassen",
+          "pageNumber": 94
+        },
+        {
+          "label": "Austhagen",
+          "pageNumber": 94
+        },
+        {
+          "label": "Førstevik",
+          "pageNumber": 94
+        },
+        {
+          "label": "Moriaen",
+          "pageNumber": 95
+        }
+      ]
+    },
+    {
+      "name": "Varland",
+      "pageNumber": 98
+    },
+    {
+      "name": "Trevland",
+      "pageNumber": 114,
+      "parts": [
+        {
+          "label": "Kobbavigjå",
+          "pageNumber": 133
+        },
+        {
+          "label": "Tjøreberget",
+          "pageNumber": 134
+        },
+        {
+          "label": "Egrå (bruk A)",
+          "pageNumber": 135
+        },
+        {
+          "label": "Egrå (bruk B)",
+          "pageNumber": 136
+        },
+        {
+          "label": "Storevik",
+          "pageNumber": 136
+        },
+        {
+          "label": "Førstevik",
+          "pageNumber": 137
+        }
+      ]
+    },
+    {
+      "name": "Selvåg",
+      "pageNumber": 138,
+      "parts": [
+        {
+          "label": "Vågen",
+          "pageNumber": 152
+        },
+        {
+          "label": "Neset",
+          "pageNumber": 153
+        },
+        {
+          "label": "Skreddarvigjå",
+          "pageNumber": 153
+        },
+        {
+          "label": "Søravåg",
+          "pageNumber": 154
+        }
+      ]
+    },
+    {
+      "name": "Erås",
+      "pageNumber": 158,
+      "parts": [
+        {
+          "label": "Eigebøen",
+          "pageNumber": 168
+        }
+      ]
+    },
+    {
+      "name": "Runestad",
+      "pageNumber": 170,
+      "parts": [
+        {
+          "label": "Varenes",
+          "pageNumber": 190
+        },
+        {
+          "label": "Hålene",
+          "pageNumber": 192
+        },
+        {
+          "label": "Utstø",
+          "pageNumber": 192
+        }
+      ]
+    },
+    {
+      "name": "Øvre Eie",
+      "pageNumber": 195,
+      "parts": [
+        {
+          "label": "Eievågen",
+          "pageNumber": 205
+        }
+      ]
+    },
+    {
+      "name": "Nedre Eie",
+      "pageNumber": 206,
+      "parts": [
+        {
+          "label": "Kalhagen",
+          "pageNumber": 216
+        }
+      ]
+    },
+    {
+      "name": "Hovda",
+      "pageNumber": 218,
+      "parts": [
+        {
+          "label": "Hovdaberget",
+          "pageNumber": 239
+        },
+        {
+          "label": "Gunnarsneset",
+          "pageNumber": 240
+        },
+        {
+          "label": "Ystholmen",
+          "pageNumber": 240
+        },
+        {
+          "label": "Rossøynå",
+          "pageNumber": 241
+        },
+        {
+          "label": "Rossøysundet",
+          "pageNumber": 241
+        },
+        {
+          "label": "Nygrund",
+          "pageNumber": 245
+        }
+      ]
+    },
+    {
+      "name": "Gard",
+      "pageNumber": 248,
+      "parts": [
+        {
+          "label": "Myrå",
+          "pageNumber": 305
+        },
+        {
+          "label": "Kjellsnes",
+          "pageNumber": 306
+        },
+        {
+          "label": "Tøgje",
+          "pageNumber": 306
+        }
+      ]
+    },
+    {
+      "name": "Meling",
+      "pageNumber": 310,
+      "parts": [
+        {
+          "label": "Buene",
+          "pageNumber": 331
+        },
+        {
+          "label": "Staraberget",
+          "pageNumber": 332
+        }
+      ]
+    },
+    {
+      "name": "Østabø",
+      "pageNumber": 334,
+      "parts": [
+        {
+          "label": "Bøen",
+          "pageNumber": 355
+        },
+        {
+          "label": "Stølen",
+          "pageNumber": 355
+        }
+      ]
+    },
+    {
+      "name": "Byre",
+      "pageNumber": 358,
+      "parts": [
+        {
+          "label": "Buøysundet",
+          "pageNumber": 380
+        },
+        {
+          "label": "Fårøynå",
+          "pageNumber": 382
+        },
+        {
+          "label": "Sunderhagen",
+          "pageNumber": 382
+        }
+      ]
+    },
+    {
+      "name": "Store Bokn",
+      "pageNumber": 387,
+      "parts": [
+        {
+          "label": "Måløynå",
+          "pageNumber": 396
+        },
+        {
+          "label": "Boknaberget",
+          "pageNumber": 397
+        }
+      ]
+    },
+    {
+      "name": "Litle Bokn",
+      "pageNumber": 400,
+      "parts": [
+        {
+          "label": "Boknaliå",
+          "pageNumber": 404
+        },
+        {
+          "label": "Kjødnå",
+          "pageNumber": 406
+        }
+      ]
+    },
+    {
+      "name": "Nedre Eike",
+      "pageNumber": 412,
+      "parts": [
+        {
+          "label": "Eikesjøen",
+          "pageNumber": 430
+        },
+        {
+          "label": "Myrå",
+          "pageNumber": 431
+        }
+      ]
+    },
+    {
+      "name": "Øvre Eike",
+      "pageNumber": 432,
+      "parts": [
+        {
+          "label": "Nautvik",
+          "pageNumber": 442
+        }
+      ]
+    },
+    {
+      "name": "Skartveit",
+      "pageNumber": 446,
+      "parts": [
+        {
+          "label": "Skartveitvågen",
+          "pageNumber": 463
+        }
+      ]
+    },
+    {
+      "name": "Halsne",
+      "pageNumber": 466,
+      "parts": [
+        {
+          "label": "Døvigjå",
+          "pageNumber": 467
+        },
+        {
+          "label": "Halsnesjøen",
+          "pageNumber": 492
+        },
+        {
+          "label": "Sandskjer",
+          "pageNumber": 493
+        }
+      ]
+    }
+  ]
+}

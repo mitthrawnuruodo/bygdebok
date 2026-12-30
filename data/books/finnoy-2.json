@@ -1,0 +1,1143 @@
+{
+  "id": "finnoy-2",
+  "title": "Finnøy. Gard og ætt 2: Gardane på norddelen av Finnøy",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2016060848069",
+  "area": "Finnøy",
+  "author": "Halvard Bjørkvik",
+  "about": "Felles innledninger står på s. 90 for Landa og s. 134 for Mjølsnes. Detaljert innhold står på s. 431, og et kart over Finnøy på s. 436.",
+  "yearReleased": 1995,
+  "coverageFrom": 1520,
+  "coverageTo": 1995,
+  "coverageNote": "omtrentlig",
+  "indexPage": 4,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Prestegarden",
+      "otherNames": [
+        "Skudegjerd"
+      ],
+      "pageNumber": 10,
+      "parts": [
+        {
+          "label": "Betesda",
+          "pageNumber": 25
+        },
+        {
+          "label": "Lunden",
+          "pageNumber": 26
+        },
+        {
+          "label": "Skogly",
+          "pageNumber": 28
+        },
+        {
+          "label": "Falkeid (bnr. 2)",
+          "pageNumber": 29
+        },
+        {
+          "label": "Falketun (bnr. 4)",
+          "pageNumber": 30
+        },
+        {
+          "label": "Bjørkhaug (bnr. 6)",
+          "pageNumber": 30
+        },
+        {
+          "label": "Fugladalen (bnr. 3)",
+          "pageNumber": 30
+        },
+        {
+          "label": "Kornbø (bnr. 7)",
+          "pageNumber": 32
+        },
+        {
+          "label": "Lyngbø",
+          "pageNumber": 36
+        }
+      ]
+    },
+    {
+      "name": "Vestbø",
+      "pageNumber": 38,
+      "parts": [
+        {
+          "label": "Rørestein (øydegard)",
+          "pageNumber": 39
+        },
+        {
+          "label": "Vettå (bnr. 1)",
+          "pageNumber": 44
+        },
+        {
+          "label": "Fjedle (bnr. 2)",
+          "pageNumber": 50
+        },
+        {
+          "label": "Bnr. 3",
+          "pageNumber": 52
+        },
+        {
+          "label": "Bnr. 4",
+          "pageNumber": 55
+        },
+        {
+          "label": "Bnr. 5",
+          "pageNumber": 60
+        },
+        {
+          "label": "Skiftarhaug (bnr. 7)",
+          "pageNumber": 63
+        },
+        {
+          "label": "Fjellbø (bnr. 8)",
+          "pageNumber": 64
+        },
+        {
+          "label": "Skiftun (bnr. 9)",
+          "pageNumber": 64
+        },
+        {
+          "label": "Brattelid (bnr. 10)",
+          "pageNumber": 64
+        },
+        {
+          "label": "Øygard (bnr. 11)",
+          "pageNumber": 64
+        },
+        {
+          "label": "Tunheim (bnr. 12)",
+          "pageNumber": 64
+        },
+        {
+          "label": "Brekke (bnr. 13)",
+          "pageNumber": 65
+        },
+        {
+          "label": "Bnr. 18",
+          "pageNumber": 65
+        },
+        {
+          "label": "Bigel (Vestbøhagen)",
+          "pageNumber": 65
+        }
+      ]
+    },
+    {
+      "name": "Nordbø",
+      "pageNumber": 68,
+      "parts": [
+        {
+          "label": "Bnr. 1",
+          "pageNumber": 73
+        },
+        {
+          "label": "Ramsen (bnr. 2)",
+          "pageNumber": 78
+        },
+        {
+          "label": "Bnr. 3",
+          "pageNumber": 80
+        },
+        {
+          "label": "Bruk C (avvikla)",
+          "pageNumber": 84
+        },
+        {
+          "label": "Steinsvik (bnr. 7)",
+          "pageNumber": 85
+        },
+        {
+          "label": "Fredheim (bnr. 8 og 9)",
+          "pageNumber": 85
+        },
+        {
+          "label": "Skuggedal (bnr. 10)",
+          "pageNumber": 85
+        },
+        {
+          "label": "Nordly (bnr. 12)",
+          "pageNumber": 85
+        },
+        {
+          "label": "Babel (Nordbøbøen)",
+          "pageNumber": 86
+        },
+        {
+          "label": "Gjere",
+          "pageNumber": 87
+        },
+        {
+          "label": "Nordbøvågen",
+          "pageNumber": 88
+        }
+      ]
+    },
+    {
+      "name": "Øvre Landa",
+      "pageNumber": 92,
+      "parts": [
+        {
+          "label": "Bnr. 1",
+          "pageNumber": 98
+        },
+        {
+          "label": "Holane (bnr. 2)",
+          "pageNumber": 103
+        },
+        {
+          "label": "Bnr. 3",
+          "pageNumber": 104
+        },
+        {
+          "label": "Bnr. 4",
+          "pageNumber": 108
+        },
+        {
+          "label": "Soltun (bnr. 5)",
+          "pageNumber": 110
+        },
+        {
+          "label": "Mostun (bnr. 6)",
+          "pageNumber": 111
+        },
+        {
+          "label": "Granli (bnr. 7)",
+          "pageNumber": 111
+        },
+        {
+          "label": "Montebello (bnr. 9)",
+          "pageNumber": 111
+        },
+        {
+          "label": "Lyngen (bnr. 10)",
+          "pageNumber": 111
+        },
+        {
+          "label": "Casa Bambini (bnr. 11)",
+          "pageNumber": 111
+        },
+        {
+          "label": "Landabøen",
+          "pageNumber": 111
+        },
+        {
+          "label": "Landahagen",
+          "pageNumber": 111
+        },
+        {
+          "label": "Landasjøen",
+          "pageNumber": 113
+        }
+      ]
+    },
+    {
+      "name": "Nere Landa",
+      "pageNumber": 115,
+      "parts": [
+        {
+          "label": "Bnr. 1",
+          "pageNumber": 118
+        },
+        {
+          "label": "Bnr. 2",
+          "pageNumber": 122
+        },
+        {
+          "label": "Bnr. 3",
+          "pageNumber": 124
+        },
+        {
+          "label": "Bnr. 4",
+          "pageNumber": 125
+        },
+        {
+          "label": "Hopen (bnr. 5)",
+          "pageNumber": 130
+        },
+        {
+          "label": "Hopshaugen (bnr. 6)",
+          "pageNumber": 131
+        },
+        {
+          "label": "Bækkelien (bnr. 7)",
+          "pageNumber": 131
+        },
+        {
+          "label": "Bnr. 8",
+          "pageNumber": 132
+        },
+        {
+          "label": "Abalhaug (bnr. 11)",
+          "pageNumber": 132
+        },
+        {
+          "label": "Eikehaug (bnr. 12)",
+          "pageNumber": 132
+        },
+        {
+          "label": "Hopshagen (bnr. 13)",
+          "pageNumber": 132
+        },
+        {
+          "label": "Varmeto (bnr. 14)",
+          "pageNumber": 132
+        }
+      ]
+    },
+    {
+      "name": "Nere Mjølsnes",
+      "pageNumber": 135,
+      "parts": [
+        {
+          "label": "Bnr. 1",
+          "pageNumber": 140
+        },
+        {
+          "label": "Mjølsnesbøen (bnr. 2)",
+          "pageNumber": 143
+        },
+        {
+          "label": "Bnr. 3",
+          "pageNumber": 144
+        },
+        {
+          "label": "Sandflåt (bnr. 4)",
+          "pageNumber": 148
+        },
+        {
+          "label": "Norheim (bnr. 5)",
+          "pageNumber": 150
+        },
+        {
+          "label": "Nytun (bnr. 8)",
+          "pageNumber": 151
+        },
+        {
+          "label": "Haukåsen (Mjølsneshagen)",
+          "pageNumber": 152
+        },
+        {
+          "label": "Mjølsnessjøen",
+          "pageNumber": 153
+        },
+        {
+          "label": "Nydalen",
+          "pageNumber": 153
+        },
+        {
+          "label": "Ytre Haukåsen",
+          "pageNumber": 153
+        }
+      ]
+    },
+    {
+      "name": "Øvre Mjølsnes",
+      "pageNumber": 155,
+      "parts": [
+        {
+          "label": "Bnr. 1",
+          "pageNumber": 162
+        },
+        {
+          "label": "Bnr. 2",
+          "pageNumber": 168
+        },
+        {
+          "label": "Bnr. 3",
+          "pageNumber": 172
+        },
+        {
+          "label": "Sør på stykkje (bnr. 4)",
+          "pageNumber": 177
+        },
+        {
+          "label": "Kjeldstø",
+          "pageNumber": 179
+        },
+        {
+          "label": "Landkodlevågen (Mjølsnessjøen)",
+          "pageNumber": 179
+        },
+        {
+          "label": "Smedastykkje",
+          "pageNumber": 179
+        },
+        {
+          "label": "Jammerdalen",
+          "pageNumber": 180
+        },
+        {
+          "label": "Klubben (Mjølsneshagen)",
+          "pageNumber": 180
+        },
+        {
+          "label": "Helgestykkje",
+          "pageNumber": 181
+        },
+        {
+          "label": "Vossastykkje",
+          "pageNumber": 182
+        }
+      ]
+    },
+    {
+      "name": "Roda",
+      "pageNumber": 184,
+      "parts": [
+        {
+          "label": "Nørestad (øydegard)",
+          "pageNumber": 184
+        },
+        {
+          "label": "Bnr. 1",
+          "pageNumber": 190
+        },
+        {
+          "label": "Bnr. 2",
+          "pageNumber": 193
+        },
+        {
+          "label": "Tueteigen (bnr. 3)",
+          "pageNumber": 195
+        },
+        {
+          "label": "Haredalen (bnr. 4)",
+          "pageNumber": 195
+        },
+        {
+          "label": "Rodabøen (bnr. 6)",
+          "pageNumber": 197
+        },
+        {
+          "label": "Vådl (bnr. 7)",
+          "pageNumber": 197
+        },
+        {
+          "label": "Bnr. 8",
+          "pageNumber": 199
+        },
+        {
+          "label": "Skuggestad (bnr. 10)",
+          "pageNumber": 203
+        },
+        {
+          "label": "Haredalen",
+          "pageNumber": 203
+        },
+        {
+          "label": "Rodabøen",
+          "pageNumber": 204
+        },
+        {
+          "label": "Rodahagen (Gunnarstad)",
+          "pageNumber": 204
+        },
+        {
+          "label": "Jammerdalen",
+          "pageNumber": 205
+        }
+      ]
+    },
+    {
+      "name": "Spanne",
+      "pageNumber": 207,
+      "parts": [
+        {
+          "label": "Bnr. 1",
+          "pageNumber": 212
+        },
+        {
+          "label": "Bnr. 2",
+          "pageNumber": 218
+        }
+      ]
+    },
+    {
+      "name": "Lauvsnes",
+      "pageNumber": 223,
+      "parts": [
+        {
+          "label": "Bnr. 1",
+          "pageNumber": 231
+        },
+        {
+          "label": "Bnr. 2",
+          "pageNumber": 235
+        },
+        {
+          "label": "Bnr. 3",
+          "pageNumber": 237
+        },
+        {
+          "label": "Bnr. 5",
+          "pageNumber": 241
+        },
+        {
+          "label": "Tuemyrå (bnr. 6)",
+          "pageNumber": 243
+        },
+        {
+          "label": "Bjørklund (bnr. 8)",
+          "pageNumber": 243
+        },
+        {
+          "label": "Norheim (bnr. 9)",
+          "pageNumber": 245
+        },
+        {
+          "label": "Midtun (bnr. 10)",
+          "pageNumber": 245
+        },
+        {
+          "label": "Blåhaug (bnr. 11)",
+          "pageNumber": 245
+        },
+        {
+          "label": "Lauvbakken (bnr. 13)",
+          "pageNumber": 245
+        },
+        {
+          "label": "Midbakken (bnr. 14)",
+          "pageNumber": 246
+        },
+        {
+          "label": "Heimlund (bnr. 15)",
+          "pageNumber": 247
+        },
+        {
+          "label": "Øytun (bnr. 16)",
+          "pageNumber": 247
+        },
+        {
+          "label": "Lauvsnesvågen",
+          "pageNumber": 248
+        },
+        {
+          "label": "Kalhagen (Lauvsnesbøen)",
+          "pageNumber": 249
+        },
+        {
+          "label": "Gåsavigjå",
+          "pageNumber": 251
+        },
+        {
+          "label": "Høynes",
+          "pageNumber": 251
+        },
+        {
+          "label": "Lauvsnesbakken",
+          "pageNumber": 251
+        },
+        {
+          "label": "Kattegat",
+          "pageNumber": 252
+        }
+      ]
+    },
+    {
+      "name": "Hauskje",
+      "pageNumber": 256,
+      "parts": [
+        {
+          "label": "Røgelstad (øydegard)",
+          "pageNumber": 256
+        },
+        {
+          "label": "Bnr. 1",
+          "pageNumber": 266
+        },
+        {
+          "label": "Bnr. 2",
+          "pageNumber": 270
+        },
+        {
+          "label": "Bnr. 3",
+          "pageNumber": 274
+        },
+        {
+          "label": "Bnr. 4",
+          "pageNumber": 279
+        },
+        {
+          "label": "Porsmyr (bnr. 5)",
+          "pageNumber": 285
+        },
+        {
+          "label": "Skarabøen (bnr. 6)",
+          "pageNumber": 287
+        },
+        {
+          "label": "Skauen (bnr. 7)",
+          "pageNumber": 290
+        },
+        {
+          "label": "Kalhagen (bnr. 8)",
+          "pageNumber": 292
+        },
+        {
+          "label": "Bnr. 9",
+          "pageNumber": 294
+        },
+        {
+          "label": "Bnr. 14",
+          "pageNumber": 297
+        },
+        {
+          "label": "Hauskjelunden (bnr. 10)",
+          "pageNumber": 298
+        },
+        {
+          "label": "Heimkvild (bnr. 11)",
+          "pageNumber": 298
+        },
+        {
+          "label": "Breidablikk (bnr. 12)",
+          "pageNumber": 298
+        },
+        {
+          "label": "Nedrebø (bnr. 15)",
+          "pageNumber": 299
+        },
+        {
+          "label": "Nes (bnr. 16)",
+          "pageNumber": 299
+        },
+        {
+          "label": "Rosenvold (bnr. 17)",
+          "pageNumber": 299
+        },
+        {
+          "label": "Soltun (bnr. 18)",
+          "pageNumber": 300
+        },
+        {
+          "label": "Nytun (bnr. 20)",
+          "pageNumber": 301
+        },
+        {
+          "label": "Opheim (bnr. 23)",
+          "pageNumber": 301
+        },
+        {
+          "label": "Solhaug (bnr. 24)",
+          "pageNumber": 301
+        },
+        {
+          "label": "Harås (bnr. 25)",
+          "pageNumber": 301
+        },
+        {
+          "label": "Vatne (bnr. 26)",
+          "pageNumber": 302
+        },
+        {
+          "label": "Fjellhaug (bnr. 27)",
+          "pageNumber": 303
+        },
+        {
+          "label": "Nestun (bnr. 29)",
+          "pageNumber": 304
+        },
+        {
+          "label": "Heimly (bnr. 30)",
+          "pageNumber": 304
+        },
+        {
+          "label": "Trekanten (bnr. 31)",
+          "pageNumber": 304
+        },
+        {
+          "label": "Bergstrand (bnr. 32)",
+          "pageNumber": 304
+        },
+        {
+          "label": "Nestun (bnr. 33)",
+          "pageNumber": 304
+        },
+        {
+          "label": "Nordlid (bnr. 36)",
+          "pageNumber": 304
+        },
+        {
+          "label": "Vonheim (bnr. 37)",
+          "pageNumber": 305
+        },
+        {
+          "label": "Eikenes (bnr. 38)",
+          "pageNumber": 305
+        },
+        {
+          "label": "Granly (bnr. 39)",
+          "pageNumber": 305
+        },
+        {
+          "label": "Solbakk (bnr. 40)",
+          "pageNumber": 305
+        },
+        {
+          "label": "Rodtun (bnr. 41)",
+          "pageNumber": 305
+        },
+        {
+          "label": "Nilsebu (bnr. 42)",
+          "pageNumber": 305
+        },
+        {
+          "label": "Grotun (bnr. 43)",
+          "pageNumber": 306
+        },
+        {
+          "label": "Bakketun (bnr. 44)",
+          "pageNumber": 306
+        },
+        {
+          "label": "Soltun (bnr. 45)",
+          "pageNumber": 307
+        },
+        {
+          "label": "Jondal (bnr. 46)",
+          "pageNumber": 307
+        },
+        {
+          "label": "Sjøberg (bnr. 49)",
+          "pageNumber": 307
+        },
+        {
+          "label": "Solhaug (bnr. 50)",
+          "pageNumber": 307
+        },
+        {
+          "label": "Hauen (bnr. 53)",
+          "pageNumber": 308
+        },
+        {
+          "label": "Haugtun (bnr. 54)",
+          "pageNumber": 308
+        },
+        {
+          "label": "Hetletun (bnr. 57)",
+          "pageNumber": 308
+        },
+        {
+          "label": "Bakketun (bnr. 58)",
+          "pageNumber": 308
+        },
+        {
+          "label": "Lyngli (bnr. 59)",
+          "pageNumber": 308
+        },
+        {
+          "label": "Nesbu (bnr. 61)",
+          "pageNumber": 308
+        },
+        {
+          "label": "Bakketun (bnr. 62)",
+          "pageNumber": 308
+        },
+        {
+          "label": "Butterfly (bnr. 63)",
+          "pageNumber": 308
+        },
+        {
+          "label": "Granhaug (bnr. 64)",
+          "pageNumber": 308
+        },
+        {
+          "label": "Solhompen (bnr. 66)",
+          "pageNumber": 309
+        },
+        {
+          "label": "Solbakken (bnr. 69)",
+          "pageNumber": 309
+        },
+        {
+          "label": "Hauskjeneset",
+          "pageNumber": 309
+        },
+        {
+          "label": "Hauskjebøen",
+          "pageNumber": 315
+        }
+      ]
+    },
+    {
+      "name": "Haga",
+      "pageNumber": 318,
+      "parts": [
+        {
+          "label": "Bnr. 1",
+          "pageNumber": 330
+        },
+        {
+          "label": "Bnr. 2 og 3",
+          "pageNumber": 334
+        },
+        {
+          "label": "Bnr. 4",
+          "pageNumber": 335
+        },
+        {
+          "label": "Bnr. 6",
+          "pageNumber": 338
+        },
+        {
+          "label": "Bnr. 9",
+          "pageNumber": 339
+        },
+        {
+          "label": "Bnr. 7",
+          "pageNumber": 340
+        },
+        {
+          "label": "Torsahuset (bnr. 11)",
+          "pageNumber": 341
+        },
+        {
+          "label": "Heimdal (bnr. 13)",
+          "pageNumber": 343
+        },
+        {
+          "label": "Tjelmeland (bnr. 14)",
+          "pageNumber": 343
+        },
+        {
+          "label": "Rygjabø (bnr. 15)",
+          "pageNumber": 344
+        },
+        {
+          "label": "Eikhaug (bnr. 17)",
+          "pageNumber": 345
+        },
+        {
+          "label": "Bergheim (bnr. 18)",
+          "pageNumber": 345
+        },
+        {
+          "label": "Skogdal (bnr. 19)",
+          "pageNumber": 345
+        },
+        {
+          "label": "Lundmark (bnr. 20)",
+          "pageNumber": 346
+        },
+        {
+          "label": "Bnr. 22",
+          "pageNumber": 346
+        },
+        {
+          "label": "Heimly (bnr. 23)",
+          "pageNumber": 346
+        },
+        {
+          "label": "Heimlund (bnr. 24)",
+          "pageNumber": 347
+        },
+        {
+          "label": "Fredheim (bnr. 25)",
+          "pageNumber": 347
+        },
+        {
+          "label": "Fjeldbø (bnr. 26)",
+          "pageNumber": 349
+        },
+        {
+          "label": "Nyflåt (bnr. 27)",
+          "pageNumber": 349
+        },
+        {
+          "label": "Hagatun (bnr. 28)",
+          "pageNumber": 349
+        },
+        {
+          "label": "Meieriet (bnr. 29)",
+          "pageNumber": 349
+        },
+        {
+          "label": "Bnr. 31",
+          "pageNumber": 350
+        },
+        {
+          "label": "Finnøy gamleheim (bnr. 33 og 34)",
+          "pageNumber": 350
+        },
+        {
+          "label": "Solvang (bnr. 35)",
+          "pageNumber": 350
+        },
+        {
+          "label": "Hagabu (bnr. 41)",
+          "pageNumber": 351
+        },
+        {
+          "label": "Knatten (bnr. 55)",
+          "pageNumber": 351
+        },
+        {
+          "label": "Bringebu (bnr. 58)",
+          "pageNumber": 352
+        },
+        {
+          "label": "Hagabakken (bnr. 60)",
+          "pageNumber": 352
+        },
+        {
+          "label": "Lysebo (bnr. 61)",
+          "pageNumber": 352
+        },
+        {
+          "label": "Tinehaugen (bnr. 68)",
+          "pageNumber": 352
+        },
+        {
+          "label": "Hagaberget (Judaberg)",
+          "pageNumber": 353
+        },
+        {
+          "label": "Finnøy handelslag (bnr. 5, 8, 10 og 12)",
+          "pageNumber": 360
+        },
+        {
+          "label": "Skaret",
+          "pageNumber": 362
+        },
+        {
+          "label": "Hagabøen",
+          "pageNumber": 363
+        }
+      ]
+    },
+    {
+      "name": "Få",
+      "pageNumber": 366,
+      "parts": [
+        {
+          "label": "Bnr. 1",
+          "pageNumber": 375
+        },
+        {
+          "label": "Bnr. 2",
+          "pageNumber": 377
+        },
+        {
+          "label": "Fåberget (bnr. 4)",
+          "pageNumber": 379
+        },
+        {
+          "label": "Bnr. 5",
+          "pageNumber": 381
+        },
+        {
+          "label": "Bnr. 6",
+          "pageNumber": 382
+        },
+        {
+          "label": "Fåvolden (bnr. 3)",
+          "pageNumber": 383
+        },
+        {
+          "label": "Askhaug (bnr. 7)",
+          "pageNumber": 385
+        },
+        {
+          "label": "Kvæstad (bnr. 8)",
+          "pageNumber": 386
+        },
+        {
+          "label": "Tjelmeland (bnr. 9)",
+          "pageNumber": 387
+        },
+        {
+          "label": "Kvilur (bnr. 10)",
+          "pageNumber": 387
+        },
+        {
+          "label": "Åmundstad (bnr. 11)",
+          "pageNumber": 387
+        },
+        {
+          "label": "Soltun (bnr. 13)",
+          "pageNumber": 388
+        },
+        {
+          "label": "Åsheim (bnr. 14)",
+          "pageNumber": 388
+        },
+        {
+          "label": "Soltun (bnr. 17)",
+          "pageNumber": 388
+        },
+        {
+          "label": "Fjelltun (bnr. 18)",
+          "pageNumber": 388
+        },
+        {
+          "label": "Hamrabø (bnr. 19)",
+          "pageNumber": 388
+        },
+        {
+          "label": "Fåbakkjen (bnr. 20)",
+          "pageNumber": 389
+        },
+        {
+          "label": "Veslestad (bnr. 21)",
+          "pageNumber": 389
+        },
+        {
+          "label": "Eikelund (bnr. 26)",
+          "pageNumber": 389
+        },
+        {
+          "label": "Rygjaberg (bnr. 28)",
+          "pageNumber": 389
+        },
+        {
+          "label": "Bjørkhaug (bnr. 30)",
+          "pageNumber": 389
+        },
+        {
+          "label": "Fåbu (bnr. 34 og 36)",
+          "pageNumber": 390
+        },
+        {
+          "label": "Utsyn (bnr. 35)",
+          "pageNumber": 390
+        },
+        {
+          "label": "Bergtun (bnr. 37)",
+          "pageNumber": 390
+        },
+        {
+          "label": "Solbakken (bnr. 38)",
+          "pageNumber": 390
+        },
+        {
+          "label": "Vonheim (bnr. 40)",
+          "pageNumber": 390
+        },
+        {
+          "label": "Grønlund (bnr. 41)",
+          "pageNumber": 390
+        },
+        {
+          "label": "Kleivå (bnr. 43)",
+          "pageNumber": 391
+        },
+        {
+          "label": "Solheim (bnr. 45)",
+          "pageNumber": 391
+        },
+        {
+          "label": "Fåheim (bnr. 46)",
+          "pageNumber": 391
+        },
+        {
+          "label": "Utsikten (bnr. 48)",
+          "pageNumber": 391
+        },
+        {
+          "label": "Orelunden (bnr. 49)",
+          "pageNumber": 391
+        },
+        {
+          "label": "Stemneplassen (bnr. 50)",
+          "pageNumber": 392
+        },
+        {
+          "label": "Kveldsro (bnr. 52)",
+          "pageNumber": 392
+        },
+        {
+          "label": "Fåvang (bnr. 57)",
+          "pageNumber": 392
+        },
+        {
+          "label": "Høgetun (bnr. 58)",
+          "pageNumber": 392
+        },
+        {
+          "label": "My Castle (bnr. 60)",
+          "pageNumber": 392
+        },
+        {
+          "label": "Topnes (bnr. 61)",
+          "pageNumber": 392
+        },
+        {
+          "label": "Astridneset",
+          "pageNumber": 403
+        },
+        {
+          "label": "Fåberget",
+          "pageNumber": 403
+        },
+        {
+          "label": "Fåstranda",
+          "pageNumber": 403
+        }
+      ]
+    },
+    {
+      "name": "Vigjå",
+      "pageNumber": 405,
+      "parts": [
+        {
+          "label": "Fognbustøå",
+          "pageNumber": 405
+        },
+        {
+          "label": "Bnr. 1",
+          "pageNumber": 411
+        },
+        {
+          "label": "Bnr. 2",
+          "pageNumber": 412
+        },
+        {
+          "label": "Golhaug (bnr. 3)",
+          "pageNumber": 414
+        },
+        {
+          "label": "Habn (bnr. 4)",
+          "pageNumber": 414
+        },
+        {
+          "label": "Oterstein (bnr. 5)",
+          "pageNumber": 416
+        },
+        {
+          "label": "Hildr (bnr. 6)",
+          "pageNumber": 416
+        },
+        {
+          "label": "Solstrand (bnr. 7)",
+          "pageNumber": 416
+        },
+        {
+          "label": "Strandli (bnr. 8)",
+          "pageNumber": 416
+        },
+        {
+          "label": "Urå",
+          "pageNumber": 416
+        },
+        {
+          "label": "Habn",
+          "pageNumber": 417
+        },
+        {
+          "label": "Golhaug",
+          "pageNumber": 418
+        },
+        {
+          "label": "Vigekalhagen",
+          "pageNumber": 418
+        },
+        {
+          "label": "Vigebakkjen (Vigekleivå)",
+          "pageNumber": 419
+        }
+      ]
+    }
+  ]
+}
