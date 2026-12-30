@@ -122,6 +122,7 @@ test('places are parts with a name of their own', () => {
     'Også omtalt', 'Bustader aust for Vangsvegen', 'Bustadfelt i Gildhus', 'Bustadtomt', 'Byborgarar og handelsmenn', 'Utan kjend bustad', 'Gastgjevarar', 'Øyrafolket',
     'Alfabetisk system', 'Lnr 127 Sjøtun', 'Prestar i Vik', 'Paktarar av Grov', 'Klokkarar i Vik', 'Garden', 'Plassane', 'Husmannsplassane', 'Plassar og nye heimar',
     'Leiglendingar og plassfolk', 'Folket på garden', 'Plassfolka',
+    'Gammalt bruk A', 'Andre husmenn', 'Hustomter', 'Småbruk', 'Småbruka', 'Bureisingsfeltet', 'Bureisingsbruka', 'Byggefeltet', 'Grendahuset', 'Internatskulen',
     'Husbakken', 'Brukarhaugen'];
   const parts = labels.map((label) => ({ label, pageNumber: 1 }));
   expect(placesOf({ parts })?.map(({ label }) => label)).toEqual(['Husbakken', 'Brukarhaugen']);

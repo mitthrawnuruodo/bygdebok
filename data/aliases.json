@@ -3904,7 +3904,8 @@
     ],
     [
       "Leknes",
-      "Leiknes"
+      "Leiknes",
+      "Lekneset"
     ],
     [
       "Grøtveit",
@@ -4332,6 +4333,14 @@
     [
       "Ryste",
       "Rystene"
+    ],
+    [
+      "Årsnes",
+      "Årsneset"
+    ],
+    [
+      "Seljereite",
+      "Sellereite"
     ]
   ]
 }

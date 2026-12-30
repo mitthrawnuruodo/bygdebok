@@ -1,0 +1,602 @@
+{
+  "id": "hjorundfjord-4",
+  "title": "Hjørundfjordboka 4: Gard og ætt",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2013070508085",
+  "area": "Hjørundfjord",
+  "author": "Lars Strømme og Ragnar Standal",
+  "about": "Dekker gårdsnummer 24-45 i gamle Hjørundfjord, nå en del av Ørsta. Saure har en felles innledning på s. 113. Rettelser står i bind 5, s. 610.",
+  "yearReleased": 1990,
+  "coverageFrom": 1600,
+  "coverageTo": 1990,
+  "coverageNote": "omtrentlig",
+  "indexPage": 3,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Åkre",
+      "pageNumber": 7,
+      "parts": [
+        {
+          "label": "Bakkegarden (bnr. 1)",
+          "pageNumber": 14
+        },
+        {
+          "label": "Erkegarden (bnr. 2)",
+          "pageNumber": 21
+        },
+        {
+          "label": "Voldsgarden (bnr. 3)",
+          "pageNumber": 28
+        },
+        {
+          "label": "Jogarden (bnr. 4)",
+          "pageNumber": 30
+        },
+        {
+          "label": "Hustomter",
+          "pageNumber": 35
+        },
+        {
+          "label": "Kalneset",
+          "pageNumber": 36
+        },
+        {
+          "label": "Grovosen",
+          "pageNumber": 41
+        }
+      ]
+    },
+    {
+      "name": "Bjørke",
+      "pageNumber": 42,
+      "parts": [
+        {
+          "label": "Hansgarden (bnr. 1)",
+          "pageNumber": 63
+        },
+        {
+          "label": "Jakobgarden (bnr. 2)",
+          "pageNumber": 72
+        },
+        {
+          "label": "Bertelgarden (bnr. 3)",
+          "pageNumber": 76
+        },
+        {
+          "label": "Martegarden (bnr. 4)",
+          "pageNumber": 80
+        },
+        {
+          "label": "Knutegarden (bnr. 5)",
+          "pageNumber": 86
+        },
+        {
+          "label": "Oggdalsgarden (bnr. 6)",
+          "pageNumber": 91
+        },
+        {
+          "label": "Hustomter",
+          "pageNumber": 98
+        },
+        {
+          "label": "Husmenn",
+          "pageNumber": 104
+        }
+      ]
+    },
+    {
+      "name": "Ner-Saure",
+      "pageNumber": 117,
+      "parts": [
+        {
+          "label": "Knutegarden (bnr. 1)",
+          "pageNumber": 119
+        },
+        {
+          "label": "Andersgarden (bnr. 2)",
+          "pageNumber": 125
+        },
+        {
+          "label": "Husmenn",
+          "pageNumber": 132
+        }
+      ]
+    },
+    {
+      "name": "Fram-Saure",
+      "pageNumber": 134,
+      "parts": [
+        {
+          "label": "Lassegarden (bnr. 1)",
+          "pageNumber": 137
+        },
+        {
+          "label": "Larsgarden (bnr. 2)",
+          "pageNumber": 145
+        }
+      ]
+    },
+    {
+      "name": "Raustad",
+      "pageNumber": 151,
+      "parts": [
+        {
+          "label": "Sjursgarden (bnr. 1)",
+          "pageNumber": 164
+        },
+        {
+          "label": "Rasmusgarden (bnr. 2)",
+          "pageNumber": 170
+        },
+        {
+          "label": "Jogarden (bnr. 3)",
+          "pageNumber": 175
+        },
+        {
+          "label": "Fyrskegarden (bnr. 4)",
+          "pageNumber": 181
+        },
+        {
+          "label": "Jakobgarden (bnr. 5)",
+          "pageNumber": 185
+        },
+        {
+          "label": "Knutegarden (bnr. 6)",
+          "pageNumber": 191
+        },
+        {
+          "label": "Hustomter",
+          "pageNumber": 196
+        }
+      ]
+    },
+    {
+      "name": "Morka",
+      "pageNumber": 197,
+      "parts": [
+        {
+          "label": "Toregarden (bnr. 1)",
+          "pageNumber": 204
+        },
+        {
+          "label": "Vollane (bnr. 2)",
+          "pageNumber": 210
+        },
+        {
+          "label": "Steffagarden (bnr. 3)",
+          "pageNumber": 216
+        }
+      ]
+    },
+    {
+      "name": "Skjåstad",
+      "pageNumber": 222,
+      "parts": [
+        {
+          "label": "Sammelgarden (bnr. 1)",
+          "pageNumber": 233
+        },
+        {
+          "label": "Kristengarden (bnr. 2)",
+          "pageNumber": 239
+        },
+        {
+          "label": "Ellingegarden (bnr. 3)",
+          "pageNumber": 246
+        },
+        {
+          "label": "Haugen (bnr. 4)",
+          "pageNumber": 252
+        },
+        {
+          "label": "Husmenn",
+          "pageNumber": 256
+        }
+      ]
+    },
+    {
+      "name": "Sætre",
+      "pageNumber": 259,
+      "parts": [
+        {
+          "label": "Gammalt bruk",
+          "pageNumber": 273
+        },
+        {
+          "label": "Husmenn",
+          "pageNumber": 273
+        }
+      ]
+    },
+    {
+      "name": "Finnes",
+      "pageNumber": 276,
+      "parts": [
+        {
+          "label": "Pegarden (bnr. 1)",
+          "pageNumber": 287
+        },
+        {
+          "label": "Kalnesgarden (bnr. 2)",
+          "pageNumber": 293
+        },
+        {
+          "label": "Larsgarden (bnr. 3)",
+          "pageNumber": 294
+        },
+        {
+          "label": "Arnegarden (bnr. 4)",
+          "pageNumber": 300
+        },
+        {
+          "label": "Knutegarden (bnr. 5)",
+          "pageNumber": 304
+        },
+        {
+          "label": "Gammalt bruk",
+          "pageNumber": 308
+        },
+        {
+          "label": "Husmenn",
+          "pageNumber": 309
+        }
+      ]
+    },
+    {
+      "name": "Skår",
+      "pageNumber": 312,
+      "parts": [
+        {
+          "label": "Skår (bnr. 1)",
+          "pageNumber": 319
+        },
+        {
+          "label": "Skårabakkane (bnr. 2)",
+          "pageNumber": 324
+        },
+        {
+          "label": "Edvardplassen (bnr. 3)",
+          "pageNumber": 328
+        },
+        {
+          "label": "Husmenn",
+          "pageNumber": 330
+        }
+      ]
+    },
+    {
+      "name": "Hustad",
+      "pageNumber": 337,
+      "parts": [
+        {
+          "label": "Åmondegarden (bnr. 1)",
+          "pageNumber": 349
+        },
+        {
+          "label": "Knutegarden (bnr. 3)",
+          "pageNumber": 356
+        },
+        {
+          "label": "Olagarden (bnr. 4)",
+          "pageNumber": 361
+        },
+        {
+          "label": "Simagarden (bnr. 5)",
+          "pageNumber": 361
+        },
+        {
+          "label": "Pålgarden (bnr. 6)",
+          "pageNumber": 369
+        },
+        {
+          "label": "Hallvardgarden (bnr. 8)",
+          "pageNumber": 370
+        },
+        {
+          "label": "Hustadneset (bnr. 7)",
+          "pageNumber": 377
+        },
+        {
+          "label": "Hustomter",
+          "pageNumber": 383
+        },
+        {
+          "label": "Husmenn",
+          "pageNumber": 388
+        }
+      ]
+    },
+    {
+      "name": "Moane",
+      "pageNumber": 393,
+      "parts": [
+        {
+          "label": "Arnegarden (bnr. 1)",
+          "pageNumber": 402
+        },
+        {
+          "label": "Martinesgarden (bnr. 2)",
+          "pageNumber": 406
+        },
+        {
+          "label": "Svòra (bnr. 3)",
+          "pageNumber": 412
+        },
+        {
+          "label": "Jakobgarden (bnr. 4)",
+          "pageNumber": 417
+        },
+        {
+          "label": "Husmenn",
+          "pageNumber": 423
+        }
+      ]
+    },
+    {
+      "name": "Kvistad",
+      "pageNumber": 425,
+      "parts": [
+        {
+          "label": "Ellingsgarden (bnr. 1)",
+          "pageNumber": 434
+        },
+        {
+          "label": "Holane (bnr. 2)",
+          "pageNumber": 439
+        },
+        {
+          "label": "Svidene (bnr. 3)",
+          "pageNumber": 445
+        },
+        {
+          "label": "Rasmusgarden (bnr. 4)",
+          "pageNumber": 449
+        },
+        {
+          "label": "Bakken (bnr. 5)",
+          "pageNumber": 453
+        },
+        {
+          "label": "Åmyra (bnr. 6)",
+          "pageNumber": 458
+        },
+        {
+          "label": "Jogarden (bnr. 7)",
+          "pageNumber": 463
+        },
+        {
+          "label": "Gammalt bruk",
+          "pageNumber": 468
+        },
+        {
+          "label": "Gòtene (bnr. 9)",
+          "pageNumber": 470
+        },
+        {
+          "label": "Nysveen (bnr. 12)",
+          "pageNumber": 473
+        },
+        {
+          "label": "Tvergarden (bnr. 15)",
+          "pageNumber": 474
+        },
+        {
+          "label": "Åsebøen (bnr. 16)",
+          "pageNumber": 474
+        },
+        {
+          "label": "Slettebø (bnr. 17)",
+          "pageNumber": 475
+        },
+        {
+          "label": "Husmenn",
+          "pageNumber": 476
+        }
+      ]
+    },
+    {
+      "name": "Årset",
+      "pageNumber": 480,
+      "parts": [
+        {
+          "label": "Årsethaugen (bnr. 1)",
+          "pageNumber": 486
+        },
+        {
+          "label": "Jensgarden (bnr. 2)",
+          "pageNumber": 491
+        },
+        {
+          "label": "Bårdgarden (bnr. 3)",
+          "pageNumber": 496
+        },
+        {
+          "label": "Kvia (bnr. 4)",
+          "pageNumber": 501
+        },
+        {
+          "label": "Moland (bnr. 5)",
+          "pageNumber": 502
+        },
+        {
+          "label": "Gammalt bruk",
+          "pageNumber": 503
+        },
+        {
+          "label": "Husmenn",
+          "pageNumber": 505
+        }
+      ]
+    },
+    {
+      "name": "Gjerdet",
+      "pageNumber": 508,
+      "parts": [
+        {
+          "label": "Nedigarden (bnr. 1)",
+          "pageNumber": 513
+        },
+        {
+          "label": "Gammalt bruk",
+          "pageNumber": 517
+        },
+        {
+          "label": "Oppigarden (bnr. 2)",
+          "pageNumber": 518
+        },
+        {
+          "label": "Husmenn",
+          "pageNumber": 520
+        }
+      ]
+    },
+    {
+      "name": "Tryset",
+      "pageNumber": 521,
+      "parts": [
+        {
+          "label": "Ivergarden (bnr. 1)",
+          "pageNumber": 525
+        },
+        {
+          "label": "Karlgarden (bnr. 2)",
+          "pageNumber": 530
+        },
+        {
+          "label": "Buset (bnr. 3)",
+          "pageNumber": 535
+        },
+        {
+          "label": "Gammalt bruk",
+          "pageNumber": 536
+        }
+      ]
+    },
+    {
+      "name": "Haugen",
+      "pageNumber": 538,
+      "parts": [
+        {
+          "label": "Bnr. 2",
+          "pageNumber": 545
+        }
+      ]
+    },
+    {
+      "name": "Aksla",
+      "pageNumber": 547,
+      "parts": [
+        {
+          "label": "Husmenn",
+          "pageNumber": 556
+        }
+      ]
+    },
+    {
+      "name": "Sledalen",
+      "pageNumber": 557,
+      "parts": [
+        {
+          "label": "Instegarden (bnr. 1)",
+          "pageNumber": 565
+        },
+        {
+          "label": "Heimstegarden (bnr. 2)",
+          "pageNumber": 571
+        },
+        {
+          "label": "Syvrengarden (bnr. 3)",
+          "pageNumber": 576
+        },
+        {
+          "label": "Dalset (bnr. 5)",
+          "pageNumber": 578
+        },
+        {
+          "label": "Gammalt bruk",
+          "pageNumber": 579
+        }
+      ]
+    },
+    {
+      "name": "Rekedal",
+      "pageNumber": 581,
+      "parts": [
+        {
+          "label": "Simagarden (bnr. 1)",
+          "pageNumber": 592
+        },
+        {
+          "label": "Ivergarden (bnr. 2)",
+          "pageNumber": 598
+        },
+        {
+          "label": "Olagarden (bnr. 3)",
+          "pageNumber": 603
+        },
+        {
+          "label": "Toregarden (bnr. 4)",
+          "pageNumber": 603
+        },
+        {
+          "label": "Arnegarden (bnr. 5)",
+          "pageNumber": 611
+        },
+        {
+          "label": "Magnusgarden (bnr. 5)",
+          "pageNumber": 613
+        },
+        {
+          "label": "Monsgarden (bnr. 6)",
+          "pageNumber": 615
+        },
+        {
+          "label": "Berngarden (bnr. 7)",
+          "pageNumber": 618
+        },
+        {
+          "label": "Haugset (bnr. 24)",
+          "pageNumber": 620
+        },
+        {
+          "label": "Bureisingsfeltet",
+          "pageNumber": 620
+        },
+        {
+          "label": "Byggefeltet",
+          "pageNumber": 622
+        },
+        {
+          "label": "Husmenn",
+          "pageNumber": 623
+        }
+      ]
+    },
+    {
+      "name": "Lida",
+      "pageNumber": 628
+    },
+    {
+      "name": "Eidet",
+      "pageNumber": 636,
+      "parts": [
+        {
+          "label": "Olagarden (bnr. 1)",
+          "pageNumber": 641
+        },
+        {
+          "label": "Eljasgarden (bnr. 2)",
+          "pageNumber": 647
+        },
+        {
+          "label": "Ædane (bnr. 3)",
+          "pageNumber": 649
+        },
+        {
+          "label": "Bureisingsbruka",
+          "pageNumber": 651
+        }
+      ]
+    }
+  ]
+}

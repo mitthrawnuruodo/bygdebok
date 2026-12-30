@@ -1,0 +1,649 @@
+{
+  "id": "hjorundfjord-5",
+  "title": "Hjørundfjordboka 5: Gard og ætt",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2016121348597",
+  "area": "Hjørundfjord",
+  "author": "Lars Strømme og Ragnar Standal",
+  "about": "Dekker de siste gårdene i gamle Hjørundfjord, nå en del av Ørsta, fra Tvergrova (gårdsnummer 46) til Brattheim. Øyra har en felles innledning på s. 568.",
+  "yearReleased": 1993,
+  "coverageFrom": 1600,
+  "coverageTo": 1993,
+  "coverageNote": "omtrentlig",
+  "indexPage": 3,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Tvergrova",
+      "pageNumber": 7,
+      "parts": [
+        {
+          "label": "Bakken",
+          "pageNumber": 15
+        },
+        {
+          "label": "Hòggane/Hòla",
+          "pageNumber": 20
+        },
+        {
+          "label": "Smivollen",
+          "pageNumber": 24
+        },
+        {
+          "label": "Arnegarden",
+          "pageNumber": 27
+        },
+        {
+          "label": "Husmenn",
+          "pageNumber": 31
+        }
+      ]
+    },
+    {
+      "name": "Valset",
+      "pageNumber": 33,
+      "parts": [
+        {
+          "label": "Sollid",
+          "pageNumber": 39
+        },
+        {
+          "label": "Steffagarden",
+          "pageNumber": 40
+        },
+        {
+          "label": "Olegarden/Kvia",
+          "pageNumber": 45
+        },
+        {
+          "label": "Olagarden",
+          "pageNumber": 53
+        },
+        {
+          "label": "Gammalt bruk",
+          "pageNumber": 58
+        },
+        {
+          "label": "Husmenn",
+          "pageNumber": 61
+        },
+        {
+          "label": "Hustomter",
+          "pageNumber": 63
+        }
+      ]
+    },
+    {
+      "name": "Villane",
+      "pageNumber": 66,
+      "parts": [
+        {
+          "label": "Henrikgarden",
+          "pageNumber": 73
+        },
+        {
+          "label": "Jetmundgarden",
+          "pageNumber": 78
+        },
+        {
+          "label": "Knute-/Albrigtgarden",
+          "pageNumber": 81
+        },
+        {
+          "label": "Teigane",
+          "pageNumber": 86
+        },
+        {
+          "label": "Tore-/Olagarden",
+          "pageNumber": 88
+        },
+        {
+          "label": "Kolbingarden",
+          "pageNumber": 93
+        },
+        {
+          "label": "Bakkely",
+          "pageNumber": 94
+        }
+      ]
+    },
+    {
+      "name": "Stokke",
+      "pageNumber": 97,
+      "parts": [
+        {
+          "label": "Bårdgarden",
+          "pageNumber": 105
+        },
+        {
+          "label": "Olagarden",
+          "pageNumber": 110
+        },
+        {
+          "label": "Myra",
+          "pageNumber": 116
+        },
+        {
+          "label": "Pegarden",
+          "pageNumber": 118
+        },
+        {
+          "label": "Skogli",
+          "pageNumber": 123
+        },
+        {
+          "label": "Slettedalsgarden",
+          "pageNumber": 123
+        }
+      ]
+    },
+    {
+      "name": "Myrholen",
+      "pageNumber": 126,
+      "parts": [
+        {
+          "label": "Store-Myrholen",
+          "pageNumber": 128
+        },
+        {
+          "label": "Lissje-Myrholen",
+          "pageNumber": 133
+        },
+        {
+          "label": "Solvang",
+          "pageNumber": 135
+        },
+        {
+          "label": "Husmenn",
+          "pageNumber": 136
+        }
+      ]
+    },
+    {
+      "name": "Halsen",
+      "pageNumber": 138
+    },
+    {
+      "name": "Fram-Frøland",
+      "pageNumber": 142,
+      "parts": [
+        {
+          "label": "Jogarden",
+          "pageNumber": 144
+        },
+        {
+          "label": "Knutegarden",
+          "pageNumber": 149
+        },
+        {
+          "label": "Djuna",
+          "pageNumber": 151
+        },
+        {
+          "label": "Ljosheim",
+          "pageNumber": 152
+        }
+      ]
+    },
+    {
+      "name": "Ner-Frøland",
+      "pageNumber": 153,
+      "parts": [
+        {
+          "label": "Larsgarden",
+          "pageNumber": 161
+        },
+        {
+          "label": "Jakobgarden",
+          "pageNumber": 166
+        },
+        {
+          "label": "Skulegarden",
+          "pageNumber": 170
+        },
+        {
+          "label": "Karlgarden",
+          "pageNumber": 175
+        },
+        {
+          "label": "Kari-Bertestova",
+          "pageNumber": 176
+        },
+        {
+          "label": "Simagarden",
+          "pageNumber": 179
+        },
+        {
+          "label": "Fredly",
+          "pageNumber": 179
+        },
+        {
+          "label": "Frøylund",
+          "pageNumber": 180
+        },
+        {
+          "label": "Brulund",
+          "pageNumber": 180
+        },
+        {
+          "label": "Grendahuset",
+          "pageNumber": 181
+        }
+      ]
+    },
+    {
+      "name": "Aklestad",
+      "pageNumber": 183,
+      "parts": [
+        {
+          "label": "Jensgarden",
+          "pageNumber": 189
+        },
+        {
+          "label": "Klokkargarden",
+          "pageNumber": 194
+        },
+        {
+          "label": "Arnegarden",
+          "pageNumber": 195
+        },
+        {
+          "label": "Bakken",
+          "pageNumber": 200
+        },
+        {
+          "label": "Engarden",
+          "pageNumber": 203
+        },
+        {
+          "label": "Nygard",
+          "pageNumber": 208
+        },
+        {
+          "label": "Nyheim",
+          "pageNumber": 211
+        },
+        {
+          "label": "Hustomter",
+          "pageNumber": 212
+        }
+      ]
+    },
+    {
+      "name": "Fremste-Holen",
+      "pageNumber": 215,
+      "parts": [
+        {
+          "label": "Lissj-Olagarden",
+          "pageNumber": 223
+        },
+        {
+          "label": "Hustomter",
+          "pageNumber": 226
+        }
+      ]
+    },
+    {
+      "name": "Heimste-Holen",
+      "pageNumber": 229,
+      "parts": [
+        {
+          "label": "Småbruk",
+          "pageNumber": 236
+        }
+      ]
+    },
+    {
+      "name": "Årskogane",
+      "pageNumber": 238,
+      "parts": [
+        {
+          "label": "Småbruk",
+          "pageNumber": 247
+        },
+        {
+          "label": "Husmenn",
+          "pageNumber": 248
+        }
+      ]
+    },
+    {
+      "name": "Rise",
+      "pageNumber": 250,
+      "parts": [
+        {
+          "label": "Simagarden",
+          "pageNumber": 261
+        },
+        {
+          "label": "Larsagarden",
+          "pageNumber": 266
+        },
+        {
+          "label": "Lensmannsgarden",
+          "pageNumber": 271
+        },
+        {
+          "label": "Pegarden",
+          "pageNumber": 277
+        },
+        {
+          "label": "Pålgarden",
+          "pageNumber": 282
+        },
+        {
+          "label": "Tryggesetgarden",
+          "pageNumber": 287
+        },
+        {
+          "label": "Slettebø",
+          "pageNumber": 288
+        },
+        {
+          "label": "Husmenn",
+          "pageNumber": 289
+        }
+      ]
+    },
+    {
+      "name": "Sæbø",
+      "pageNumber": 293,
+      "parts": [
+        {
+          "label": "Bruk 1a (med prestar)",
+          "pageNumber": 305
+        },
+        {
+          "label": "Bruk 1b",
+          "pageNumber": 318
+        },
+        {
+          "label": "Stenes-Olagarden",
+          "pageNumber": 322
+        },
+        {
+          "label": "Tettstaden Sæbø",
+          "pageNumber": 327
+        },
+        {
+          "label": "Sandvikområdet",
+          "pageNumber": 339
+        },
+        {
+          "label": "Sæbøstranda/Sæbøneset",
+          "pageNumber": 348
+        },
+        {
+          "label": "Myra",
+          "pageNumber": 350
+        },
+        {
+          "label": "Hjellen",
+          "pageNumber": 355
+        },
+        {
+          "label": "Indre Sæbøneset",
+          "pageNumber": 359
+        },
+        {
+          "label": "Ytre Sæbøneset",
+          "pageNumber": 364
+        },
+        {
+          "label": "Flatneset",
+          "pageNumber": 369
+        },
+        {
+          "label": "Hustomter",
+          "pageNumber": 372
+        }
+      ]
+    },
+    {
+      "name": "Store-Standal",
+      "pageNumber": 375,
+      "parts": [
+        {
+          "label": "Kolbingarden",
+          "pageNumber": 392
+        },
+        {
+          "label": "Olagarden",
+          "pageNumber": 396
+        },
+        {
+          "label": "Frikegarden",
+          "pageNumber": 400
+        },
+        {
+          "label": "Bøgarden",
+          "pageNumber": 404
+        },
+        {
+          "label": "Bornigarden",
+          "pageNumber": 410
+        },
+        {
+          "label": "Rasmusgarden",
+          "pageNumber": 415
+        },
+        {
+          "label": "Jensgarden",
+          "pageNumber": 419
+        },
+        {
+          "label": "Klubbengarden",
+          "pageNumber": 424
+        },
+        {
+          "label": "Øya-Pegarden",
+          "pageNumber": 428
+        },
+        {
+          "label": "Åmondegarden",
+          "pageNumber": 430
+        },
+        {
+          "label": "Nye-Borni",
+          "pageNumber": 437
+        },
+        {
+          "label": "Storledbakken II",
+          "pageNumber": 438
+        },
+        {
+          "label": "Småbruka",
+          "pageNumber": 439
+        },
+        {
+          "label": "Høydalen",
+          "pageNumber": 441
+        },
+        {
+          "label": "Andre husmenn",
+          "pageNumber": 444
+        }
+      ]
+    },
+    {
+      "name": "Stavset",
+      "pageNumber": 449,
+      "parts": [
+        {
+          "label": "Oppigarden",
+          "pageNumber": 455
+        },
+        {
+          "label": "Nedigarden",
+          "pageNumber": 460
+        },
+        {
+          "label": "Internatskulen",
+          "pageNumber": 464
+        }
+      ]
+    },
+    {
+      "name": "Ytre-Standal",
+      "pageNumber": 468,
+      "parts": [
+        {
+          "label": "Nilsgarden",
+          "pageNumber": 476
+        },
+        {
+          "label": "Olagarden",
+          "pageNumber": 481
+        },
+        {
+          "label": "Bakkane",
+          "pageNumber": 486
+        },
+        {
+          "label": "Jakobgarden",
+          "pageNumber": 489
+        },
+        {
+          "label": "Strandabøgarden",
+          "pageNumber": 495
+        },
+        {
+          "label": "Hustomter",
+          "pageNumber": 497
+        },
+        {
+          "label": "Husmenn",
+          "pageNumber": 498
+        },
+        {
+          "label": "Ein'haugen",
+          "pageNumber": 498
+        }
+      ]
+    },
+    {
+      "name": "Støylen",
+      "pageNumber": 501,
+      "parts": [
+        {
+          "label": "Husmenn",
+          "pageNumber": 508
+        }
+      ]
+    },
+    {
+      "name": "Ysteneset",
+      "pageNumber": 510
+    },
+    {
+      "name": "Stranda",
+      "pageNumber": 514
+    },
+    {
+      "name": "Årsneset",
+      "pageNumber": 516,
+      "parts": [
+        {
+          "label": "Sjurgarden",
+          "pageNumber": 520
+        },
+        {
+          "label": "Arnegarden",
+          "pageNumber": 524
+        },
+        {
+          "label": "Nilstyftene",
+          "pageNumber": 527
+        },
+        {
+          "label": "Nye Arnegarden",
+          "pageNumber": 528
+        },
+        {
+          "label": "Antongarden",
+          "pageNumber": 529
+        },
+        {
+          "label": "Husmenn",
+          "pageNumber": 530
+        },
+        {
+          "label": "Ospeskogane",
+          "pageNumber": 531
+        }
+      ]
+    },
+    {
+      "name": "Ytre-Årsneset",
+      "pageNumber": 533,
+      "parts": [
+        {
+          "label": "Stigane",
+          "pageNumber": 541
+        }
+      ]
+    },
+    {
+      "name": "Klubbeneset",
+      "pageNumber": 545,
+      "parts": [
+        {
+          "label": "Husmenn",
+          "pageNumber": 551
+        },
+        {
+          "label": "Nytun",
+          "pageNumber": 554
+        }
+      ]
+    },
+    {
+      "name": "Saltre",
+      "pageNumber": 555,
+      "parts": [
+        {
+          "label": "Geila",
+          "pageNumber": 564
+        },
+        {
+          "label": "Husmenn",
+          "pageNumber": 566
+        }
+      ]
+    },
+    {
+      "name": "Indre-Øyra",
+      "pageNumber": 569,
+      "parts": [
+        {
+          "label": "Øyrerystene",
+          "pageNumber": 575
+        }
+      ]
+    },
+    {
+      "name": "Ytre-Øyra",
+      "pageNumber": 577
+    },
+    {
+      "name": "Skarbøen",
+      "pageNumber": 584,
+      "parts": [
+        {
+          "label": "Ytre-Skarbøen",
+          "pageNumber": 592
+        },
+        {
+          "label": "Husmenn",
+          "pageNumber": 593
+        }
+      ]
+    },
+    {
+      "name": "Brattheim",
+      "otherNames": [
+        "Bukkeskinnet"
+      ],
+      "pageNumber": 595
+    }
+  ]
+}
