@@ -1,0 +1,304 @@
+{
+  "id": "vanylven-1",
+  "title": "Bygdebok for Vanylven 1: Gard og ætt",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018030648522",
+  "area": "Vanylven",
+  "author": "Haakon M. Fiskaa",
+  "yearReleased": 1957,
+  "coverageFrom": 1600,
+  "coverageTo": 1957,
+  "coverageNote": "omtrentlig",
+  "indexPage": 5,
+  "indexPageOffsetOverride": 3,
+  "pageOffset": 35,
+  "farms": [
+    {
+      "name": "Krokedal",
+      "pageNumber": 1
+    },
+    {
+      "name": "Krokevik",
+      "pageNumber": 2
+    },
+    {
+      "name": "Flugevågen",
+      "pageNumber": 5
+    },
+    {
+      "name": "Brudevik",
+      "pageNumber": 10
+    },
+    {
+      "name": "Sighaug",
+      "pageNumber": 13
+    },
+    {
+      "name": "Hundsnes",
+      "pageNumber": 19
+    },
+    {
+      "name": "Myklebost ytre",
+      "pageNumber": 27
+    },
+    {
+      "name": "Strand ytre",
+      "pageNumber": 33
+    },
+    {
+      "name": "Strand indre",
+      "pageNumber": 39
+    },
+    {
+      "name": "Tørlen",
+      "pageNumber": 50
+    },
+    {
+      "name": "Fiskå",
+      "pageNumber": 57
+    },
+    {
+      "name": "Årøy nordre",
+      "pageNumber": 88
+    },
+    {
+      "name": "Rysten nordre",
+      "pageNumber": 99
+    },
+    {
+      "name": "Eide store",
+      "pageNumber": 106
+    },
+    {
+      "name": "Eide litle",
+      "pageNumber": 123
+    },
+    {
+      "name": "Tunheim ytre",
+      "pageNumber": 130
+    },
+    {
+      "name": "Tunheim midtre",
+      "pageNumber": 143
+    },
+    {
+      "name": "Tunheim indre",
+      "pageNumber": 155
+    },
+    {
+      "name": "Stranda",
+      "pageNumber": 162
+    },
+    {
+      "name": "Bakken",
+      "pageNumber": 170
+    },
+    {
+      "name": "Skjervheim ytre",
+      "pageNumber": 174
+    },
+    {
+      "name": "Kviebakken",
+      "pageNumber": 180
+    },
+    {
+      "name": "Skjervheim indre",
+      "pageNumber": 183
+    },
+    {
+      "name": "Vidnes",
+      "pageNumber": 187
+    },
+    {
+      "name": "Sylte",
+      "pageNumber": 196
+    },
+    {
+      "name": "Lundehaugen",
+      "pageNumber": 209
+    },
+    {
+      "name": "Slåttelid",
+      "pageNumber": 213
+    },
+    {
+      "name": "Myklebost indre",
+      "pageNumber": 216
+    },
+    {
+      "name": "Årstøylen",
+      "pageNumber": 220
+    },
+    {
+      "name": "Brekke øvre",
+      "pageNumber": 223
+    },
+    {
+      "name": "Brekke nedre",
+      "pageNumber": 225
+    },
+    {
+      "name": "Hatlebrekke",
+      "pageNumber": 228
+    },
+    {
+      "name": "Skalle",
+      "pageNumber": 234
+    },
+    {
+      "name": "Ekrheim",
+      "pageNumber": 240
+    },
+    {
+      "name": "Haugen",
+      "pageNumber": 251
+    },
+    {
+      "name": "Morset",
+      "pageNumber": 254
+    },
+    {
+      "name": "Hatlenes",
+      "pageNumber": 258
+    },
+    {
+      "name": "Kråkenes",
+      "pageNumber": 261
+    },
+    {
+      "name": "Vik indre",
+      "pageNumber": 269
+    },
+    {
+      "name": "Rot",
+      "pageNumber": 272
+    },
+    {
+      "name": "Vikebakken",
+      "pageNumber": 276
+    },
+    {
+      "name": "Vik ytre",
+      "pageNumber": 279
+    },
+    {
+      "name": "Slagnes",
+      "pageNumber": 285
+    },
+    {
+      "name": "Torvik litle",
+      "pageNumber": 297
+    },
+    {
+      "name": "Torvik store",
+      "pageNumber": 299
+    },
+    {
+      "name": "Åheim",
+      "pageNumber": 304
+    },
+    {
+      "name": "Årøy søre",
+      "pageNumber": 322
+    },
+    {
+      "name": "Løvoll",
+      "pageNumber": 326
+    },
+    {
+      "name": "Gussdal",
+      "pageNumber": 334
+    },
+    {
+      "name": "Berget",
+      "pageNumber": 340
+    },
+    {
+      "name": "Ekrheimssæter",
+      "pageNumber": 342
+    },
+    {
+      "name": "Rysten søre",
+      "pageNumber": 345
+    },
+    {
+      "name": "Hellebost nordre",
+      "pageNumber": 347
+    },
+    {
+      "name": "Kroken nordre",
+      "pageNumber": 350
+    },
+    {
+      "name": "Almklov store",
+      "pageNumber": 353
+    },
+    {
+      "name": "Almklov litle",
+      "pageNumber": 357
+    },
+    {
+      "name": "Åsen",
+      "pageNumber": 359
+    },
+    {
+      "name": "Duestøylen",
+      "pageNumber": 362
+    },
+    {
+      "name": "Kassen",
+      "pageNumber": 364
+    },
+    {
+      "name": "Lien",
+      "pageNumber": 365
+    },
+    {
+      "name": "Hellebost søre",
+      "pageNumber": 368
+    },
+    {
+      "name": "Åhaugen",
+      "pageNumber": 372
+    },
+    {
+      "name": "Sætrenes",
+      "pageNumber": 374
+    },
+    {
+      "name": "Grofse",
+      "pageNumber": 377
+    },
+    {
+      "name": "Sunndal",
+      "pageNumber": 380
+    },
+    {
+      "name": "Gamlesæter",
+      "pageNumber": 387
+    },
+    {
+      "name": "Kroken søre",
+      "pageNumber": 389
+    },
+    {
+      "name": "Skaret",
+      "pageNumber": 392
+    },
+    {
+      "name": "Halse",
+      "pageNumber": 394
+    },
+    {
+      "name": "Kriken",
+      "pageNumber": 398
+    },
+    {
+      "name": "Tue",
+      "pageNumber": 403
+    },
+    {
+      "name": "Skorge",
+      "pageNumber": 421
+    }
+  ]
+}
