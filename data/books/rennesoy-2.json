@@ -1,0 +1,450 @@
+{
+  "id": "rennesoy-2",
+  "title": "Rennesøy. Gard og ætt 2",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018030748140",
+  "area": "Rennesøy",
+  "author": "Birger Lindanger og Jørg Eirik Waula",
+  "about": "Lenkene går til brukerlistene. «Garden» viser til gårdshistorien, som står foran. Sidetallene fortsetter fra bind 1. Bind 3 har en alfabetisk oversikt over gårder og plasser på s. 1530 og personregister på s. 1544.",
+  "yearReleased": 1993,
+  "coverageFrom": 1520,
+  "coverageTo": 1993,
+  "coverageNote": "omtrentlig",
+  "indexPage": 533,
+  "pageOffset": -525,
+  "farms": [
+    {
+      "name": "Austbø",
+      "pageNumber": 556,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 536
+        },
+        {
+          "label": "Austbøneset",
+          "pageNumber": 569
+        },
+        {
+          "label": "Ladberget",
+          "pageNumber": 570
+        },
+        {
+          "label": "Nygård",
+          "pageNumber": 571
+        },
+        {
+          "label": "Rennaren",
+          "pageNumber": 571
+        },
+        {
+          "label": "Stølsneset",
+          "pageNumber": 571
+        },
+        {
+          "label": "Laksavika",
+          "pageNumber": 572
+        }
+      ]
+    },
+    {
+      "name": "Eltarvåg",
+      "pageNumber": 589,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 580
+        },
+        {
+          "label": "Haugen",
+          "pageNumber": 593
+        },
+        {
+          "label": "Hålå",
+          "pageNumber": 593
+        },
+        {
+          "label": "Djupedal",
+          "pageNumber": 594
+        },
+        {
+          "label": "Holen",
+          "pageNumber": 594
+        },
+        {
+          "label": "Slåtten",
+          "pageNumber": 594
+        }
+      ]
+    },
+    {
+      "name": "Dalåker",
+      "pageNumber": 605,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 596
+        },
+        {
+          "label": "Bakken",
+          "pageNumber": 610
+        },
+        {
+          "label": "Slettå",
+          "pageNumber": 611
+        }
+      ]
+    },
+    {
+      "name": "Førsvoll",
+      "pageNumber": 620,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 613
+        }
+      ]
+    },
+    {
+      "name": "Bjerga",
+      "pageNumber": 634,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 624
+        },
+        {
+          "label": "Glansvollen (Heia)",
+          "pageNumber": 638
+        },
+        {
+          "label": "Storbakken",
+          "pageNumber": 639
+        }
+      ]
+    },
+    {
+      "name": "Sel",
+      "pageNumber": 647,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 640
+        },
+        {
+          "label": "Beite",
+          "pageNumber": 650
+        }
+      ]
+    },
+    {
+      "name": "Dale",
+      "pageNumber": 665,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 651
+        }
+      ]
+    },
+    {
+      "name": "Roaldstad",
+      "pageNumber": 680,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 672
+        }
+      ]
+    },
+    {
+      "name": "Skjørvestad",
+      "pageNumber": 694,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 683
+        },
+        {
+          "label": "Krødne",
+          "pageNumber": 701
+        },
+        {
+          "label": "Skarpvoll",
+          "pageNumber": 701
+        },
+        {
+          "label": "Smalhaug",
+          "pageNumber": 701
+        },
+        {
+          "label": "Hagen",
+          "pageNumber": 702
+        }
+      ]
+    },
+    {
+      "name": "Østhus",
+      "pageNumber": 713,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 703
+        },
+        {
+          "label": "Vågedal",
+          "pageNumber": 726
+        },
+        {
+          "label": "Østhusmarka",
+          "pageNumber": 726
+        },
+        {
+          "label": "Tuene",
+          "pageNumber": 727
+        },
+        {
+          "label": "Østhusvik",
+          "pageNumber": 727
+        }
+      ]
+    },
+    {
+      "name": "Mehus",
+      "pageNumber": 739,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 729
+        },
+        {
+          "label": "Øvrehus",
+          "pageNumber": 746
+        }
+      ]
+    },
+    {
+      "name": "Nordhus",
+      "pageNumber": 766,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 747
+        },
+        {
+          "label": "Leite",
+          "pageNumber": 777
+        },
+        {
+          "label": "Beite",
+          "pageNumber": 778
+        },
+        {
+          "label": "Nordhusmarka",
+          "pageNumber": 778
+        },
+        {
+          "label": "Nordhusvågen",
+          "pageNumber": 778
+        },
+        {
+          "label": "Nordhushauane",
+          "pageNumber": 779
+        }
+      ]
+    },
+    {
+      "name": "Ullanes",
+      "pageNumber": 791,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 781
+        },
+        {
+          "label": "Nausthaug",
+          "pageNumber": 796
+        },
+        {
+          "label": "Nedrebø",
+          "pageNumber": 796
+        }
+      ]
+    },
+    {
+      "name": "Hegland",
+      "pageNumber": 810,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 800
+        },
+        {
+          "label": "Gullhaug",
+          "pageNumber": 824
+        },
+        {
+          "label": "Heglandsbøen",
+          "pageNumber": 824
+        },
+        {
+          "label": "Neshagen",
+          "pageNumber": 824
+        },
+        {
+          "label": "Bule",
+          "pageNumber": 825
+        },
+        {
+          "label": "Vågedal",
+          "pageNumber": 825
+        }
+      ]
+    },
+    {
+      "name": "Ask",
+      "pageNumber": 840,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 829
+        },
+        {
+          "label": "Askevoll",
+          "pageNumber": 853
+        }
+      ]
+    },
+    {
+      "name": "Hodne",
+      "pageNumber": 867,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 855
+        },
+        {
+          "label": "Hodnebakken",
+          "pageNumber": 872
+        },
+        {
+          "label": "Hodneleite",
+          "pageNumber": 872
+        }
+      ]
+    },
+    {
+      "name": "Gongenes",
+      "pageNumber": 887,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 874
+        },
+        {
+          "label": "Gongenessjøen",
+          "pageNumber": 893
+        }
+      ]
+    },
+    {
+      "name": "Brimse",
+      "pageNumber": 905,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 895
+        },
+        {
+          "label": "Kanselliet",
+          "pageNumber": 913
+        },
+        {
+          "label": "Hagen",
+          "pageNumber": 914
+        }
+      ]
+    },
+    {
+      "name": "Nedre Hanasand",
+      "pageNumber": 928,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 915
+        },
+        {
+          "label": "Nerabømyrå",
+          "pageNumber": 936
+        }
+      ]
+    },
+    {
+      "name": "Øvre Hanasand",
+      "pageNumber": 947,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 938
+        },
+        {
+          "label": "Beite",
+          "pageNumber": 953
+        },
+        {
+          "label": "Hanasandsbøen",
+          "pageNumber": 953
+        },
+        {
+          "label": "Duedal",
+          "pageNumber": 954
+        },
+        {
+          "label": "Lyngshaug",
+          "pageNumber": 954
+        }
+      ]
+    },
+    {
+      "name": "Rosnes",
+      "pageNumber": 965,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 956
+        },
+        {
+          "label": "Jonestykket",
+          "pageNumber": 971
+        },
+        {
+          "label": "Larsastykket",
+          "pageNumber": 971
+        }
+      ]
+    },
+    {
+      "name": "Varaberg",
+      "pageNumber": 986,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 973
+        }
+      ]
+    },
+    {
+      "name": "Hegraberg",
+      "pageNumber": 1025,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 1006
+        },
+        {
+          "label": "Stang",
+          "pageNumber": 1044
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "id": "rennesoy-1974",
+  "title": "Rennesøy. Gards- og ættesoge",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2015081708178",
+  "area": "Rennesøy",
+  "author": "Vilhelm Sunnanå og Håvard Vetrhus",
+  "about": "Gårdene på Rennesøy, i alfabetisk rekkefølge. Boka har også et kapittel om Rennesøy i de eldste tider (s. 446) og et om stedsnavn (s. 459). De samme gårdene er med i «Rennesøy. Gard og ætt» fra 1993.",
+  "yearReleased": 1974,
+  "coverageFrom": 1520,
+  "coverageTo": 1974,
+  "coverageNote": "omtrentlig",
+  "indexPage": 5,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Ask",
+      "pageNumber": 9
+    },
+    {
+      "name": "Asmarvik",
+      "pageNumber": 23
+    },
+    {
+      "name": "Austbø",
+      "pageNumber": 28
+    },
+    {
+      "name": "Berge",
+      "pageNumber": 56
+    },
+    {
+      "name": "Bjerga",
+      "pageNumber": 60
+    },
+    {
+      "name": "Brimse",
+      "pageNumber": 70
+    },
+    {
+      "name": "Bø",
+      "pageNumber": 77
+    },
+    {
+      "name": "Dalaker",
+      "pageNumber": 90
+    },
+    {
+      "name": "Dale",
+      "pageNumber": 101
+    },
+    {
+      "name": "Eltarvåg",
+      "pageNumber": 116
+    },
+    {
+      "name": "Ertenstein",
+      "pageNumber": 123
+    },
+    {
+      "name": "Førsvoll",
+      "pageNumber": 129
+    },
+    {
+      "name": "Galta",
+      "pageNumber": 134
+    },
+    {
+      "name": "Gangenes",
+      "pageNumber": 151
+    },
+    {
+      "name": "Hanasand",
+      "pageNumber": 159
+    },
+    {
+      "name": "Hauske",
+      "pageNumber": 178
+    },
+    {
+      "name": "Hegland",
+      "pageNumber": 190
+    },
+    {
+      "name": "Helland",
+      "pageNumber": 205
+    },
+    {
+      "name": "Hodne",
+      "pageNumber": 227
+    },
+    {
+      "name": "Hommervoll",
+      "pageNumber": 237
+    },
+    {
+      "name": "Håvarstein",
+      "pageNumber": 244
+    },
+    {
+      "name": "Litledal",
+      "pageNumber": 266
+    },
+    {
+      "name": "Mehus",
+      "pageNumber": 272
+    },
+    {
+      "name": "Midtbø",
+      "pageNumber": 283
+    },
+    {
+      "name": "Nordbø",
+      "pageNumber": 286
+    },
+    {
+      "name": "Nordhus",
+      "pageNumber": 308
+    },
+    {
+      "name": "Reianes",
+      "pageNumber": 323
+    },
+    {
+      "name": "Risa",
+      "pageNumber": 337
+    },
+    {
+      "name": "Roaldstad",
+      "pageNumber": 349
+    },
+    {
+      "name": "Segleim",
+      "pageNumber": 355
+    },
+    {
+      "name": "Sel",
+      "pageNumber": 359
+    },
+    {
+      "name": "Skjørvestad",
+      "pageNumber": 364
+    },
+    {
+      "name": "Steinsland",
+      "pageNumber": 374
+    },
+    {
+      "name": "Stokdal",
+      "pageNumber": 377
+    },
+    {
+      "name": "Sørbø",
+      "pageNumber": 383
+    },
+    {
+      "name": "Ullanes",
+      "pageNumber": 404
+    },
+    {
+      "name": "Vik",
+      "pageNumber": 414
+    },
+    {
+      "name": "Voll",
+      "pageNumber": 425
+    },
+    {
+      "name": "Østhus",
+      "pageNumber": 434
+    }
+  ]
+}

@@ -1,0 +1,342 @@
+{
+  "id": "rennesoy-3",
+  "title": "Rennesøy. Gard og ætt 3",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2015101448014",
+  "area": "Rennesøy",
+  "author": "Birger Lindanger og Jørg Eirik Waula",
+  "about": "Lenkene går til brukerlistene. «Garden» viser til gårdshistorien, som står foran. Sidetallene fortsetter fra bind 1 og 2. Den alfabetiske oversikten over gårder og plasser på s. 1530 og personregisteret på s. 1544 gjelder alle tre bindene.",
+  "yearReleased": 1993,
+  "coverageFrom": 1520,
+  "coverageTo": 1993,
+  "coverageNote": "omtrentlig",
+  "indexPage": 1530,
+  "pageOffset": -1053,
+  "farms": [
+    {
+      "name": "Bru",
+      "pageNumber": 1091,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 1064
+        },
+        {
+          "label": "Nygård",
+          "pageNumber": 1116
+        },
+        {
+          "label": "Austnes",
+          "pageNumber": 1118
+        },
+        {
+          "label": "Gullhagen",
+          "pageNumber": 1118
+        }
+      ]
+    },
+    {
+      "name": "Sokn",
+      "pageNumber": 1147,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 1122
+        },
+        {
+          "label": "Nygård",
+          "pageNumber": 1160
+        }
+      ]
+    },
+    {
+      "name": "Askje",
+      "pageNumber": 1183,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 1163
+        },
+        {
+          "label": "Askjestranda",
+          "pageNumber": 1218
+        }
+      ]
+    },
+    {
+      "name": "Vaula",
+      "pageNumber": 1237,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 1221
+        },
+        {
+          "label": "Grønevoll",
+          "pageNumber": 1247
+        },
+        {
+          "label": "Laberget",
+          "pageNumber": 1247
+        },
+        {
+          "label": "Litlastykket",
+          "pageNumber": 1247
+        },
+        {
+          "label": "Selvik",
+          "pageNumber": 1247
+        }
+      ]
+    },
+    {
+      "name": "Dysjaland",
+      "pageNumber": 1264,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 1250
+        },
+        {
+          "label": "Torvberget",
+          "pageNumber": 1276
+        }
+      ]
+    },
+    {
+      "name": "Voll",
+      "pageNumber": 1290,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 1277
+        },
+        {
+          "label": "Selnesvik",
+          "pageNumber": 1301
+        },
+        {
+          "label": "Vollsjøen",
+          "pageNumber": 1301
+        },
+        {
+          "label": "Fisterstykket",
+          "pageNumber": 1303
+        },
+        {
+          "label": "Torestykket",
+          "pageNumber": 1303
+        },
+        {
+          "label": "Vollmyrå",
+          "pageNumber": 1303
+        }
+      ]
+    },
+    {
+      "name": "Hodnefjell",
+      "pageNumber": 1330,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 1306
+        },
+        {
+          "label": "Myrå",
+          "pageNumber": 1351
+        },
+        {
+          "label": "Beite",
+          "pageNumber": 1352
+        }
+      ]
+    },
+    {
+      "name": "Kåda",
+      "pageNumber": 1365,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 1355
+        },
+        {
+          "label": "Egrene",
+          "pageNumber": 1370
+        },
+        {
+          "label": "Kådaberget",
+          "pageNumber": 1371
+        }
+      ]
+    },
+    {
+      "name": "Haugvaldstad",
+      "pageNumber": 1396,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 1372
+        },
+        {
+          "label": "Myrå",
+          "pageNumber": 1411
+        },
+        {
+          "label": "Holen",
+          "pageNumber": 1412
+        },
+        {
+          "label": "Skarpevoll",
+          "pageNumber": 1412
+        }
+      ]
+    },
+    {
+      "name": "Finnasand",
+      "pageNumber": 1430,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 1416
+        },
+        {
+          "label": "Finnasandmyra",
+          "pageNumber": 1438
+        },
+        {
+          "label": "Finnasandvika",
+          "pageNumber": 1439
+        },
+        {
+          "label": "Myrå",
+          "pageNumber": 1439
+        },
+        {
+          "label": "Nyestykket",
+          "pageNumber": 1439
+        }
+      ]
+    },
+    {
+      "name": "Utstein Kloster",
+      "pageNumber": 1474,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 1441
+        },
+        {
+          "label": "Fjøløy",
+          "pageNumber": 1498
+        },
+        {
+          "label": "Sorgenfri",
+          "pageNumber": 1501
+        },
+        {
+          "label": "Klubben",
+          "pageNumber": 1502
+        },
+        {
+          "label": "Larsastykket",
+          "pageNumber": 1502
+        },
+        {
+          "label": "Vestre Tarevik",
+          "pageNumber": 1502
+        },
+        {
+          "label": "Barlasten",
+          "pageNumber": 1503
+        },
+        {
+          "label": "Årebrot",
+          "pageNumber": 1503
+        },
+        {
+          "label": "Skipanes",
+          "pageNumber": 1504
+        },
+        {
+          "label": "Nyevoll",
+          "pageNumber": 1505
+        },
+        {
+          "label": "Garmannslund",
+          "pageNumber": 1506
+        },
+        {
+          "label": "Jærbuslåtten",
+          "pageNumber": 1506
+        },
+        {
+          "label": "Garmannslykken",
+          "pageNumber": 1507
+        },
+        {
+          "label": "Garmannsstykket",
+          "pageNumber": 1507
+        },
+        {
+          "label": "Kristenstykket",
+          "pageNumber": 1507
+        },
+        {
+          "label": "Skaret",
+          "pageNumber": 1507
+        },
+        {
+          "label": "Stykket",
+          "pageNumber": 1507
+        },
+        {
+          "label": "Broen (Brunå)",
+          "pageNumber": 1508
+        },
+        {
+          "label": "Guristykket",
+          "pageNumber": 1508
+        },
+        {
+          "label": "Rolandstykket",
+          "pageNumber": 1508
+        },
+        {
+          "label": "Beite",
+          "pageNumber": 1509
+        },
+        {
+          "label": "Muren",
+          "pageNumber": 1509
+        },
+        {
+          "label": "Kvitaneset",
+          "pageNumber": 1510
+        },
+        {
+          "label": "Laksaneset",
+          "pageNumber": 1510
+        },
+        {
+          "label": "Tarevik",
+          "pageNumber": 1510
+        },
+        {
+          "label": "Torestykket",
+          "pageNumber": 1510
+        },
+        {
+          "label": "Osmundsplass",
+          "pageNumber": 1511
+        },
+        {
+          "label": "Prestø",
+          "pageNumber": 1511
+        },
+        {
+          "label": "Skudegraven",
+          "pageNumber": 1511
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,382 @@
+{
+  "id": "rennesoy-1",
+  "title": "Rennesøy. Gard og ætt 1",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2015111308006",
+  "area": "Rennesøy",
+  "author": "Birger Lindanger og Jørg Eirik Waula",
+  "about": "Lenkene går til brukerlistene. «Garden» viser til gårdshistorien, som står foran. Innholdslisten dekker alle tre bindene, og sidetallene fortsetter fra bind til bind. Bind 3 har en alfabetisk oversikt over gårder og plasser på s. 1530 og personregister på s. 1544.",
+  "yearReleased": 1993,
+  "coverageFrom": 1520,
+  "coverageTo": 1993,
+  "coverageNote": "omtrentlig",
+  "indexPage": 5,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Sør Reianes",
+      "pageNumber": 47,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 30
+        },
+        {
+          "label": "Låder",
+          "pageNumber": 52
+        },
+        {
+          "label": "Gangstø",
+          "pageNumber": 53
+        },
+        {
+          "label": "Vindheim",
+          "pageNumber": 53
+        },
+        {
+          "label": "Nørevåg",
+          "pageNumber": 54
+        }
+      ]
+    },
+    {
+      "name": "Nord Reianes",
+      "pageNumber": 57,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 30
+        }
+      ]
+    },
+    {
+      "name": "Galta",
+      "pageNumber": 87,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 64
+        },
+        {
+          "label": "Lynghaugsletta",
+          "pageNumber": 99
+        }
+      ]
+    },
+    {
+      "name": "Voll",
+      "pageNumber": 111,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 100
+        }
+      ]
+    },
+    {
+      "name": "Bø",
+      "pageNumber": 134,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 121
+        },
+        {
+          "label": "Bøskjær",
+          "pageNumber": 144
+        },
+        {
+          "label": "Torsbakken",
+          "pageNumber": 144
+        }
+      ]
+    },
+    {
+      "name": "Seglem",
+      "pageNumber": 159,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 152
+        }
+      ]
+    },
+    {
+      "name": "Asmarvik",
+      "pageNumber": 170,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 163
+        }
+      ]
+    },
+    {
+      "name": "Steinsland",
+      "pageNumber": 179,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 174
+        }
+      ]
+    },
+    {
+      "name": "Stokdal",
+      "pageNumber": 188,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 182
+        },
+        {
+          "label": "Dalen",
+          "pageNumber": 190
+        }
+      ]
+    },
+    {
+      "name": "Risa",
+      "pageNumber": 205,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 192
+        },
+        {
+          "label": "Gjerde",
+          "pageNumber": 212
+        },
+        {
+          "label": "Slåtteplassen",
+          "pageNumber": 212
+        },
+        {
+          "label": "Storhaug",
+          "pageNumber": 212
+        },
+        {
+          "label": "Vassflekket",
+          "pageNumber": 212
+        }
+      ]
+    },
+    {
+      "name": "Hommervoll",
+      "pageNumber": 226,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 214
+        }
+      ]
+    },
+    {
+      "name": "Sørbø",
+      "pageNumber": 259,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 234
+        },
+        {
+          "label": "Kornbing",
+          "pageNumber": 270
+        },
+        {
+          "label": "Dalen",
+          "pageNumber": 271
+        },
+        {
+          "label": "Nedrebø",
+          "pageNumber": 271
+        },
+        {
+          "label": "Urå",
+          "pageNumber": 271
+        },
+        {
+          "label": "Beite",
+          "pageNumber": 272
+        }
+      ]
+    },
+    {
+      "name": "Ertenstein",
+      "pageNumber": 284,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 274
+        },
+        {
+          "label": "Kophaug",
+          "pageNumber": 287
+        }
+      ]
+    },
+    {
+      "name": "Litladal",
+      "pageNumber": 297,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 289
+        }
+      ]
+    },
+    {
+      "name": "Helland",
+      "pageNumber": 320,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 301
+        },
+        {
+          "label": "Hegningsvoll",
+          "pageNumber": 336
+        },
+        {
+          "label": "Vindhaug",
+          "pageNumber": 336
+        },
+        {
+          "label": "Hegning",
+          "pageNumber": 338
+        }
+      ]
+    },
+    {
+      "name": "Hauskje",
+      "pageNumber": 354,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 341
+        },
+        {
+          "label": "Stølen",
+          "pageNumber": 366
+        },
+        {
+          "label": "Kroken",
+          "pageNumber": 368
+        },
+        {
+          "label": "Ekrene",
+          "pageNumber": 369
+        },
+        {
+          "label": "Langemann",
+          "pageNumber": 369
+        },
+        {
+          "label": "Bakken",
+          "pageNumber": 370
+        },
+        {
+          "label": "Tromfane",
+          "pageNumber": 370
+        },
+        {
+          "label": "Nydal",
+          "pageNumber": 371
+        },
+        {
+          "label": "Urå",
+          "pageNumber": 371
+        }
+      ]
+    },
+    {
+      "name": "Håvarstein",
+      "pageNumber": 395,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 374
+        },
+        {
+          "label": "Holmen",
+          "pageNumber": 418
+        },
+        {
+          "label": "Håvarsteinsjøen",
+          "pageNumber": 418
+        }
+      ]
+    },
+    {
+      "name": "Vik",
+      "pageNumber": 435,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 421
+        },
+        {
+          "label": "Hauane",
+          "pageNumber": 452
+        },
+        {
+          "label": "Vikevåg",
+          "pageNumber": 453
+        },
+        {
+          "label": "Kleivavoll",
+          "pageNumber": 454
+        },
+        {
+          "label": "Kleivå",
+          "pageNumber": 454
+        },
+        {
+          "label": "Vågen",
+          "pageNumber": 454
+        }
+      ]
+    },
+    {
+      "name": "Berge",
+      "pageNumber": 465,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 457
+        }
+      ]
+    },
+    {
+      "name": "Midtbø",
+      "pageNumber": 474,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 470
+        }
+      ]
+    },
+    {
+      "name": "Nordbø",
+      "pageNumber": 501,
+      "parts": [
+        {
+          "label": "Garden",
+          "pageNumber": 482
+        },
+        {
+          "label": "Stemmen",
+          "pageNumber": 516
+        },
+        {
+          "label": "Risala",
+          "pageNumber": 518
+        },
+        {
+          "label": "Beite",
+          "pageNumber": 519
+        }
+      ]
+    }
+  ]
+}

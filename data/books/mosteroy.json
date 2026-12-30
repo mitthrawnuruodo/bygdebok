@@ -1,0 +1,88 @@
+{
+  "id": "mosteroy",
+  "title": "Mosterøy, Bru, Sokn og V. Åmøy. Gards- og ættesoge",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2016060848080",
+  "area": "Rennesøy",
+  "author": "Ove Hestvold (red.)",
+  "about": "Gårdene i den tidligere Mosterøy kommune. Olav Heskestad skrev om tiden før 1900, Olav Edland og Olav Nesheim om tiden etter. De samme gårdene er med i «Rennesøy. Gard og ætt» 2 og 3 fra 1993.",
+  "yearReleased": 1985,
+  "coverageFrom": 1600,
+  "coverageTo": 1985,
+  "coverageNote": "omtrentlig",
+  "indexPage": 4,
+  "pageOffset": 3,
+  "offsetChanges": [
+    {
+      "fromPage": 49,
+      "offset": 7
+    },
+    {
+      "fromPage": 113,
+      "offset": 11
+    }
+  ],
+  "farms": [
+    {
+      "name": "Rosnes",
+      "pageNumber": 11
+    },
+    {
+      "name": "Vareberg",
+      "pageNumber": 24
+    },
+    {
+      "name": "Hegreberg",
+      "pageNumber": 37
+    },
+    {
+      "name": "Bru",
+      "pageNumber": 47
+    },
+    {
+      "name": "Sokn",
+      "pageNumber": 70
+    },
+    {
+      "name": "Aske",
+      "pageNumber": 81
+    },
+    {
+      "name": "Vaula",
+      "pageNumber": 99
+    },
+    {
+      "name": "Dysjaland",
+      "otherNames": [
+        "Dyskjaland",
+        "Dysjeland",
+        "Døskeland",
+        "Dyskeland"
+      ],
+      "pageNumber": 113
+    },
+    {
+      "name": "Voll",
+      "pageNumber": 122
+    },
+    {
+      "name": "Hodnefjell",
+      "pageNumber": 138
+    },
+    {
+      "name": "Kåda",
+      "pageNumber": 154
+    },
+    {
+      "name": "Haugvaldstad",
+      "pageNumber": 161
+    },
+    {
+      "name": "Finnesand",
+      "pageNumber": 174
+    },
+    {
+      "name": "Utstein Kloster",
+      "pageNumber": 183
+    }
+  ]
+}
