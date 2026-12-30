@@ -222,6 +222,7 @@
       "Sletteskog"
     ],
     [
+      "Hetlelid",
       "Hetleli",
       "Hetlelio"
     ],
@@ -876,6 +877,7 @@
       "Helgaland"
     ],
     [
+      "Røykjelstad",
       "Røgjelstad",
       "Røgelstad"
     ],
@@ -934,7 +936,8 @@
       "Tveita",
       "Tveito",
       "Tveite",
-      "Tveiti"
+      "Tveiti",
+      "Tveitå"
     ],
     [
       "Askvold",
@@ -1988,7 +1991,8 @@
       "Byrkje",
       "Børkjo",
       "Bjørkum",
-      "Bjørko"
+      "Bjørko",
+      "Byrkja"
     ],
     [
       "Tvinno",
@@ -2864,7 +2868,8 @@
     ],
     [
       "Brekka",
-      "Brekken"
+      "Brekken",
+      "Brekkå"
     ],
     [
       "Eldegard",
@@ -3117,7 +3122,8 @@
     ],
     [
       "Kirkhus",
-      "Kyrkj'hus"
+      "Kyrkj'hus",
+      "Kyrkhus"
     ],
     [
       "Skålevik",
@@ -4341,6 +4347,39 @@
     [
       "Seljereite",
       "Sellereite"
+    ],
+    [
+      "Mæle",
+      "Mele"
+    ],
+    [
+      "Svinelid",
+      "Svinelie",
+      "Svinali"
+    ],
+    [
+      "Teigen",
+      "Teien"
+    ],
+    [
+      "Gulbergvika",
+      "Gullbergvik"
+    ],
+    [
+      "Hetlevika",
+      "Hetlevik"
+    ],
+    [
+      "Tjelltveit",
+      "Tjeltveit"
+    ],
+    [
+      "Raudlende",
+      "Rødlende"
+    ],
+    [
+      "Vikane",
+      "Vigane"
     ]
   ]
 }

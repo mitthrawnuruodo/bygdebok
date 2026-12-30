@@ -1,0 +1,368 @@
+{
+  "id": "hjelmeland-1938",
+  "title": "Hjelmeland: Skipreid, herad og kyrkjesokn, gard og ætt",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2012030524026",
+  "area": "Hjelmeland",
+  "author": "Tor Skiftun",
+  "about": "Første del, til s. 280, er allmenn bygdehistorie. Husmenn står på s. 285, en liste over selveiergods i Ryfylke fra 1755 på s. 501 og utvandringen til Amerika på s. 503.",
+  "yearReleased": 1938,
+  "coverageFrom": 1520,
+  "coverageTo": 1938,
+  "coverageNote": "omtrentlig",
+  "indexPage": 5,
+  "pageOffset": 5,
+  "farms": [
+    {
+      "name": "Øye",
+      "pageNumber": 288
+    },
+    {
+      "name": "Øyehamn",
+      "pageNumber": 292
+    },
+    {
+      "name": "Gulbergvika",
+      "pageNumber": 292
+    },
+    {
+      "name": "Hankallevik",
+      "pageNumber": 292
+    },
+    {
+      "name": "Breiabø",
+      "pageNumber": 293
+    },
+    {
+      "name": "Breivik",
+      "pageNumber": 293
+    },
+    {
+      "name": "Hetlevika",
+      "pageNumber": 294
+    },
+    {
+      "name": "Dalen",
+      "pageNumber": 295
+    },
+    {
+      "name": "Vestersjø",
+      "pageNumber": 296
+    },
+    {
+      "name": "Flåtene",
+      "pageNumber": 297
+    },
+    {
+      "name": "Rosså",
+      "pageNumber": 298
+    },
+    {
+      "name": "Skår",
+      "pageNumber": 299
+    },
+    {
+      "name": "Aukland",
+      "pageNumber": 302
+    },
+    {
+      "name": "Haug",
+      "pageNumber": 309
+    },
+    {
+      "name": "Tuftene",
+      "pageNumber": 312
+    },
+    {
+      "name": "Tjelltveit",
+      "pageNumber": 313
+    },
+    {
+      "name": "Helgeland",
+      "about": "på Ombo",
+      "pageNumber": 314
+    },
+    {
+      "name": "Søre Knutsvik",
+      "pageNumber": 317
+    },
+    {
+      "name": "Nordre Knutsvik",
+      "pageNumber": 322
+    },
+    {
+      "name": "Skiftun",
+      "pageNumber": 325
+    },
+    {
+      "name": "Asheim",
+      "pageNumber": 330
+    },
+    {
+      "name": "Åsland",
+      "pageNumber": 332
+    },
+    {
+      "name": "Foss",
+      "pageNumber": 335
+    },
+    {
+      "name": "Fosså",
+      "pageNumber": 340
+    },
+    {
+      "name": "Nesvik",
+      "pageNumber": 342
+    },
+    {
+      "name": "Bastlid",
+      "pageNumber": 345
+    },
+    {
+      "name": "Vardane",
+      "pageNumber": 346
+    },
+    {
+      "name": "Ytre Eiane",
+      "pageNumber": 346
+    },
+    {
+      "name": "Indre Eiane",
+      "pageNumber": 349
+    },
+    {
+      "name": "Ytre Ramsfjell",
+      "pageNumber": 350
+    },
+    {
+      "name": "Indre Ramsfjell",
+      "pageNumber": 354
+    },
+    {
+      "name": "Dale",
+      "pageNumber": 355
+    },
+    {
+      "name": "Østerhus",
+      "pageNumber": 356
+    },
+    {
+      "name": "Vadla",
+      "pageNumber": 359
+    },
+    {
+      "name": "Hjorteland",
+      "pageNumber": 363
+    },
+    {
+      "name": "Kromshagen",
+      "pageNumber": 365
+    },
+    {
+      "name": "Øvre Hauge",
+      "pageNumber": 366
+    },
+    {
+      "name": "Nedre Hauge",
+      "pageNumber": 369
+    },
+    {
+      "name": "Gil",
+      "pageNumber": 373
+    },
+    {
+      "name": "Segadal",
+      "pageNumber": 374
+    },
+    {
+      "name": "Førde",
+      "pageNumber": 377
+    },
+    {
+      "name": "Tøtlandsvik",
+      "pageNumber": 392
+    },
+    {
+      "name": "Vormeland",
+      "pageNumber": 395
+    },
+    {
+      "name": "Fundingsland",
+      "pageNumber": 399
+    },
+    {
+      "name": "Raudlende",
+      "pageNumber": 400
+    },
+    {
+      "name": "Tøtland",
+      "pageNumber": 400
+    },
+    {
+      "name": "Fossane",
+      "pageNumber": 406
+    },
+    {
+      "name": "Tveitå",
+      "pageNumber": 407
+    },
+    {
+      "name": "Mæland",
+      "pageNumber": 407
+    },
+    {
+      "name": "Kleivaland",
+      "pageNumber": 411
+    },
+    {
+      "name": "Ritland",
+      "pageNumber": 413
+    },
+    {
+      "name": "Kløv",
+      "pageNumber": 414
+    },
+    {
+      "name": "Helgeland",
+      "about": "i Vormedalen",
+      "pageNumber": 415
+    },
+    {
+      "name": "Laugaland",
+      "pageNumber": 416
+    },
+    {
+      "name": "Breiland",
+      "pageNumber": 422
+    },
+    {
+      "name": "Bjelland",
+      "pageNumber": 424
+    },
+    {
+      "name": "Skogen",
+      "pageNumber": 426
+    },
+    {
+      "name": "Vikane",
+      "pageNumber": 427
+    },
+    {
+      "name": "Fjosvik",
+      "pageNumber": 427
+    },
+    {
+      "name": "Hegland",
+      "pageNumber": 427
+    },
+    {
+      "name": "Hetland",
+      "pageNumber": 428
+    },
+    {
+      "name": "Jørmeland",
+      "pageNumber": 430
+    },
+    {
+      "name": "Husstøl",
+      "pageNumber": 431
+    },
+    {
+      "name": "Einervoll",
+      "pageNumber": 432
+    },
+    {
+      "name": "Øvre Fevoll",
+      "pageNumber": 433
+    },
+    {
+      "name": "Nedre Fevoll",
+      "pageNumber": 436
+    },
+    {
+      "name": "Steinsland",
+      "pageNumber": 439
+    },
+    {
+      "name": "Kvamegardane",
+      "pageNumber": 442
+    },
+    {
+      "name": "Hagalid",
+      "pageNumber": 448
+    },
+    {
+      "name": "Sæbø",
+      "pageNumber": 449,
+      "parts": [
+        {
+          "label": "Vågen",
+          "pageNumber": 455
+        }
+      ]
+    },
+    {
+      "name": "Prestegarden",
+      "pageNumber": 462
+    },
+    {
+      "name": "Tuntland",
+      "pageNumber": 466
+    },
+    {
+      "name": "Røykjelstad",
+      "pageNumber": 468
+    },
+    {
+      "name": "Sande",
+      "pageNumber": 470
+    },
+    {
+      "name": "Pundsnes",
+      "pageNumber": 473
+    },
+    {
+      "name": "Kleppa",
+      "pageNumber": 475
+    },
+    {
+      "name": "Askvik",
+      "pageNumber": 479
+    },
+    {
+      "name": "Askvikbøen",
+      "pageNumber": 481
+    },
+    {
+      "name": "Skotland",
+      "pageNumber": 481
+    },
+    {
+      "name": "Hundsnes",
+      "pageNumber": 482
+    },
+    {
+      "name": "Kro",
+      "pageNumber": 482
+    },
+    {
+      "name": "Lerstøl",
+      "pageNumber": 482
+    },
+    {
+      "name": "Espeland",
+      "pageNumber": 483
+    },
+    {
+      "name": "Hauske",
+      "pageNumber": 485
+    },
+    {
+      "name": "Mjølhus",
+      "pageNumber": 488
+    },
+    {
+      "name": "Viga",
+      "pageNumber": 494
+    }
+  ]
+}

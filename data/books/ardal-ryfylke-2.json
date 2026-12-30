@@ -1,0 +1,694 @@
+{
+  "id": "ardal-ryfylke-2",
+  "title": "Årdal 2: Gardane og folket",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018030748039",
+  "area": "Årdal i Ryfylke",
+  "author": "Sigurd Eikeland",
+  "about": "Om Årdal i Ryfylke, ikke Årdal i Sogn. Tillegg og rettelser til bind 1 står på s. 12 og 20, matrikkelen fra 1668 på s. 25 og navn i naturen på s. 32.",
+  "yearReleased": 1971,
+  "coverageFrom": 1520,
+  "coverageTo": 1971,
+  "coverageNote": "omtrentlig",
+  "indexPage": 5,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Byrkja",
+      "pageNumber": 41,
+      "parts": [
+        {
+          "label": "Rove",
+          "pageNumber": 55
+        },
+        {
+          "label": "Sveholen",
+          "pageNumber": 56
+        },
+        {
+          "label": "Byrkjebøen",
+          "pageNumber": 56
+        }
+      ]
+    },
+    {
+      "name": "Ingvaldstad",
+      "pageNumber": 60
+    },
+    {
+      "name": "Eggebø",
+      "pageNumber": 66
+    },
+    {
+      "name": "Erland",
+      "pageNumber": 72
+    },
+    {
+      "name": "Gjesfjell",
+      "pageNumber": 78
+    },
+    {
+      "name": "Riskedal",
+      "pageNumber": 87,
+      "parts": [
+        {
+          "label": "Perstykket",
+          "pageNumber": 100
+        },
+        {
+          "label": "Nedre Øyane",
+          "pageNumber": 101
+        },
+        {
+          "label": "Riskedalsbøen",
+          "pageNumber": 103
+        },
+        {
+          "label": "Aurånå",
+          "pageNumber": 103
+        },
+        {
+          "label": "Knaget",
+          "pageNumber": 105
+        },
+        {
+          "label": "Lindebakken",
+          "pageNumber": 106
+        },
+        {
+          "label": "Skogaslåttå",
+          "pageNumber": 106
+        },
+        {
+          "label": "Riskedalsbakkane",
+          "pageNumber": 107
+        },
+        {
+          "label": "Benken",
+          "pageNumber": 108
+        }
+      ]
+    },
+    {
+      "name": "Nedre Mæle",
+      "pageNumber": 112,
+      "parts": [
+        {
+          "label": "Horten",
+          "pageNumber": 136
+        },
+        {
+          "label": "Mælsbakkane",
+          "pageNumber": 139
+        },
+        {
+          "label": "Mælsstrannå",
+          "pageNumber": 140
+        },
+        {
+          "label": "Mælsosen",
+          "pageNumber": 141
+        },
+        {
+          "label": "Notavoll",
+          "pageNumber": 142
+        }
+      ]
+    },
+    {
+      "name": "Øvre Mæle",
+      "pageNumber": 147
+    },
+    {
+      "name": "Ytrevoll",
+      "pageNumber": 159,
+      "parts": [
+        {
+          "label": "Solheim",
+          "pageNumber": 169
+        },
+        {
+          "label": "Vassbakkane",
+          "pageNumber": 169
+        }
+      ]
+    },
+    {
+      "name": "Kyrkhus",
+      "pageNumber": 173,
+      "parts": [
+        {
+          "label": "Borgen",
+          "pageNumber": 178
+        },
+        {
+          "label": "Sanden",
+          "pageNumber": 190
+        },
+        {
+          "label": "Neset",
+          "pageNumber": 192
+        },
+        {
+          "label": "Teien",
+          "pageNumber": 192
+        },
+        {
+          "label": "Vollen",
+          "pageNumber": 193
+        },
+        {
+          "label": "Garen",
+          "pageNumber": 195
+        }
+      ]
+    },
+    {
+      "name": "Fremre Sedberg",
+      "pageNumber": 197,
+      "parts": [
+        {
+          "label": "Grov",
+          "pageNumber": 206
+        }
+      ]
+    },
+    {
+      "name": "Midtre Sedberg",
+      "otherNames": [
+        "Austigard"
+      ],
+      "pageNumber": 209,
+      "parts": [
+        {
+          "label": "Litlamo",
+          "pageNumber": 218
+        },
+        {
+          "label": "Einarsmyrå",
+          "pageNumber": 219
+        },
+        {
+          "label": "Storflåt",
+          "pageNumber": 220
+        },
+        {
+          "label": "Gjerde",
+          "pageNumber": 220
+        }
+      ]
+    },
+    {
+      "name": "Sedberg Ø.",
+      "pageNumber": 222,
+      "parts": [
+        {
+          "label": "Dalane",
+          "pageNumber": 229
+        },
+        {
+          "label": "Flåden",
+          "pageNumber": 231
+        }
+      ]
+    },
+    {
+      "name": "Østerhus",
+      "pageNumber": 234,
+      "parts": [
+        {
+          "label": "Hagen",
+          "pageNumber": 241
+        },
+        {
+          "label": "Ristingsvoll",
+          "pageNumber": 243
+        },
+        {
+          "label": "Vollen",
+          "pageNumber": 246
+        },
+        {
+          "label": "Teiane",
+          "pageNumber": 247
+        }
+      ]
+    },
+    {
+      "name": "Vadla",
+      "pageNumber": 250,
+      "parts": [
+        {
+          "label": "Myrå",
+          "pageNumber": 265
+        },
+        {
+          "label": "Grov",
+          "pageNumber": 269
+        },
+        {
+          "label": "Litlamo",
+          "pageNumber": 270
+        },
+        {
+          "label": "Vollen",
+          "pageNumber": 273
+        }
+      ]
+    },
+    {
+      "name": "Randveteigen",
+      "pageNumber": 276,
+      "parts": [
+        {
+          "label": "Litle Vadla",
+          "pageNumber": 286
+        }
+      ]
+    },
+    {
+      "name": "Høyland",
+      "pageNumber": 295
+    },
+    {
+      "name": "Litle Skogarbø",
+      "otherNames": [
+        "Brekkå"
+      ],
+      "pageNumber": 298
+    },
+    {
+      "name": "Skogarbø",
+      "pageNumber": 300,
+      "parts": [
+        {
+          "label": "England",
+          "pageNumber": 305
+        }
+      ]
+    },
+    {
+      "name": "Nedre Valheim",
+      "pageNumber": 306,
+      "parts": [
+        {
+          "label": "Valheimsbakkane",
+          "pageNumber": 320
+        },
+        {
+          "label": "Ospeteigen",
+          "pageNumber": 321
+        },
+        {
+          "label": "Valheimsleitet",
+          "pageNumber": 322
+        }
+      ]
+    },
+    {
+      "name": "Øvre Valheim",
+      "pageNumber": 324,
+      "parts": [
+        {
+          "label": "Vatne",
+          "pageNumber": 335
+        },
+        {
+          "label": "Valheimstræ",
+          "pageNumber": 337
+        },
+        {
+          "label": "Valheimsbrunå",
+          "pageNumber": 339
+        }
+      ]
+    },
+    {
+      "name": "Bergeland",
+      "pageNumber": 344,
+      "parts": [
+        {
+          "label": "Træ",
+          "pageNumber": 353
+        },
+        {
+          "label": "Rauneflåtå",
+          "pageNumber": 355
+        },
+        {
+          "label": "Runnane",
+          "pageNumber": 356
+        }
+      ]
+    },
+    {
+      "name": "Rake",
+      "pageNumber": 359,
+      "parts": [
+        {
+          "label": "Holmane",
+          "pageNumber": 366
+        }
+      ]
+    },
+    {
+      "name": "Øvre Tysdal",
+      "pageNumber": 368,
+      "parts": [
+        {
+          "label": "Grovene",
+          "pageNumber": 378
+        }
+      ]
+    },
+    {
+      "name": "Tengesdal",
+      "pageNumber": 381
+    },
+    {
+      "name": "Grasdalen",
+      "pageNumber": 387
+    },
+    {
+      "name": "Storådalen",
+      "pageNumber": 388
+    },
+    {
+      "name": "Lyngsnes",
+      "pageNumber": 389
+    },
+    {
+      "name": "Viglesdal",
+      "pageNumber": 390
+    },
+    {
+      "name": "Hia",
+      "pageNumber": 400
+    },
+    {
+      "name": "Åse",
+      "pageNumber": 406,
+      "parts": [
+        {
+          "label": "Åsebakkane",
+          "pageNumber": 413
+        }
+      ]
+    },
+    {
+      "name": "Selflåd",
+      "pageNumber": 415
+    },
+    {
+      "name": "Nes",
+      "pageNumber": 418
+    },
+    {
+      "name": "Egland",
+      "pageNumber": 423,
+      "parts": [
+        {
+          "label": "Svinelid",
+          "pageNumber": 432
+        }
+      ]
+    },
+    {
+      "name": "Riveland",
+      "pageNumber": 436,
+      "parts": [
+        {
+          "label": "Dyrsvikjå",
+          "pageNumber": 453
+        }
+      ]
+    },
+    {
+      "name": "Kaltveit",
+      "pageNumber": 456,
+      "parts": [
+        {
+          "label": "Livastøl",
+          "pageNumber": 461
+        },
+        {
+          "label": "Kvalen",
+          "pageNumber": 466
+        },
+        {
+          "label": "Leiken",
+          "pageNumber": 469
+        }
+      ]
+    },
+    {
+      "name": "Ullestad",
+      "pageNumber": 473,
+      "parts": [
+        {
+          "label": "Haugane",
+          "pageNumber": 482
+        },
+        {
+          "label": "Leitet",
+          "pageNumber": 485
+        },
+        {
+          "label": "Steinane",
+          "pageNumber": 489
+        }
+      ]
+    },
+    {
+      "name": "Tveit",
+      "pageNumber": 492,
+      "parts": [
+        {
+          "label": "Lakåsen",
+          "pageNumber": 498
+        },
+        {
+          "label": "Utmyrane",
+          "pageNumber": 504
+        }
+      ]
+    },
+    {
+      "name": "Boremyr",
+      "pageNumber": 509
+    },
+    {
+      "name": "Erlia",
+      "pageNumber": 512
+    },
+    {
+      "name": "Måland",
+      "pageNumber": 516,
+      "parts": [
+        {
+          "label": "Skifteshaugen",
+          "pageNumber": 522
+        },
+        {
+          "label": "Dalavoll",
+          "pageNumber": 524
+        }
+      ]
+    },
+    {
+      "name": "Søre Tysdal",
+      "pageNumber": 526,
+      "parts": [
+        {
+          "label": "Kvalåsvoll",
+          "pageNumber": 537
+        },
+        {
+          "label": "Grimslid",
+          "pageNumber": 538
+        },
+        {
+          "label": "Orrelunden",
+          "pageNumber": 541
+        }
+      ]
+    },
+    {
+      "name": "Bjørkestølen",
+      "pageNumber": 544
+    },
+    {
+      "name": "Dritland",
+      "pageNumber": 549
+    },
+    {
+      "name": "Tjentland",
+      "pageNumber": 558,
+      "parts": [
+        {
+          "label": "Håbakkane",
+          "pageNumber": 564
+        },
+        {
+          "label": "Torjå",
+          "pageNumber": 574
+        },
+        {
+          "label": "Bakkaplassane",
+          "pageNumber": 576
+        }
+      ]
+    },
+    {
+      "name": "Soppeland",
+      "pageNumber": 580,
+      "parts": [
+        {
+          "label": "Steinskard",
+          "pageNumber": 591
+        }
+      ]
+    },
+    {
+      "name": "Svadberg",
+      "pageNumber": 594,
+      "parts": [
+        {
+          "label": "Svadbergsjøen",
+          "pageNumber": 605
+        },
+        {
+          "label": "Svadberghorten",
+          "pageNumber": 605
+        },
+        {
+          "label": "Torvå",
+          "pageNumber": 609
+        },
+        {
+          "label": "Geilå",
+          "pageNumber": 611
+        },
+        {
+          "label": "Hetlelid",
+          "pageNumber": 613
+        }
+      ]
+    },
+    {
+      "name": "Stølen",
+      "pageNumber": 616
+    },
+    {
+      "name": "Litle Døvik",
+      "pageNumber": 623,
+      "parts": [
+        {
+          "label": "Sveltarvik",
+          "pageNumber": 628
+        },
+        {
+          "label": "Døvikhammaren",
+          "pageNumber": 629
+        },
+        {
+          "label": "Krossnes",
+          "pageNumber": 629
+        }
+      ]
+    },
+    {
+      "name": "Store Døvik",
+      "pageNumber": 632,
+      "parts": [
+        {
+          "label": "Skiftesvik",
+          "pageNumber": 640
+        },
+        {
+          "label": "Åsen",
+          "pageNumber": 644
+        },
+        {
+          "label": "Midtbrekkå",
+          "pageNumber": 646
+        }
+      ]
+    },
+    {
+      "name": "Sørskår",
+      "pageNumber": 648,
+      "parts": [
+        {
+          "label": "Flåden",
+          "pageNumber": 655
+        },
+        {
+          "label": "Leitet",
+          "pageNumber": 655
+        },
+        {
+          "label": "Flåden",
+          "pageNumber": 660
+        }
+      ]
+    },
+    {
+      "name": "Ur",
+      "pageNumber": 664,
+      "parts": [
+        {
+          "label": "Erevik",
+          "pageNumber": 668
+        },
+        {
+          "label": "Urliå",
+          "pageNumber": 674
+        },
+        {
+          "label": "Digestykket",
+          "pageNumber": 674
+        }
+      ]
+    },
+    {
+      "name": "Litle Nessa",
+      "pageNumber": 677,
+      "parts": [
+        {
+          "label": "Hala",
+          "pageNumber": 687
+        },
+        {
+          "label": "Nessabakkane",
+          "pageNumber": 690
+        },
+        {
+          "label": "Nessaliå",
+          "pageNumber": 692
+        },
+        {
+          "label": "Tjønnskar",
+          "pageNumber": 692
+        },
+        {
+          "label": "Nessaurå",
+          "pageNumber": 693
+        }
+      ]
+    },
+    {
+      "name": "Store Nessa",
+      "pageNumber": 696,
+      "parts": [
+        {
+          "label": "Nessasjøen",
+          "pageNumber": 708
+        },
+        {
+          "label": "Kråkenes",
+          "pageNumber": 710
+        }
+      ]
+    }
+  ]
+}
