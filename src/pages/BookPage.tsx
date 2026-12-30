@@ -14,7 +14,7 @@ import { FilterField } from '../components/FilterField.tsx';
 import { type Option, OptionLinks } from '../components/OptionLinks.tsx';
 import { LoadError, Loading } from '../components/Status.tsx';
 import { useIndex, useStore } from '../store.ts';
-import { countFarms, describeBook } from '../text.ts';
+import { areaAndRegion, countFarms, describeBook } from '../text.ts';
 import { usePageMeta } from '../usePageMeta.ts';
 import { NotFoundPage } from './NotFoundPage.tsx';
 
@@ -42,7 +42,7 @@ function BookDetails({ book }: { book: IndexBook }) {
     <>
       <h1>{book.title}</h1>
       <dl className="book-facts">
-        <Fact term="Område">{[...new Set([book.area, region])].filter(Boolean).join(', ') || undefined}</Fact>
+        <Fact term="Område">{areaAndRegion(book.area, region) || undefined}</Fact>
         <Fact term="Periode">{hidePeriod ? undefined : formatPeriod(book)}</Fact>
         <Fact term="Forfatter">{book.author}</Fact>
         <Fact term="Utgitt">{book.yearReleased}</Fact>

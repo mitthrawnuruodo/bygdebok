@@ -54,7 +54,7 @@ function GroupItem({ group }: { group: RegionGroup }) {
   const known = isRegion ? areas.flatMap(({ area, books }) => (area ? [{ area, books }] : [])) : [];
   return (
     <li>
-      <Link className="book-title" to={name ? `/boker#${regionAnchor(name)}` : '/boker'}>
+      <Link className="book-title" to={name ? `/boker?visning=region#${regionAnchor(name)}` : '/boker?visning=region'}>
         {name ?? 'Område ikke registrert'}
       </Link>
       {known.length > 0 && (
@@ -68,7 +68,7 @@ function GroupItem({ group }: { group: RegionGroup }) {
           <ul>
             {known.map(({ area, books }) => (
               <li key={area}>
-                <Link className="action-link" to={`/boker#${areaAnchor(name ?? '', area)}`}>{area}</Link>
+                <Link className="action-link" to={`/boker?visning=region#${areaAnchor(name ?? '', area)}`}>{area}</Link>
                 <span className="meta">{countBooks(books.length)}</span>
               </li>
             ))}

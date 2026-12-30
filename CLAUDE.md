@@ -265,7 +265,7 @@ whole words only, are labelled like an alias, and do not need to be listed in `a
 | `/` | Large search field, letter strip, list of regions with number of books and a folded list of links to their areas, then "Andre bøker" with "Slektsbøker" |
 | `/sok?q=&periode=&sorter=` | Search results |
 | `/bokstav/:letter` | Farm names starting with a letter |
-| `/boker?visning=` | All books, grouped by region and area with links to each region (default), or alphabetical |
+| `/boker?visning=&filter=` | All books, alphabetical (default), or grouped by region and area with links to each region (`visning=region`). A filter field on title, area and region works in both. An address with a region or area but no `visning` opens the region view |
 | `/bok/:id` | One book and its farms |
 | `/om` | About the project, reporting errors, suggesting books, access to books at nb.no, and who is behind it |
 | anything else | "Fant ikke siden", with a link home |

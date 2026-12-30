@@ -41,10 +41,14 @@ export function describeBook(book: IndexBook, farmCount: number): string {
 export const areaAndPeriod = (book: IndexBook) =>
   [book.area, formatShortPeriod(book)].filter(Boolean).join(', ');
 
-/** The line under a title in the book lists. An unknown period is left out while there are no farms. */
-export function summariseBook(book: IndexBook, farmCount: number, hideArea: boolean): string {
+/** "Os, Midhordland", leaving out what is unknown, and a region with the same name as the area. */
+export const areaAndRegion = (area?: string, region?: string): string =>
+  [...new Set([area, region])].filter(Boolean).join(', ');
+
+/** The line under a title in the book lists, with the place unless a heading gives it. An unknown period is left out while there are no farms. */
+export function summariseBook(book: IndexBook, farmCount: number, place = ''): string {
   const showPeriod = farmCount > 0 || hasPeriod(book);
-  const facts = [!hideArea && book.area, showPeriod && formatShortPeriod(book)].filter(Boolean).join(', ');
+  const facts = [place, showPeriod && formatShortPeriod(book)].filter(Boolean).join(', ');
   const farms = farmCount > 0 ? countFarms(farmCount) : 'Gårdene er ikke registrert ennå';
   return [facts, farms].filter(Boolean).join(' - ');
 }

@@ -1,5 +1,5 @@
 import { expect, test } from 'vitest';
-import { areaAnchor, groupByArea, groupByRegion, regionOf, regionAnchor } from '../shared/areas.ts';
+import { areaAnchor, filterBooks, groupByArea, groupByRegion, regionOf, regionAnchor } from '../shared/areas.ts';
 
 const book = (id: string, area?: string, coverageFrom?: number) => ({
   id, title: id, nbUrl: 'https://www.nb.no/items/x', pageOffset: 0, area, coverageFrom,
@@ -85,4 +85,21 @@ test('a region without books is listed, but not its empty areas', () => {
   ]);
   expect(groups.map(({ name, areas }) => [name, areas.map(({ area }) => area)]))
     .toEqual([['Midhordland', ['Os']], ['Nordfjord', []]]);
+});
+
+test('filters books by title, area and region, on the start of words', () => {
+  const books = [
+    { ...book('a', 'Vik'), title: 'Gard og ætt 1' }, { ...book('b', 'Haaland'), title: 'Bygdebok 1' },
+    { ...book('c'), title: 'Ei slekt', kind: 'family' as const },
+  ];
+  const found = (query: string) => filterBooks(query, books, regions).map(({ id }) => id);
+  expect(found('ætt')).toEqual(['a']);
+  expect(found('vik')).toEqual(['a']);
+  expect(found('nordb')).toEqual(['a']);
+  expect(found('nordbygd gard')).toEqual(['a']);
+  expect(found('hål')).toEqual(['b']);
+  expect(found('1')).toEqual(['a', 'b']);
+  expect(found('bygd')).toEqual(['b']);
+  expect(found('slektsb')).toEqual(['c']);
+  expect(found('nordbygd bygdebok')).toEqual([]);
 });

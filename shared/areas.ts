@@ -1,3 +1,4 @@
+import { nameTest } from './search.ts';
 import { compareNames, comparePeriods } from './sorting.ts';
 import type { IndexBook, Region } from './types.ts';
 
@@ -66,4 +67,11 @@ export function groupByRegion(books: IndexBook[], regions: Region[] = []): Regio
     groups.splice(unknown < 0 ? groups.length : unknown, 0, familyGroup);
   }
   return groups;
+}
+
+/** Books where every word typed starts a word in the title, the area or the region. Family books are also found as "Slektsbøker". */
+export function filterBooks(query: string, books: IndexBook[], regions: Region[] = []): IndexBook[] {
+  const matches = nameTest(query, []);
+  return books.filter((book) =>
+    matches([book.title, book.area, regionOf(regions, book), book.kind === 'family' && FAMILY_BOOKS].filter(Boolean).join(' ')));
 }
