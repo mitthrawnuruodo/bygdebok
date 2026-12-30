@@ -1,0 +1,168 @@
+{
+  "id": "syvde",
+  "title": "Bygdebok for Syvde sokn: Gards- og ættesoge",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2013102308004",
+  "area": "Syvde",
+  "author": "Haakon M. Fiskaa",
+  "about": "2. opplag. Boka kom først ut i 1974. En liste over utvandrere fra Syvde 1872-1970 står på s. 37, og bumerker på s. 49.",
+  "yearReleased": 1983,
+  "coverageFrom": 1600,
+  "coverageTo": 1974,
+  "coverageNote": "omtrentlig",
+  "indexPage": 590,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Lillebø",
+      "otherNames": [
+        "Lillebøen",
+        "Litlebøen"
+      ],
+      "pageNumber": 63
+    },
+    {
+      "name": "Haukeland",
+      "pageNumber": 67
+    },
+    {
+      "name": "Breiteig",
+      "pageNumber": 73
+    },
+    {
+      "name": "Skår indre og ytre",
+      "pageNumber": 80
+    },
+    {
+      "name": "Sætre ytre",
+      "pageNumber": 95
+    },
+    {
+      "name": "Sætre indre",
+      "pageNumber": 98
+    },
+    {
+      "name": "Oppsal",
+      "pageNumber": 103
+    },
+    {
+      "name": "Grytdal",
+      "pageNumber": 111
+    },
+    {
+      "name": "Vedlog",
+      "pageNumber": 113
+    },
+    {
+      "name": "Eikrem",
+      "otherNames": [
+        "Ekreim"
+      ],
+      "pageNumber": 121
+    },
+    {
+      "name": "Brudevoll",
+      "pageNumber": 140
+    },
+    {
+      "name": "Landsverk",
+      "pageNumber": 150
+    },
+    {
+      "name": "Tverberg",
+      "pageNumber": 164
+    },
+    {
+      "name": "Nordal",
+      "pageNumber": 169
+    },
+    {
+      "name": "Koppen",
+      "pageNumber": 211
+    },
+    {
+      "name": "Vik",
+      "pageNumber": 222
+    },
+    {
+      "name": "Myklebost",
+      "pageNumber": 283
+    },
+    {
+      "name": "Kilebrekka",
+      "pageNumber": 389
+    },
+    {
+      "name": "Saurdal",
+      "otherNames": [
+        "Sørdal"
+      ],
+      "pageNumber": 390
+    },
+    {
+      "name": "Lade",
+      "pageNumber": 404
+    },
+    {
+      "name": "Berg nedre",
+      "otherNames": [
+        "Nedreberg"
+      ],
+      "pageNumber": 411
+    },
+    {
+      "name": "Berg øvre",
+      "otherNames": [
+        "Øvreberg"
+      ],
+      "pageNumber": 418
+    },
+    {
+      "name": "Løsetstrand",
+      "pageNumber": 424
+    },
+    {
+      "name": "Løset indre",
+      "pageNumber": 430
+    },
+    {
+      "name": "Løset midtre",
+      "pageNumber": 439
+    },
+    {
+      "name": "Løset ytre",
+      "pageNumber": 444
+    },
+    {
+      "name": "Takset",
+      "pageNumber": 447
+    },
+    {
+      "name": "Taksetnakken",
+      "pageNumber": 473
+    },
+    {
+      "name": "Eidså",
+      "pageNumber": 474
+    },
+    {
+      "name": "Kolgrov",
+      "pageNumber": 523
+    },
+    {
+      "name": "Øyra",
+      "pageNumber": 530
+    },
+    {
+      "name": "Sandnes",
+      "pageNumber": 540
+    },
+    {
+      "name": "Lid",
+      "pageNumber": 567
+    },
+    {
+      "name": "Koparnes",
+      "pageNumber": 577
+    }
+  ]
+}
