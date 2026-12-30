@@ -1,0 +1,73 @@
+{
+  "id": "volda-busetnad-5",
+  "title": "Busetnadssoga for Volda 5: Morkabygda - Lidabygda - Yksnøya",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018030748124",
+  "area": "Volda",
+  "author": "Olav Myklebust, Kari Aslaug Hasle og Arnfinn Kjelland",
+  "about": "Gårdene er hentet fra en oversikt i bind 1, som viser hva som var planlagt, og har derfor ikke sidetall.",
+  "yearReleased": 2009,
+  "coverageFrom": 1600,
+  "coverageTo": 2009,
+  "coverageNote": "omtrentlig",
+  "restricted": true,
+  "farms": [
+    {
+      "name": "Yksnøya"
+    },
+    {
+      "name": "Berkneset"
+    },
+    {
+      "name": "Ytre Lid"
+    },
+    {
+      "name": "Indre Lid"
+    },
+    {
+      "name": "Eidem"
+    },
+    {
+      "name": "Berkvika"
+    },
+    {
+      "name": "Eikrem"
+    },
+    {
+      "name": "Nedre Håskollane",
+      "otherNames": [
+        "Nedre Håskjold"
+      ]
+    },
+    {
+      "name": "Midtre Håskollane",
+      "otherNames": [
+        "Midtre Håskjold"
+      ]
+    },
+    {
+      "name": "Fremre Håskollane",
+      "otherNames": [
+        "Fremre Håskjold",
+        "Kleiva"
+      ]
+    },
+    {
+      "name": "Gjøsstøylen",
+      "otherNames": [
+        "Ytrestøylen"
+      ]
+    },
+    {
+      "name": "Storemork"
+    },
+    {
+      "name": "Lisjemork"
+    },
+    {
+      "name": "Ekset"
+    },
+    {
+      "name": "Liaskaret"
+    }
+  ]
+}

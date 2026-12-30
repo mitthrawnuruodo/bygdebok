@@ -1,0 +1,135 @@
+{
+  "id": "volda-busetnad-2",
+  "title": "Busetnadssoga for Volda 2: Folkestad - Kilsfjorden - Bjørkedalen",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2011092708108",
+  "area": "Volda",
+  "author": "Olav Myklebust, Eldar Høidal og Arnfinn Kjelland",
+  "about": "Gårdene er hentet fra en oversikt i bind 1, som viser hva som var planlagt, og har derfor ikke sidetall.",
+  "yearReleased": 2006,
+  "coverageFrom": 1600,
+  "coverageTo": 2006,
+  "coverageNote": "omtrentlig",
+  "restricted": true,
+  "farms": [
+    {
+      "name": "Bjørnaset"
+    },
+    {
+      "name": "Lisjebotnen"
+    },
+    {
+      "name": "Storebotnen"
+    },
+    {
+      "name": "Fylsvika"
+    },
+    {
+      "name": "Søvika"
+    },
+    {
+      "name": "Nøre Bjørkedalen"
+    },
+    {
+      "name": "Helset"
+    },
+    {
+      "name": "Løset"
+    },
+    {
+      "name": "Eidseflot",
+      "otherNames": [
+        "Øygarden"
+      ]
+    },
+    {
+      "name": "Søre Bjørkedalen"
+    },
+    {
+      "name": "Kile"
+    },
+    {
+      "name": "Straume"
+    },
+    {
+      "name": "Årvika"
+    },
+    {
+      "name": "Store Mek"
+    },
+    {
+      "name": "Lisje Mek"
+    },
+    {
+      "name": "Lisje Krumsvika"
+    },
+    {
+      "name": "Store Krumsvika"
+    },
+    {
+      "name": "Flotane"
+    },
+    {
+      "name": "Ner-Flotane"
+    },
+    {
+      "name": "Holen",
+      "otherNames": [
+        "Holte"
+      ]
+    },
+    {
+      "name": "Indre Folkestad"
+    },
+    {
+      "name": "Ytre Folkestad"
+    },
+    {
+      "name": "Folkestadreitane",
+      "otherNames": [
+        "Reitane"
+      ]
+    },
+    {
+      "name": "Brennene"
+    },
+    {
+      "name": "Kongsvollen"
+    },
+    {
+      "name": "Åsebøen"
+    },
+    {
+      "name": "Bjørnanakken"
+    },
+    {
+      "name": "Folkestadåsen",
+      "otherNames": [
+        "Åsen"
+      ]
+    },
+    {
+      "name": "Sollida"
+    },
+    {
+      "name": "Løndalen",
+      "otherNames": [
+        "Folkestadløndalen"
+      ]
+    },
+    {
+      "name": "Rønstad"
+    },
+    {
+      "name": "Kornberg",
+      "otherNames": [
+        "Ekornberget"
+      ]
+    },
+    {
+      "name": "Ytre Nautvika"
+    },
+    {
+      "name": "Indre Nautvika"
+    }
+  ]
+}

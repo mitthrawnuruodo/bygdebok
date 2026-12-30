@@ -1,0 +1,225 @@
+{
+  "id": "volda-busetnad-3",
+  "title": "Busetnadssoga for Volda 3: Høydalen - Austefjorden - Hjartåbygda",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2014110407620",
+  "area": "Volda",
+  "author": "Olav Myklebust, Eldar Høidal, Arnfinn Kjelland og Magnar Høydal",
+  "about": "Gårdene er hentet fra en oversikt i bind 1, som viser hva som var planlagt, og har derfor ikke sidetall.",
+  "yearReleased": 2007,
+  "coverageFrom": 1600,
+  "coverageTo": 2007,
+  "coverageNote": "omtrentlig",
+  "restricted": true,
+  "farms": [
+    {
+      "name": "Homborset"
+    },
+    {
+      "name": "Vasstein"
+    },
+    {
+      "name": "Furneset"
+    },
+    {
+      "name": "Ervika"
+    },
+    {
+      "name": "Hjartåsen",
+      "otherNames": [
+        "Åsen"
+      ]
+    },
+    {
+      "name": "Hjartåreitane",
+      "otherNames": [
+        "Reitane"
+      ]
+    },
+    {
+      "name": "Hjartå"
+    },
+    {
+      "name": "Hunneset"
+    },
+    {
+      "name": "Ullaland"
+    },
+    {
+      "name": "Selvika"
+    },
+    {
+      "name": "Årset"
+    },
+    {
+      "name": "Aurstad"
+    },
+    {
+      "name": "Storneset"
+    },
+    {
+      "name": "Geitvika"
+    },
+    {
+      "name": "Leitet",
+      "otherNames": [
+        "Fyrdsleitet"
+      ]
+    },
+    {
+      "name": "Fyrde"
+    },
+    {
+      "name": "Fyrdsreitane",
+      "otherNames": [
+        "Reitane"
+      ]
+    },
+    {
+      "name": "Orsneset"
+    },
+    {
+      "name": "Hjellbakkane"
+    },
+    {
+      "name": "Nes"
+    },
+    {
+      "name": "Langvatn"
+    },
+    {
+      "name": "Eide"
+    },
+    {
+      "name": "Måna"
+    },
+    {
+      "name": "Kalvassvika",
+      "otherNames": [
+        "Vika"
+      ]
+    },
+    {
+      "name": "Nørekalvatn"
+    },
+    {
+      "name": "Bueidet"
+    },
+    {
+      "name": "Osdalen"
+    },
+    {
+      "name": "Sørekalvatn"
+    },
+    {
+      "name": "Hjellane"
+    },
+    {
+      "name": "Langeneset"
+    },
+    {
+      "name": "Gjersdalen"
+    },
+    {
+      "name": "Engjaberget"
+    },
+    {
+      "name": "Høybakken",
+      "otherNames": [
+        "Holen"
+      ]
+    },
+    {
+      "name": "Sunndalen"
+    },
+    {
+      "name": "Sunndalsfolla",
+      "otherNames": [
+        "Folla"
+      ]
+    },
+    {
+      "name": "Sunndalsåsen",
+      "otherNames": [
+        "Åsen"
+      ]
+    },
+    {
+      "name": "Skare",
+      "otherNames": [
+        "Dalskaret"
+      ]
+    },
+    {
+      "name": "Åselida"
+    },
+    {
+      "name": "Holsvika"
+    },
+    {
+      "name": "Djuvika"
+    },
+    {
+      "name": "Skinvika"
+    },
+    {
+      "name": "Skinvikbotnen",
+      "otherNames": [
+        "Botnen"
+      ]
+    },
+    {
+      "name": "Løfolla"
+    },
+    {
+      "name": "Hamre",
+      "otherNames": [
+        "Svarthammaren"
+      ]
+    },
+    {
+      "name": "Slåttelida"
+    },
+    {
+      "name": "Håvika"
+    },
+    {
+      "name": "Vikestranda"
+    },
+    {
+      "name": "Høydalsvikane"
+    },
+    {
+      "name": "Indre Høydalen",
+      "otherNames": [
+        "Midgarden"
+      ]
+    },
+    {
+      "name": "Høydalsdalen",
+      "otherNames": [
+        "Dalen"
+      ]
+    },
+    {
+      "name": "Øvsteberget",
+      "otherNames": [
+        "Øygarden"
+      ]
+    },
+    {
+      "name": "Rysta",
+      "otherNames": [
+        "Nedsteberget"
+      ]
+    },
+    {
+      "name": "Ytre Høydalen",
+      "otherNames": [
+        "Bøen"
+      ]
+    },
+    {
+      "name": "Høydalsneset"
+    }
+  ]
+}

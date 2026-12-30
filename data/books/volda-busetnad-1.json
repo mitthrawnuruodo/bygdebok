@@ -1,0 +1,1561 @@
+{
+  "id": "volda-busetnad-1",
+  "title": "Busetnadssoga for Volda 1: Dalsfjorden",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2011070108183",
+  "area": "Dalsfjord",
+  "author": "Olav Myklebust, Gunnar Andenes og Arnfinn Kjelland",
+  "about": "Dekker gårdsnummer 120-167, de samme gårdene som Dalsfjord 2, med nyere navneformer. En kort innholdsliste står på s. 5, og en liste over alle bosteder på s. 602. Bolighus uten eget navn er ikke tatt med her. Listen på s. 607 viser hvilket bind i serien gårdene i Volda var planlagt i.",
+  "yearReleased": 2005,
+  "coverageFrom": 1600,
+  "coverageTo": 2005,
+  "coverageNote": "omtrentlig",
+  "indexPage": 602,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Velsvika",
+      "otherNames": [
+        "Velsvik",
+        "Welsvik"
+      ],
+      "pageNumber": 35,
+      "parts": [
+        {
+          "label": "Plassen - Dyftene",
+          "pageNumber": 38
+        },
+        {
+          "label": "Hauane",
+          "pageNumber": 38
+        },
+        {
+          "label": "Sundnesgarden - Nyheim",
+          "pageNumber": 41
+        },
+        {
+          "label": "Ottagarden",
+          "pageNumber": 41
+        },
+        {
+          "label": "Sjurgarden",
+          "pageNumber": 45
+        },
+        {
+          "label": "Sørengarden",
+          "pageNumber": 48
+        },
+        {
+          "label": "Rasmusgarden",
+          "pageNumber": 50
+        },
+        {
+          "label": "Granly",
+          "pageNumber": 52
+        },
+        {
+          "label": "Soltun",
+          "pageNumber": 52
+        },
+        {
+          "label": "Solbakken",
+          "pageNumber": 52
+        },
+        {
+          "label": "Tua",
+          "pageNumber": 53
+        },
+        {
+          "label": "Hagen",
+          "pageNumber": 54
+        },
+        {
+          "label": "Skogly",
+          "pageNumber": 54
+        },
+        {
+          "label": "Hatlebakke",
+          "pageNumber": 54
+        },
+        {
+          "label": "Karlahaugen",
+          "pageNumber": 55
+        },
+        {
+          "label": "Velsviksætra",
+          "pageNumber": 55
+        }
+      ]
+    },
+    {
+      "name": "Koppen",
+      "pageNumber": 56,
+      "parts": [
+        {
+          "label": "Sivertgarden",
+          "pageNumber": 57
+        },
+        {
+          "label": "Eliasgarden",
+          "pageNumber": 60
+        },
+        {
+          "label": "Nymoen",
+          "pageNumber": 64
+        }
+      ]
+    },
+    {
+      "name": "Høystøylen",
+      "pageNumber": 65
+    },
+    {
+      "name": "Telset",
+      "pageNumber": 93,
+      "parts": [
+        {
+          "label": "Olagarden",
+          "pageNumber": 93
+        },
+        {
+          "label": "Andersgarden",
+          "pageNumber": 97
+        },
+        {
+          "label": "Bergheim - Nymoen",
+          "pageNumber": 100
+        },
+        {
+          "label": "Bakken",
+          "pageNumber": 101
+        }
+      ]
+    },
+    {
+      "name": "Gjøsdalen",
+      "pageNumber": 102
+    },
+    {
+      "name": "Stigen",
+      "pageNumber": 104
+    },
+    {
+      "name": "Torvika",
+      "pageNumber": 107,
+      "parts": [
+        {
+          "label": "Bakkane",
+          "pageNumber": 108
+        },
+        {
+          "label": "Torsheim",
+          "pageNumber": 110
+        },
+        {
+          "label": "Sivertgarden",
+          "pageNumber": 111
+        },
+        {
+          "label": "Knutegarden",
+          "pageNumber": 114
+        },
+        {
+          "label": "Rusti",
+          "pageNumber": 115
+        },
+        {
+          "label": "Rustheim",
+          "pageNumber": 115
+        },
+        {
+          "label": "Torsbu",
+          "pageNumber": 116
+        },
+        {
+          "label": "Torsbakk - Skiftane",
+          "pageNumber": 116
+        },
+        {
+          "label": "Nobba",
+          "pageNumber": 117
+        }
+      ]
+    },
+    {
+      "name": "Ulvestad",
+      "pageNumber": 118,
+      "parts": [
+        {
+          "label": "Krikane",
+          "pageNumber": 120
+        },
+        {
+          "label": "Sammelgarden",
+          "pageNumber": 122
+        },
+        {
+          "label": "Dalane - Reiten",
+          "pageNumber": 125
+        },
+        {
+          "label": "Hansgarden",
+          "pageNumber": 126
+        },
+        {
+          "label": "Jonsgarden",
+          "pageNumber": 128
+        },
+        {
+          "label": "Jogarden",
+          "pageNumber": 131
+        },
+        {
+          "label": "Persgarden",
+          "pageNumber": 135
+        },
+        {
+          "label": "Nylænde - Jonsgarden",
+          "pageNumber": 138
+        },
+        {
+          "label": "Åmundgarden",
+          "pageNumber": 140
+        },
+        {
+          "label": "Lunheim",
+          "pageNumber": 143
+        },
+        {
+          "label": "Solhaug",
+          "pageNumber": 143
+        },
+        {
+          "label": "Skogly",
+          "pageNumber": 143
+        },
+        {
+          "label": "Haugtun",
+          "pageNumber": 144
+        },
+        {
+          "label": "Elvebakk",
+          "pageNumber": 145
+        },
+        {
+          "label": "Solbakken",
+          "pageNumber": 145
+        },
+        {
+          "label": "Nybakk",
+          "pageNumber": 145
+        },
+        {
+          "label": "Soffiplassen",
+          "pageNumber": 146
+        }
+      ]
+    },
+    {
+      "name": "Haugen",
+      "otherNames": [
+        "Ulvestadhaugen"
+      ],
+      "pageNumber": 147,
+      "parts": [
+        {
+          "label": "Pettergarden",
+          "pageNumber": 148
+        },
+        {
+          "label": "Larsgarden",
+          "pageNumber": 150
+        },
+        {
+          "label": "Johangarden",
+          "pageNumber": 153
+        },
+        {
+          "label": "Olagarden",
+          "pageNumber": 155
+        },
+        {
+          "label": "Haugtun",
+          "pageNumber": 157
+        }
+      ]
+    },
+    {
+      "name": "Espenakken",
+      "pageNumber": 157,
+      "parts": [
+        {
+          "label": "Bøen",
+          "pageNumber": 158
+        },
+        {
+          "label": "Jogarden - Rasmusgarden",
+          "pageNumber": 160
+        },
+        {
+          "label": "Bottelsgarden",
+          "pageNumber": 162
+        }
+      ]
+    },
+    {
+      "name": "Lauvstad",
+      "otherNames": [
+        "Feta"
+      ],
+      "pageNumber": 165,
+      "parts": [
+        {
+          "label": "Gjerde",
+          "pageNumber": 166
+        },
+        {
+          "label": "Sivergarden",
+          "pageNumber": 168
+        },
+        {
+          "label": "Rasmusgarden",
+          "pageNumber": 171
+        },
+        {
+          "label": "Solstad",
+          "pageNumber": 173
+        },
+        {
+          "label": "Nybø",
+          "pageNumber": 174
+        },
+        {
+          "label": "Vollane - Bjørkavoll",
+          "pageNumber": 175
+        },
+        {
+          "label": "Bakkeland",
+          "pageNumber": 176
+        },
+        {
+          "label": "Vonheim",
+          "pageNumber": 177
+        },
+        {
+          "label": "Bergtun",
+          "pageNumber": 177
+        },
+        {
+          "label": "Samyrkelaget",
+          "pageNumber": 177
+        },
+        {
+          "label": "Skogly",
+          "pageNumber": 178
+        },
+        {
+          "label": "Knausen",
+          "pageNumber": 178
+        },
+        {
+          "label": "Guteneset - Utsyn",
+          "pageNumber": 179
+        },
+        {
+          "label": "Fredheim",
+          "pageNumber": 180
+        },
+        {
+          "label": "Lunheim",
+          "pageNumber": 180
+        },
+        {
+          "label": "Nytun",
+          "pageNumber": 181
+        },
+        {
+          "label": "Solstrand",
+          "pageNumber": 181
+        },
+        {
+          "label": "Fredtun",
+          "pageNumber": 181
+        },
+        {
+          "label": "Sjøtun",
+          "pageNumber": 182
+        },
+        {
+          "label": "Lisjemyra - Solheim",
+          "pageNumber": 182
+        },
+        {
+          "label": "Kråa",
+          "pageNumber": 182
+        },
+        {
+          "label": "Nygård",
+          "pageNumber": 182
+        },
+        {
+          "label": "Skogli",
+          "pageNumber": 182
+        },
+        {
+          "label": "Granly",
+          "pageNumber": 183
+        },
+        {
+          "label": "Strandheim",
+          "pageNumber": 184
+        },
+        {
+          "label": "Kilen",
+          "pageNumber": 184
+        },
+        {
+          "label": "Utsyn",
+          "pageNumber": 184
+        },
+        {
+          "label": "Utsikten",
+          "pageNumber": 184
+        },
+        {
+          "label": "Bjørkely",
+          "pageNumber": 184
+        },
+        {
+          "label": "Ulvestadbygdens meieri",
+          "pageNumber": 185
+        }
+      ]
+    },
+    {
+      "name": "Nakken",
+      "otherNames": [
+        "Ulvestadnakken"
+      ],
+      "pageNumber": 186,
+      "parts": [
+        {
+          "label": "Rishaugen - Ytrebø",
+          "pageNumber": 186
+        },
+        {
+          "label": "Pergarden - Heimstad",
+          "pageNumber": 187
+        },
+        {
+          "label": "Fransgarden",
+          "pageNumber": 189
+        },
+        {
+          "label": "Johannesgarden",
+          "pageNumber": 190
+        },
+        {
+          "label": "Skaret - Nakkereiten",
+          "pageNumber": 193
+        },
+        {
+          "label": "Heidatun",
+          "pageNumber": 196
+        }
+      ]
+    },
+    {
+      "name": "Løndalen",
+      "otherNames": [
+        "Ulvestadløndalen"
+      ],
+      "pageNumber": 197,
+      "parts": [
+        {
+          "label": "Holå",
+          "pageNumber": 200
+        }
+      ]
+    },
+    {
+      "name": "Sætre",
+      "pageNumber": 201,
+      "parts": [
+        {
+          "label": "Døsa - Sætreneset",
+          "pageNumber": 201
+        },
+        {
+          "label": "Molvikgarden",
+          "pageNumber": 204
+        },
+        {
+          "label": "Sætremyrane",
+          "pageNumber": 205
+        },
+        {
+          "label": "Knutegarden",
+          "pageNumber": 207
+        },
+        {
+          "label": "Pergarden",
+          "pageNumber": 209
+        },
+        {
+          "label": "Nilsgarden",
+          "pageNumber": 212
+        },
+        {
+          "label": "Annastova i Nilsgarden",
+          "pageNumber": 215
+        },
+        {
+          "label": "Antonsgarden",
+          "pageNumber": 216
+        },
+        {
+          "label": "Skiftane",
+          "pageNumber": 219
+        },
+        {
+          "label": "Kveldsol",
+          "pageNumber": 220
+        },
+        {
+          "label": "Døsa I",
+          "pageNumber": 220
+        },
+        {
+          "label": "Rosetun",
+          "pageNumber": 221
+        },
+        {
+          "label": "Skogtun",
+          "pageNumber": 221
+        },
+        {
+          "label": "Grantun",
+          "pageNumber": 221
+        },
+        {
+          "label": "Bergheim",
+          "pageNumber": 221
+        },
+        {
+          "label": "Solbakken",
+          "pageNumber": 221
+        },
+        {
+          "label": "Nyheim - Ned-onde-Haua",
+          "pageNumber": 222
+        },
+        {
+          "label": "Skogly",
+          "pageNumber": 223
+        },
+        {
+          "label": "Solheim",
+          "pageNumber": 223
+        },
+        {
+          "label": "Lunden",
+          "pageNumber": 224
+        },
+        {
+          "label": "Bergane",
+          "pageNumber": 224
+        },
+        {
+          "label": "Døsa",
+          "pageNumber": 224
+        },
+        {
+          "label": "Blåkollen",
+          "pageNumber": 225
+        },
+        {
+          "label": "Lunden",
+          "pageNumber": 225
+        },
+        {
+          "label": "Bergtun",
+          "pageNumber": 225
+        },
+        {
+          "label": "Jorunntun",
+          "pageNumber": 225
+        },
+        {
+          "label": "Solberget",
+          "pageNumber": 225
+        },
+        {
+          "label": "Steinkvia",
+          "pageNumber": 226
+        },
+        {
+          "label": "Bakkely",
+          "pageNumber": 228
+        }
+      ]
+    },
+    {
+      "name": "Sætreåsen",
+      "pageNumber": 229,
+      "parts": [
+        {
+          "label": "Torbjørngarden",
+          "pageNumber": 230
+        },
+        {
+          "label": "Pålgarden",
+          "pageNumber": 233
+        }
+      ]
+    },
+    {
+      "name": "Grøtholen",
+      "otherNames": [
+        "Holøydegard"
+      ],
+      "pageNumber": 236
+    },
+    {
+      "name": "Kvanngardsneset",
+      "pageNumber": 238,
+      "parts": [
+        {
+          "label": "Sivertgarden - Ytsteneset",
+          "pageNumber": 239
+        },
+        {
+          "label": "Eliasgarden - Insteneset",
+          "pageNumber": 243
+        },
+        {
+          "label": "Jakobeastova",
+          "pageNumber": 246
+        }
+      ]
+    },
+    {
+      "name": "Nesheim",
+      "otherNames": [
+        "Skrubbeneset"
+      ],
+      "pageNumber": 267,
+      "parts": [
+        {
+          "label": "Ytre Skrubbeneset",
+          "pageNumber": 270
+        }
+      ]
+    },
+    {
+      "name": "Ytre Dravlaus",
+      "pageNumber": 271,
+      "parts": [
+        {
+          "label": "Hansgarden",
+          "pageNumber": 272
+        },
+        {
+          "label": "Olagarden",
+          "pageNumber": 274
+        },
+        {
+          "label": "Andersgarden",
+          "pageNumber": 276
+        },
+        {
+          "label": "Nytun",
+          "pageNumber": 279
+        },
+        {
+          "label": "Nordstrand",
+          "pageNumber": 279
+        },
+        {
+          "label": "Tunheim",
+          "pageNumber": 280
+        },
+        {
+          "label": "Nyheim",
+          "pageNumber": 280
+        },
+        {
+          "label": "Skogheim",
+          "pageNumber": 281
+        },
+        {
+          "label": "Viktun",
+          "pageNumber": 282
+        },
+        {
+          "label": "Utsikten",
+          "pageNumber": 282
+        },
+        {
+          "label": "Solbakken",
+          "pageNumber": 283
+        },
+        {
+          "label": "Einebu",
+          "pageNumber": 283
+        },
+        {
+          "label": "Bakketun",
+          "pageNumber": 283
+        },
+        {
+          "label": "Lyngen",
+          "pageNumber": 283
+        }
+      ]
+    },
+    {
+      "name": "Vika",
+      "otherNames": [
+        "Døvika",
+        "Dravlausvik"
+      ],
+      "pageNumber": 286,
+      "parts": [
+        {
+          "label": "Olagarden - Vikabugen",
+          "pageNumber": 287
+        },
+        {
+          "label": "Johansgarden",
+          "pageNumber": 288
+        },
+        {
+          "label": "Sjurgarden",
+          "pageNumber": 290
+        },
+        {
+          "label": "Øyra",
+          "pageNumber": 294
+        },
+        {
+          "label": "Breivika - Sandvika",
+          "pageNumber": 294
+        },
+        {
+          "label": "Olaigarden - Solheim",
+          "pageNumber": 295
+        },
+        {
+          "label": "Solheim",
+          "pageNumber": 295
+        },
+        {
+          "label": "Fredheim",
+          "pageNumber": 296
+        },
+        {
+          "label": "Vikheim",
+          "pageNumber": 296
+        },
+        {
+          "label": "Haugtun",
+          "pageNumber": 296
+        },
+        {
+          "label": "Vikeneset",
+          "pageNumber": 296
+        }
+      ]
+    },
+    {
+      "name": "Indre Dravlaus",
+      "pageNumber": 297,
+      "parts": [
+        {
+          "label": "Haneholen - Holen",
+          "pageNumber": 297
+        },
+        {
+          "label": "Lisjemyra",
+          "pageNumber": 299
+        },
+        {
+          "label": "Holen",
+          "pageNumber": 299
+        },
+        {
+          "label": "Myra",
+          "pageNumber": 302
+        },
+        {
+          "label": "Garden",
+          "pageNumber": 304
+        },
+        {
+          "label": "Bjørkelund",
+          "pageNumber": 309
+        },
+        {
+          "label": "Haugtun",
+          "pageNumber": 309
+        },
+        {
+          "label": "Ørnehaug",
+          "pageNumber": 309
+        },
+        {
+          "label": "Nygjerde",
+          "pageNumber": 310
+        },
+        {
+          "label": "Solstad",
+          "pageNumber": 310
+        },
+        {
+          "label": "Myragjerdet",
+          "pageNumber": 311
+        },
+        {
+          "label": "Lerkely",
+          "pageNumber": 311
+        }
+      ]
+    },
+    {
+      "name": "Lida",
+      "otherNames": [
+        "Dravlauslida"
+      ],
+      "pageNumber": 313
+    },
+    {
+      "name": "Reitane",
+      "otherNames": [
+        "Dravlausreitane"
+      ],
+      "pageNumber": 316,
+      "parts": [
+        {
+          "label": "Ytstereitane",
+          "pageNumber": 317
+        },
+        {
+          "label": "Midreitane",
+          "pageNumber": 320
+        },
+        {
+          "label": "Instereitane",
+          "pageNumber": 322
+        },
+        {
+          "label": "Runnen",
+          "pageNumber": 324
+        },
+        {
+          "label": "Bergtun",
+          "pageNumber": 324
+        }
+      ]
+    },
+    {
+      "name": "Lisjebøen",
+      "otherNames": [
+        "Dravlaus-Lisjebøen"
+      ],
+      "about": "i Dravlausbygda",
+      "pageNumber": 325,
+      "parts": [
+        {
+          "label": "Hauane",
+          "pageNumber": 325
+        },
+        {
+          "label": "Ellingegarden",
+          "pageNumber": 327
+        },
+        {
+          "label": "Steffagarden",
+          "pageNumber": 329
+        },
+        {
+          "label": "Nygard",
+          "pageNumber": 332
+        },
+        {
+          "label": "Osen",
+          "pageNumber": 332
+        },
+        {
+          "label": "Rogntun",
+          "pageNumber": 332
+        },
+        {
+          "label": "Lisjevika",
+          "pageNumber": 333
+        },
+        {
+          "label": "Solstad",
+          "pageNumber": 333
+        },
+        {
+          "label": "Bakken - Bakketun",
+          "pageNumber": 333
+        },
+        {
+          "label": "Bjørndalen",
+          "pageNumber": 334
+        },
+        {
+          "label": "Josefbakken",
+          "pageNumber": 334
+        },
+        {
+          "label": "Plassen - Pe-teigen - Pettå",
+          "pageNumber": 334
+        },
+        {
+          "label": "Bugen - Petrinaplassen",
+          "pageNumber": 335
+        }
+      ]
+    },
+    {
+      "name": "Løvika",
+      "pageNumber": 337,
+      "parts": [
+        {
+          "label": "Løvikneset - Gamleneset",
+          "pageNumber": 337
+        },
+        {
+          "label": "Larsgarden",
+          "pageNumber": 338
+        },
+        {
+          "label": "Martingarden",
+          "pageNumber": 340
+        },
+        {
+          "label": "Pettergarden - Lunheim",
+          "pageNumber": 343
+        },
+        {
+          "label": "Bakkely",
+          "pageNumber": 343
+        },
+        {
+          "label": "Nymark",
+          "pageNumber": 345
+        },
+        {
+          "label": "Neset",
+          "pageNumber": 346
+        },
+        {
+          "label": "Nestun",
+          "pageNumber": 346
+        },
+        {
+          "label": "Skule-Hjelle-huset",
+          "pageNumber": 347
+        }
+      ]
+    },
+    {
+      "name": "Lyngneset",
+      "pageNumber": 347,
+      "parts": [
+        {
+          "label": "Eliasgarden",
+          "pageNumber": 348
+        },
+        {
+          "label": "Hansgarden",
+          "pageNumber": 349
+        },
+        {
+          "label": "Lyngstad",
+          "pageNumber": 352
+        },
+        {
+          "label": "Nytun",
+          "pageNumber": 353
+        },
+        {
+          "label": "Einebu",
+          "pageNumber": 354
+        }
+      ]
+    },
+    {
+      "name": "Aksneset",
+      "pageNumber": 367,
+      "parts": [
+        {
+          "label": "Krokneset",
+          "pageNumber": 367
+        },
+        {
+          "label": "Hatlebakk",
+          "pageNumber": 369
+        },
+        {
+          "label": "Johangarden",
+          "pageNumber": 370
+        },
+        {
+          "label": "Myrane - Fredheim",
+          "pageNumber": 374
+        },
+        {
+          "label": "Skogbu",
+          "pageNumber": 374
+        },
+        {
+          "label": "Solvik",
+          "pageNumber": 375
+        },
+        {
+          "label": "Solstad",
+          "pageNumber": 375
+        },
+        {
+          "label": "Solbakken",
+          "pageNumber": 375
+        },
+        {
+          "label": "Sørenplassen - Reset - Jakobplassen",
+          "pageNumber": 376
+        }
+      ]
+    },
+    {
+      "name": "Øygarden",
+      "otherNames": [
+        "Aksnessætra",
+        "Hatlen"
+      ],
+      "pageNumber": 377,
+      "parts": [
+        {
+          "label": "Nyheim",
+          "pageNumber": 382
+        }
+      ]
+    },
+    {
+      "name": "Innselset",
+      "pageNumber": 383,
+      "parts": [
+        {
+          "label": "Skoglund",
+          "pageNumber": 383
+        },
+        {
+          "label": "Monsgarden",
+          "pageNumber": 383
+        },
+        {
+          "label": "Knutegarden",
+          "pageNumber": 386
+        }
+      ]
+    },
+    {
+      "name": "Jostranda",
+      "pageNumber": 415
+    },
+    {
+      "name": "Mårstøylen",
+      "pageNumber": 419,
+      "parts": [
+        {
+          "label": "Hansgarden",
+          "pageNumber": 419
+        },
+        {
+          "label": "Sivertgarden",
+          "pageNumber": 422
+        },
+        {
+          "label": "Runnane",
+          "pageNumber": 426
+        }
+      ]
+    },
+    {
+      "name": "Ytre Åmelfoten",
+      "pageNumber": 427,
+      "parts": [
+        {
+          "label": "Samundegarden",
+          "pageNumber": 428
+        },
+        {
+          "label": "Peragarden",
+          "pageNumber": 431
+        },
+        {
+          "label": "Solgard",
+          "pageNumber": 434
+        },
+        {
+          "label": "Midtun",
+          "pageNumber": 435
+        }
+      ]
+    },
+    {
+      "name": "Åmelfotsætra",
+      "pageNumber": 435
+    },
+    {
+      "name": "Dalen",
+      "otherNames": [
+        "Åmelfotdalen"
+      ],
+      "pageNumber": 440,
+      "parts": [
+        {
+          "label": "Dalebø",
+          "pageNumber": 441
+        },
+        {
+          "label": "Dalen",
+          "pageNumber": 442
+        }
+      ]
+    },
+    {
+      "name": "Indre Åmelfoten",
+      "pageNumber": 445,
+      "parts": [
+        {
+          "label": "Martingarden",
+          "pageNumber": 447
+        },
+        {
+          "label": "Massagarden",
+          "pageNumber": 449
+        },
+        {
+          "label": "Jogarden",
+          "pageNumber": 452
+        },
+        {
+          "label": "Lian",
+          "pageNumber": 454
+        },
+        {
+          "label": "Solvoll",
+          "pageNumber": 454
+        },
+        {
+          "label": "Utsikten",
+          "pageNumber": 454
+        },
+        {
+          "label": "Brubakk",
+          "pageNumber": 455
+        },
+        {
+          "label": "Skarset",
+          "pageNumber": 455
+        },
+        {
+          "label": "Solvang",
+          "pageNumber": 455
+        },
+        {
+          "label": "Bakketun",
+          "pageNumber": 455
+        },
+        {
+          "label": "Fagerheim",
+          "pageNumber": 456
+        },
+        {
+          "label": "Nybø",
+          "pageNumber": 456
+        },
+        {
+          "label": "Fredly",
+          "pageNumber": 456
+        }
+      ]
+    },
+    {
+      "name": "Vassbakkane",
+      "pageNumber": 458,
+      "parts": [
+        {
+          "label": "Hansgarden",
+          "pageNumber": 459
+        },
+        {
+          "label": "Jogarden",
+          "pageNumber": 463
+        },
+        {
+          "label": "Brauta",
+          "pageNumber": 466
+        },
+        {
+          "label": "Storhaug",
+          "pageNumber": 467
+        },
+        {
+          "label": "Årskog",
+          "pageNumber": 468
+        },
+        {
+          "label": "Stien",
+          "pageNumber": 468
+        }
+      ]
+    },
+    {
+      "name": "Steinsvika",
+      "pageNumber": 469,
+      "parts": [
+        {
+          "label": "Ellingsgarden",
+          "pageNumber": 471
+        },
+        {
+          "label": "Austgard",
+          "pageNumber": 473
+        },
+        {
+          "label": "Knutsgarden",
+          "pageNumber": 474
+        },
+        {
+          "label": "JonaPergarden",
+          "pageNumber": 477
+        },
+        {
+          "label": "Arnegarden",
+          "pageNumber": 479
+        },
+        {
+          "label": "Jonagarden",
+          "pageNumber": 481
+        },
+        {
+          "label": "Solberg",
+          "pageNumber": 485
+        },
+        {
+          "label": "Osane",
+          "pageNumber": 485
+        },
+        {
+          "label": "Øyra",
+          "pageNumber": 486
+        },
+        {
+          "label": "Bøtun",
+          "pageNumber": 487
+        },
+        {
+          "label": "Bøtun II - Lisje-Bøtun",
+          "pageNumber": 487
+        },
+        {
+          "label": "Lunheim",
+          "pageNumber": 488
+        },
+        {
+          "label": "Nytun",
+          "pageNumber": 488
+        },
+        {
+          "label": "Granly",
+          "pageNumber": 489
+        },
+        {
+          "label": "Rinde",
+          "pageNumber": 489
+        },
+        {
+          "label": "Svadberg",
+          "pageNumber": 489
+        },
+        {
+          "label": "Bergset",
+          "pageNumber": 490
+        },
+        {
+          "label": "Nestun",
+          "pageNumber": 491
+        },
+        {
+          "label": "Solstrand",
+          "pageNumber": 491
+        },
+        {
+          "label": "Treneset",
+          "pageNumber": 491
+        },
+        {
+          "label": "Fjelltun",
+          "pageNumber": 491
+        },
+        {
+          "label": "Mettegarden",
+          "pageNumber": 492
+        }
+      ]
+    },
+    {
+      "name": "Eisset",
+      "pageNumber": 512,
+      "parts": [
+        {
+          "label": "Nedstegarden",
+          "pageNumber": 513
+        },
+        {
+          "label": "Øvstegarden",
+          "pageNumber": 516
+        },
+        {
+          "label": "Solstrand",
+          "pageNumber": 519
+        },
+        {
+          "label": "Os-Hans-plassen",
+          "pageNumber": 519
+        }
+      ]
+    },
+    {
+      "name": "Indre Dale",
+      "pageNumber": 520,
+      "parts": [
+        {
+          "label": "Lisjeneset",
+          "pageNumber": 521
+        },
+        {
+          "label": "Fjøsneset - Dalset",
+          "pageNumber": 523
+        },
+        {
+          "label": "Pergarden",
+          "pageNumber": 525
+        },
+        {
+          "label": "Jensgarden",
+          "pageNumber": 528
+        },
+        {
+          "label": "Nyhagen",
+          "pageNumber": 531
+        },
+        {
+          "label": "Strandly",
+          "pageNumber": 532
+        },
+        {
+          "label": "Bakkelund",
+          "pageNumber": 532
+        },
+        {
+          "label": "Elvatun",
+          "pageNumber": 532
+        },
+        {
+          "label": "Hansplassen",
+          "pageNumber": 533
+        }
+      ]
+    },
+    {
+      "name": "Ytre Dale",
+      "otherNames": [
+        "Bakkane"
+      ],
+      "pageNumber": 534,
+      "parts": [
+        {
+          "label": "Instebakkane",
+          "pageNumber": 535
+        },
+        {
+          "label": "Ytstebakkane",
+          "pageNumber": 538
+        },
+        {
+          "label": "Nordtun",
+          "pageNumber": 541
+        },
+        {
+          "label": "Bakketun",
+          "pageNumber": 541
+        },
+        {
+          "label": "Elvabakken",
+          "pageNumber": 541
+        },
+        {
+          "label": "Malenagjerdet",
+          "pageNumber": 542
+        },
+        {
+          "label": "Beilden",
+          "pageNumber": 542
+        },
+        {
+          "label": "Feldavika - Plassen",
+          "pageNumber": 542
+        }
+      ]
+    },
+    {
+      "name": "Brunene",
+      "pageNumber": 543,
+      "parts": [
+        {
+          "label": "Sjursgarden",
+          "pageNumber": 547
+        },
+        {
+          "label": "Sollibakke",
+          "pageNumber": 549
+        },
+        {
+          "label": "Hoggåsen",
+          "pageNumber": 550
+        },
+        {
+          "label": "Nytun",
+          "pageNumber": 551
+        }
+      ]
+    },
+    {
+      "name": "Hjellane",
+      "pageNumber": 553,
+      "parts": [
+        {
+          "label": "Nedste-Hjellane",
+          "pageNumber": 553
+        },
+        {
+          "label": "Øvste-Hjellane",
+          "pageNumber": 556
+        }
+      ]
+    },
+    {
+      "name": "Byrkjestøylen",
+      "pageNumber": 558
+    },
+    {
+      "name": "Lisjebøen",
+      "otherNames": [
+        "Dalslisjebøen"
+      ],
+      "about": "i Dalsbygda",
+      "pageNumber": 559,
+      "parts": [
+        {
+          "label": "Myra",
+          "pageNumber": 560
+        },
+        {
+          "label": "Larsgarden",
+          "pageNumber": 562
+        },
+        {
+          "label": "Abelgarden",
+          "pageNumber": 565
+        },
+        {
+          "label": "Øvstegarden",
+          "pageNumber": 568
+        },
+        {
+          "label": "Vonheim",
+          "pageNumber": 570
+        },
+        {
+          "label": "Nybø",
+          "pageNumber": 571
+        },
+        {
+          "label": "Høglid",
+          "pageNumber": 571
+        }
+      ]
+    },
+    {
+      "name": "Rangsætra",
+      "pageNumber": 573,
+      "parts": [
+        {
+          "label": "Furelid",
+          "pageNumber": 573
+        },
+        {
+          "label": "Rasmusgarden - Heimigarden",
+          "pageNumber": 574
+        },
+        {
+          "label": "Andersgarden - Frammigarden",
+          "pageNumber": 575
+        },
+        {
+          "label": "Urstad",
+          "pageNumber": 579
+        },
+        {
+          "label": "Reset",
+          "pageNumber": 579
+        }
+      ]
+    },
+    {
+      "name": "Hesteflotene",
+      "pageNumber": 580
+    },
+    {
+      "name": "Dalbergane",
+      "pageNumber": 585,
+      "parts": [
+        {
+          "label": "Hegreneset",
+          "pageNumber": 589
+        }
+      ]
+    },
+    {
+      "name": "Rossetvikane",
+      "otherNames": [
+        "Rossetvik",
+        "Vikane",
+        "Rødsetvik"
+      ],
+      "pageNumber": 589,
+      "parts": [
+        {
+          "label": "Eliasgarden",
+          "pageNumber": 591
+        },
+        {
+          "label": "Rasmusgarden",
+          "pageNumber": 594
+        },
+        {
+          "label": "Abelgarden",
+          "pageNumber": 595
+        },
+        {
+          "label": "Utheim",
+          "pageNumber": 598
+        }
+      ]
+    }
+  ]
+}

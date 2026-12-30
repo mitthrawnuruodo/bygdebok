@@ -1,0 +1,42 @@
+{
+  "id": "volda-busetnad-4a",
+  "title": "Busetnadssoga for Volda 4a: Øyralandet - Volda sentrum",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018030748128",
+  "area": "Volda",
+  "author": "Olav Myklebust, Eldar Høidal og Arnfinn Kjelland",
+  "about": "Gårdene er hentet fra en oversikt i bind 1, som viser hva som var planlagt, og har derfor ikke sidetall. Den skiller ikke mellom bind 4a og 4b, så fordelingen er antatt ut fra titlene.",
+  "yearReleased": 2012,
+  "coverageFrom": 1600,
+  "coverageTo": 2012,
+  "coverageNote": "omtrentlig",
+  "restricted": true,
+  "farms": [
+    {
+      "name": "Strand",
+      "otherNames": [
+        "Øygarden"
+      ]
+    },
+    {
+      "name": "Norddalen"
+    },
+    {
+      "name": "Klepp"
+    },
+    {
+      "name": "Engeset"
+    },
+    {
+      "name": "Halkjelsvik"
+    },
+    {
+      "name": "Øyra"
+    },
+    {
+      "name": "Rotset"
+    },
+    {
+      "name": "Grefsneset"
+    }
+  ]
+}

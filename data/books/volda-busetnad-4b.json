@@ -1,0 +1,42 @@
+{
+  "id": "volda-busetnad-4b",
+  "title": "Busetnadssoga for Volda 4b: Vikebygda",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018030748123",
+  "area": "Volda",
+  "author": "Olav Myklebust, Eldar Høidal og Arnfinn Kjelland",
+  "about": "Tittelen på omslaget er \"Røyslida - Heltnane - Vikebygda\". Gårdene er hentet fra en oversikt i bind 1, som viser hva som var planlagt, og har derfor ikke sidetall. Den skiller ikke mellom bind 4a og 4b, så fordelingen er antatt ut fra titlene.",
+  "yearReleased": 2011,
+  "coverageFrom": 1600,
+  "coverageTo": 2011,
+  "coverageNote": "omtrentlig",
+  "restricted": true,
+  "farms": [
+    {
+      "name": "Heltnane"
+    },
+    {
+      "name": "Bratteberget"
+    },
+    {
+      "name": "Driveklepp"
+    },
+    {
+      "name": "Fremmerlida"
+    },
+    {
+      "name": "Tømmerbakken"
+    },
+    {
+      "name": "Nedrelida"
+    },
+    {
+      "name": "Hoggja"
+    },
+    {
+      "name": "Rotevatn"
+    },
+    {
+      "name": "Vassbotnen"
+    }
+  ]
+}
