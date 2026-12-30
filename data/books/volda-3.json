@@ -1,0 +1,417 @@
+{
+  "id": "volda-3",
+  "title": "Volda-soga 3: Gardar og slekter",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2013091738018",
+  "area": "Volda",
+  "author": "Per Årviknes",
+  "yearReleased": 1973,
+  "coverageFrom": 1600,
+  "coverageTo": 1973,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Hjellane",
+      "otherNames": [
+        "Hjelle",
+        "Hjellebø"
+      ],
+      "pageNumber": 9
+    },
+    {
+      "name": "Langeneset",
+      "otherNames": [
+        "Langenes"
+      ],
+      "pageNumber": 13
+    },
+    {
+      "name": "Gjersdalen",
+      "otherNames": [
+        "Gjersdal"
+      ],
+      "pageNumber": 17
+    },
+    {
+      "name": "Engjaberget",
+      "otherNames": [
+        "Engjaberg"
+      ],
+      "pageNumber": 24
+    },
+    {
+      "name": "Høybakken",
+      "otherNames": [
+        "Høybakk",
+        "Holen"
+      ],
+      "pageNumber": 31
+    },
+    {
+      "name": "Sunndal",
+      "otherNames": [
+        "Sunndalen",
+        "Sundal",
+        "Synndalen"
+      ],
+      "pageNumber": 36
+    },
+    {
+      "name": "Sundalsfolla",
+      "otherNames": [
+        "Sundalsfoll",
+        "Folla"
+      ],
+      "pageNumber": 51
+    },
+    {
+      "name": "Sundalsåsen",
+      "otherNames": [
+        "Sundalsås",
+        "Åsen"
+      ],
+      "pageNumber": 59
+    },
+    {
+      "name": "Skaret",
+      "otherNames": [
+        "Skare"
+      ],
+      "pageNumber": 62
+    },
+    {
+      "name": "Åslida",
+      "otherNames": [
+        "Åslid",
+        "Åselida",
+        "Åselid"
+      ],
+      "pageNumber": 67
+    },
+    {
+      "name": "Holsvika",
+      "otherNames": [
+        "Holsvik"
+      ],
+      "pageNumber": 71
+    },
+    {
+      "name": "Djuvika",
+      "otherNames": [
+        "Djuvik"
+      ],
+      "pageNumber": 77
+    },
+    {
+      "name": "Skinnvika",
+      "otherNames": [
+        "Skinnvik"
+      ],
+      "pageNumber": 82
+    },
+    {
+      "name": "Skinnvikbotnen",
+      "otherNames": [
+        "Botnen",
+        "Botn"
+      ],
+      "pageNumber": 88
+    },
+    {
+      "name": "Løfolla",
+      "otherNames": [
+        "Løfoll",
+        "Folla"
+      ],
+      "pageNumber": 94
+    },
+    {
+      "name": "Hamre",
+      "otherNames": [
+        "Svarthammer"
+      ],
+      "pageNumber": 103
+    },
+    {
+      "name": "Slåttelida",
+      "otherNames": [
+        "Slåttelid"
+      ],
+      "pageNumber": 108
+    },
+    {
+      "name": "Håvika",
+      "otherNames": [
+        "Håvik"
+      ],
+      "pageNumber": 112
+    },
+    {
+      "name": "Vikestranda",
+      "otherNames": [
+        "Vikestrand",
+        "Stranda"
+      ],
+      "pageNumber": 122
+    },
+    {
+      "name": "Høydalsvikane",
+      "otherNames": [
+        "Høydalsvik",
+        "Vikane"
+      ],
+      "pageNumber": 127
+    },
+    {
+      "name": "Høydal indre",
+      "pageNumber": 138
+    },
+    {
+      "name": "Høydalsdalen",
+      "otherNames": [
+        "Høydalsdal"
+      ],
+      "pageNumber": 149
+    },
+    {
+      "name": "Øvsteberget",
+      "otherNames": [
+        "Ødegard"
+      ],
+      "pageNumber": 157
+    },
+    {
+      "name": "Rusten",
+      "otherNames": [
+        "Nedsteberget",
+        "Berget"
+      ],
+      "pageNumber": 161
+    },
+    {
+      "name": "Høydal ytre",
+      "otherNames": [
+        "Høydalen"
+      ],
+      "pageNumber": 166
+    },
+    {
+      "name": "Høydalsneset",
+      "otherNames": [
+        "Høydalsnes"
+      ],
+      "pageNumber": 176
+    },
+    {
+      "name": "Bjørneset",
+      "pageNumber": 182
+    },
+    {
+      "name": "Litlebotnen",
+      "otherNames": [
+        "Litlebotn",
+        "Lillebotn"
+      ],
+      "pageNumber": 200
+    },
+    {
+      "name": "Storebotnen",
+      "otherNames": [
+        "Storebotn"
+      ],
+      "pageNumber": 204
+    },
+    {
+      "name": "Fylsvikja",
+      "otherNames": [
+        "Fylsvik",
+        "Fylsvika"
+      ],
+      "pageNumber": 210
+    },
+    {
+      "name": "Syvika",
+      "otherNames": [
+        "Syvik",
+        "Søvik"
+      ],
+      "pageNumber": 228
+    },
+    {
+      "name": "Bjørkedal nøre",
+      "otherNames": [
+        "Ottarsdalen"
+      ],
+      "pageNumber": 237
+    },
+    {
+      "name": "Helset",
+      "pageNumber": 256
+    },
+    {
+      "name": "Løset",
+      "pageNumber": 272
+    },
+    {
+      "name": "Eidseflot",
+      "otherNames": [
+        "Øggaren"
+      ],
+      "pageNumber": 284
+    },
+    {
+      "name": "Bjørkedal Søre",
+      "pageNumber": 289
+    },
+    {
+      "name": "Kile",
+      "pageNumber": 319
+    },
+    {
+      "name": "Straume",
+      "pageNumber": 341
+    },
+    {
+      "name": "Årvik",
+      "otherNames": [
+        "Årvikja"
+      ],
+      "pageNumber": 355
+    },
+    {
+      "name": "Mek Store",
+      "otherNames": [
+        "Storemek"
+      ],
+      "pageNumber": 362
+    },
+    {
+      "name": "Mek Litle",
+      "otherNames": [
+        "Litlemek",
+        "Skutevikja"
+      ],
+      "pageNumber": 372
+    },
+    {
+      "name": "Krumsvik litle",
+      "otherNames": [
+        "Litlekronsvik"
+      ],
+      "pageNumber": 377
+    },
+    {
+      "name": "Krumsvik store",
+      "otherNames": [
+        "Kronsvikja"
+      ],
+      "pageNumber": 382
+    },
+    {
+      "name": "Flotane",
+      "otherNames": [
+        "Flote"
+      ],
+      "pageNumber": 390
+    },
+    {
+      "name": "Ner-Flotane",
+      "otherNames": [
+        "Nedre Flotane",
+        "Ytre Flote"
+      ],
+      "pageNumber": 397
+    },
+    {
+      "name": "Holen",
+      "otherNames": [
+        "Holte"
+      ],
+      "pageNumber": 400
+    },
+    {
+      "name": "Folkestad indre",
+      "pageNumber": 408
+    },
+    {
+      "name": "Folkestad ytre",
+      "pageNumber": 422
+    },
+    {
+      "name": "Folkestadreitane",
+      "otherNames": [
+        "Reitane",
+        "Reite"
+      ],
+      "pageNumber": 449
+    },
+    {
+      "name": "Brenne",
+      "otherNames": [
+        "Brennene"
+      ],
+      "pageNumber": 455
+    },
+    {
+      "name": "Kongsvollen",
+      "otherNames": [
+        "Kongsvoll"
+      ],
+      "pageNumber": 460
+    },
+    {
+      "name": "Åsebø",
+      "otherNames": [
+        "Åsebøen"
+      ],
+      "pageNumber": 469
+    },
+    {
+      "name": "Bjørnenakken",
+      "otherNames": [
+        "Bjørnenakk"
+      ],
+      "pageNumber": 476
+    },
+    {
+      "name": "Folkestadåsen",
+      "otherNames": [
+        "Folkestadås"
+      ],
+      "pageNumber": 481
+    },
+    {
+      "name": "Sollida",
+      "otherNames": [
+        "Sollid"
+      ],
+      "pageNumber": 484
+    },
+    {
+      "name": "Løndalen",
+      "otherNames": [
+        "Løndal"
+      ],
+      "pageNumber": 490
+    },
+    {
+      "name": "Rønnestad",
+      "pageNumber": 499
+    },
+    {
+      "name": "Kornberg",
+      "pageNumber": 512
+    },
+    {
+      "name": "Nautvik ytre",
+      "otherNames": [
+        "Nautvika"
+      ],
+      "pageNumber": 521
+    },
+    {
+      "name": "Nautvik indre",
+      "pageNumber": 529
+    }
+  ]
+}

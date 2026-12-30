@@ -1,0 +1,339 @@
+{
+  "id": "volda-2",
+  "title": "Volda-soga 2: Gardar og slekter",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2016011348048",
+  "area": "Volda",
+  "author": "Per Årviknes",
+  "about": "Boka har også med \"Rotset: Gard og grend\" av Olav Riste, fra s. 173.",
+  "yearReleased": 1971,
+  "coverageFrom": 1600,
+  "coverageTo": 1971,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Heltne",
+      "otherNames": [
+        "Heiltne",
+        "Heltnane"
+      ],
+      "pageNumber": 9
+    },
+    {
+      "name": "Bratteberg",
+      "otherNames": [
+        "Berje"
+      ],
+      "pageNumber": 43
+    },
+    {
+      "name": "Driveklepp",
+      "pageNumber": 51
+    },
+    {
+      "name": "Fremmerlid",
+      "otherNames": [
+        "Lida"
+      ],
+      "pageNumber": 67
+    },
+    {
+      "name": "Tømmerbakken",
+      "otherNames": [
+        "Tømmerbakk",
+        "Timbrebakken"
+      ],
+      "pageNumber": 73
+    },
+    {
+      "name": "Nedrelid",
+      "pageNumber": 78
+    },
+    {
+      "name": "Hoggen",
+      "pageNumber": 82
+    },
+    {
+      "name": "Rotevatn",
+      "pageNumber": 91
+    },
+    {
+      "name": "Vassbotnen",
+      "otherNames": [
+        "Vassbotn"
+      ],
+      "pageNumber": 117
+    },
+    {
+      "name": "Øyra",
+      "otherNames": [
+        "Volda prestegard"
+      ],
+      "pageNumber": 132
+    },
+    {
+      "name": "Rotset",
+      "otherNames": [
+        "Rødset"
+      ],
+      "pageNumber": 173,
+      "parts": [
+        {
+          "label": "Olsengarden og Garvargarden",
+          "pageNumber": 202
+        },
+        {
+          "label": "Øvre-Rotset (bnr. 1)",
+          "pageNumber": 214
+        },
+        {
+          "label": "Bøen (bnr. 2) og Bakken (bnr. 7)",
+          "pageNumber": 217
+        },
+        {
+          "label": "Skrivargarden (bnr. 3)",
+          "pageNumber": 222
+        },
+        {
+          "label": "Sagebakken (bnr. 4)",
+          "pageNumber": 225
+        },
+        {
+          "label": "Husmannsplassar under Rotset",
+          "pageNumber": 227
+        },
+        {
+          "label": "Leite (bnr. 10)",
+          "pageNumber": 229
+        },
+        {
+          "label": "Myklebust-Leite (bnr. 27)",
+          "pageNumber": 231
+        },
+        {
+          "label": "Helset - Rinde (bnr. 16 og 17)",
+          "pageNumber": 232
+        },
+        {
+          "label": "Hansmyrane (Nordsletten, bnr. 14 og 15)",
+          "pageNumber": 232
+        },
+        {
+          "label": "Malarplassen (bnr. 12)",
+          "pageNumber": 233
+        },
+        {
+          "label": "Myreplassen (Myre-Gullik-plassen, bnr. 33)",
+          "pageNumber": 235
+        },
+        {
+          "label": "Ellingplassen",
+          "pageNumber": 236
+        },
+        {
+          "label": "Lægdaplassen",
+          "pageNumber": 236
+        },
+        {
+          "label": "Hagen",
+          "pageNumber": 237
+        },
+        {
+          "label": "Andaneset (bnr. 18 og 19)",
+          "pageNumber": 238
+        },
+        {
+          "label": "Koppeplassen (bnr. 21)",
+          "pageNumber": 241
+        },
+        {
+          "label": "Ristegarden (bnr. 8)",
+          "pageNumber": 242
+        }
+      ]
+    },
+    {
+      "name": "Greivsneset",
+      "otherNames": [
+        "Greivsnes"
+      ],
+      "pageNumber": 305
+    },
+    {
+      "name": "Humberset",
+      "otherNames": [
+        "Homberset",
+        "Homborsæt"
+      ],
+      "pageNumber": 311
+    },
+    {
+      "name": "Vadstein",
+      "pageNumber": 323
+    },
+    {
+      "name": "Furneset",
+      "otherNames": [
+        "Furnes",
+        "Fureneset",
+        "Furenes"
+      ],
+      "pageNumber": 333
+    },
+    {
+      "name": "Ervik",
+      "otherNames": [
+        "Ærvikja"
+      ],
+      "pageNumber": 338
+    },
+    {
+      "name": "Hjorthaugåsen",
+      "otherNames": [
+        "Hjorthaugås",
+        "Åsen"
+      ],
+      "pageNumber": 346
+    },
+    {
+      "name": "Hjorthaugreite",
+      "otherNames": [
+        "Reite",
+        "Reitane"
+      ],
+      "pageNumber": 352
+    },
+    {
+      "name": "Hjorthaug",
+      "otherNames": [
+        "Hjartou"
+      ],
+      "pageNumber": 359
+    },
+    {
+      "name": "Hunneset",
+      "otherNames": [
+        "Hunnes"
+      ],
+      "pageNumber": 371
+    },
+    {
+      "name": "Ullaland",
+      "pageNumber": 376
+    },
+    {
+      "name": "Selvika",
+      "otherNames": [
+        "Selvik"
+      ],
+      "pageNumber": 387
+    },
+    {
+      "name": "Årset",
+      "pageNumber": 392
+    },
+    {
+      "name": "Aurstad",
+      "pageNumber": 400
+    },
+    {
+      "name": "Storeneset",
+      "otherNames": [
+        "Storenes",
+        "Stornes"
+      ],
+      "pageNumber": 409
+    },
+    {
+      "name": "Geitvika",
+      "otherNames": [
+        "Geitvik",
+        "Gjeitvikja"
+      ],
+      "pageNumber": 413
+    },
+    {
+      "name": "Leite",
+      "pageNumber": 421
+    },
+    {
+      "name": "Fyrde",
+      "otherNames": [
+        "Førde",
+        "Fyre"
+      ],
+      "pageNumber": 430
+    },
+    {
+      "name": "Fyrdsreitane",
+      "otherNames": [
+        "Fyrdsreite",
+        "Reitane"
+      ],
+      "pageNumber": 443
+    },
+    {
+      "name": "Orsneset",
+      "otherNames": [
+        "Orsnes",
+        "Årsneset",
+        "Aursnes"
+      ],
+      "pageNumber": 449
+    },
+    {
+      "name": "Hjellbakkane",
+      "otherNames": [
+        "Hjellbakke"
+      ],
+      "pageNumber": 453
+    },
+    {
+      "name": "Nes",
+      "pageNumber": 457
+    },
+    {
+      "name": "Langvatn",
+      "pageNumber": 470
+    },
+    {
+      "name": "Eide",
+      "pageNumber": 483
+    },
+    {
+      "name": "Måna",
+      "otherNames": [
+        "Mån",
+        "Måen"
+      ],
+      "pageNumber": 493
+    },
+    {
+      "name": "Kalvassvik",
+      "otherNames": [
+        "Kalvatsvik",
+        "Hansvikja"
+      ],
+      "pageNumber": 500
+    },
+    {
+      "name": "Kalvatn Nøre",
+      "pageNumber": 505
+    },
+    {
+      "name": "Bueide",
+      "pageNumber": 521
+    },
+    {
+      "name": "Osdalen",
+      "otherNames": [
+        "Osdal"
+      ],
+      "pageNumber": 528
+    },
+    {
+      "name": "Kalvatn Søre",
+      "pageNumber": 542
+    }
+  ]
+}
