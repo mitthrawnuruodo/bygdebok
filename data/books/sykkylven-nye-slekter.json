@@ -4,7 +4,7 @@
   "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2014051908207",
   "area": "Sykkylven",
   "author": "Sverre Andestad",
-  "about": "Fører bind 1 og 2 av gardssoga, gårdsnummer 1-33, fram til og med 1995. Gårdene står i nummerrekkefølge, men innholdslisten har bare sidetall for grupper: Aursnes til Grebstad fra s. 15, Eidem til Nakkegjerde fra s. 78, Vik til Tynes fra s. 158 og Tandstad til Fet fra s. 218. Lister over husstandene står foran hver gruppe, på s. 6, 65, 147 og 208. En liste over alle gårdene i Sykkylven, med bind og sidetall, står på s. 284, og rettelser til bind 1 og 2 på s. 285 og 287.",
+  "about": "Fører bind 1 og 2 av gardssoga, gårdsnummer 1-33, fram til og med 1995. Lister over husstandene, ordnet etter etternavn, står på s. 6, 65, 147 og 208. En liste over alle gårdene i Sykkylven, med bind og sidetall, står på s. 284, og rettelser til bind 1 og 2 på s. 285 og 287.",
   "yearReleased": 1996,
   "coverageFrom": 1970,
   "coverageTo": 1995,
@@ -20,113 +20,144 @@
       "pageNumber": 15
     },
     {
-      "name": "Ytre Fauske"
+      "name": "Fauske Ytre",
+      "pageNumber": 24
     },
     {
-      "name": "Indre Fauske"
+      "name": "Fauske Indre",
+      "pageNumber": 29
     },
     {
-      "name": "Åsen"
+      "name": "Åsen",
+      "pageNumber": 37
     },
     {
-      "name": "Hjelle"
+      "name": "Hjelle",
+      "pageNumber": 40
     },
     {
-      "name": "Høgres"
+      "name": "Høgres",
+      "pageNumber": 42
     },
     {
-      "name": "Grebstad"
+      "name": "Grebstad",
+      "pageNumber": 43
     },
     {
       "name": "Eidem",
       "pageNumber": 78
     },
     {
-      "name": "Lyshol"
+      "name": "Lyshol",
+      "pageNumber": 82
     },
     {
-      "name": "Andestad"
+      "name": "Andestad",
+      "pageNumber": 85
     },
     {
-      "name": "Aurdal"
+      "name": "Aurdal",
+      "pageNumber": 87
     },
     {
-      "name": "Kjemphol"
+      "name": "Kjemphol",
+      "pageNumber": 90
     },
     {
-      "name": "Haugset"
+      "name": "Haugset",
+      "pageNumber": 93
     },
     {
-      "name": "Aure"
+      "name": "Aure",
+      "pageNumber": 95
     },
     {
-      "name": "Klokkerhaug"
+      "name": "Klokkerhaug",
+      "pageNumber": 131
     },
     {
-      "name": "Nakkegjerde"
+      "name": "Nakkegjerde",
+      "pageNumber": 144
     },
     {
       "name": "Vik",
       "pageNumber": 158
     },
     {
-      "name": "Blindheim"
+      "name": "Blindheim",
+      "pageNumber": 188
     },
     {
       "name": "Tynes",
       "otherNames": [
         "Tjønes"
-      ]
+      ],
+      "pageNumber": 201
     },
     {
       "name": "Ytre Tandstad",
+      "otherNames": [
+        "Ytste-Øggarden"
+      ],
       "pageNumber": 218
     },
     {
-      "name": "Tandstad Mellom"
+      "name": "Tandstad Mellom",
+      "pageNumber": 221
     },
     {
-      "name": "Indre Tandstad"
+      "name": "Tandstad Indre",
+      "pageNumber": 225
     },
     {
-      "name": "Straumgjerde"
+      "name": "Straumgjerde",
+      "pageNumber": 226
     },
     {
-      "name": "Straume"
+      "name": "Straume",
+      "pageNumber": 237
     },
     {
       "name": "Drabløs",
       "otherNames": [
         "Dravlaus"
-      ]
+      ],
+      "pageNumber": 245
     },
     {
-      "name": "Velle"
+      "name": "Velle",
+      "pageNumber": 248
     },
     {
       "name": "Hjortdal",
       "otherNames": [
         "Hjorthol"
-      ]
+      ],
+      "pageNumber": 255
     },
     {
-      "name": "Brudevoll"
+      "name": "Brudevoll",
+      "pageNumber": 259
     },
     {
-      "name": "Lade"
+      "name": "Lade",
+      "pageNumber": 263
     },
     {
-      "name": "Drotninghaug"
+      "name": "Drotninghaug",
+      "pageNumber": 266
     },
     {
-      "name": "Hole"
+      "name": "Hole",
+      "pageNumber": 267
     },
     {
       "name": "Brunstad",
       "pageNumber": 272
     },
     {
-      "name": "Fet"
+      "name": "Fet",
+      "pageNumber": 279
     }
   ]
 }
