@@ -1,0 +1,129 @@
+{
+  "id": "vartdal-1",
+  "title": "Vartdalssoga 1: Gards- og ættesoge",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2014061606176",
+  "area": "Vartdal",
+  "author": "Johannes Buset",
+  "about": "Mest gårdshistorie, med litt slektshistorie. Fullført etter forfatterens død av en nemnd, der Ivar Grøvik førte historien fram til utgivelsen. Bare bruk som ble regnet som selvstendige, er tatt med. En innledning om gårdsdrift og folketall i Vartdal står på s. 13-124.",
+  "yearReleased": 1964,
+  "coverageFrom": 1600,
+  "coverageTo": 1964,
+  "coverageNote": "omtrentlig",
+  "indexPage": 1,
+  "pageOffset": 5,
+  "farms": [
+    {
+      "name": "Festøy",
+      "pageNumber": 125
+    },
+    {
+      "name": "Romestrand",
+      "pageNumber": 139
+    },
+    {
+      "name": "Volle",
+      "pageNumber": 161
+    },
+    {
+      "name": "Erdal",
+      "pageNumber": 176
+    },
+    {
+      "name": "Barstad",
+      "pageNumber": 187
+    },
+    {
+      "name": "Melbø",
+      "pageNumber": 248
+    },
+    {
+      "name": "Lynge",
+      "pageNumber": 265
+    },
+    {
+      "name": "Rotnes",
+      "pageNumber": 286
+    },
+    {
+      "name": "Rot",
+      "pageNumber": 292
+    },
+    {
+      "name": "Masdal",
+      "pageNumber": 305
+    },
+    {
+      "name": "Nøre Vartdal",
+      "pageNumber": 333
+    },
+    {
+      "name": "Årskog",
+      "pageNumber": 383
+    },
+    {
+      "name": "Øydegard",
+      "pageNumber": 407
+    },
+    {
+      "name": "Strand",
+      "about": "ødegård",
+      "pageNumber": 420
+    },
+    {
+      "name": "Sætre",
+      "pageNumber": 421
+    },
+    {
+      "name": "Øye",
+      "pageNumber": 466
+    },
+    {
+      "name": "Årset",
+      "pageNumber": 480
+    },
+    {
+      "name": "Myklebust",
+      "pageNumber": 515
+    },
+    {
+      "name": "Kvien",
+      "pageNumber": 554
+    },
+    {
+      "name": "Buset",
+      "pageNumber": 572
+    },
+    {
+      "name": "Søre Vartdal",
+      "pageNumber": 595
+    },
+    {
+      "name": "Remen",
+      "pageNumber": 632
+    },
+    {
+      "name": "Saltre",
+      "otherNames": [
+        "Berge"
+      ],
+      "pageNumber": 642
+    },
+    {
+      "name": "Heggehjellen",
+      "about": "ødegård",
+      "pageNumber": 649
+    },
+    {
+      "name": "Flåskjer",
+      "pageNumber": 651
+    },
+    {
+      "name": "Bjørndal",
+      "pageNumber": 666
+    },
+    {
+      "name": "Flåvik",
+      "pageNumber": 674
+    }
+  ]
+}

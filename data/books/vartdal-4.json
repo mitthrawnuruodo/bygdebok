@@ -1,0 +1,118 @@
+{
+  "id": "vartdal-4",
+  "title": "Vartdalssoga 4: Allmenn soge, gards- og ættesoge",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2008090100018",
+  "area": "Vartdal",
+  "author": "Per I. Myklebust",
+  "about": "Første del er allmenn historie om krigsårene og etterkrigstiden. Gårds- og slektshistorien begynner på s. 437 og fører bind 1 videre fram til 1997-99, med alle bruksnumrene i Vartdal. Eldre tid står i bind 1. Personregisteret på s. 756 gjelder bare den allmenne delen. På tittelbladet står det Vartdalsoga.",
+  "yearReleased": 1999,
+  "coverageFrom": 1940,
+  "coverageTo": 1999,
+  "coverageNote": "omtrentlig",
+  "indexPage": 14,
+  "pageOffset": 1,
+  "farms": [
+    {
+      "name": "Festøy",
+      "pageNumber": 438
+    },
+    {
+      "name": "Romestrand",
+      "pageNumber": 440
+    },
+    {
+      "name": "Volle",
+      "pageNumber": 450
+    },
+    {
+      "name": "Erdal",
+      "pageNumber": 457
+    },
+    {
+      "name": "Barstad",
+      "pageNumber": 460
+    },
+    {
+      "name": "Melbø",
+      "pageNumber": 486
+    },
+    {
+      "name": "Lynge",
+      "pageNumber": 493
+    },
+    {
+      "name": "Rotnes",
+      "pageNumber": 507
+    },
+    {
+      "name": "Rot",
+      "pageNumber": 508
+    },
+    {
+      "name": "Masdal",
+      "pageNumber": 511
+    },
+    {
+      "name": "Nordre Vartdal",
+      "pageNumber": 517
+    },
+    {
+      "name": "Årskog",
+      "pageNumber": 553
+    },
+    {
+      "name": "Øydegard",
+      "pageNumber": 558
+    },
+    {
+      "name": "Sætre",
+      "pageNumber": 567
+    },
+    {
+      "name": "Øye",
+      "pageNumber": 661
+    },
+    {
+      "name": "Årset",
+      "pageNumber": 665
+    },
+    {
+      "name": "Myklebust",
+      "pageNumber": 677
+    },
+    {
+      "name": "Kvien",
+      "pageNumber": 687
+    },
+    {
+      "name": "Buset",
+      "pageNumber": 690
+    },
+    {
+      "name": "Søre Vartdal",
+      "pageNumber": 695
+    },
+    {
+      "name": "Remen",
+      "pageNumber": 732
+    },
+    {
+      "name": "Saltre",
+      "pageNumber": 740
+    },
+    {
+      "name": "Flåskjer",
+      "pageNumber": 741
+    },
+    {
+      "name": "Bjørndal",
+      "pageNumber": 745,
+      "parts": [
+        {
+          "label": "Flåvik",
+          "pageNumber": 746
+        }
+      ]
+    }
+  ]
+}
