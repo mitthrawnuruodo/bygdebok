@@ -1,0 +1,380 @@
+{
+  "id": "stranda-1",
+  "title": "Stranda bygdebok 1: Gard og grend",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2010110805028",
+  "area": "Stranda",
+  "author": "Gerhard Kjølås",
+  "about": "Dekker gårdsnummer 1-58. Ringset, Fjørstad, Furset og Fausa har to gårdsnummer hver. Bygd på samlerarbeidet til J. Gjerding, med ættelister etter R. Fjørstad. Bruk som er tatt i bruk som etternavn, står under gården de hører til, og i boka finnes det flere bruk enn dem som er tatt med her. Grendene har egne innledninger: Liabygda s. 1, Bygda s. 65, Kjølåsgrenda s. 128, Meduken s. 194, Øvre Dalen s. 267, Fursetgrenda s. 324, Langlogrenda s. 371 og Fausadalen s. 445. En oversikt over gårdene etter gårdsnummer står på s. 501, og rettelser på s. 506.",
+  "yearReleased": 1954,
+  "coverageFrom": 1600,
+  "coverageTo": 1954,
+  "coverageNote": "omtrentlig",
+  "indexPage": 11,
+  "indexPageOffsetOverride": 1,
+  "pageOffset": 13,
+  "farms": [
+    {
+      "name": "Groven",
+      "pageNumber": 2
+    },
+    {
+      "name": "Klevberg",
+      "pageNumber": 5
+    },
+    {
+      "name": "Hammaren",
+      "otherNames": [
+        "Hamaren"
+      ],
+      "pageNumber": 8
+    },
+    {
+      "name": "Andsok",
+      "pageNumber": 10
+    },
+    {
+      "name": "Ringset",
+      "pageNumber": 17
+    },
+    {
+      "name": "Stavseng",
+      "pageNumber": 27
+    },
+    {
+      "name": "Lied",
+      "pageNumber": 33,
+      "parts": [
+        {
+          "label": "Austlid",
+          "pageNumber": 44
+        }
+      ]
+    },
+    {
+      "name": "Overå",
+      "pageNumber": 48
+    },
+    {
+      "name": "Grøtur",
+      "pageNumber": 69
+    },
+    {
+      "name": "Lie",
+      "pageNumber": 69
+    },
+    {
+      "name": "Duken",
+      "pageNumber": 76
+    },
+    {
+      "name": "Opshaug",
+      "pageNumber": 77
+    },
+    {
+      "name": "Opsvik",
+      "pageNumber": 86,
+      "parts": [
+        {
+          "label": "Bjørklund",
+          "pageNumber": 98
+        }
+      ]
+    },
+    {
+      "name": "Vike",
+      "pageNumber": 99
+    },
+    {
+      "name": "Hessgjerde",
+      "pageNumber": 104
+    },
+    {
+      "name": "Skarbø",
+      "pageNumber": 108
+    },
+    {
+      "name": "Helsem",
+      "pageNumber": 114
+    },
+    {
+      "name": "Giskehaug",
+      "pageNumber": 128
+    },
+    {
+      "name": "Hagen",
+      "pageNumber": 139
+    },
+    {
+      "name": "Kjølås",
+      "pageNumber": 146,
+      "parts": [
+        {
+          "label": "Lunde",
+          "pageNumber": 160
+        },
+        {
+          "label": "Solli",
+          "pageNumber": 161
+        }
+      ]
+    },
+    {
+      "name": "Ous",
+      "pageNumber": 164
+    },
+    {
+      "name": "Hjelle",
+      "pageNumber": 172,
+      "parts": [
+        {
+          "label": "Nydal",
+          "pageNumber": 177
+        },
+        {
+          "label": "Solås",
+          "pageNumber": 177
+        },
+        {
+          "label": "Haugstveit",
+          "pageNumber": 179
+        }
+      ]
+    },
+    {
+      "name": "Framhus",
+      "pageNumber": 179
+    },
+    {
+      "name": "Drege",
+      "pageNumber": 188
+    },
+    {
+      "name": "Gjerde",
+      "otherNames": [
+        "Sve-Gjerde"
+      ],
+      "about": "gårdsnummer 26",
+      "pageNumber": 195,
+      "parts": [
+        {
+          "label": "Gjerding",
+          "pageNumber": 198
+        },
+        {
+          "label": "Rusten",
+          "pageNumber": 201
+        }
+      ]
+    },
+    {
+      "name": "Sve",
+      "pageNumber": 203
+    },
+    {
+      "name": "Habostad",
+      "pageNumber": 212,
+      "parts": [
+        {
+          "label": "Norbakk",
+          "pageNumber": 223
+        }
+      ]
+    },
+    {
+      "name": "Helstad",
+      "pageNumber": 224,
+      "parts": [
+        {
+          "label": "Teigen",
+          "pageNumber": 231
+        }
+      ]
+    },
+    {
+      "name": "Gjerde",
+      "about": "gårdsnummer 30, \"Gjerde H.\" i boka",
+      "pageNumber": 234
+    },
+    {
+      "name": "Gjerde",
+      "about": "gårdsnummer 31, \"Gjerde Fr.\" i boka",
+      "pageNumber": 237
+    },
+    {
+      "name": "Rødset",
+      "pageNumber": 241,
+      "parts": [
+        {
+          "label": "Løvoll",
+          "pageNumber": 249
+        }
+      ]
+    },
+    {
+      "name": "Øye",
+      "pageNumber": 249
+    },
+    {
+      "name": "Myklebust",
+      "pageNumber": 254,
+      "parts": [
+        {
+          "label": "Vangen",
+          "pageNumber": 262
+        },
+        {
+          "label": "Åsen",
+          "pageNumber": 265
+        }
+      ]
+    },
+    {
+      "name": "Fjørstad",
+      "pageNumber": 268,
+      "parts": [
+        {
+          "label": "Vollen",
+          "pageNumber": 276
+        }
+      ]
+    },
+    {
+      "name": "Overvoll",
+      "pageNumber": 282
+    },
+    {
+      "name": "Røyr",
+      "pageNumber": 290
+    },
+    {
+      "name": "Herdal",
+      "pageNumber": 298
+    },
+    {
+      "name": "Emdal",
+      "pageNumber": 304
+    },
+    {
+      "name": "Slettvoll",
+      "pageNumber": 317
+    },
+    {
+      "name": "Andeberg",
+      "pageNumber": 325
+    },
+    {
+      "name": "Engeset",
+      "pageNumber": 328
+    },
+    {
+      "name": "Lia",
+      "otherNames": [
+        "Lien"
+      ],
+      "pageNumber": 339
+    },
+    {
+      "name": "Furset",
+      "pageNumber": 345,
+      "parts": [
+        {
+          "label": "Norli",
+          "pageNumber": 355
+        },
+        {
+          "label": "Vollen",
+          "pageNumber": 361
+        }
+      ]
+    },
+    {
+      "name": "Kjølen",
+      "pageNumber": 361
+    },
+    {
+      "name": "Berge",
+      "pageNumber": 364,
+      "parts": [
+        {
+          "label": "Nyberg",
+          "pageNumber": 369
+        }
+      ]
+    },
+    {
+      "name": "Langlo",
+      "pageNumber": 373,
+      "parts": [
+        {
+          "label": "Grasdal",
+          "pageNumber": 402
+        }
+      ]
+    },
+    {
+      "name": "Ødegard",
+      "pageNumber": 404
+    },
+    {
+      "name": "Jelle",
+      "pageNumber": 410
+    },
+    {
+      "name": "Ringstad",
+      "pageNumber": 416,
+      "parts": [
+        {
+          "label": "Solbakken",
+          "pageNumber": 431
+        },
+        {
+          "label": "Vinje",
+          "pageNumber": 436
+        }
+      ]
+    },
+    {
+      "name": "Skotung",
+      "otherNames": [
+        "Espehjelle"
+      ],
+      "pageNumber": 441
+    },
+    {
+      "name": "Brune",
+      "pageNumber": 447
+    },
+    {
+      "name": "Fausa",
+      "pageNumber": 450,
+      "parts": [
+        {
+          "label": "Stige",
+          "pageNumber": 456
+        },
+        {
+          "label": "Solsletta",
+          "pageNumber": 459
+        }
+      ]
+    },
+    {
+      "name": "Ura",
+      "pageNumber": 461
+    },
+    {
+      "name": "Sløgstad",
+      "pageNumber": 465,
+      "parts": [
+        {
+          "label": "Støbakk",
+          "pageNumber": 476
+        }
+      ]
+    },
+    {
+      "name": "Sløgstadmarka",
+      "pageNumber": 496
+    }
+  ]
+}
