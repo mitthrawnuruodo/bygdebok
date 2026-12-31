@@ -1,0 +1,24 @@
+{
+  "id": "varaldsoy",
+  "title": "Gards- og slektssoge for Varaldsøy og gardane Femsteinevik, Grønevik, Bergtun og Vestervik",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018110848504",
+  "area": "Strandebarm og Varaldsøy",
+  "author": "Gitle Sandvik",
+  "about": "Bygger delvis på Strandebarm og Varaldsøy i gamal og ny tid 2. Foreløpig er bare de fire gårdene i tittelen registrert her, uten sidetall, fordi boken krever tilgang hos nb.no. Varaldsøy hører i dag til Kvinnherad.",
+  "yearReleased": 2011,
+  "restricted": true,
+  "farms": [
+    {
+      "name": "Femsteinevik"
+    },
+    {
+      "name": "Grønevik"
+    },
+    {
+      "name": "Bergtun"
+    },
+    {
+      "name": "Vestervik"
+    }
+  ]
+}

@@ -118,7 +118,8 @@
       "Prestegarden",
       "Prestagarden",
       "Prestgarden",
-      "Prestagaren"
+      "Prestagaren",
+      "Prestgard"
     ],
     [
       "Mjøvatne",
@@ -450,7 +451,8 @@
     [
       "Øen",
       "Øyen",
-      "Øien"
+      "Øien",
+      "Øyna"
     ],
     [
       "Kvernnes",
@@ -494,7 +496,8 @@
     ],
     [
       "Sæle",
-      "Sæla"
+      "Sæla",
+      "Sele"
     ],
     [
       "Kvamme",
@@ -553,7 +556,8 @@
     ],
     [
       "Skjelbrei",
-      "Skilbrei"
+      "Skilbrei",
+      "Skilbreid"
     ],
     [
       "Karstad",
@@ -1097,7 +1101,8 @@
       "Myre",
       "Myra",
       "Myro",
-      "Myrå"
+      "Myrå",
+      "Myren"
     ],
     [
       "Skage",
@@ -2470,7 +2475,8 @@
     [
       "Sveen",
       "Svien",
-      "Svea"
+      "Svea",
+      "Sveene"
     ],
     [
       "Skauv",
@@ -4365,7 +4371,8 @@
     ],
     [
       "Mæle",
-      "Mele"
+      "Mele",
+      "Meli"
     ],
     [
       "Svinelid",
@@ -4757,6 +4764,98 @@
       "Furhovda",
       "Furhovden",
       "Furuhovden"
+    ],
+    [
+      "Baggegard",
+      "Baggarden"
+    ],
+    [
+      "Drebrekke",
+      "Digrebrekke"
+    ],
+    [
+      "Gunntveit",
+      "Guntveit"
+    ],
+    [
+      "Reisæter",
+      "Reiseter"
+    ],
+    [
+      "Allvera",
+      "Alværen"
+    ],
+    [
+      "Byrkjeflet",
+      "Birkeflet"
+    ],
+    [
+      "Fyling",
+      "Følling"
+    ],
+    [
+      "Gryvlebakken",
+      "Grøvlebakke"
+    ],
+    [
+      "Hauka",
+      "Hauken"
+    ],
+    [
+      "Hatlebrekka",
+      "Hatlebrekke"
+    ],
+    [
+      "Høgeli",
+      "Høgelid"
+    ],
+    [
+      "Kyrkjeli",
+      "Kirkelid"
+    ],
+    [
+      "Kappstad",
+      "Kapstad"
+    ],
+    [
+      "Lundekvamen",
+      "Lundekvam"
+    ],
+    [
+      "Mosstadhaugen",
+      "Mosstadhaug"
+    ],
+    [
+      "Nysna",
+      "Njøsen"
+    ],
+    [
+      "Sandane",
+      "Sandene"
+    ],
+    [
+      "Solheimsbakken",
+      "Solheimsbakke"
+    ],
+    [
+      "Seneset",
+      "Senneset"
+    ],
+    [
+      "Tuftene",
+      "Tuften"
+    ],
+    [
+      "Yksland",
+      "Øksland"
+    ],
+    [
+      "Årli",
+      "Årlid"
+    ],
+    [
+      "Årøyane",
+      "Årøy"
     ]
   ]
 }

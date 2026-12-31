@@ -1,0 +1,218 @@
+{
+  "id": "jondal-1954",
+  "title": "Jondal i gamal og ny tid: Bygdesoga, Gards- og ættesoga",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2015120908156",
+  "area": "Jondal",
+  "author": "Olav Kolltveit",
+  "about": "Første del er bygdesoge, andre del (fra s. 435) er gards- og ættesoge. Tar også med gårdene i Tørvikbygd.",
+  "yearReleased": 1954,
+  "coverageFrom": 1600,
+  "coverageTo": 1953,
+  "coverageNote": "omtrentlig",
+  "indexPage": 8,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Augastad",
+      "pageNumber": 759
+    },
+    {
+      "name": "Baggegard",
+      "pageNumber": 579
+    },
+    {
+      "name": "Bakke",
+      "pageNumber": 477
+    },
+    {
+      "name": "Belsnes",
+      "pageNumber": 695
+    },
+    {
+      "name": "Berge",
+      "pageNumber": 819
+    },
+    {
+      "name": "Brattabø",
+      "pageNumber": 555
+    },
+    {
+      "name": "Brekke",
+      "pageNumber": 632
+    },
+    {
+      "name": "Byrkjeland",
+      "pageNumber": 612
+    },
+    {
+      "name": "Drage",
+      "pageNumber": 778
+    },
+    {
+      "name": "Drebrekke",
+      "pageNumber": 582
+    },
+    {
+      "name": "Eide",
+      "about": "i Krossdalen",
+      "pageNumber": 607
+    },
+    {
+      "name": "Eide",
+      "about": "i Tørvikbygd",
+      "pageNumber": 736
+    },
+    {
+      "name": "Eiki",
+      "pageNumber": 473
+    },
+    {
+      "name": "Espeland",
+      "pageNumber": 599
+    },
+    {
+      "name": "Flatabø",
+      "pageNumber": 562
+    },
+    {
+      "name": "Gangdal",
+      "pageNumber": 733
+    },
+    {
+      "name": "Gunntveit",
+      "pageNumber": 617
+    },
+    {
+      "name": "Hallaråker",
+      "pageNumber": 831
+    },
+    {
+      "name": "Handagard",
+      "pageNumber": 589
+    },
+    {
+      "name": "Haugen",
+      "pageNumber": 510
+    },
+    {
+      "name": "Herastveit",
+      "pageNumber": 836
+    },
+    {
+      "name": "Kopre",
+      "pageNumber": 550
+    },
+    {
+      "name": "Kvitastein",
+      "pageNumber": 748
+    },
+    {
+      "name": "Kvåle",
+      "pageNumber": 573
+    },
+    {
+      "name": "Lyså",
+      "pageNumber": 794
+    },
+    {
+      "name": "Meli",
+      "pageNumber": 438
+    },
+    {
+      "name": "Molve",
+      "pageNumber": 585
+    },
+    {
+      "name": "Prestgard",
+      "pageNumber": 623
+    },
+    {
+      "name": "Samland",
+      "pageNumber": 451
+    },
+    {
+      "name": "Samlanes",
+      "pageNumber": 435
+    },
+    {
+      "name": "Selsvik",
+      "pageNumber": 534
+    },
+    {
+      "name": "Solesnes",
+      "pageNumber": 544
+    },
+    {
+      "name": "Svåsand",
+      "pageNumber": 517
+    },
+    {
+      "name": "Sætveit",
+      "pageNumber": 676
+    },
+    {
+      "name": "Sævarhagen",
+      "pageNumber": 441
+    },
+    {
+      "name": "Torsnes",
+      "pageNumber": 699
+    },
+    {
+      "name": "Nedre Trå",
+      "pageNumber": 469
+    },
+    {
+      "name": "Øvre Trå",
+      "pageNumber": 465
+    },
+    {
+      "name": "Tufto",
+      "pageNumber": 826
+    },
+    {
+      "name": "Tveiti",
+      "about": "i Herand",
+      "pageNumber": 489
+    },
+    {
+      "name": "Tveiti",
+      "about": "i Tørvikbygd",
+      "pageNumber": 799
+    },
+    {
+      "name": "Tørvik",
+      "pageNumber": 802
+    },
+    {
+      "name": "Underhaug",
+      "pageNumber": 636
+    },
+    {
+      "name": "Vassel",
+      "pageNumber": 447
+    },
+    {
+      "name": "Vik",
+      "about": "i Herand",
+      "pageNumber": 500
+    },
+    {
+      "name": "Vik",
+      "about": "i Jondal",
+      "pageNumber": 663
+    },
+    {
+      "name": "Indre Vikane",
+      "pageNumber": 689
+    },
+    {
+      "name": "Ytre Vikane",
+      "pageNumber": 692
+    },
+    {
+      "name": "Åse",
+      "pageNumber": 751
+    }
+  ]
+}

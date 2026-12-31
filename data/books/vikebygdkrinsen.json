@@ -1,0 +1,86 @@
+{
+  "id": "vikebygdkrinsen",
+  "title": "Ættarbok for Vikebygdkrinsen 1900-2005",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2015022308018",
+  "area": "Ullensvang",
+  "author": "Olav Espe Kvestad og andre",
+  "about": "Dekker gårdene fra Måge til Aga, gårdsnummer 47-64.",
+  "yearReleased": 2005,
+  "coverageFrom": 1900,
+  "coverageTo": 2005,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Måge",
+      "pageNumber": 9
+    },
+    {
+      "name": "Lindvik",
+      "pageNumber": 37
+    },
+    {
+      "name": "Gjertveit",
+      "pageNumber": 39
+    },
+    {
+      "name": "Indre Bleie",
+      "pageNumber": 41
+    },
+    {
+      "name": "Midtre Bleie",
+      "pageNumber": 47
+    },
+    {
+      "name": "Ytre Bleie",
+      "pageNumber": 53
+    },
+    {
+      "name": "Reisæter",
+      "pageNumber": 61
+    },
+    {
+      "name": "Måkestad",
+      "pageNumber": 69
+    },
+    {
+      "name": "Kvestad",
+      "pageNumber": 85
+    },
+    {
+      "name": "Kambestad",
+      "pageNumber": 95
+    },
+    {
+      "name": "Store Nå",
+      "pageNumber": 101
+    },
+    {
+      "name": "Vetle Nå",
+      "pageNumber": 109
+    },
+    {
+      "name": "Åkre",
+      "pageNumber": 113
+    },
+    {
+      "name": "Skåltveit",
+      "pageNumber": 125
+    },
+    {
+      "name": "Kråkevik",
+      "pageNumber": 129
+    },
+    {
+      "name": "Rogdo",
+      "pageNumber": 137
+    },
+    {
+      "name": "Rogdaberg",
+      "pageNumber": 149
+    },
+    {
+      "name": "Aga",
+      "pageNumber": 157
+    }
+  ]
+}

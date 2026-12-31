@@ -1,0 +1,529 @@
+{
+  "id": "gaular-1955",
+  "title": "Gaularsoga 1: Gardssoga for Gaular",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2012012708088",
+  "area": "Gaular",
+  "author": "Olaf Hjelmeland",
+  "about": "Dekker soknene Vik (fra s. 19), Sande (fra s. 193) og Bygstad (fra s. 341). Husmannsplasser står fra s. 530.",
+  "yearReleased": 1955,
+  "coverageFrom": 1590,
+  "coverageTo": 1955,
+  "coverageNote": "omtrentlig",
+  "pageOffset": 5,
+  "indexPage": 15,
+  "farms": [
+    {
+      "name": "Horsevik",
+      "pageNumber": 19
+    },
+    {
+      "name": "Mjelkevik",
+      "pageNumber": 20
+    },
+    {
+      "name": "Nedre Årnes",
+      "pageNumber": 23
+    },
+    {
+      "name": "Nedrestrand",
+      "pageNumber": 24
+    },
+    {
+      "name": "Kyrkjeli",
+      "pageNumber": 26
+    },
+    {
+      "name": "Øvrestrand",
+      "pageNumber": 29
+    },
+    {
+      "name": "Rørstad",
+      "pageNumber": 32
+    },
+    {
+      "name": "Rørstadbotnen",
+      "pageNumber": 35
+    },
+    {
+      "name": "Årli",
+      "pageNumber": 36
+    },
+    {
+      "name": "Årteig",
+      "pageNumber": 38
+    },
+    {
+      "name": "Sandane",
+      "pageNumber": 39
+    },
+    {
+      "name": "Tormodset",
+      "pageNumber": 41
+    },
+    {
+      "name": "Hestebeit",
+      "pageNumber": 43
+    },
+    {
+      "name": "Fyling",
+      "pageNumber": 45
+    },
+    {
+      "name": "Oppedal",
+      "pageNumber": 48
+    },
+    {
+      "name": "Mjellsmyra",
+      "pageNumber": 54
+    },
+    {
+      "name": "Mjell",
+      "pageNumber": 55
+    },
+    {
+      "name": "Hov",
+      "pageNumber": 60
+    },
+    {
+      "name": "Gjermundstad",
+      "pageNumber": 65
+    },
+    {
+      "name": "Lyngstad",
+      "pageNumber": 69
+    },
+    {
+      "name": "Eldal",
+      "pageNumber": 75
+    },
+    {
+      "name": "Bratteteig",
+      "pageNumber": 80
+    },
+    {
+      "name": "Tjønneland",
+      "pageNumber": 81
+    },
+    {
+      "name": "Bell",
+      "pageNumber": 83
+    },
+    {
+      "name": "Espeset",
+      "pageNumber": 86
+    },
+    {
+      "name": "Hellebost",
+      "pageNumber": 89
+    },
+    {
+      "name": "Tuftene",
+      "pageNumber": 94
+    },
+    {
+      "name": "Øvrebotnen",
+      "pageNumber": 98
+    },
+    {
+      "name": "Øvre Kjellstad",
+      "pageNumber": 101
+    },
+    {
+      "name": "Vindheim",
+      "pageNumber": 104
+    },
+    {
+      "name": "Øvre Årnes",
+      "pageNumber": 106
+    },
+    {
+      "name": "Vikum",
+      "pageNumber": 108
+    },
+    {
+      "name": "Solheimsbakken",
+      "pageNumber": 111
+    },
+    {
+      "name": "Solheim",
+      "pageNumber": 112
+    },
+    {
+      "name": "Mosstad",
+      "pageNumber": 117
+    },
+    {
+      "name": "Mosstadhaugen",
+      "pageNumber": 119
+    },
+    {
+      "name": "Vallestad",
+      "pageNumber": 120
+    },
+    {
+      "name": "Øyna",
+      "pageNumber": 126
+    },
+    {
+      "name": "Råheim",
+      "pageNumber": 133
+    },
+    {
+      "name": "Hetle",
+      "pageNumber": 141
+    },
+    {
+      "name": "Ørnehaug",
+      "pageNumber": 146
+    },
+    {
+      "name": "Haugane",
+      "pageNumber": 148
+    },
+    {
+      "name": "Vik",
+      "pageNumber": 150
+    },
+    {
+      "name": "Hage",
+      "pageNumber": 157
+    },
+    {
+      "name": "Hatlestad",
+      "pageNumber": 161
+    },
+    {
+      "name": "Nes",
+      "pageNumber": 164
+    },
+    {
+      "name": "Kvamen",
+      "pageNumber": 171
+    },
+    {
+      "name": "Roska",
+      "pageNumber": 176
+    },
+    {
+      "name": "Vågen",
+      "pageNumber": 181
+    },
+    {
+      "name": "Hestad",
+      "pageNumber": 184
+    },
+    {
+      "name": "Nedre Kjellstad",
+      "pageNumber": 191
+    },
+    {
+      "name": "Dregebø",
+      "pageNumber": 193
+    },
+    {
+      "name": "Yksland",
+      "pageNumber": 195
+    },
+    {
+      "name": "Grytås",
+      "pageNumber": 197
+    },
+    {
+      "name": "Seneset",
+      "pageNumber": 201
+    },
+    {
+      "name": "Årberg",
+      "pageNumber": 204
+    },
+    {
+      "name": "Årbergsbotnen",
+      "pageNumber": 211
+    },
+    {
+      "name": "Byrkjeland",
+      "about": "i Sande",
+      "pageNumber": 213
+    },
+    {
+      "name": "Hauge",
+      "pageNumber": 215
+    },
+    {
+      "name": "Løfall",
+      "pageNumber": 217
+    },
+    {
+      "name": "Steia",
+      "pageNumber": 222
+    },
+    {
+      "name": "Johannesbakke",
+      "pageNumber": 225
+    },
+    {
+      "name": "Selstad",
+      "pageNumber": 226
+    },
+    {
+      "name": "Hauka",
+      "pageNumber": 230
+    },
+    {
+      "name": "Eikeland",
+      "pageNumber": 233
+    },
+    {
+      "name": "Skudalsnes",
+      "pageNumber": 238
+    },
+    {
+      "name": "Skudal",
+      "pageNumber": 240
+    },
+    {
+      "name": "Fossevik",
+      "pageNumber": 246
+    },
+    {
+      "name": "Foss",
+      "pageNumber": 248
+    },
+    {
+      "name": "Gryvlebakken",
+      "pageNumber": 252
+    },
+    {
+      "name": "Lia",
+      "about": "i Sande",
+      "pageNumber": 255
+    },
+    {
+      "name": "Byrkjeflet",
+      "pageNumber": 259
+    },
+    {
+      "name": "Skagen",
+      "pageNumber": 261
+    },
+    {
+      "name": "Sande",
+      "pageNumber": 270
+    },
+    {
+      "name": "Nos",
+      "pageNumber": 278
+    },
+    {
+      "name": "Lundekvamen",
+      "pageNumber": 284
+    },
+    {
+      "name": "Lunde",
+      "pageNumber": 290
+    },
+    {
+      "name": "Myrmel",
+      "pageNumber": 298
+    },
+    {
+      "name": "Hatlebrekka",
+      "pageNumber": 305
+    },
+    {
+      "name": "Allvera",
+      "pageNumber": 307
+    },
+    {
+      "name": "Sygnebotnen",
+      "pageNumber": 311
+    },
+    {
+      "name": "Sygna",
+      "pageNumber": 314
+    },
+    {
+      "name": "Øvrebø",
+      "pageNumber": 326
+    },
+    {
+      "name": "Årøyane",
+      "pageNumber": 329
+    },
+    {
+      "name": "Høgeli",
+      "pageNumber": 332
+    },
+    {
+      "name": "Solås",
+      "pageNumber": 334
+    },
+    {
+      "name": "Dysjeland",
+      "pageNumber": 336
+    },
+    {
+      "name": "Fleten",
+      "pageNumber": 341
+    },
+    {
+      "name": "Bjørvik",
+      "pageNumber": 342
+    },
+    {
+      "name": "Byrkjeland",
+      "about": "i Bygstad",
+      "pageNumber": 351
+    },
+    {
+      "name": "Eikehaug",
+      "pageNumber": 356
+    },
+    {
+      "name": "Helle",
+      "pageNumber": 358
+    },
+    {
+      "name": "Båtevik",
+      "pageNumber": 362
+    },
+    {
+      "name": "Lending",
+      "pageNumber": 364
+    },
+    {
+      "name": "Grønhaug",
+      "pageNumber": 366
+    },
+    {
+      "name": "Osen",
+      "pageNumber": 369
+    },
+    {
+      "name": "Leirvik",
+      "pageNumber": 376
+    },
+    {
+      "name": "Hagenes",
+      "pageNumber": 379
+    },
+    {
+      "name": "Krossvoll",
+      "pageNumber": 381
+    },
+    {
+      "name": "Leirsand",
+      "pageNumber": 384
+    },
+    {
+      "name": "Furenes",
+      "pageNumber": 386
+    },
+    {
+      "name": "Undeland",
+      "pageNumber": 389
+    },
+    {
+      "name": "Åmot",
+      "pageNumber": 391
+    },
+    {
+      "name": "Åse",
+      "pageNumber": 395
+    },
+    {
+      "name": "Skilbreid",
+      "pageNumber": 404
+    },
+    {
+      "name": "Myra",
+      "about": "på Skilbreid",
+      "pageNumber": 411
+    },
+    {
+      "name": "Kleiva",
+      "pageNumber": 413
+    },
+    {
+      "name": "Langeland",
+      "pageNumber": 414
+    },
+    {
+      "name": "Espeland",
+      "pageNumber": 416
+    },
+    {
+      "name": "Bringeland",
+      "pageNumber": 421
+    },
+    {
+      "name": "Hjelmeland",
+      "pageNumber": 426
+    },
+    {
+      "name": "Nordre Fauske",
+      "pageNumber": 435
+    },
+    {
+      "name": "Søre Fauske",
+      "pageNumber": 442
+    },
+    {
+      "name": "Lia",
+      "about": "i Bygstad",
+      "pageNumber": 445
+    },
+    {
+      "name": "Haugsbø",
+      "pageNumber": 449
+    },
+    {
+      "name": "Eidet",
+      "pageNumber": 454
+    },
+    {
+      "name": "Sveene",
+      "pageNumber": 462
+    },
+    {
+      "name": "Yndestad",
+      "pageNumber": 466
+    },
+    {
+      "name": "Selberg",
+      "pageNumber": 470
+    },
+    {
+      "name": "Kvame",
+      "pageNumber": 473
+    },
+    {
+      "name": "Bygstad",
+      "pageNumber": 480
+    },
+    {
+      "name": "Kårstad",
+      "pageNumber": 484
+    },
+    {
+      "name": "Rytne",
+      "pageNumber": 488
+    },
+    {
+      "name": "Berge",
+      "pageNumber": 490
+    },
+    {
+      "name": "Sele",
+      "pageNumber": 493
+    },
+    {
+      "name": "Nysna",
+      "pageNumber": 497
+    },
+    {
+      "name": "Kappstad",
+      "pageNumber": 501
+    }
+  ]
+}
