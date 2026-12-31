@@ -1,0 +1,166 @@
+{
+  "id": "heroy-3",
+  "title": "Herøyboka 3: Gardar og folk",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2017110348040",
+  "area": "Herøy",
+  "author": "Bjarne Rabben",
+  "about": "Dekker Tjervågbygda, Moldtustranda, Flåvær, Eiksundbygda og Leikongbygda. Andre opplag med noen utfyllinger, det første kom i 1963. Egne innledninger: Tjervågbygda s. 5, Moldtustranda s. 144, Eiksundbygda s. 303 og Leikongbygda s. 401. Brekke, Seljeset og Skoge på Gurskedalen er ikke med, siden de hører til Sande fra 1964.",
+  "yearReleased": 1983,
+  "coverageFrom": 1600,
+  "coverageTo": 1963,
+  "coverageNote": "omtrentlig",
+  "indexPage": 618,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Storøy",
+      "pageNumber": 7
+    },
+    {
+      "name": "Bentholmen",
+      "otherNames": [
+        "Kvitøy"
+      ],
+      "pageNumber": 12
+    },
+    {
+      "name": "Tjervåg",
+      "otherNames": [
+        "Tjørvåg"
+      ],
+      "pageNumber": 15
+    },
+    {
+      "name": "Klungsøyr",
+      "pageNumber": 49
+    },
+    {
+      "name": "Ormenes",
+      "otherNames": [
+        "Garvik"
+      ],
+      "pageNumber": 73
+    },
+    {
+      "name": "Rafteset",
+      "pageNumber": 83
+    },
+    {
+      "name": "Stokksund",
+      "pageNumber": 98
+    },
+    {
+      "name": "Raftenes",
+      "pageNumber": 106
+    },
+    {
+      "name": "Sandvik",
+      "pageNumber": 128
+    },
+    {
+      "name": "Moltu",
+      "pageNumber": 147
+    },
+    {
+      "name": "Slettebakk",
+      "pageNumber": 249
+    },
+    {
+      "name": "Tarberg",
+      "pageNumber": 261
+    },
+    {
+      "name": "Løset",
+      "pageNumber": 275
+    },
+    {
+      "name": "Flåvær",
+      "pageNumber": 282
+    },
+    {
+      "name": "Eiksundøygard",
+      "pageNumber": 305
+    },
+    {
+      "name": "Eiksund",
+      "pageNumber": 316
+    },
+    {
+      "name": "Sunde",
+      "pageNumber": 343
+    },
+    {
+      "name": "Eika",
+      "pageNumber": 355
+    },
+    {
+      "name": "Havåg",
+      "pageNumber": 367
+    },
+    {
+      "name": "Selvåg",
+      "pageNumber": 386
+    },
+    {
+      "name": "Aursnes",
+      "pageNumber": 395
+    },
+    {
+      "name": "Nykreim",
+      "pageNumber": 405
+    },
+    {
+      "name": "Leikongbakken",
+      "pageNumber": 425
+    },
+    {
+      "name": "Leikongsæter",
+      "pageNumber": 435
+    },
+    {
+      "name": "Leikanger",
+      "pageNumber": 448
+    },
+    {
+      "name": "Leikangerøyr",
+      "pageNumber": 483
+    },
+    {
+      "name": "Leikangerstrand",
+      "pageNumber": 488
+    },
+    {
+      "name": "Raudvik",
+      "pageNumber": 493
+    },
+    {
+      "name": "Kleppe",
+      "pageNumber": 501
+    },
+    {
+      "name": "Måløy",
+      "pageNumber": 531
+    },
+    {
+      "name": "Jøsokbakken",
+      "pageNumber": 539
+    },
+    {
+      "name": "Jøsok",
+      "pageNumber": 546
+    },
+    {
+      "name": "Vålnes",
+      "pageNumber": 563
+    },
+    {
+      "name": "Rosskar",
+      "pageNumber": 573
+    },
+    {
+      "name": "Sædalen",
+      "about": "gård nr. 7 i Sande",
+      "pageNumber": 580
+    }
+  ]
+}

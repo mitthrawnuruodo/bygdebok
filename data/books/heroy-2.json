@@ -1,0 +1,129 @@
+{
+  "id": "heroy-2",
+  "title": "Herøyboka 2: Gardar og folk",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2015062308153",
+  "area": "Herøy",
+  "author": "Bjarne Rabben",
+  "about": "Dekker gårdene på Bergsøya, Herøy med øyene rundt og Myrvåg krins. Andre opplag, det første kom i 1963. Egne innledninger: Bergsøya s. 6, de to Fosnavåg-gårdene s. 145 og Myrvåg krins s. 488.",
+  "yearReleased": 1981,
+  "coverageFrom": 1600,
+  "coverageTo": 1963,
+  "coverageNote": "omtrentlig",
+  "indexPage": 642,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Flusund",
+      "pageNumber": 15
+    },
+    {
+      "name": "Reite",
+      "pageNumber": 48
+    },
+    {
+      "name": "Berge Nedre",
+      "pageNumber": 63
+    },
+    {
+      "name": "Berge Øvre",
+      "pageNumber": 108
+    },
+    {
+      "name": "Hjelmeset",
+      "pageNumber": 122
+    },
+    {
+      "name": "Monsholmen",
+      "pageNumber": 143
+    },
+    {
+      "name": "Fosnavåg Nedre",
+      "otherNames": [
+        "Nørevågen"
+      ],
+      "pageNumber": 166
+    },
+    {
+      "name": "Fosnavåg Øvre",
+      "otherNames": [
+        "Sørevågen"
+      ],
+      "pageNumber": 184
+    },
+    {
+      "name": "Igesund",
+      "pageNumber": 271
+    },
+    {
+      "name": "Vikane",
+      "pageNumber": 295
+    },
+    {
+      "name": "Myklebust",
+      "pageNumber": 309
+    },
+    {
+      "name": "Eggesbø",
+      "pageNumber": 369
+    },
+    {
+      "name": "Herøy",
+      "pageNumber": 412
+    },
+    {
+      "name": "Nautøy",
+      "pageNumber": 443
+    },
+    {
+      "name": "Petterholmen",
+      "pageNumber": 471
+    },
+    {
+      "name": "Jensholmen",
+      "pageNumber": 477
+    },
+    {
+      "name": "Blankholmen",
+      "pageNumber": 480
+    },
+    {
+      "name": "Djuvik",
+      "pageNumber": 490
+    },
+    {
+      "name": "Kjeldsund",
+      "pageNumber": 515
+    },
+    {
+      "name": "Hestholmen",
+      "pageNumber": 523
+    },
+    {
+      "name": "Dragesund",
+      "pageNumber": 538
+    },
+    {
+      "name": "Myrvåg",
+      "pageNumber": 559
+    },
+    {
+      "name": "Myrvågnes",
+      "pageNumber": 567
+    },
+    {
+      "name": "Aurvåg",
+      "pageNumber": 576
+    },
+    {
+      "name": "Kriksholmen",
+      "pageNumber": 605
+    },
+    {
+      "name": "Aurvåglid",
+      "otherNames": [
+        "Lida"
+      ],
+      "pageNumber": 613
+    }
+  ]
+}

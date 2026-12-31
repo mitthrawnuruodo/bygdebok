@@ -1,0 +1,132 @@
+{
+  "id": "heroy-1",
+  "title": "Herøyboka 1: Gardar og folk",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2015062308154",
+  "area": "Herøy",
+  "author": "Bjarne Rabben",
+  "about": "Dekker gårdene på Skorpa, Svinøy, Nerlandsøya, Runde, Remøya og Leinøya. Andre opplag, det første kom i 1962. Øyene har egne innledninger: Nerlandsøya s. 24, Runde s. 198, Remøya s. 299 og Leinøya s. 372.",
+  "yearReleased": 1979,
+  "coverageFrom": 1600,
+  "coverageTo": 1962,
+  "coverageNote": "omtrentlig",
+  "indexPage": 680,
+  "indexPageOffsetOverride": 1,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Skorpa",
+      "otherNames": [
+        "Skorpeneset"
+      ],
+      "pageNumber": 9
+    },
+    {
+      "name": "Svinøy",
+      "pageNumber": 20
+    },
+    {
+      "name": "Skorpesund",
+      "pageNumber": 26
+    },
+    {
+      "name": "Koparstad",
+      "pageNumber": 28
+    },
+    {
+      "name": "Kvalsund",
+      "pageNumber": 56
+    },
+    {
+      "name": "Teige",
+      "pageNumber": 98
+    },
+    {
+      "name": "Nerland",
+      "pageNumber": 114
+    },
+    {
+      "name": "Kvalsvik Øvre",
+      "pageNumber": 132
+    },
+    {
+      "name": "Kvalsvik Nedre",
+      "pageNumber": 161
+    },
+    {
+      "name": "Runde",
+      "pageNumber": 212
+    },
+    {
+      "name": "Goksøyr",
+      "pageNumber": 267
+    },
+    {
+      "name": "Sævik",
+      "pageNumber": 304
+    },
+    {
+      "name": "Remøy",
+      "pageNumber": 334
+    },
+    {
+      "name": "Volsund",
+      "pageNumber": 376
+    },
+    {
+      "name": "Sande",
+      "pageNumber": 408
+    },
+    {
+      "name": "Bø Ytre",
+      "pageNumber": 425
+    },
+    {
+      "name": "Bø Indre",
+      "pageNumber": 436
+    },
+    {
+      "name": "Torvik",
+      "pageNumber": 461
+    },
+    {
+      "name": "Steinsvik",
+      "pageNumber": 484
+    },
+    {
+      "name": "Røyra",
+      "pageNumber": 497
+    },
+    {
+      "name": "Frøystad",
+      "pageNumber": 520
+    },
+    {
+      "name": "Frøystadvåg",
+      "pageNumber": 541
+    },
+    {
+      "name": "Skinnes",
+      "pageNumber": 552
+    },
+    {
+      "name": "Espeset",
+      "pageNumber": 557
+    },
+    {
+      "name": "Gjertnes",
+      "pageNumber": 570
+    },
+    {
+      "name": "Nerøy",
+      "pageNumber": 580
+    },
+    {
+      "name": "Leine Indre",
+      "pageNumber": 608
+    },
+    {
+      "name": "Leine Ytre",
+      "pageNumber": 623
+    }
+  ]
+}
