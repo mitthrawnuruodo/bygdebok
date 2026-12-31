@@ -1,0 +1,38 @@
+{
+  "id": "ytre-standal-2",
+  "title": "Ytre Standal 2: Gardssoge. Gardane oppe i dalen, arbeidsliv, folkeminne",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018071348503",
+  "area": "Hjørundfjord",
+  "author": "Ragnar Standal",
+  "about": "Maskinskrevet. Om to gårder, som også står i Hjørundfjordboka 5, og ellers om arbeidsliv og folkeminner. Rettelser til begge bind står på s. 99. Bare høyresidene har tekst og sidetall. Innholdslisten står bakerst, uten sidetall.",
+  "yearReleased": 1967,
+  "coverageFrom": 1600,
+  "coverageTo": 1967,
+  "coverageNote": "omtrentlig",
+  "indexPage": 100,
+  "indexPageOffsetOverride": 104,
+  "pageOffset": 6,
+  "farms": [
+    {
+      "name": "Støylen",
+      "otherNames": [
+        "Stølen"
+      ],
+      "pageNumber": 2,
+      "pageOffsetOverride": 6,
+      "parts": [
+        {
+          "label": "Klovningane",
+          "pageNumber": 20,
+          "pageOffsetOverride": 24
+        }
+      ]
+    },
+    {
+      "name": "Bakkane",
+      "about": "under Ytre Standal",
+      "pageNumber": 25,
+      "pageOffsetOverride": 29
+    }
+  ]
+}

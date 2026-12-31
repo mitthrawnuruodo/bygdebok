@@ -1,0 +1,49 @@
+{
+  "id": "ytre-standal-1",
+  "title": "Ytre Standal 1: Gardssoge. Gardane ved sjøen",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018071348502",
+  "area": "Hjørundfjord",
+  "author": "Ragnar Standal",
+  "about": "Maskinskrevet gårdshistorie om én gård, som også står i Hjørundfjordboka 5. Støylen og Bakkane står i bind 2, og rettelser til begge bind står der på s. 99. Bare høyresidene har tekst og sidetall. Innholdslisten står bakerst, uten sidetall.",
+  "yearReleased": 1966,
+  "coverageFrom": 1600,
+  "coverageTo": 1966,
+  "coverageNote": "omtrentlig",
+  "indexPage": 99,
+  "indexPageOffsetOverride": 99,
+  "pageOffset": 7,
+  "farms": [
+    {
+      "name": "Ytre Standal",
+      "pageNumber": 7,
+      "pageOffsetOverride": 7,
+      "parts": [
+        {
+          "label": "Nilsgarden",
+          "pageNumber": 21,
+          "pageOffsetOverride": 21
+        },
+        {
+          "label": "Jakobgarden",
+          "pageNumber": 40,
+          "pageOffsetOverride": 40
+        },
+        {
+          "label": "Olagarden",
+          "pageNumber": 65,
+          "pageOffsetOverride": 65
+        },
+        {
+          "label": "Einhauin",
+          "pageNumber": 82,
+          "pageOffsetOverride": 82
+        },
+        {
+          "label": "Strandabøgarden",
+          "pageNumber": 86,
+          "pageOffsetOverride": 86
+        }
+      ]
+    }
+  ]
+}

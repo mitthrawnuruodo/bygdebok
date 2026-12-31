@@ -1,0 +1,28 @@
+{
+  "id": "hjorundfjord-register",
+  "title": "Hjørundfjordboka: Register og rettingar med tillegg til bygdebøkene for Hjørundfjord",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2015042808024",
+  "area": "Hjørundfjord",
+  "author": "Ragnar Standal",
+  "about": "Hefte til Hjørundfjordboka 1-5, med forord fra oktober 1993. Har ikke noe register over gårdene.",
+  "kind": "history",
+  "pageOffset": -1,
+  "sections": [
+    {
+      "name": "Stikkordregister",
+      "about": "emner i bind 1 og 2",
+      "pageNumber": 3
+    },
+    {
+      "name": "Innflytte til Hjørundfjord",
+      "about": "navn på innflyttere, med sidetall i bind 3-5",
+      "pageNumber": 7
+    },
+    {
+      "name": "Rettingar og tillegg til gardssoga",
+      "about": "ordnet etter bind og sidetall",
+      "pageNumber": 30
+    }
+  ],
+  "farms": []
+}
