@@ -1,0 +1,40 @@
+{
+  "id": "alversund-tilfang-2",
+  "title": "Tilfang til bygdebok for Alversund 2: Gards- og ættesoge for Litleskare, Sellevoll, Yttre Fosse, Indre Fosse, Furhovden og Håland",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2011070108160",
+  "area": "Alversund",
+  "author": "Hermann Kahrs Sellevoll",
+  "about": "Del 2 av 4. Et oppdatert vedlegg om Litleskare, av Sverre O. Litleskare og Markvard Sellevoll, står fra s. 327 og har egne sidetall.",
+  "yearReleased": 2003,
+  "indexPage": 3,
+  "pageOffset": 1,
+  "farms": [
+    {
+      "name": "Litleskare",
+      "otherNames": [
+        "Øyjorda"
+      ],
+      "pageNumber": 9
+    },
+    {
+      "name": "Sellevoll",
+      "pageNumber": 39
+    },
+    {
+      "name": "Yttre Fosse",
+      "pageNumber": 165
+    },
+    {
+      "name": "Indre Fosse",
+      "pageNumber": 223
+    },
+    {
+      "name": "Furhovden",
+      "pageNumber": 295
+    },
+    {
+      "name": "Håland",
+      "pageNumber": 307
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "alversund-tilfang-4",
+  "title": "Tilfang til bygdebok for Alversund 4: Gards- og ættesoge for Hilland, Nordre Soltveit, Søre Soltveit, Remme, Fjellsende, Solholmen, Kongsøy og Kyrkjeholmen",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2011070108161",
+  "area": "Alversund",
+  "author": "Hermann Kahrs Sellevoll",
+  "about": "Del 4 av 4. Solholmen, Kongsøy og Kyrkjeholmen har et felles kapittel fra s. 233.",
+  "yearReleased": 2003,
+  "indexPage": 3,
+  "pageOffset": 1,
+  "farms": [
+    {
+      "name": "Hilland",
+      "pageNumber": 9
+    },
+    {
+      "name": "Søre Soltveit",
+      "otherNames": [
+        "Søndre Soltveit"
+      ],
+      "pageNumber": 57
+    },
+    {
+      "name": "Nordre Soltveit",
+      "pageNumber": 131
+    },
+    {
+      "name": "Remme",
+      "pageNumber": 161
+    },
+    {
+      "name": "Fjellsende",
+      "otherNames": [
+        "Fjeldsende"
+      ],
+      "pageNumber": 215
+    },
+    {
+      "name": "Solholmen",
+      "otherNames": [
+        "Straumsholmen",
+        "Svineholmen",
+        "Smedholmen"
+      ],
+      "pageNumber": 233
+    },
+    {
+      "name": "Kongsøy",
+      "otherNames": [
+        "Kongsøen"
+      ],
+      "pageNumber": 244
+    },
+    {
+      "name": "Kyrkjeholmen",
+      "otherNames": [
+        "Kirkeholmen"
+      ],
+      "pageNumber": 233
+    }
+  ]
+}

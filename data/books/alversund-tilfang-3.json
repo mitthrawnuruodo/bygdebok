@@ -1,0 +1,39 @@
+{
+  "id": "alversund-tilfang-3",
+  "title": "Tilfang til bygdebok for Alversund 3: Gards- og ættesoge for Kvamme, Erstad, Øvre Tveiten, Nedre Tveiten og Alver",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2013090408002",
+  "area": "Alversund",
+  "author": "Hermann Kahrs Sellevoll",
+  "about": "Del 3 av 4. Situasjonskart fra s. 439.",
+  "yearReleased": 2003,
+  "indexPage": 3,
+  "pageOffset": 1,
+  "farms": [
+    {
+      "name": "Kvamme",
+      "pageNumber": 9
+    },
+    {
+      "name": "Erstad",
+      "pageNumber": 83
+    },
+    {
+      "name": "Nedre Tveit",
+      "otherNames": [
+        "Nedre Tveiten"
+      ],
+      "pageNumber": 135
+    },
+    {
+      "name": "Øvre Tveit",
+      "otherNames": [
+        "Øvre Tveiten"
+      ],
+      "pageNumber": 217
+    },
+    {
+      "name": "Alver",
+      "pageNumber": 275
+    }
+  ]
+}
