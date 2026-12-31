@@ -1,0 +1,24 @@
+{
+  "id": "ulstein-hareid-register",
+  "title": "Bygdebok for Ulstein og Hareid: Register og rettingar til band III-VI",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018030748070",
+  "area": "Ulstein",
+  "author": "Sverre Bjåstad",
+  "about": "Personregister og rettelser til Bygdebok for Ulstein og Hareid 3-6. Dekker både Ulstein og Hareid.",
+  "yearReleased": 1987,
+  "kind": "history",
+  "pageOffset": 3,
+  "sections": [
+    {
+      "name": "Register",
+      "about": "personer i bind 3-6",
+      "pageNumber": 9
+    },
+    {
+      "name": "Rettingar og tillegg",
+      "about": "til bind 3-6",
+      "pageNumber": 285
+    }
+  ],
+  "farms": []
+}

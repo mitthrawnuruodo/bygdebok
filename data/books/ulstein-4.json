@@ -1,0 +1,151 @@
+{
+  "id": "ulstein-4",
+  "title": "Bygdebok for Ulstein og Hareid 4: Gardar og folk",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018030748086",
+  "area": "Ulstein",
+  "author": "Asbjørn Waage",
+  "about": "Dekker gårdsnummer 11-39. Haddalbygda har en egen innledning på s. 7. Rettelser og tillegg står i bind 6 på s. 596.",
+  "yearReleased": 1982,
+  "coverageFrom": 1600,
+  "coverageTo": 1974,
+  "coverageNote": "omtrentlig",
+  "indexPage": 4,
+  "pageOffset": 5,
+  "farms": [
+    {
+      "name": "Fjelle",
+      "pageNumber": 9
+    },
+    {
+      "name": "Løset",
+      "pageNumber": 29
+    },
+    {
+      "name": "Moldskred",
+      "pageNumber": 37
+    },
+    {
+      "name": "Svora",
+      "pageNumber": 52
+    },
+    {
+      "name": "Ringstad",
+      "pageNumber": 60
+    },
+    {
+      "name": "Ytre Haddal",
+      "pageNumber": 77
+    },
+    {
+      "name": "Myrane",
+      "pageNumber": 101
+    },
+    {
+      "name": "Indre Haddal",
+      "pageNumber": 123
+    },
+    {
+      "name": "Håheim",
+      "pageNumber": 143
+    },
+    {
+      "name": "Garnes",
+      "pageNumber": 156
+    },
+    {
+      "name": "Botnen",
+      "pageNumber": 189
+    },
+    {
+      "name": "Garshol",
+      "pageNumber": 202
+    },
+    {
+      "name": "Hasund",
+      "pageNumber": 224
+    },
+    {
+      "name": "Strandabø",
+      "pageNumber": 270
+    },
+    {
+      "name": "Saunes",
+      "pageNumber": 288
+    },
+    {
+      "name": "Breivik",
+      "otherNames": [
+        "Stålvik"
+      ],
+      "pageNumber": 358
+    },
+    {
+      "name": "Kleiva",
+      "pageNumber": 373
+    },
+    {
+      "name": "Dimnasund",
+      "pageNumber": 386
+    },
+    {
+      "name": "Sundgot",
+      "pageNumber": 425
+    },
+    {
+      "name": "Ertesvåg",
+      "pageNumber": 456
+    },
+    {
+      "name": "Røren",
+      "pageNumber": 469
+    },
+    {
+      "name": "Bentholmen",
+      "otherNames": [
+        "Kvitøya"
+      ],
+      "pageNumber": 477
+    },
+    {
+      "name": "Indre Dimna",
+      "pageNumber": 479
+    },
+    {
+      "name": "Ytre Dimna",
+      "pageNumber": 508
+    },
+    {
+      "name": "Vågane",
+      "pageNumber": 536
+    },
+    {
+      "name": "Spjutøya",
+      "pageNumber": 554
+    },
+    {
+      "name": "Litle Hatløy",
+      "otherNames": [
+        "Borgarøya"
+      ],
+      "pageNumber": 561
+    },
+    {
+      "name": "Hatløy",
+      "pageNumber": 576
+    },
+    {
+      "name": "Håkonsholm",
+      "otherNames": [
+        "Håkonsholmen"
+      ],
+      "pageNumber": 606
+    },
+    {
+      "name": "Vattøy",
+      "otherNames": [
+        "Vattøya"
+      ],
+      "pageNumber": 618
+    }
+  ]
+}

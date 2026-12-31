@@ -1,0 +1,68 @@
+{
+  "id": "ulstein-3",
+  "title": "Bygdebok for Ulstein og Hareid 3: Gardar og folk",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2017101748040",
+  "area": "Ulstein",
+  "author": "Asbjørn Waage",
+  "about": "Dekker gårdsnummer 1-10. Gårdene på Flø har en felles innledning på s. 13, og Grasøyane er omtalt på s. 18. En liste over alle gårdene i Ulstein og Hareid står på s. 644. Rettelser og tillegg står i bind 6 på s. 596.",
+  "yearReleased": 1982,
+  "coverageFrom": 1600,
+  "coverageTo": 1974,
+  "coverageNote": "omtrentlig",
+  "indexPage": 5,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Ytreflø",
+      "otherNames": [
+        "Flø"
+      ],
+      "pageNumber": 21
+    },
+    {
+      "name": "Midtflø",
+      "otherNames": [
+        "Flø"
+      ],
+      "pageNumber": 52
+    },
+    {
+      "name": "Indreflø",
+      "otherNames": [
+        "Flø"
+      ],
+      "pageNumber": 79
+    },
+    {
+      "name": "Roppen",
+      "pageNumber": 103
+    },
+    {
+      "name": "Ulstein",
+      "pageNumber": 120
+    },
+    {
+      "name": "Skeide",
+      "pageNumber": 205
+    },
+    {
+      "name": "Osnes",
+      "pageNumber": 259
+    },
+    {
+      "name": "Vik",
+      "otherNames": [
+        "Ulsteinvik"
+      ],
+      "pageNumber": 431
+    },
+    {
+      "name": "Hovset",
+      "pageNumber": 541
+    },
+    {
+      "name": "Holseker",
+      "pageNumber": 594
+    }
+  ]
+}

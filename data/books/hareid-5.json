@@ -1,0 +1,72 @@
+{
+  "id": "hareid-5",
+  "title": "Bygdebok for Ulstein og Hareid 5: Gardar og folk",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2013062105013",
+  "area": "Hareid",
+  "author": "Ingvard Bjåstad og Asbjørn Waage",
+  "about": "Dekker gårdsnummer 40-51. Ødegården Merrasætra står ikke i innholdslisten.",
+  "yearReleased": 1985,
+  "coverageFrom": 1600,
+  "coverageTo": 1974,
+  "coverageNote": "omtrentlig",
+  "indexPage": 5,
+  "pageOffset": 1,
+  "farms": [
+    {
+      "name": "Brandal",
+      "pageNumber": 13
+    },
+    {
+      "name": "Hareid",
+      "pageNumber": 146
+    },
+    {
+      "name": "Håbakk",
+      "pageNumber": 387
+    },
+    {
+      "name": "Hovlid",
+      "pageNumber": 415
+    },
+    {
+      "name": "Teigane",
+      "pageNumber": 445
+    },
+    {
+      "name": "Gjerde",
+      "pageNumber": 462
+    },
+    {
+      "name": "Holstad",
+      "pageNumber": 483
+    },
+    {
+      "name": "Grimstad",
+      "pageNumber": 516
+    },
+    {
+      "name": "Bjåstad",
+      "pageNumber": 564
+    },
+    {
+      "name": "Kaldhol",
+      "pageNumber": 592
+    },
+    {
+      "name": "Merrasætra",
+      "about": "ødegård mellom Kaldhol og Røyset",
+      "pageNumber": 612
+    },
+    {
+      "name": "Røysetbakken",
+      "otherNames": [
+        "Bakken"
+      ],
+      "pageNumber": 613
+    },
+    {
+      "name": "Røyset",
+      "pageNumber": 630
+    }
+  ]
+}

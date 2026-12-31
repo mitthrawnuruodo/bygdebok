@@ -1,0 +1,169 @@
+{
+  "id": "hareid-6",
+  "title": "Bygdebok for Ulstein og Hareid 6: Gardar og folk",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018030748079",
+  "area": "Hareid",
+  "author": "Ingvard Bjåstad og Asbjørn Waage",
+  "about": "Dekker gårdsnummer 52-85. De sju siste ligger på Søre Sula, som ble overført til Borgund i 1959, og er bare ført fram til 1930-årene. Egne innledninger: Snipsøyrdalen s. 127, Almestranda s. 217, Liabygda (Hjørungavåg) s. 295 og Søre Sula s. 519. Rettelser og tillegg til bind 3 og 4 står på s. 596.",
+  "yearReleased": 1985,
+  "coverageFrom": 1600,
+  "coverageTo": 1974,
+  "coverageNote": "omtrentlig",
+  "indexPage": 5,
+  "indexPageOffsetOverride": 5,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Bigset",
+      "pageNumber": 13
+    },
+    {
+      "name": "Nedre Rise",
+      "pageNumber": 65
+    },
+    {
+      "name": "Øvre Rise",
+      "pageNumber": 89
+    },
+    {
+      "name": "Nevstad",
+      "pageNumber": 107
+    },
+    {
+      "name": "Hammerstøylen",
+      "pageNumber": 121
+    },
+    {
+      "name": "Hovden",
+      "pageNumber": 130
+    },
+    {
+      "name": "Ytre Mork",
+      "pageNumber": 150
+    },
+    {
+      "name": "Indre Mork",
+      "pageNumber": 162
+    },
+    {
+      "name": "Nesset",
+      "pageNumber": 172
+    },
+    {
+      "name": "Snipsøyr",
+      "pageNumber": 188
+    },
+    {
+      "name": "Kvamen",
+      "pageNumber": 204
+    },
+    {
+      "name": "Store Alme",
+      "pageNumber": 219
+    },
+    {
+      "name": "Litle Alme",
+      "otherNames": [
+        "Holene"
+      ],
+      "pageNumber": 235
+    },
+    {
+      "name": "Haugen",
+      "pageNumber": 243
+    },
+    {
+      "name": "Engeskaret",
+      "pageNumber": 250
+    },
+    {
+      "name": "Åsen",
+      "pageNumber": 257
+    },
+    {
+      "name": "Korshamn",
+      "pageNumber": 265
+    },
+    {
+      "name": "Hjøringsnes",
+      "pageNumber": 283
+    },
+    {
+      "name": "Liavåg",
+      "pageNumber": 298
+    },
+    {
+      "name": "Hjøringdal",
+      "pageNumber": 335
+    },
+    {
+      "name": "Ulset",
+      "pageNumber": 352
+    },
+    {
+      "name": "Øvrelid",
+      "pageNumber": 367
+    },
+    {
+      "name": "Øvre Liaset",
+      "pageNumber": 393
+    },
+    {
+      "name": "Nedre Liaset",
+      "pageNumber": 401
+    },
+    {
+      "name": "Nedrelid",
+      "pageNumber": 416
+    },
+    {
+      "name": "Pilskog",
+      "pageNumber": 437
+    },
+    {
+      "name": "Overå",
+      "pageNumber": 465
+    },
+    {
+      "name": "Nøringset",
+      "about": "på Søre Sula",
+      "pageNumber": 522
+    },
+    {
+      "name": "Sulebust",
+      "about": "på Søre Sula",
+      "pageNumber": 533
+    },
+    {
+      "name": "Sulebakk",
+      "about": "på Søre Sula",
+      "pageNumber": 543
+    },
+    {
+      "name": "Røysa",
+      "about": "på Søre Sula",
+      "pageNumber": 557
+    },
+    {
+      "name": "Øydegard",
+      "about": "på Søre Sula",
+      "pageNumber": 567
+    },
+    {
+      "name": "Sulesund",
+      "otherNames": [
+        "Flesjesund"
+      ],
+      "about": "på Søre Sula",
+      "pageNumber": 576
+    },
+    {
+      "name": "Kyrkjebø",
+      "otherNames": [
+        "Lassegard"
+      ],
+      "about": "på Søre Sula",
+      "pageNumber": 587
+    }
+  ]
+}
