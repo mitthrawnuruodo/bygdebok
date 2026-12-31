@@ -1,0 +1,186 @@
+{
+  "id": "ulstein-aett",
+  "title": "En Ulsteinætt",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2011061708023",
+  "area": "Ulstein",
+  "author": "Simeon M. Ekornes",
+  "about": "Slektsbok i to deler. Del I følger etterkommerne etter Herlauv Olson Røren (født 1730) og Synneve Larsdatter Seljeset, ordnet etter de åtte barna deres. Del II følger etterkommerne etter Paul Olson Ulsteinvik (født 1725) og Ane Gundersdatter Vik. Sidetallene er fra innholdslisten, og innledningen til en gren kan stå noen sider før. Personregisteret står på s. 327.",
+  "yearReleased": 1969,
+  "coverageFrom": 1725,
+  "coverageTo": 1969,
+  "coverageNote": "omtrentlig",
+  "kind": "family",
+  "indexPage": 327,
+  "pageOffset": 19,
+  "sections": [
+    {
+      "name": "Fra Haakon Haakonsson til Herlauv Olson Røren",
+      "pageNumber": 1
+    },
+    {
+      "name": "I Brith Herlauvsdtr. Osnes",
+      "pageNumber": 13,
+      "parts": [
+        {
+          "label": "A. Synneve Rasmusdtr. Osnes",
+          "pageNumber": 13
+        },
+        {
+          "label": "B. Rasmus Paulson Osnes",
+          "pageNumber": 68
+        },
+        {
+          "label": "C. Ivar Paulson Osnes",
+          "pageNumber": 69
+        },
+        {
+          "label": "D. Lars Paulson Indreflø",
+          "pageNumber": 86
+        },
+        {
+          "label": "E. Hans Paulson Ytreflø",
+          "pageNumber": 88
+        },
+        {
+          "label": "F. Andreas Paulson Vatne",
+          "pageNumber": 88
+        }
+      ]
+    },
+    {
+      "name": "Fra Harald Haarfagre til Henrikke Nilsdtr. Flø",
+      "pageNumber": 15
+    },
+    {
+      "name": "II Anne Herlauvsdtr. Rise",
+      "pageNumber": 95,
+      "parts": [
+        {
+          "label": "A. Berte Eliasdtr. Rise",
+          "pageNumber": 95
+        },
+        {
+          "label": "B. Rasmus Eliasson Rise",
+          "pageNumber": 114
+        },
+        {
+          "label": "C. Synneve Eliasdtr. Rise",
+          "pageNumber": 150
+        },
+        {
+          "label": "D. Ingeborg Eliasdtr. Rise",
+          "pageNumber": 168
+        },
+        {
+          "label": "E. Anne Eliasdtr. Rise",
+          "pageNumber": 95
+        },
+        {
+          "label": "F. Ingebrigt Knutson Rise",
+          "pageNumber": 95
+        },
+        {
+          "label": "G. Elias Knutson Rise",
+          "pageNumber": 169
+        }
+      ]
+    },
+    {
+      "name": "III Gjertrud Herlauvsdtr. Sundgot",
+      "pageNumber": 174,
+      "parts": [
+        {
+          "label": "A. Vilnikka Johannesdtr. Sundgot",
+          "pageNumber": 174
+        },
+        {
+          "label": "B. Eline Johannesdtr. Sundgot",
+          "pageNumber": 177
+        },
+        {
+          "label": "C. Søren Johannesson Grimstad",
+          "pageNumber": 188
+        },
+        {
+          "label": "D. Rasmus Johannesson Hareide",
+          "pageNumber": 192
+        },
+        {
+          "label": "E. Johannes Johannesson Sundgot",
+          "pageNumber": 193
+        }
+      ]
+    },
+    {
+      "name": "IV Ingeborg Herlauvsdtr. Ulset",
+      "pageNumber": 197,
+      "parts": [
+        {
+          "label": "A. Synneve Jakobsdtr. Ulset",
+          "pageNumber": 197
+        }
+      ]
+    },
+    {
+      "name": "V Ole Herlauvson Røren",
+      "pageNumber": 204,
+      "parts": [
+        {
+          "label": "A. Nils Olson Røren",
+          "pageNumber": 204
+        },
+        {
+          "label": "B. Herlauv Olson Røren",
+          "pageNumber": 204
+        },
+        {
+          "label": "C. Anne Olsdtr. Røren, gift Tarberg",
+          "pageNumber": 222
+        },
+        {
+          "label": "D. Johannes Olson Dimmen",
+          "pageNumber": 229
+        },
+        {
+          "label": "E. Anne Olsdtr. Røren",
+          "pageNumber": 239
+        },
+        {
+          "label": "F. Gurine Olsdtr. Røren",
+          "pageNumber": 239
+        }
+      ]
+    },
+    {
+      "name": "VI Lars Herlauvson Torvik",
+      "pageNumber": 244,
+      "parts": [
+        {
+          "label": "A. Søren Larson Torvik",
+          "pageNumber": 244
+        },
+        {
+          "label": "B. Kristine Larsdtr. Torvik",
+          "pageNumber": 244
+        },
+        {
+          "label": "C. Reinert Larson Torvik (Frøystad)",
+          "pageNumber": 247
+        }
+      ]
+    },
+    {
+      "name": "VII Hans Herlauvson Røren",
+      "pageNumber": 256
+    },
+    {
+      "name": "VIII Anders Herlauvson Røren",
+      "pageNumber": 257
+    },
+    {
+      "name": "Del II: Paul Olson Ulsteinvik og Ane Gundersdatter Vik",
+      "pageNumber": 259
+    }
+  ],
+  "farms": []
+}
