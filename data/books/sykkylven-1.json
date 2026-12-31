@@ -1,0 +1,103 @@
+{
+  "id": "sykkylven-1",
+  "title": "Sykkylven: Gardssoga 1",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2013010708170",
+  "area": "Sykkylven",
+  "author": "Gustav Weiberg Aurdal",
+  "about": "Dekker gårdsnummer 1-16. Opptrykk fra 1987 med rettelser, første utgave kom i 1972. Klokkerhaug og Nakkegjerde er hentet fra bind 2 og har sidetall derfra. Fauskebygda har en egen innledning på s. 9, og Fauske-gårdene en felles på s. 35. Rettelser og et register over gårdene i Sykkylven står bakerst. Et tillegg av Sverre Andestad, med folk på gårdsnummer 1-16 fram til 1985, kom som eget hefte i 1986.",
+  "yearReleased": 1987,
+  "coverageFrom": 1600,
+  "coverageTo": 1970,
+  "coverageNote": "omtrentlig",
+  "indexPage": 3,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Ørsnes",
+      "otherNames": [
+        "Aursnes"
+      ],
+      "pageNumber": 15
+    },
+    {
+      "name": "Ytre Fauske",
+      "pageNumber": 36
+    },
+    {
+      "name": "Indre Fauske",
+      "pageNumber": 57
+    },
+    {
+      "name": "Åsen",
+      "pageNumber": 99
+    },
+    {
+      "name": "Hjelle",
+      "pageNumber": 111
+    },
+    {
+      "name": "Høgres",
+      "otherNames": [
+        "Høgreset"
+      ],
+      "pageNumber": 128
+    },
+    {
+      "name": "Grebstad",
+      "pageNumber": 136
+    },
+    {
+      "name": "Eidem",
+      "pageNumber": 220
+    },
+    {
+      "name": "Lyshol",
+      "pageNumber": 253
+    },
+    {
+      "name": "Andestad",
+      "pageNumber": 277
+    },
+    {
+      "name": "Aurdal",
+      "pageNumber": 299
+    },
+    {
+      "name": "Kjemphol",
+      "otherNames": [
+        "Kjemhol"
+      ],
+      "pageNumber": 335
+    },
+    {
+      "name": "Haugset",
+      "otherNames": [
+        "Høgset"
+      ],
+      "pageNumber": 351
+    },
+    {
+      "name": "Aure",
+      "pageNumber": 373
+    },
+    {
+      "name": "Klokkerhaug",
+      "otherNames": [
+        "Haugen"
+      ],
+      "about": "sidetallet er trykt 2-9, etter Aure",
+      "pageNumber": 9,
+      "pageOffsetOverride": 465
+    },
+    {
+      "name": "Nakkegjerde",
+      "otherNames": [
+        "Gjerde",
+        "Gjerdsnakken"
+      ],
+      "about": "sidetallet er trykt 2-53, etter Klokkerhaug",
+      "pageNumber": 53,
+      "pageOffsetOverride": 465
+    }
+  ]
+}

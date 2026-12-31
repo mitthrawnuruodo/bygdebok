@@ -1,0 +1,132 @@
+{
+  "id": "sykkylven-nye-slekter",
+  "title": "Sykkylven: Nye slekter. Framhald av Gardssoga bd. 1 og 2",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2014051908207",
+  "area": "Sykkylven",
+  "author": "Sverre Andestad",
+  "about": "Fører bind 1 og 2 av gardssoga, gårdsnummer 1-33, fram til og med 1995. Gårdene står i nummerrekkefølge, men innholdslisten har bare sidetall for grupper: Aursnes til Grebstad fra s. 15, Eidem til Nakkegjerde fra s. 78, Vik til Tynes fra s. 158 og Tandstad til Fet fra s. 218. Lister over husstandene står foran hver gruppe, på s. 6, 65, 147 og 208. En liste over alle gårdene i Sykkylven, med bind og sidetall, står på s. 284, og rettelser til bind 1 og 2 på s. 285 og 287.",
+  "yearReleased": 1996,
+  "coverageFrom": 1970,
+  "coverageTo": 1995,
+  "coverageNote": "omtrentlig",
+  "indexPage": 3,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Aursnes",
+      "otherNames": [
+        "Ørsnes"
+      ],
+      "pageNumber": 15
+    },
+    {
+      "name": "Ytre Fauske"
+    },
+    {
+      "name": "Indre Fauske"
+    },
+    {
+      "name": "Åsen"
+    },
+    {
+      "name": "Hjelle"
+    },
+    {
+      "name": "Høgres"
+    },
+    {
+      "name": "Grebstad"
+    },
+    {
+      "name": "Eidem",
+      "pageNumber": 78
+    },
+    {
+      "name": "Lyshol"
+    },
+    {
+      "name": "Andestad"
+    },
+    {
+      "name": "Aurdal"
+    },
+    {
+      "name": "Kjemphol"
+    },
+    {
+      "name": "Haugset"
+    },
+    {
+      "name": "Aure"
+    },
+    {
+      "name": "Klokkerhaug"
+    },
+    {
+      "name": "Nakkegjerde"
+    },
+    {
+      "name": "Vik",
+      "pageNumber": 158
+    },
+    {
+      "name": "Blindheim"
+    },
+    {
+      "name": "Tynes",
+      "otherNames": [
+        "Tjønes"
+      ]
+    },
+    {
+      "name": "Ytre Tandstad",
+      "pageNumber": 218
+    },
+    {
+      "name": "Tandstad Mellom"
+    },
+    {
+      "name": "Indre Tandstad"
+    },
+    {
+      "name": "Straumgjerde"
+    },
+    {
+      "name": "Straume"
+    },
+    {
+      "name": "Drabløs",
+      "otherNames": [
+        "Dravlaus"
+      ]
+    },
+    {
+      "name": "Velle"
+    },
+    {
+      "name": "Hjortdal",
+      "otherNames": [
+        "Hjorthol"
+      ]
+    },
+    {
+      "name": "Brudevoll"
+    },
+    {
+      "name": "Lade"
+    },
+    {
+      "name": "Drotninghaug"
+    },
+    {
+      "name": "Hole"
+    },
+    {
+      "name": "Brunstad",
+      "pageNumber": 272
+    },
+    {
+      "name": "Fet"
+    }
+  ]
+}

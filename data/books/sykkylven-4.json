@@ -1,0 +1,102 @@
+{
+  "id": "sykkylven-4",
+  "title": "Sykkylven: Gardssoga 4",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018102426001",
+  "area": "Sykkylven",
+  "author": "Martin Gjævenes",
+  "about": "Dekker gårdsnummer 58-78 i grendene Ramstaddalen, Søvikdalen og Furstranda, som hørte til Ørskog fram til 1955. Grendene er omtalt på s. 17, 257 og 363, og bumerker står på s. 422. I innholdslisten i boken er sidetallene for Nysæter og Oppsal byttet om.",
+  "yearReleased": 1983,
+  "coverageFrom": 1600,
+  "coverageTo": 1980,
+  "coverageNote": "omtrentlig",
+  "indexPage": 5,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Ramstad",
+      "pageNumber": 20
+    },
+    {
+      "name": "Svinnset",
+      "pageNumber": 75
+    },
+    {
+      "name": "Kråka",
+      "pageNumber": 96
+    },
+    {
+      "name": "Nysæter",
+      "pageNumber": 108
+    },
+    {
+      "name": "Løset",
+      "about": "i Ramstaddalen",
+      "pageNumber": 125
+    },
+    {
+      "name": "Lukkedal",
+      "pageNumber": 147
+    },
+    {
+      "name": "Melset",
+      "pageNumber": 156
+    },
+    {
+      "name": "Klokk",
+      "pageNumber": 200
+    },
+    {
+      "name": "Søvik Nedre",
+      "pageNumber": 257
+    },
+    {
+      "name": "Søvik Øvre",
+      "pageNumber": 268
+    },
+    {
+      "name": "Almeskar",
+      "pageNumber": 296
+    },
+    {
+      "name": "Løset",
+      "about": "i Søvikdalen",
+      "pageNumber": 306
+    },
+    {
+      "name": "Furnes",
+      "pageNumber": 321
+    },
+    {
+      "name": "Løvoll",
+      "pageNumber": 328
+    },
+    {
+      "name": "Vinsnes",
+      "pageNumber": 354
+    },
+    {
+      "name": "Rønes",
+      "pageNumber": 364
+    },
+    {
+      "name": "Furstrand",
+      "pageNumber": 373
+    },
+    {
+      "name": "Bjørnevik",
+      "pageNumber": 382
+    },
+    {
+      "name": "Oppsal",
+      "pageNumber": 390
+    },
+    {
+      "name": "Sandvik",
+      "pageNumber": 400
+    },
+    {
+      "name": "Kyrkjesteinen",
+      "pageNumber": 414
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "id": "sykkylven-2",
+  "title": "Sykkylven: Gardssoga 2",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2014090808005",
+  "area": "Sykkylven",
+  "author": "Gustav Weiberg Aurdal",
+  "about": "Dekker gårdsnummer 17-33. Ny utgave fra 1986 med rettelser bakerst, første utgave kom i 1975. Boken begynner på s. 66, fordi Klokkerhaug og Nakkegjerde ble flyttet til den nye utgaven av bind 1. Martin Gjævenes fullførte boken etter at Aurdal døde.",
+  "yearReleased": 1986,
+  "coverageFrom": 1600,
+  "coverageTo": 1970,
+  "coverageNote": "omtrentlig",
+  "indexPage": 749,
+  "pageOffset": -53,
+  "farms": [
+    {
+      "name": "Vik",
+      "pageNumber": 66
+    },
+    {
+      "name": "Blindheim",
+      "pageNumber": 135
+    },
+    {
+      "name": "Tjønes",
+      "pageNumber": 186
+    },
+    {
+      "name": "Ytre Tandstad",
+      "otherNames": [
+        "Ytste Øggarden"
+      ],
+      "pageNumber": 232
+    },
+    {
+      "name": "Tandstad",
+      "otherNames": [
+        "Tandstad Mellom"
+      ],
+      "pageNumber": 247
+    },
+    {
+      "name": "Tandstad Indre",
+      "otherNames": [
+        "Instøggarden"
+      ],
+      "pageNumber": 278
+    },
+    {
+      "name": "Straumgjerde",
+      "pageNumber": 286
+    },
+    {
+      "name": "Straume",
+      "pageNumber": 330
+    },
+    {
+      "name": "Dravlaus",
+      "pageNumber": 364
+    },
+    {
+      "name": "Velle",
+      "pageNumber": 403
+    },
+    {
+      "name": "Hjortdal",
+      "otherNames": [
+        "Hjorthol"
+      ],
+      "pageNumber": 462
+    },
+    {
+      "name": "Brudevoll",
+      "pageNumber": 498
+    },
+    {
+      "name": "Lade",
+      "pageNumber": 531
+    },
+    {
+      "name": "Drotninghaug",
+      "pageNumber": 567
+    },
+    {
+      "name": "Hole",
+      "pageNumber": 587
+    },
+    {
+      "name": "Brunstad",
+      "pageNumber": 635
+    },
+    {
+      "name": "Fet",
+      "pageNumber": 698
+    }
+  ]
+}

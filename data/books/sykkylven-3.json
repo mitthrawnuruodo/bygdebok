@@ -1,0 +1,115 @@
+{
+  "id": "sykkylven-3",
+  "title": "Sykkylven: Gardssoga 3",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018030748083",
+  "area": "Sykkylven",
+  "author": "Martin Gjævenes",
+  "about": "Dekker gårdsnummer 34-57 i grendene Sørestranda, Tusvikbygda og Hundeidvik. Grendene er omtalt på s. 17, 365 og 482, og fisket på s. 485. Bumerker står på s. 695, og rettelser til bind 1 og 2 på s. 702 og 703.",
+  "yearReleased": 1983,
+  "coverageFrom": 1600,
+  "coverageTo": 1980,
+  "coverageNote": "omtrentlig",
+  "indexPage": 5,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Straumsheim",
+      "otherNames": [
+        "Strømsheim"
+      ],
+      "pageNumber": 18
+    },
+    {
+      "name": "Riksheimgjerde",
+      "pageNumber": 61
+    },
+    {
+      "name": "Riksheim",
+      "pageNumber": 74
+    },
+    {
+      "name": "Erstad",
+      "pageNumber": 134
+    },
+    {
+      "name": "Stave",
+      "pageNumber": 175
+    },
+    {
+      "name": "Sætre",
+      "pageNumber": 199
+    },
+    {
+      "name": "Hellen",
+      "pageNumber": 241
+    },
+    {
+      "name": "Ikornnes Indre",
+      "pageNumber": 255
+    },
+    {
+      "name": "Ikornnes Ytre",
+      "pageNumber": 279
+    },
+    {
+      "name": "Jarnes",
+      "pageNumber": 316
+    },
+    {
+      "name": "Blakstad",
+      "pageNumber": 365
+    },
+    {
+      "name": "Våtmyr",
+      "pageNumber": 393
+    },
+    {
+      "name": "Tusvik",
+      "pageNumber": 402
+    },
+    {
+      "name": "Tu",
+      "pageNumber": 429
+    },
+    {
+      "name": "Svartebekk",
+      "pageNumber": 444
+    },
+    {
+      "name": "Hatlemark",
+      "pageNumber": 461
+    },
+    {
+      "name": "Kurset",
+      "pageNumber": 490
+    },
+    {
+      "name": "Kursetgjerde",
+      "pageNumber": 513
+    },
+    {
+      "name": "Hovden",
+      "pageNumber": 528
+    },
+    {
+      "name": "Myrset",
+      "pageNumber": 549
+    },
+    {
+      "name": "Utgård",
+      "pageNumber": 563
+    },
+    {
+      "name": "Midtgård",
+      "pageNumber": 614
+    },
+    {
+      "name": "Hundeide",
+      "pageNumber": 650
+    },
+    {
+      "name": "Gjævenes",
+      "pageNumber": 669
+    }
+  ]
+}
