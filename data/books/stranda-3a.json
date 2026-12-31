@@ -1,0 +1,252 @@
+{
+  "id": "stranda-3a",
+  "title": "Stranda bygdebok 3A: Ættebok. Busette i Stranda og Liabygda",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2017081748141",
+  "area": "Stranda",
+  "about": "Dekker gårdsnummer 1-58, ordnet etter gårdsnummer. Ny utgave av ætteboka fra 1964, som er ført opp for seg. Utgitt av Stranda Sogelag og bygd på arbeidet til Rasmus Fjørstad. De som flyttet ut, står i bind 3B. Arnungeætta på Giske står på s. 19, navneregister på s. 519 og et alfabetisk gårdsregister på s. 571.",
+  "yearReleased": 1996,
+  "coverageFrom": 1600,
+  "coverageTo": 1996,
+  "coverageNote": "omtrentlig",
+  "indexPage": 8,
+  "pageOffset": -1,
+  "farms": [
+    {
+      "name": "Groven",
+      "pageNumber": 23
+    },
+    {
+      "name": "Klevberg",
+      "pageNumber": 25
+    },
+    {
+      "name": "Hammaren",
+      "pageNumber": 29
+    },
+    {
+      "name": "Ansok",
+      "pageNumber": 31
+    },
+    {
+      "name": "Ringset",
+      "pageNumber": 35
+    },
+    {
+      "name": "Ringset Øvre",
+      "pageNumber": 41
+    },
+    {
+      "name": "Stavseng",
+      "pageNumber": 43
+    },
+    {
+      "name": "Lied",
+      "pageNumber": 49
+    },
+    {
+      "name": "Overå",
+      "pageNumber": 67
+    },
+    {
+      "name": "Grøtur",
+      "about": "lite kjent, omtalt på s. 9",
+      "pageNumber": 9
+    },
+    {
+      "name": "Lie",
+      "pageNumber": 83
+    },
+    {
+      "name": "Duken",
+      "pageNumber": 87
+    },
+    {
+      "name": "Opshaug",
+      "pageNumber": 89
+    },
+    {
+      "name": "Opsvik",
+      "pageNumber": 95
+    },
+    {
+      "name": "Vike",
+      "pageNumber": 107
+    },
+    {
+      "name": "Hessegjerde",
+      "pageNumber": 111
+    },
+    {
+      "name": "Skarbø",
+      "pageNumber": 115
+    },
+    {
+      "name": "Helsem",
+      "pageNumber": 119
+    },
+    {
+      "name": "Giskehaug",
+      "pageNumber": 135
+    },
+    {
+      "name": "Hagen",
+      "pageNumber": 143
+    },
+    {
+      "name": "Kjølås",
+      "pageNumber": 153
+    },
+    {
+      "name": "Ous",
+      "pageNumber": 173
+    },
+    {
+      "name": "Hjelle",
+      "pageNumber": 179
+    },
+    {
+      "name": "Framhus",
+      "pageNumber": 183
+    },
+    {
+      "name": "Drege",
+      "pageNumber": 191
+    },
+    {
+      "name": "Sve-Gjerde",
+      "pageNumber": 197
+    },
+    {
+      "name": "Sve",
+      "pageNumber": 203
+    },
+    {
+      "name": "Habostad",
+      "pageNumber": 213
+    },
+    {
+      "name": "Helstad",
+      "pageNumber": 223
+    },
+    {
+      "name": "Gjerde",
+      "about": "gårdsnummer 30, Heimste-Gjerde (\"Gjerde H.\" i boka)",
+      "pageNumber": 233
+    },
+    {
+      "name": "Gjerde",
+      "about": "gårdsnummer 31, Fremste-Gjerde (\"Gjerde Fr.\" i boka)",
+      "pageNumber": 237
+    },
+    {
+      "name": "Rødset",
+      "pageNumber": 241
+    },
+    {
+      "name": "Fjørstad",
+      "about": "gårdsnummer 33, Heim-Fjørstad (\"Fjørstad H.\" i boka)",
+      "pageNumber": 247
+    },
+    {
+      "name": "Fjørstad",
+      "about": "gårdsnummer 34, Fram-Fjørstad (\"Fjørstad Fr.\" i boka)",
+      "pageNumber": 253
+    },
+    {
+      "name": "Overvoll",
+      "pageNumber": 261
+    },
+    {
+      "name": "Røyr",
+      "pageNumber": 269
+    },
+    {
+      "name": "Herdal",
+      "pageNumber": 275
+    },
+    {
+      "name": "Emdal",
+      "pageNumber": 279
+    },
+    {
+      "name": "Slettvoll",
+      "pageNumber": 291
+    },
+    {
+      "name": "Øye",
+      "pageNumber": 295
+    },
+    {
+      "name": "Myklebust",
+      "pageNumber": 299
+    },
+    {
+      "name": "Andeberg",
+      "pageNumber": 309
+    },
+    {
+      "name": "Engeset",
+      "pageNumber": 311
+    },
+    {
+      "name": "Lien",
+      "pageNumber": 321
+    },
+    {
+      "name": "Furset",
+      "pageNumber": 325
+    },
+    {
+      "name": "Furset Øvre",
+      "pageNumber": 335
+    },
+    {
+      "name": "Kjølen",
+      "pageNumber": 341
+    },
+    {
+      "name": "Berge",
+      "pageNumber": 343
+    },
+    {
+      "name": "Langlo",
+      "pageNumber": 349
+    },
+    {
+      "name": "Ødegård",
+      "pageNumber": 395
+    },
+    {
+      "name": "Jelle",
+      "pageNumber": 405
+    },
+    {
+      "name": "Ringstad",
+      "pageNumber": 411
+    },
+    {
+      "name": "Sløgstad",
+      "pageNumber": 453
+    },
+    {
+      "name": "Espehjelle",
+      "pageNumber": 497
+    },
+    {
+      "name": "Brune",
+      "pageNumber": 501
+    },
+    {
+      "name": "Fausa",
+      "pageNumber": 505
+    },
+    {
+      "name": "Fram-Fausa",
+      "pageNumber": 513
+    },
+    {
+      "name": "Ura",
+      "pageNumber": 517
+    }
+  ]
+}
