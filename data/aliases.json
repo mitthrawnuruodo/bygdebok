@@ -146,6 +146,7 @@
       "Hidlesvikjo"
     ],
     [
+      "Sæter",
       "Sætre",
       "Setre",
       "Seter",
@@ -3914,6 +3915,7 @@
       "Øvstegård"
     ],
     [
+      "Midgard",
       "Midgarden",
       "Midtgarden",
       "Midtgård"
@@ -3945,6 +3947,7 @@
       "Østabø"
     ],
     [
+      "Hellebostad",
       "Hellebust",
       "Hellebost"
     ],
@@ -4691,6 +4694,30 @@
     [
       "Grasdal",
       "Grasdalen"
+    ],
+    [
+      "Kjellstad",
+      "Kjelstad"
+    ],
+    [
+      "Tryggestad",
+      "Trygstad"
+    ],
+    [
+      "Tyndbjørgane",
+      "Timbjørgane"
+    ],
+    [
+      "Kjellstadli",
+      "Kjelstadli"
+    ],
+    [
+      "Geitflåen",
+      "Geitflå"
+    ],
+    [
+      "Ljøsuren",
+      "Ljøsur"
     ]
   ]
 }

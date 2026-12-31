@@ -1,0 +1,271 @@
+{
+  "id": "sunnylven-geiranger-2-1972",
+  "title": "Sunnylven og Geiranger 2: Gard og ætt (1972)",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2012021008019",
+  "area": "Sunnylven og Geiranger",
+  "author": "P. A. Lillebø",
+  "about": "Førsteutgaven, med de gamle gårdsnumrene 1-69. En ny utgave kom i 1993 og er ført opp for seg. Gjort ferdig av Ingebrigt Karbø, Aamund Lillebø og Thorleif Hauso etter manuskriptet til P. A. Lillebø. Nedlagte gårder står på s. 667 og 670, bumerker på s. 674, og rettelser og tillegg på s. 704.",
+  "yearReleased": 1972,
+  "coverageFrom": 1600,
+  "coverageTo": 1972,
+  "coverageNote": "omtrentlig",
+  "indexPage": 703,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Åsen",
+      "otherNames": [
+        "Korsbrekkås"
+      ],
+      "pageNumber": 28
+    },
+    {
+      "name": "Korsbrekke",
+      "pageNumber": 38
+    },
+    {
+      "name": "Hellebostad",
+      "pageNumber": 52
+    },
+    {
+      "name": "Øye",
+      "pageNumber": 65
+    },
+    {
+      "name": "Helset",
+      "pageNumber": 71
+    },
+    {
+      "name": "Hole",
+      "about": "i Sunnylven",
+      "pageNumber": 81
+    },
+    {
+      "name": "Par",
+      "pageNumber": 93
+    },
+    {
+      "name": "Bjørdal",
+      "pageNumber": 101
+    },
+    {
+      "name": "Brekke",
+      "pageNumber": 129
+    },
+    {
+      "name": "Vollset",
+      "pageNumber": 135
+    },
+    {
+      "name": "Frøysadal",
+      "pageNumber": 144
+    },
+    {
+      "name": "Frøysa",
+      "pageNumber": 151
+    },
+    {
+      "name": "Frøsøye",
+      "pageNumber": 181
+    },
+    {
+      "name": "Storstein",
+      "pageNumber": 185
+    },
+    {
+      "name": "Hauge",
+      "pageNumber": 195
+    },
+    {
+      "name": "Stadheim",
+      "pageNumber": 220
+    },
+    {
+      "name": "Karbø",
+      "pageNumber": 248
+    },
+    {
+      "name": "Tronstadsæter",
+      "about": "kalt Sletten i utgaven fra 1993",
+      "pageNumber": 254
+    },
+    {
+      "name": "Tronstad",
+      "pageNumber": 259
+    },
+    {
+      "name": "Røyrhus",
+      "pageNumber": 274
+    },
+    {
+      "name": "Kjelstadli",
+      "pageNumber": 297
+    },
+    {
+      "name": "Kjellstad",
+      "pageNumber": 303
+    },
+    {
+      "name": "Lillebø",
+      "pageNumber": 318
+    },
+    {
+      "name": "Sæter",
+      "pageNumber": 329
+    },
+    {
+      "name": "Haugen",
+      "pageNumber": 340
+    },
+    {
+      "name": "Fivelstad",
+      "pageNumber": 349
+    },
+    {
+      "name": "Tryggestad",
+      "pageNumber": 357
+    },
+    {
+      "name": "Langeland",
+      "pageNumber": 374
+    },
+    {
+      "name": "Lille Ringdal",
+      "pageNumber": 395
+    },
+    {
+      "name": "Moldskreddal",
+      "pageNumber": 405
+    },
+    {
+      "name": "Ringdal",
+      "pageNumber": 410
+    },
+    {
+      "name": "Hellesylt",
+      "pageNumber": 425
+    },
+    {
+      "name": "Øvre og Nedre Ljøen",
+      "pageNumber": 457
+    },
+    {
+      "name": "Tyndbjørgane",
+      "pageNumber": 475
+    },
+    {
+      "name": "Åkernes",
+      "pageNumber": 478
+    },
+    {
+      "name": "Isflå",
+      "pageNumber": 489
+    },
+    {
+      "name": "Oaldsbygda",
+      "about": "felles kapittel for gårdene Stokke, Øvstegard, Midgard og Seljeflot",
+      "pageNumber": 494
+    },
+    {
+      "name": "Furnes",
+      "pageNumber": 515
+    },
+    {
+      "name": "Lundanes",
+      "pageNumber": 518
+    },
+    {
+      "name": "Matvik",
+      "pageNumber": 522
+    },
+    {
+      "name": "Horvadrag",
+      "pageNumber": 526
+    },
+    {
+      "name": "Knivsflå",
+      "pageNumber": 530
+    },
+    {
+      "name": "Bringa",
+      "pageNumber": 535
+    },
+    {
+      "name": "Gomsdalen",
+      "pageNumber": 537
+    },
+    {
+      "name": "Årset",
+      "pageNumber": 542
+    },
+    {
+      "name": "Mølsæter",
+      "pageNumber": 545
+    },
+    {
+      "name": "Møll",
+      "pageNumber": 551
+    },
+    {
+      "name": "Grande",
+      "pageNumber": 561
+    },
+    {
+      "name": "Maråk",
+      "pageNumber": 567
+    },
+    {
+      "name": "Vinje",
+      "pageNumber": 586
+    },
+    {
+      "name": "Vesterås",
+      "pageNumber": 593
+    },
+    {
+      "name": "Hole",
+      "about": "i Geiranger",
+      "pageNumber": 602
+    },
+    {
+      "name": "Ørjasæter",
+      "pageNumber": 611
+    },
+    {
+      "name": "Oplendskedal",
+      "pageNumber": 618
+    },
+    {
+      "name": "Flydal",
+      "pageNumber": 624
+    },
+    {
+      "name": "Gjørva",
+      "pageNumber": 633
+    },
+    {
+      "name": "Homlung",
+      "pageNumber": 646
+    },
+    {
+      "name": "Skageflå",
+      "pageNumber": 655
+    },
+    {
+      "name": "Geitflåen",
+      "pageNumber": 659
+    },
+    {
+      "name": "Ljøsuren",
+      "pageNumber": 660
+    },
+    {
+      "name": "Blomberg",
+      "pageNumber": 661
+    },
+    {
+      "name": "Syltevik",
+      "pageNumber": 663
+    }
+  ]
+}
