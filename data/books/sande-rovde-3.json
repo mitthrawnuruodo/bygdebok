@@ -1,0 +1,150 @@
+{
+  "id": "sande-rovde-3",
+  "title": "Soga om Sande og Rovde 3",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2013091708016",
+  "area": "Rovde",
+  "author": "Jakob Bjørlykke, Olav Liset og Bjarne Rabben",
+  "about": "Dekker gårdene i det gamle Rovde, fra gårdsnummer 74 til 121. Ny og utvidet utgave ved Bjarne Rabben. Bygdelagene har egne innledninger: Skredestranda s. 7, Dalebygda s. 79 og Rovdestranda s. 204. Personregister står på s. 396 og bumerker på s. 486.",
+  "yearReleased": 1977,
+  "coverageFrom": 1600,
+  "coverageTo": 1977,
+  "coverageNote": "omtrentlig",
+  "indexPage": 505,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Laupen",
+      "pageNumber": 12
+    },
+    {
+      "name": "Skrede Indre",
+      "pageNumber": 16
+    },
+    {
+      "name": "Skrede Ytre",
+      "otherNames": [
+        "Sloka"
+      ],
+      "pageNumber": 21
+    },
+    {
+      "name": "Tødenes",
+      "pageNumber": 24
+    },
+    {
+      "name": "Oksavik",
+      "pageNumber": 29
+    },
+    {
+      "name": "Torset",
+      "pageNumber": 35
+    },
+    {
+      "name": "Liset",
+      "pageNumber": 44
+    },
+    {
+      "name": "Slettestøl",
+      "otherNames": [
+        "Støylane"
+      ],
+      "pageNumber": 50
+    },
+    {
+      "name": "Årvik",
+      "pageNumber": 59
+    },
+    {
+      "name": "Saude Indre med Breivik",
+      "pageNumber": 83
+    },
+    {
+      "name": "Dalen",
+      "pageNumber": 111
+    },
+    {
+      "name": "Kvalen",
+      "pageNumber": 126
+    },
+    {
+      "name": "Saude Ytre med Jensgard, Gjerdet, Vikane, Haugen og Garen",
+      "pageNumber": 136
+    },
+    {
+      "name": "Larsnes med Holmen",
+      "pageNumber": 183
+    },
+    {
+      "name": "Korsfur",
+      "pageNumber": 214
+    },
+    {
+      "name": "Sundnes",
+      "pageNumber": 221
+    },
+    {
+      "name": "Nygard",
+      "pageNumber": 241
+    },
+    {
+      "name": "Hovden",
+      "pageNumber": 243
+    },
+    {
+      "name": "Rese",
+      "pageNumber": 247
+    },
+    {
+      "name": "Einebakke",
+      "pageNumber": 255
+    },
+    {
+      "name": "Vedeld",
+      "pageNumber": 262
+    },
+    {
+      "name": "Lillerovde med Slettevoll",
+      "pageNumber": 278
+    },
+    {
+      "name": "Nakken",
+      "pageNumber": 292
+    },
+    {
+      "name": "Åsen",
+      "pageNumber": 292
+    },
+    {
+      "name": "Knardal med Åsevik",
+      "pageNumber": 293
+    },
+    {
+      "name": "Årskog med Åsemyr",
+      "pageNumber": 313
+    },
+    {
+      "name": "Rovde med Bøen",
+      "pageNumber": 333
+    },
+    {
+      "name": "Ljoså",
+      "pageNumber": 351
+    },
+    {
+      "name": "Hånes",
+      "pageNumber": 356
+    },
+    {
+      "name": "Rot",
+      "pageNumber": 365
+    },
+    {
+      "name": "Midtbø med Strandebø",
+      "pageNumber": 372
+    },
+    {
+      "name": "Syvdsnes",
+      "pageNumber": 383
+    }
+  ]
+}

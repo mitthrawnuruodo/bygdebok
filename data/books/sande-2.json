@@ -1,0 +1,196 @@
+{
+  "id": "sande-2",
+  "title": "Sandesoga 2",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2010120708106",
+  "area": "Sande",
+  "author": "Olav Myklebust, Jakob Bjørlykke, Olav Liset og Bjarne Rabben",
+  "about": "Dekker gårdsnummer 25-52 og 74-87. Tredje utgave, redigert og oppdatert av Olav Myklebust, av Soga om Sande og Rovde. Gårdsnummer 74-87 står i bind 3 av andre utgave, om det gamle Rovde. Bygdelagene har egne innledninger: Hallebygda s. 8, Dalebygda s. 101, Skredestranda s. 282, Brandalstranda s. 369 og Hakallestranda s. 479. Personregister står på s. 671 og gårdsnavnene alfabetisk på s. 704.",
+  "yearReleased": 1996,
+  "coverageFrom": 1600,
+  "coverageTo": 1996,
+  "coverageNote": "omtrentlig",
+  "indexPage": 6,
+  "pageOffset": 3,
+  "offsetChanges": [
+    {
+      "fromPage": 369,
+      "offset": 11
+    }
+  ],
+  "farms": [
+    {
+      "name": "Nupen",
+      "pageNumber": 11
+    },
+    {
+      "name": "Kråa",
+      "pageNumber": 24
+    },
+    {
+      "name": "Halle ytre",
+      "pageNumber": 29
+    },
+    {
+      "name": "Halle indre",
+      "pageNumber": 50
+    },
+    {
+      "name": "Stauregjerde",
+      "pageNumber": 80
+    },
+    {
+      "name": "Nygard",
+      "pageNumber": 91
+    },
+    {
+      "name": "Larsnes",
+      "pageNumber": 108
+    },
+    {
+      "name": "Saude ytre",
+      "pageNumber": 135
+    },
+    {
+      "name": "Kvalen",
+      "pageNumber": 214
+    },
+    {
+      "name": "Dalen",
+      "about": "i Dalebygda",
+      "pageNumber": 226
+    },
+    {
+      "name": "Saude indre",
+      "pageNumber": 242
+    },
+    {
+      "name": "Årvik",
+      "pageNumber": 285
+    },
+    {
+      "name": "Slettestøl",
+      "pageNumber": 313
+    },
+    {
+      "name": "Liset",
+      "pageNumber": 325
+    },
+    {
+      "name": "Torset",
+      "pageNumber": 335
+    },
+    {
+      "name": "Oksavik",
+      "pageNumber": 345
+    },
+    {
+      "name": "Tødenes",
+      "pageNumber": 351
+    },
+    {
+      "name": "Skrede ytre",
+      "pageNumber": 356
+    },
+    {
+      "name": "Skrede indre",
+      "pageNumber": 360
+    },
+    {
+      "name": "Laupen",
+      "pageNumber": 365
+    },
+    {
+      "name": "Bjørlykkja",
+      "pageNumber": 374
+    },
+    {
+      "name": "Brandal",
+      "pageNumber": 391
+    },
+    {
+      "name": "Dalebøen",
+      "otherNames": [
+        "Dalen"
+      ],
+      "about": "ødegård på Brandalstranda",
+      "pageNumber": 413
+    },
+    {
+      "name": "Øvrelid",
+      "pageNumber": 415
+    },
+    {
+      "name": "Nedrelid",
+      "pageNumber": 424
+    },
+    {
+      "name": "Krabbesti",
+      "pageNumber": 435
+    },
+    {
+      "name": "Arset",
+      "pageNumber": 445
+    },
+    {
+      "name": "Åram",
+      "pageNumber": 458
+    },
+    {
+      "name": "Sætrevik",
+      "pageNumber": 486
+    },
+    {
+      "name": "Nystøyl",
+      "pageNumber": 503
+    },
+    {
+      "name": "Klovningen",
+      "pageNumber": 518
+    },
+    {
+      "name": "Krakset",
+      "pageNumber": 533
+    },
+    {
+      "name": "Kobbevik",
+      "pageNumber": 558
+    },
+    {
+      "name": "Bergsnev",
+      "pageNumber": 569
+    },
+    {
+      "name": "Håberg nordre",
+      "pageNumber": 579
+    },
+    {
+      "name": "Hola",
+      "pageNumber": 587
+    },
+    {
+      "name": "Håberg søre",
+      "pageNumber": 598
+    },
+    {
+      "name": "Sandvik",
+      "about": "på Hakallestranda",
+      "pageNumber": 605
+    },
+    {
+      "name": "Halsen",
+      "pageNumber": 630
+    },
+    {
+      "name": "Hammaren",
+      "pageNumber": 638
+    },
+    {
+      "name": "Molvik",
+      "pageNumber": 645
+    },
+    {
+      "name": "Rønnestad",
+      "pageNumber": 655
+    }
+  ]
+}

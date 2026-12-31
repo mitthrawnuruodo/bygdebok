@@ -1,0 +1,155 @@
+{
+  "id": "sande-rovde-1",
+  "title": "Soga om Sande og Rovde 1",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2013091708002",
+  "area": "Sande",
+  "author": "Jakob Bjørlykke, Olav Liset og Bjarne Rabben",
+  "about": "Dekker gårdsnummer 1-30 og 88-90 i Sande. Ny og utvidet utgave ved Bjarne Rabben av boka fra 1935 av Bjørlykke og Liset. Gårdene fra Hide til Sandvik finnes også i en tredje utgave, Sandesoga 1 fra 1994. Bygdelagene har egne innledninger: Gjerdsvika s. 11, Haugsbygda s. 151, Vågen krins (Indregursken) s. 264 og Hallebygda s. 432. Rettelser står etter innholdslista.",
+  "yearReleased": 1975,
+  "coverageFrom": 1600,
+  "coverageTo": 1975,
+  "coverageNote": "omtrentlig",
+  "indexPage": 495,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Hide",
+      "pageNumber": 16
+    },
+    {
+      "name": "Gote",
+      "pageNumber": 31
+    },
+    {
+      "name": "Stokset Nedre",
+      "pageNumber": 39
+    },
+    {
+      "name": "Stokset Øvre",
+      "pageNumber": 46
+    },
+    {
+      "name": "Hageselle",
+      "pageNumber": 56
+    },
+    {
+      "name": "Gjerde",
+      "pageNumber": 65
+    },
+    {
+      "name": "Sædalen",
+      "pageNumber": 105
+    },
+    {
+      "name": "Sandanger",
+      "pageNumber": 112
+    },
+    {
+      "name": "Muren",
+      "pageNumber": 133
+    },
+    {
+      "name": "Røysset",
+      "pageNumber": 155
+    },
+    {
+      "name": "Saure med Hagen",
+      "pageNumber": 166
+    },
+    {
+      "name": "Hauge Ytre",
+      "pageNumber": 191
+    },
+    {
+      "name": "Hauge Indre",
+      "pageNumber": 220
+    },
+    {
+      "name": "Litlebø",
+      "pageNumber": 234
+    },
+    {
+      "name": "Vik",
+      "pageNumber": 244
+    },
+    {
+      "name": "Sætre Ytre",
+      "pageNumber": 268
+    },
+    {
+      "name": "Sætre Indre",
+      "pageNumber": 283
+    },
+    {
+      "name": "Myklebust med Kvalbø (Bø)",
+      "pageNumber": 289
+    },
+    {
+      "name": "Holte",
+      "pageNumber": 321
+    },
+    {
+      "name": "Aurvoll",
+      "pageNumber": 329
+    },
+    {
+      "name": "Brekke",
+      "pageNumber": 334
+    },
+    {
+      "name": "Seljeset",
+      "pageNumber": 341
+    },
+    {
+      "name": "Skoge",
+      "pageNumber": 349
+    },
+    {
+      "name": "Almestad",
+      "pageNumber": 355
+    },
+    {
+      "name": "Vågen",
+      "pageNumber": 371
+    },
+    {
+      "name": "Knotten",
+      "pageNumber": 395
+    },
+    {
+      "name": "Sandvik",
+      "about": "i Gursken",
+      "pageNumber": 418
+    },
+    {
+      "name": "Nupen",
+      "pageNumber": 435
+    },
+    {
+      "name": "Kråa",
+      "otherNames": [
+        "Krogen"
+      ],
+      "pageNumber": 444
+    },
+    {
+      "name": "Halle Ytre",
+      "pageNumber": 448
+    },
+    {
+      "name": "Halle Indre",
+      "pageNumber": 464
+    },
+    {
+      "name": "Nygard",
+      "pageNumber": 480
+    },
+    {
+      "name": "Stauregjerde",
+      "otherNames": [
+        "Storegjerde"
+      ],
+      "pageNumber": 486
+    }
+  ]
+}

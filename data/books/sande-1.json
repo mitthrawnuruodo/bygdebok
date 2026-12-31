@@ -1,0 +1,131 @@
+{
+  "id": "sande-1",
+  "title": "Sandesoga 1",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2014071508045",
+  "area": "Sande",
+  "author": "Olav Myklebust, Jakob Bjørlykke, Olav Liset og Bjarne Rabben",
+  "about": "Dekker gårdsnummer 1-24 og 88-90. Tredje utgave, redigert og oppdatert av Olav Myklebust, av Soga om Sande og Rovde. Andre utgave, bind 1 fra 1975, er ført opp for seg. Bygdelagene har egne innledninger: Gjerdsvika s. 8, Haugsbygda s. 209 og Gurskebotn s. 373.",
+  "yearReleased": 1994,
+  "coverageFrom": 1600,
+  "coverageTo": 1994,
+  "coverageNote": "omtrentlig",
+  "indexPage": 7,
+  "pageOffset": 3,
+  "offsetChanges": [
+    {
+      "fromPage": 209,
+      "offset": 11
+    }
+  ],
+  "farms": [
+    {
+      "name": "Hide",
+      "pageNumber": 14
+    },
+    {
+      "name": "Gote",
+      "pageNumber": 36
+    },
+    {
+      "name": "Stokset nedre",
+      "pageNumber": 48
+    },
+    {
+      "name": "Stokset øvre",
+      "pageNumber": 57
+    },
+    {
+      "name": "Hageselle",
+      "pageNumber": 72
+    },
+    {
+      "name": "Gjerde",
+      "pageNumber": 84
+    },
+    {
+      "name": "Sædal",
+      "pageNumber": 147
+    },
+    {
+      "name": "Sandanger",
+      "pageNumber": 152
+    },
+    {
+      "name": "Muren",
+      "pageNumber": 183
+    },
+    {
+      "name": "Røysset",
+      "pageNumber": 214
+    },
+    {
+      "name": "Saure",
+      "pageNumber": 230
+    },
+    {
+      "name": "Hauge ytre",
+      "pageNumber": 266
+    },
+    {
+      "name": "Hauge indre",
+      "pageNumber": 308
+    },
+    {
+      "name": "Lillebø",
+      "pageNumber": 330
+    },
+    {
+      "name": "Vik",
+      "pageNumber": 342
+    },
+    {
+      "name": "Sætre ytre",
+      "pageNumber": 378
+    },
+    {
+      "name": "Sætre indre",
+      "pageNumber": 408
+    },
+    {
+      "name": "Myklebust",
+      "pageNumber": 418
+    },
+    {
+      "name": "Holte",
+      "pageNumber": 470
+    },
+    {
+      "name": "Brekke",
+      "pageNumber": 480
+    },
+    {
+      "name": "Aurvoll",
+      "pageNumber": 490
+    },
+    {
+      "name": "Seljeset",
+      "pageNumber": 496
+    },
+    {
+      "name": "Skoge",
+      "pageNumber": 506
+    },
+    {
+      "name": "Almestad",
+      "pageNumber": 514
+    },
+    {
+      "name": "Vågen",
+      "pageNumber": 536
+    },
+    {
+      "name": "Knotten",
+      "pageNumber": 573
+    },
+    {
+      "name": "Sandvik",
+      "about": "i Gursken",
+      "pageNumber": 611
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "id": "sande-rovde-2",
+  "title": "Soga om Sande og Rovde 2",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2013091708003",
+  "area": "Sande",
+  "author": "Jakob Bjørlykke, Olav Liset og Bjarne Rabben",
+  "about": "Dekker gårdsnummer 31-73 i Sande, på fastlandet og øyene. Ny og utvidet utgave ved Bjarne Rabben. Bygdelagene har egne innledninger: Brandalsstranda s. 7, Hakallestranda s. 97, Kvamsøy s. 246, Voksa s. 405 og Sandsøy s. 432.",
+  "yearReleased": 1976,
+  "coverageFrom": 1600,
+  "coverageTo": 1976,
+  "coverageNote": "omtrentlig",
+  "indexPage": 653,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Bjørlykkja",
+      "otherNames": [
+        "Bjørlykke"
+      ],
+      "pageNumber": 11
+    },
+    {
+      "name": "Brandal",
+      "pageNumber": 26
+    },
+    {
+      "name": "Dalen",
+      "about": "ødegård",
+      "pageNumber": 45
+    },
+    {
+      "name": "Øvrelid",
+      "pageNumber": 47
+    },
+    {
+      "name": "Nedrelid",
+      "pageNumber": 54
+    },
+    {
+      "name": "Krabbesti",
+      "otherNames": [
+        "Krabbestigen"
+      ],
+      "pageNumber": 63
+    },
+    {
+      "name": "Arset",
+      "pageNumber": 70
+    },
+    {
+      "name": "Åram",
+      "pageNumber": 81
+    },
+    {
+      "name": "Sætrevik",
+      "pageNumber": 102
+    },
+    {
+      "name": "Nystøyl",
+      "pageNumber": 114
+    },
+    {
+      "name": "Klovningen",
+      "pageNumber": 125
+    },
+    {
+      "name": "Krakset",
+      "pageNumber": 134
+    },
+    {
+      "name": "Kobbevik",
+      "pageNumber": 150
+    },
+    {
+      "name": "Bergsnev",
+      "pageNumber": 157
+    },
+    {
+      "name": "Håberg Nordre",
+      "pageNumber": 164
+    },
+    {
+      "name": "Hola",
+      "pageNumber": 170
+    },
+    {
+      "name": "Håberg Søre",
+      "pageNumber": 178
+    },
+    {
+      "name": "Sandvik",
+      "about": "på Hakallestranda",
+      "pageNumber": 184
+    },
+    {
+      "name": "Halsen",
+      "pageNumber": 201
+    },
+    {
+      "name": "Hammaren",
+      "pageNumber": 207
+    },
+    {
+      "name": "Molvik",
+      "pageNumber": 212
+    },
+    {
+      "name": "Rønnestad",
+      "pageNumber": 219
+    },
+    {
+      "name": "Haugsholmen med Frekøy",
+      "pageNumber": 232
+    },
+    {
+      "name": "Kvame",
+      "pageNumber": 253
+    },
+    {
+      "name": "Støylen",
+      "pageNumber": 283
+    },
+    {
+      "name": "Myra",
+      "pageNumber": 295
+    },
+    {
+      "name": "Hatlebrekke",
+      "pageNumber": 313
+    },
+    {
+      "name": "Simonnes",
+      "pageNumber": 333
+    },
+    {
+      "name": "Bringsinghaug",
+      "pageNumber": 341
+    },
+    {
+      "name": "Kalsnes",
+      "pageNumber": 354
+    },
+    {
+      "name": "Ristesund",
+      "pageNumber": 362
+    },
+    {
+      "name": "Riste",
+      "pageNumber": 399
+    },
+    {
+      "name": "Voksa",
+      "pageNumber": 405
+    },
+    {
+      "name": "Skare",
+      "pageNumber": 412
+    },
+    {
+      "name": "Kinna",
+      "pageNumber": 458
+    },
+    {
+      "name": "Kyrkjesande",
+      "pageNumber": 466
+    },
+    {
+      "name": "Støyle med Støylehamna",
+      "pageNumber": 487
+    },
+    {
+      "name": "Voren med Toftesund og Straumsnes",
+      "pageNumber": 504
+    },
+    {
+      "name": "Bringsvor",
+      "pageNumber": 534
+    },
+    {
+      "name": "Helland",
+      "pageNumber": 559
+    },
+    {
+      "name": "Våge",
+      "pageNumber": 571
+    },
+    {
+      "name": "Sandsbakken",
+      "pageNumber": 596
+    },
+    {
+      "name": "Sande Nordre med Sandshamna",
+      "otherNames": [
+        "Nøresande"
+      ],
+      "pageNumber": 606
+    }
+  ]
+}

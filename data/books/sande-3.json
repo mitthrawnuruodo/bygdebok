@@ -1,0 +1,109 @@
+{
+  "id": "sande-3",
+  "title": "Sandesoga 3",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2010082403056",
+  "area": "Sande",
+  "author": "Olav Myklebust, Jakob Bjørlykke, Olav Liset og Bjarne Rabben",
+  "about": "Dekker gårdsnummer 53-73, på øyene. Tredje utgave, redigert og oppdatert av Olav Myklebust, av Soga om Sande og Rovde. Kvamsøya har egen innledning på s. 25 og Sandsøya på s. 295. Personregister står på s. 577 og gårdsnavnene alfabetisk på s. 608.",
+  "yearReleased": 1997,
+  "coverageFrom": 1600,
+  "coverageTo": 1997,
+  "coverageNote": "omtrentlig",
+  "indexPage": 7,
+  "pageOffset": 3,
+  "offsetChanges": [
+    {
+      "fromPage": 257,
+      "offset": 11
+    }
+  ],
+  "farms": [
+    {
+      "name": "Haugsholmen",
+      "pageNumber": 8
+    },
+    {
+      "name": "Kvame",
+      "pageNumber": 33
+    },
+    {
+      "name": "Støylen",
+      "pageNumber": 80
+    },
+    {
+      "name": "Myra",
+      "pageNumber": 93
+    },
+    {
+      "name": "Hatlebrekke",
+      "pageNumber": 120
+    },
+    {
+      "name": "Simonnes",
+      "pageNumber": 153
+    },
+    {
+      "name": "Bringsinghaug",
+      "pageNumber": 162
+    },
+    {
+      "name": "Kalsnes",
+      "pageNumber": 181
+    },
+    {
+      "name": "Ristesund",
+      "pageNumber": 192
+    },
+    {
+      "name": "Riste",
+      "pageNumber": 250
+    },
+    {
+      "name": "Voksa",
+      "pageNumber": 257
+    },
+    {
+      "name": "Skare",
+      "pageNumber": 304
+    },
+    {
+      "name": "Kinna",
+      "pageNumber": 327
+    },
+    {
+      "name": "Kyrkjesande",
+      "pageNumber": 339
+    },
+    {
+      "name": "Støyle",
+      "pageNumber": 366
+    },
+    {
+      "name": "Voren",
+      "pageNumber": 388
+    },
+    {
+      "name": "Bringsvor",
+      "pageNumber": 429
+    },
+    {
+      "name": "Helland",
+      "pageNumber": 461
+    },
+    {
+      "name": "Våge",
+      "pageNumber": 475
+    },
+    {
+      "name": "Sandsbakken",
+      "pageNumber": 508
+    },
+    {
+      "name": "Sande Nordre",
+      "otherNames": [
+        "Nøresande"
+      ],
+      "pageNumber": 522
+    }
+  ]
+}
