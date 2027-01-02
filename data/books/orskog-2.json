@@ -1,0 +1,188 @@
+{
+  "id": "orskog-2",
+  "title": "Ørskog gjennom tidene 2: Gard-soga",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018030648534",
+  "area": "Ørskog",
+  "author": "Gerhard Kjølås og E. O. Waksvik",
+  "about": "Gårdshistorie i rekkefølge etter gårdsnummer, fra Viset (gnr. 1) til Langskipsøy (gnr. 40). Om Vaksvikbygda (gnr. 1-10) står på s. 22. Slektene står i bind 3.",
+  "yearReleased": 1969,
+  "coverageFrom": 1600,
+  "coverageTo": 1969,
+  "coverageNote": "omtrentlig",
+  "indexPage": 533,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Viset",
+      "pageNumber": 34
+    },
+    {
+      "name": "Halvardseter",
+      "otherNames": [
+        "Hallvardsæter"
+      ],
+      "pageNumber": 51
+    },
+    {
+      "name": "Hjelle",
+      "pageNumber": 59
+    },
+    {
+      "name": "Hjellereit",
+      "pageNumber": 65
+    },
+    {
+      "name": "Sæter",
+      "pageNumber": 69
+    },
+    {
+      "name": "Hatlen",
+      "pageNumber": 74
+    },
+    {
+      "name": "Øvre Sollid",
+      "pageNumber": 97
+    },
+    {
+      "name": "Nedre Sollid",
+      "pageNumber": 104
+    },
+    {
+      "name": "Reite",
+      "pageNumber": 109
+    },
+    {
+      "name": "Vaksvik",
+      "pageNumber": 118
+    },
+    {
+      "name": "Vestre",
+      "pageNumber": 138
+    },
+    {
+      "name": "Jordskar",
+      "pageNumber": 161
+    },
+    {
+      "name": "Skarbø",
+      "pageNumber": 168
+    },
+    {
+      "name": "Amdam",
+      "pageNumber": 178
+    },
+    {
+      "name": "Gausnes",
+      "pageNumber": 194
+    },
+    {
+      "name": "Lindsetvik",
+      "pageNumber": 197
+    },
+    {
+      "name": "Lindset",
+      "pageNumber": 199
+    },
+    {
+      "name": "Nedrevoll",
+      "pageNumber": 207
+    },
+    {
+      "name": "Øvrevoll",
+      "otherNames": [
+        "Valbø"
+      ],
+      "pageNumber": 218
+    },
+    {
+      "name": "Giskemo",
+      "pageNumber": 226
+    },
+    {
+      "name": "Haukås",
+      "pageNumber": 240
+    },
+    {
+      "name": "Ørskog",
+      "pageNumber": 243
+    },
+    {
+      "name": "Valgermo",
+      "pageNumber": 257
+    },
+    {
+      "name": "Gjære",
+      "pageNumber": 268
+    },
+    {
+      "name": "Bårdsgjære",
+      "pageNumber": 274
+    },
+    {
+      "name": "Øvre Lande",
+      "pageNumber": 291
+    },
+    {
+      "name": "Nedre Lande",
+      "pageNumber": 300
+    },
+    {
+      "name": "Sjøholt",
+      "pageNumber": 314
+    },
+    {
+      "name": "Egge",
+      "pageNumber": 377
+    },
+    {
+      "name": "Svartløken",
+      "pageNumber": 382
+    },
+    {
+      "name": "Akslevoll",
+      "pageNumber": 393
+    },
+    {
+      "name": "Barlindhaug",
+      "pageNumber": 396
+    },
+    {
+      "name": "Braute",
+      "pageNumber": 401
+    },
+    {
+      "name": "Solnørdal",
+      "pageNumber": 407
+    },
+    {
+      "name": "Lid",
+      "pageNumber": 415
+    },
+    {
+      "name": "Sjøholtstrand",
+      "pageNumber": 434
+    },
+    {
+      "name": "Storvik",
+      "pageNumber": 453
+    },
+    {
+      "name": "Apalset",
+      "otherNames": [
+        "Abelset"
+      ],
+      "pageNumber": 461
+    },
+    {
+      "name": "Tøsse",
+      "pageNumber": 480
+    },
+    {
+      "name": "Langskipsøy",
+      "otherNames": [
+        "Langskipsø"
+      ],
+      "pageNumber": 491
+    }
+  ]
+}

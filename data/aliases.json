@@ -4443,7 +4443,8 @@
     [
       "Gjerde",
       "Gjer'e",
-      "Gjere"
+      "Gjere",
+      "Gjære"
     ],
     [
       "Kregen",
@@ -4905,6 +4906,24 @@
     [
       "Ekra",
       "Ekre"
+    ],
+    [
+      "Hallvardsæter",
+      "Halvardsæter",
+      "Halvardseter",
+      "Hallvardseter"
+    ],
+    [
+      "Bårdsgjerde",
+      "Bårdsgjære"
+    ],
+    [
+      "Langskipsø",
+      "Langskipsøy"
+    ],
+    [
+      "Akslevoll",
+      "Akselvoll"
     ]
   ]
 }

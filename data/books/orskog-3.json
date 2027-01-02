@@ -1,0 +1,175 @@
+{
+  "id": "orskog-3",
+  "title": "Ørskog gjennom tidene 3: Ættesoga",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2007092500037",
+  "area": "Ørskog",
+  "author": "Louis Giske",
+  "about": "Slektene på hver gård, ordnet etter bruksnummer, med husmenn til slutt. Gårdene står omtrent alfabetisk. Rettledning til leserne står på s. 6. Gårdshistorien står i bind 2.",
+  "yearReleased": 1990,
+  "coverageFrom": 1600,
+  "coverageTo": 1989,
+  "indexPage": 663,
+  "pageOffset": 1,
+  "farms": [
+    {
+      "name": "Amdam",
+      "pageNumber": 9
+    },
+    {
+      "name": "Akselvoll",
+      "pageNumber": 27
+    },
+    {
+      "name": "Apalset",
+      "pageNumber": 31
+    },
+    {
+      "name": "Barlindhaug",
+      "pageNumber": 63
+    },
+    {
+      "name": "Braute",
+      "pageNumber": 74
+    },
+    {
+      "name": "Bårdsgjerde",
+      "pageNumber": 84
+    },
+    {
+      "name": "Egge",
+      "pageNumber": 93
+    },
+    {
+      "name": "Gausnes",
+      "pageNumber": 99
+    },
+    {
+      "name": "Giskemo",
+      "pageNumber": 103
+    },
+    {
+      "name": "Gjære",
+      "pageNumber": 125
+    },
+    {
+      "name": "Hallvardseter",
+      "pageNumber": 134
+    },
+    {
+      "name": "Hatlen",
+      "pageNumber": 144
+    },
+    {
+      "name": "Haukås",
+      "pageNumber": 167
+    },
+    {
+      "name": "Hjelle",
+      "pageNumber": 170
+    },
+    {
+      "name": "Hjellereit",
+      "pageNumber": 181
+    },
+    {
+      "name": "Jordskar",
+      "pageNumber": 185
+    },
+    {
+      "name": "Nedre Lande",
+      "pageNumber": 193
+    },
+    {
+      "name": "Øvre Lande",
+      "pageNumber": 218
+    },
+    {
+      "name": "Langskipsøy",
+      "pageNumber": 243
+    },
+    {
+      "name": "Lid",
+      "pageNumber": 245
+    },
+    {
+      "name": "Lindset",
+      "pageNumber": 277
+    },
+    {
+      "name": "Lindsetvik",
+      "pageNumber": 290
+    },
+    {
+      "name": "Nedrevoll",
+      "pageNumber": 293
+    },
+    {
+      "name": "Reite",
+      "pageNumber": 306
+    },
+    {
+      "name": "Skarbø",
+      "pageNumber": 318
+    },
+    {
+      "name": "Sjøholt",
+      "pageNumber": 334
+    },
+    {
+      "name": "Sjøholtstrand",
+      "pageNumber": 443
+    },
+    {
+      "name": "Solnørdal",
+      "pageNumber": 478
+    },
+    {
+      "name": "Storvik",
+      "pageNumber": 491
+    },
+    {
+      "name": "Svartløken",
+      "pageNumber": 499
+    },
+    {
+      "name": "Nedre Sollid",
+      "pageNumber": 501
+    },
+    {
+      "name": "Øvre Sollid",
+      "pageNumber": 508
+    },
+    {
+      "name": "Sæter",
+      "pageNumber": 517
+    },
+    {
+      "name": "Tøsse",
+      "pageNumber": 527
+    },
+    {
+      "name": "Vaksvik",
+      "pageNumber": 542
+    },
+    {
+      "name": "Valbø",
+      "pageNumber": 559
+    },
+    {
+      "name": "Valgermo",
+      "pageNumber": 570
+    },
+    {
+      "name": "Vestre",
+      "pageNumber": 588
+    },
+    {
+      "name": "Viset",
+      "pageNumber": 622
+    },
+    {
+      "name": "Ørskog",
+      "pageNumber": 641
+    }
+  ]
+}
