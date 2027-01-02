@@ -1,0 +1,15 @@
+{
+  "id": "stordal-skotet",
+  "title": "Skotet: garden, folket og slekta - og mannen Iver Johan Skotte",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2014111407604",
+  "area": "Stordal",
+  "author": "Asbjørn Skotte (red.)",
+  "about": "Om én gård, som også står i Stordalssoga 2. Gården er registrert uten sidetall, fordi boken krever tilgang hos nb.no.",
+  "yearReleased": 2011,
+  "restricted": true,
+  "farms": [
+    {
+      "name": "Skotet"
+    }
+  ]
+}
