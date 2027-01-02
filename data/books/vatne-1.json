@@ -1,0 +1,133 @@
+{
+  "id": "vatne-1",
+  "title": "Vatne bygdebok: Gards- og ættesoge 1",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018030648528",
+  "area": "Vatne",
+  "author": "Harald Slyngstad",
+  "about": "Gårds- og slektshistorie i rekkefølge etter gårdsnummer, fra Klokset (gnr. 70) til Osgoten (gnr. 95): gårdene ved Grytafjorden (s. 25) og Samfjorden (s. 370), Skorastranda, vestsiden av Vatnefjorden, Os og Osgoten. Hagegårdene (gnr. 74-76) har felles omtale på s. 265, og bygdesenteret er omtalt på s. 711. Innledningen står på s. 11. Mellom s. 522 og 523 i den skannede boka ligger et løst ark med oppdiktet tekst, som ikke hører til boka.",
+  "yearReleased": 1983,
+  "coverageFrom": 1600,
+  "coverageTo": 1983,
+  "coverageNote": "omtrentlig",
+  "indexPage": 767,
+  "pageOffset": 3,
+  "offsetChanges": [
+    {
+      "fromPage": 523,
+      "offset": 5
+    }
+  ],
+  "farms": [
+    {
+      "name": "Klokset",
+      "pageNumber": 29
+    },
+    {
+      "name": "Vasset",
+      "pageNumber": 44
+    },
+    {
+      "name": "Tenfjord",
+      "pageNumber": 81
+    },
+    {
+      "name": "Eidsvik",
+      "pageNumber": 180
+    },
+    {
+      "name": "Fagerli",
+      "pageNumber": 267
+    },
+    {
+      "name": "Hagen",
+      "pageNumber": 267
+    },
+    {
+      "name": "Slyngstadli",
+      "otherNames": [
+        "Ytsthagen"
+      ],
+      "pageNumber": 286
+    },
+    {
+      "name": "Slyngstad",
+      "pageNumber": 295
+    },
+    {
+      "name": "Lille-Slyngstad",
+      "pageNumber": 341
+    },
+    {
+      "name": "Håvik",
+      "pageNumber": 373
+    },
+    {
+      "name": "Skulstad",
+      "pageNumber": 388
+    },
+    {
+      "name": "Remme",
+      "pageNumber": 403
+    },
+    {
+      "name": "Bjørlykke",
+      "pageNumber": 433
+    },
+    {
+      "name": "Ringstad",
+      "pageNumber": 472
+    },
+    {
+      "name": "Helland",
+      "pageNumber": 491
+    },
+    {
+      "name": "Skor",
+      "pageNumber": 554
+    },
+    {
+      "name": "Skoravik",
+      "pageNumber": 582
+    },
+    {
+      "name": "Ytrestrand",
+      "pageNumber": 610
+    },
+    {
+      "name": "Midtstrand",
+      "pageNumber": 616
+    },
+    {
+      "name": "Indrestrand",
+      "pageNumber": 621
+    },
+    {
+      "name": "Fanneløp",
+      "pageNumber": 630
+    },
+    {
+      "name": "Bjørnegotten",
+      "pageNumber": 649
+    },
+    {
+      "name": "Ertesvåg",
+      "pageNumber": 657
+    },
+    {
+      "name": "Grøt",
+      "pageNumber": 696
+    },
+    {
+      "name": "Os",
+      "pageNumber": 713
+    },
+    {
+      "name": "Osgoten",
+      "otherNames": [
+        "Goten",
+        "Gotten"
+      ],
+      "pageNumber": 745
+    }
+  ]
+}

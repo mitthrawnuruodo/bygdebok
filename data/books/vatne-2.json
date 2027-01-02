@@ -1,0 +1,118 @@
+{
+  "id": "vatne-2",
+  "title": "Vatne bygdebok: Gards- og ættesoge 2",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018030648514",
+  "area": "Vatne",
+  "author": "Harald Slyngstad",
+  "about": "Gårds- og slektshistorie for resten av Vatne sokn, gnr. 96-118: Vatnebygda, Krogseter, østsiden av Vatnefjorden, gårdene ved Vestrefjorden (s. 477), og Dryna og Midøya (s. 637). Kirkebyggeren Krog er omtalt på s. 24.",
+  "yearReleased": 1983,
+  "coverageFrom": 1600,
+  "coverageTo": 1983,
+  "coverageNote": "omtrentlig",
+  "indexPage": 822,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Vatne",
+      "about": "felles omtale med Vatnehol først, gården for seg fra s. 48",
+      "pageNumber": 5
+    },
+    {
+      "name": "Vatnehol",
+      "about": "felles omtale med Vatne fra s. 5",
+      "pageNumber": 28
+    },
+    {
+      "name": "Krogseter",
+      "pageNumber": 123
+    },
+    {
+      "name": "Hatlehol",
+      "pageNumber": 171
+    },
+    {
+      "name": "Vatneødegård",
+      "otherNames": [
+        "Ødegård"
+      ],
+      "pageNumber": 200
+    },
+    {
+      "name": "Bakken",
+      "pageNumber": 226
+    },
+    {
+      "name": "Ulvestad",
+      "pageNumber": 242
+    },
+    {
+      "name": "Hofset",
+      "pageNumber": 356
+    },
+    {
+      "name": "Nybø",
+      "about": "omtalt også under Orvik, s. 391",
+      "pageNumber": 384
+    },
+    {
+      "name": "Orvik",
+      "pageNumber": 391
+    },
+    {
+      "name": "Helle",
+      "pageNumber": 420
+    },
+    {
+      "name": "Hanibalsøy",
+      "otherNames": [
+        "Løvøy"
+      ],
+      "pageNumber": 446
+    },
+    {
+      "name": "Tennøy",
+      "pageNumber": 454
+    },
+    {
+      "name": "Langset",
+      "pageNumber": 481
+    },
+    {
+      "name": "Vestre",
+      "pageNumber": 507
+    },
+    {
+      "name": "Birkevoll",
+      "pageNumber": 584
+    },
+    {
+      "name": "Eik",
+      "pageNumber": 607
+    },
+    {
+      "name": "Dryna",
+      "pageNumber": 640
+    },
+    {
+      "name": "Drynjesund",
+      "pageNumber": 655
+    },
+    {
+      "name": "Drynjesundhaug",
+      "about": "felles omtale med Drynjesund fra s. 655",
+      "pageNumber": 704
+    },
+    {
+      "name": "Gangstad",
+      "pageNumber": 728
+    },
+    {
+      "name": "Ramsvik",
+      "pageNumber": 761
+    },
+    {
+      "name": "Høgset",
+      "pageNumber": 785
+    }
+  ]
+}
