@@ -1,0 +1,207 @@
+{
+  "id": "stordal-2",
+  "title": "Stordalssoga 2: Gard og ætt 1801-1920",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2013070908027",
+  "area": "Stordal",
+  "author": "Liv Randi Bjørlykke",
+  "about": "Gårdene står etter sted, fra sørsiden av Storfjorden (\"Bortanom fjorden\") til Holmebygda. En liste over innflyttere fra 1700-tallet til 1920 står på s. 409, og bumerker på s. 421.",
+  "yearReleased": 2002,
+  "coverageFrom": 1801,
+  "coverageTo": 1920,
+  "indexPage": 5,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Skjortnes",
+      "pageNumber": 12
+    },
+    {
+      "name": "Korsedal",
+      "pageNumber": 18
+    },
+    {
+      "name": "Vidhammer",
+      "pageNumber": 27
+    },
+    {
+      "name": "Skotshals",
+      "pageNumber": 35
+    },
+    {
+      "name": "Skotet",
+      "pageNumber": 42
+    },
+    {
+      "name": "Bjørknes",
+      "pageNumber": 53
+    },
+    {
+      "name": "Fjeldet",
+      "pageNumber": 54
+    },
+    {
+      "name": "Nedre Dyrkorn",
+      "pageNumber": 56
+    },
+    {
+      "name": "Lien",
+      "pageNumber": 63
+    },
+    {
+      "name": "Ytresæter",
+      "pageNumber": 67
+    },
+    {
+      "name": "Fremsæter",
+      "pageNumber": 71
+    },
+    {
+      "name": "Ødegård",
+      "pageNumber": 75
+    },
+    {
+      "name": "Gjerde",
+      "pageNumber": 79
+    },
+    {
+      "name": "Øvre Dyrkorn",
+      "pageNumber": 86
+    },
+    {
+      "name": "Indresæter",
+      "pageNumber": 98
+    },
+    {
+      "name": "Flåen",
+      "pageNumber": 106
+    },
+    {
+      "name": "Stavnes",
+      "pageNumber": 111
+    },
+    {
+      "name": "Hove",
+      "pageNumber": 115
+    },
+    {
+      "name": "Vinje",
+      "pageNumber": 142
+    },
+    {
+      "name": "Busengdal",
+      "pageNumber": 164
+    },
+    {
+      "name": "Kirkebø",
+      "pageNumber": 170
+    },
+    {
+      "name": "Kvammen",
+      "pageNumber": 177
+    },
+    {
+      "name": "Midtbust",
+      "pageNumber": 185
+    },
+    {
+      "name": "Øvrebust",
+      "pageNumber": 198
+    },
+    {
+      "name": "Holt",
+      "pageNumber": 223
+    },
+    {
+      "name": "Storheim",
+      "pageNumber": 231
+    },
+    {
+      "name": "Mo",
+      "pageNumber": 243
+    },
+    {
+      "name": "Jøsvoll",
+      "pageNumber": 260
+    },
+    {
+      "name": "Jøsvollsæter",
+      "pageNumber": 270
+    },
+    {
+      "name": "Stavdal",
+      "pageNumber": 275
+    },
+    {
+      "name": "Støle",
+      "pageNumber": 286
+    },
+    {
+      "name": "Lianes",
+      "pageNumber": 295
+    },
+    {
+      "name": "Almås",
+      "pageNumber": 300
+    },
+    {
+      "name": "Seljehaug",
+      "pageNumber": 309
+    },
+    {
+      "name": "Overøye",
+      "pageNumber": 314
+    },
+    {
+      "name": "Seljebotn",
+      "pageNumber": 322
+    },
+    {
+      "name": "Langhaug",
+      "pageNumber": 329
+    },
+    {
+      "name": "Nakken",
+      "pageNumber": 333
+    },
+    {
+      "name": "Talberg",
+      "pageNumber": 337
+    },
+    {
+      "name": "Vad",
+      "pageNumber": 345
+    },
+    {
+      "name": "Løset",
+      "pageNumber": 352
+    },
+    {
+      "name": "Rødset",
+      "pageNumber": 359
+    },
+    {
+      "name": "Rødsetsæter",
+      "pageNumber": 368
+    },
+    {
+      "name": "Ekre",
+      "pageNumber": 376
+    },
+    {
+      "name": "Tretøye",
+      "pageNumber": 382
+    },
+    {
+      "name": "Holmen",
+      "pageNumber": 388
+    },
+    {
+      "name": "Holmehals",
+      "pageNumber": 397
+    },
+    {
+      "name": "Djupdal",
+      "pageNumber": 404
+    }
+  ]
+}
