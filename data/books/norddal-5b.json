@@ -1,0 +1,190 @@
+{
+  "id": "norddal-5b",
+  "title": "Norddal bygdebøker 5, del 2: Ættebok for Norddal. Muldal-Årset",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2011082508021",
+  "area": "Norddal",
+  "author": "Leonhard Tafjord og Terje Linge",
+  "about": "Ny og utvidet utgave av ætteboken fra 1952 (bind 1). Slektene på hver gård i nummererte tabeller, med en kort innledning om gården og lister over brukere fra 1521 til 1900. Gårdene står omtrent alfabetisk, og de første av dem står i del 1. Sidetallene fortsetter fra del 1. Innholdslisten har gårdsnummer, men ikke sidetall.",
+  "yearReleased": 1997,
+  "coverageFrom": 1600,
+  "coverageTo": 1997,
+  "coverageNote": "omtrentlig",
+  "indexPage": 477,
+  "indexPageOffsetOverride": -471,
+  "pageOffset": -465,
+  "farms": [
+    {
+      "name": "Muldal",
+      "pageNumber": 483
+    },
+    {
+      "name": "Muri",
+      "pageNumber": 492
+    },
+    {
+      "name": "Muriås",
+      "pageNumber": 515
+    },
+    {
+      "name": "Myklebust",
+      "pageNumber": 527
+    },
+    {
+      "name": "Myren",
+      "pageNumber": 544
+    },
+    {
+      "name": "Raten",
+      "otherNames": [
+        "Røsten"
+      ],
+      "pageNumber": 555
+    },
+    {
+      "name": "Nerhus",
+      "pageNumber": 556
+    },
+    {
+      "name": "Omenås",
+      "pageNumber": 566
+    },
+    {
+      "name": "Osvik",
+      "pageNumber": 584
+    },
+    {
+      "name": "Ospahjellen",
+      "otherNames": [
+        "Ospahjell",
+        "Oterskinn"
+      ],
+      "pageNumber": 592
+    },
+    {
+      "name": "Relling",
+      "pageNumber": 595
+    },
+    {
+      "name": "Rem",
+      "pageNumber": 628
+    },
+    {
+      "name": "Remset",
+      "pageNumber": 640
+    },
+    {
+      "name": "Robbervika",
+      "otherNames": [
+        "Robbervik"
+      ],
+      "pageNumber": 648
+    },
+    {
+      "name": "Ruset",
+      "pageNumber": 652
+    },
+    {
+      "name": "Heimste Rødal",
+      "pageNumber": 656
+    },
+    {
+      "name": "Nedste Rødal",
+      "pageNumber": 657
+    },
+    {
+      "name": "Fremste Rødal",
+      "otherNames": [
+        "Øvste Rødal"
+      ],
+      "pageNumber": 658
+    },
+    {
+      "name": "Rønneberg",
+      "pageNumber": 678
+    },
+    {
+      "name": "Selboskar",
+      "pageNumber": 700
+    },
+    {
+      "name": "Skrenakk",
+      "pageNumber": 714
+    },
+    {
+      "name": "Skuset",
+      "pageNumber": 722
+    },
+    {
+      "name": "Smoge",
+      "pageNumber": 734
+    },
+    {
+      "name": "Smogeli",
+      "pageNumber": 740
+    },
+    {
+      "name": "Storvik",
+      "pageNumber": 746
+    },
+    {
+      "name": "Storås",
+      "pageNumber": 749
+    },
+    {
+      "name": "Sylte",
+      "pageNumber": 758
+    },
+    {
+      "name": "Sæter",
+      "pageNumber": 793
+    },
+    {
+      "name": "Tafjord",
+      "pageNumber": 800
+    },
+    {
+      "name": "Uri",
+      "pageNumber": 838
+    },
+    {
+      "name": "Valdal",
+      "pageNumber": 854
+    },
+    {
+      "name": "Veiberg",
+      "pageNumber": 891
+    },
+    {
+      "name": "Verpesdal",
+      "pageNumber": 902
+    },
+    {
+      "name": "Viken",
+      "pageNumber": 915
+    },
+    {
+      "name": "Vindsnes",
+      "pageNumber": 925
+    },
+    {
+      "name": "Ytterdal",
+      "pageNumber": 928
+    },
+    {
+      "name": "Ytterli",
+      "pageNumber": 968
+    },
+    {
+      "name": "Øye",
+      "pageNumber": 974
+    },
+    {
+      "name": "Øyen",
+      "pageNumber": 980
+    },
+    {
+      "name": "Årset",
+      "pageNumber": 986
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "id": "norddal-5a",
+  "title": "Norddal bygdebøker 5, del 1: Ættebok for Norddal. Alstad-Løvoll",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2010120808032",
+  "area": "Norddal",
+  "author": "Leonhard Tafjord og Terje Linge",
+  "about": "Ny og utvidet utgave av ætteboken fra 1952 (bind 1). Slektene på hver gård i nummererte tabeller, med en kort innledning om gården og lister over brukere fra 1521 til 1900. Gårdene står omtrent alfabetisk, og resten av dem står i del 2. Innholdslisten har gårdsnummer, men ikke sidetall.",
+  "yearReleased": 1997,
+  "coverageFrom": 1600,
+  "coverageTo": 1997,
+  "coverageNote": "omtrentlig",
+  "indexPage": 5,
+  "indexPageOffsetOverride": 3,
+  "pageOffset": 11,
+  "farms": [
+    {
+      "name": "Alstad",
+      "pageNumber": 14
+    },
+    {
+      "name": "Alstadsæter",
+      "otherNames": [
+        "Uren"
+      ],
+      "pageNumber": 24
+    },
+    {
+      "name": "Berdal",
+      "pageNumber": 31
+    },
+    {
+      "name": "Berge",
+      "pageNumber": 41
+    },
+    {
+      "name": "Berli",
+      "pageNumber": 51
+    },
+    {
+      "name": "Bjørstad",
+      "pageNumber": 59
+    },
+    {
+      "name": "Dale",
+      "pageNumber": 70
+    },
+    {
+      "name": "Dalebø",
+      "pageNumber": 103
+    },
+    {
+      "name": "Dalhus",
+      "pageNumber": 109
+    },
+    {
+      "name": "Døving",
+      "pageNumber": 118
+    },
+    {
+      "name": "Eide Heimre",
+      "pageNumber": 149
+    },
+    {
+      "name": "Eide Indre",
+      "pageNumber": 167
+    },
+    {
+      "name": "Engeset",
+      "pageNumber": 181
+    },
+    {
+      "name": "Gjerde",
+      "pageNumber": 197
+    },
+    {
+      "name": "Grønning",
+      "pageNumber": 214
+    },
+    {
+      "name": "Grønningsæter",
+      "pageNumber": 225
+    },
+    {
+      "name": "Hatlestad",
+      "pageNumber": 238
+    },
+    {
+      "name": "Hauge Ytre",
+      "pageNumber": 248
+    },
+    {
+      "name": "Hauge Indre",
+      "pageNumber": 248
+    },
+    {
+      "name": "Heggen",
+      "pageNumber": 272
+    },
+    {
+      "name": "Hesthaugen",
+      "otherNames": [
+        "Hesthaug"
+      ],
+      "pageNumber": 282
+    },
+    {
+      "name": "Herdalen",
+      "otherNames": [
+        "Herdal"
+      ],
+      "pageNumber": 289
+    },
+    {
+      "name": "Hjelle Heimre",
+      "pageNumber": 291
+    },
+    {
+      "name": "Hjelle Midtre",
+      "pageNumber": 292
+    },
+    {
+      "name": "Hjelle Fremre",
+      "pageNumber": 293
+    },
+    {
+      "name": "Hjelme",
+      "pageNumber": 313
+    },
+    {
+      "name": "Hoel",
+      "pageNumber": 322
+    },
+    {
+      "name": "Furnes",
+      "pageNumber": 335
+    },
+    {
+      "name": "Høghjelle",
+      "pageNumber": 337
+    },
+    {
+      "name": "Jamtegard",
+      "pageNumber": 343
+    },
+    {
+      "name": "Kaldhusdal",
+      "pageNumber": 351
+    },
+    {
+      "name": "Kaldhussæter",
+      "pageNumber": 359
+    },
+    {
+      "name": "Kaste",
+      "pageNumber": 367
+    },
+    {
+      "name": "Kilsti",
+      "pageNumber": 371
+    },
+    {
+      "name": "Kleiva",
+      "pageNumber": 381
+    },
+    {
+      "name": "Korsnes",
+      "pageNumber": 390
+    },
+    {
+      "name": "Krikane",
+      "pageNumber": 396
+    },
+    {
+      "name": "Langdal",
+      "pageNumber": 401
+    },
+    {
+      "name": "Lilleås",
+      "pageNumber": 410
+    },
+    {
+      "name": "Linge",
+      "pageNumber": 417
+    },
+    {
+      "name": "Lingås",
+      "pageNumber": 450
+    },
+    {
+      "name": "Løvoll",
+      "pageNumber": 465
+    }
+  ]
+}
