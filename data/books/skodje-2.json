@@ -1,0 +1,186 @@
+{
+  "id": "skodje-2",
+  "title": "Bygdebok for Skodje: Gard og slekt 2",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2013011424008",
+  "area": "Skodje",
+  "author": "Louis Giske",
+  "about": "Gårds- og slektshistorie i rekkefølge etter gårdsnummer, fra Saltkjelsvik (gnr. 32) til Skar (gnr. 69): gårdene langs Ellingsøyfjorden, Brusdal, Mauren og østover til Stette og Nes, Fyllingsbygda og Engesetdal. Innledningen til begge bindene står i bind 1.",
+  "yearReleased": 1986,
+  "coverageFrom": 1600,
+  "coverageTo": 1984,
+  "coverageNote": "omtrentlig",
+  "indexPage": 7,
+  "pageOffset": 1,
+  "farms": [
+    {
+      "name": "Saltkjelsvik",
+      "pageNumber": 11
+    },
+    {
+      "name": "Digernes",
+      "pageNumber": 24
+    },
+    {
+      "name": "Vemøy",
+      "pageNumber": 36
+    },
+    {
+      "name": "Innvik",
+      "pageNumber": 46
+    },
+    {
+      "name": "Utvik",
+      "pageNumber": 64
+    },
+    {
+      "name": "Natvik",
+      "pageNumber": 80
+    },
+    {
+      "name": "Tyssebru",
+      "pageNumber": 93
+    },
+    {
+      "name": "Mørkeset",
+      "pageNumber": 105
+    },
+    {
+      "name": "Dyrøy",
+      "pageNumber": 136
+    },
+    {
+      "name": "Høyvik",
+      "pageNumber": 146
+    },
+    {
+      "name": "Rumpen",
+      "otherNames": [
+        "Reiakvamsgjære"
+      ],
+      "pageNumber": 159
+    },
+    {
+      "name": "Reiakvam",
+      "pageNumber": 159
+    },
+    {
+      "name": "Slettebakk",
+      "pageNumber": 202
+    },
+    {
+      "name": "Brusdal",
+      "pageNumber": 218
+    },
+    {
+      "name": "Mauren",
+      "pageNumber": 265
+    },
+    {
+      "name": "Steinset",
+      "pageNumber": 278
+    },
+    {
+      "name": "Stavset",
+      "pageNumber": 305
+    },
+    {
+      "name": "Opskar",
+      "otherNames": [
+        "Oxeskar"
+      ],
+      "pageNumber": 334
+    },
+    {
+      "name": "Storhaug",
+      "otherNames": [
+        "Størok"
+      ],
+      "pageNumber": 359
+    },
+    {
+      "name": "Leite",
+      "pageNumber": 388
+    },
+    {
+      "name": "Stette",
+      "pageNumber": 420
+    },
+    {
+      "name": "Nes",
+      "pageNumber": 457
+    },
+    {
+      "name": "Lille Fylling",
+      "otherNames": [
+        "Kassnes"
+      ],
+      "pageNumber": 479
+    },
+    {
+      "name": "Langnes",
+      "pageNumber": 500
+    },
+    {
+      "name": "Store Fylling",
+      "pageNumber": 511
+    },
+    {
+      "name": "Brune",
+      "pageNumber": 557
+    },
+    {
+      "name": "Øye",
+      "pageNumber": 570
+    },
+    {
+      "name": "Storsæter",
+      "pageNumber": 583
+    },
+    {
+      "name": "Store Engeset",
+      "pageNumber": 604
+    },
+    {
+      "name": "Lille Engeset",
+      "pageNumber": 647
+    },
+    {
+      "name": "Indre Ekrol",
+      "otherNames": [
+        "Ekroll"
+      ],
+      "pageNumber": 663
+    },
+    {
+      "name": "Ytre Ekrol",
+      "otherNames": [
+        "Ekroll"
+      ],
+      "pageNumber": 689
+    },
+    {
+      "name": "Grasdal",
+      "pageNumber": 720
+    },
+    {
+      "name": "Indre Beite",
+      "pageNumber": 740
+    },
+    {
+      "name": "Ytre Beite",
+      "pageNumber": 755
+    },
+    {
+      "name": "Erstad",
+      "pageNumber": 764
+    },
+    {
+      "name": "Stige",
+      "pageNumber": 799
+    },
+    {
+      "name": "Skar",
+      "pageNumber": 827
+    }
+  ]
+}

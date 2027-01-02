@@ -1,0 +1,151 @@
+{
+  "id": "skodje-1",
+  "title": "Bygdebok for Skodje: Gard og slekt 1",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2012110724002",
+  "area": "Skodje",
+  "author": "Louis Giske",
+  "about": "Gårds- og slektshistorie i rekkefølge etter gårdsnummer, fra Heggebakk (gnr. 2) til Svorte (gnr. 31): gårdene langs Storfjorden, i Skodjebygda og på sørsiden av Skodjevika. Hesseberg var gnr. 1 til 1916, da gården ble lagt til Borgund. Innledningen på s. 9 gjelder begge bindene.",
+  "yearReleased": 1986,
+  "coverageFrom": 1600,
+  "coverageTo": 1984,
+  "coverageNote": "omtrentlig",
+  "indexPage": 3,
+  "pageOffset": 5,
+  "farms": [
+    {
+      "name": "Heggebakk",
+      "otherNames": [
+        "Heggebak"
+      ],
+      "pageNumber": 19
+    },
+    {
+      "name": "Gudmundset",
+      "pageNumber": 36
+    },
+    {
+      "name": "Nonsvik",
+      "pageNumber": 49
+    },
+    {
+      "name": "Rabben",
+      "pageNumber": 60
+    },
+    {
+      "name": "Nesvik",
+      "pageNumber": 69
+    },
+    {
+      "name": "Honningdalsnes",
+      "pageNumber": 76
+    },
+    {
+      "name": "Honningdal",
+      "pageNumber": 91
+    },
+    {
+      "name": "Øvre Glomset",
+      "pageNumber": 116
+    },
+    {
+      "name": "Nedre Glomset",
+      "pageNumber": 144
+    },
+    {
+      "name": "Ytrevik",
+      "pageNumber": 156
+    },
+    {
+      "name": "Indrevik",
+      "pageNumber": 170
+    },
+    {
+      "name": "Valle",
+      "pageNumber": 189
+    },
+    {
+      "name": "Håhjem",
+      "pageNumber": 238
+    },
+    {
+      "name": "Solnør",
+      "pageNumber": 288
+    },
+    {
+      "name": "Apalvik",
+      "pageNumber": 318
+    },
+    {
+      "name": "Skodjevåg",
+      "pageNumber": 335
+    },
+    {
+      "name": "Fremmerlid",
+      "otherNames": [
+        "Furlia"
+      ],
+      "pageNumber": 375
+    },
+    {
+      "name": "Midtlid",
+      "otherNames": [
+        "Sjurslia"
+      ],
+      "pageNumber": 392
+    },
+    {
+      "name": "Ytrelid",
+      "otherNames": [
+        "Hanslia"
+      ],
+      "pageNumber": 407
+    },
+    {
+      "name": "Indre Skodje",
+      "pageNumber": 419
+    },
+    {
+      "name": "Skodjereite",
+      "pageNumber": 549
+    },
+    {
+      "name": "Ytre Skodje",
+      "pageNumber": 561
+    },
+    {
+      "name": "Nedre Skodje",
+      "pageNumber": 611
+    },
+    {
+      "name": "Indre Berg",
+      "pageNumber": 655
+    },
+    {
+      "name": "Ytreberg",
+      "pageNumber": 691
+    },
+    {
+      "name": "Grindvik",
+      "pageNumber": 705
+    },
+    {
+      "name": "Strømmen",
+      "pageNumber": 737
+    },
+    {
+      "name": "Flåte",
+      "pageNumber": 757
+    },
+    {
+      "name": "Svortehaug",
+      "otherNames": [
+        "Sortehaug"
+      ],
+      "pageNumber": 781
+    },
+    {
+      "name": "Svorte",
+      "pageNumber": 795
+    }
+  ]
+}
