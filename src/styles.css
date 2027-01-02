@@ -691,6 +691,16 @@ p.farm-name {
   border: 0;
 }
 
+.access-box {
+  padding: 1rem;
+  border: 1px solid var(--border);
+  background: var(--restricted);
+}
+
+.access-box strong {
+  font-weight: 500;
+}
+
 .about {
   white-space: pre-line;
 }

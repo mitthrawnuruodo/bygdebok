@@ -6,7 +6,7 @@ import { formatPeriod } from '../../shared/periods.ts';
 import { type FarmMatch, placesOf, searchFarms } from '../../shared/search.ts';
 import { compareNames, comparePages } from '../../shared/sorting.ts';
 import type { Book, Farm, IndexBook, Section } from '../../shared/types.ts';
-import { AccessNote } from '../components/AccessNote.tsx';
+import { AccessBox } from '../components/AccessNote.tsx';
 import { ExternalLink } from '../components/ExternalLink.tsx';
 import { FarmParts } from '../components/FarmParts.tsx';
 import { FarmRow } from '../components/FarmRow.tsx';
@@ -47,8 +47,8 @@ function BookDetails({ book }: { book: IndexBook }) {
         <Fact term="Forfatter">{book.author}</Fact>
         <Fact term="Utgitt">{book.yearReleased}</Fact>
       </dl>
+      <AccessBox book={book} />
       <BookLinks book={book} />
-      <AccessNote book={book} />
       {full?.status === 'loading' && <Loading />}
       {full?.status === 'error' && <LoadError onRetry={() => loadBook(book.id)} />}
       {full?.status === 'ready' && (

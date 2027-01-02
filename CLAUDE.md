@@ -77,7 +77,7 @@ Book. Required: `id`, `title`, `nbUrl`, `pageOffset`, `farms`. Everything else i
 | `pageOffset` | integer | Differs from book to book, so it has no default. May be 0 or negative |
 | `offsetChanges` | array | Only where the offset shifts inside the book: `[{ "fromPage": 209, "offset": 7 }]`, sorted by `fromPage`. Each offset is the whole offset from that printed page until the next change |
 | `available` | boolean | Default true. False: not readable online, so show no scan links |
-| `restricted` | boolean | Default false. True: readers must log in and be granted access by nb.no. Marked "Krever tilgang hos nb.no" and with a light red background in lists, links are kept |
+| `restricted` | boolean | Default false. True: readers must log in and be granted access by nb.no. Marked "Krever tilgang hos nb.no" and with a light red background in lists, and in a box of the same colour above the links on the book page. Links are kept |
 | `kind` | string | Only for books that are not about farms: `history` for a general history, a biography or a booklet of corrections, `family` for a book about one family. Lists leave out the period and the number of farms. A family book without an `area` is listed under "Slektsbøker", after the regions |
 | `sections` | array | Only for books not divided by farms, such as the branches of a family: `[{ "name": "Finnesgreini", "pageNumber": 11, "parts": [...] }]`, with `about`, `pageOffsetOverride` and `parts` as for a farm. Shown on the book page only, never counted or searched as farms |
 
