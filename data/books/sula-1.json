@@ -1,0 +1,641 @@
+{
+  "id": "sula-1",
+  "title": "Sula-soga: Busetnadssoga 1. Kvasnes - Bjørkavåg",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2011081106049",
+  "area": "Sula",
+  "author": "Arnfinn Kjelland, Ole Martin Sørumgård og Jens Johan Hyvik (red.)",
+  "about": "Gårds- og slektshistorie, med alle bosteder. Steder og veier er tatt med under gårdene, men ikke de enkelte adressene: de står i innholdslisten bakerst i boken. Egne innledninger: Veibustbygda s. 19 og Solavågsbygda s. 91. Boken viser til Borgund og Giske 3 for eldre historie om gårdene. Rettelser står i bind 2, s. 358.",
+  "yearReleased": 2004,
+  "coverageFrom": 1600,
+  "coverageTo": 2004,
+  "coverageNote": "omtrentlig",
+  "indexPage": 326,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Kvasnes",
+      "pageNumber": 31,
+      "parts": [
+        {
+          "label": "Steffågarden - Bakketun",
+          "pageNumber": 31
+        },
+        {
+          "label": "Bakkegarden",
+          "pageNumber": 33
+        },
+        {
+          "label": "Vollane",
+          "pageNumber": 37
+        },
+        {
+          "label": "Inste-Kvasnes",
+          "pageNumber": 38
+        },
+        {
+          "label": "Bjørklund",
+          "pageNumber": 40
+        },
+        {
+          "label": "Kvasnesvegen (bustader)",
+          "pageNumber": 41
+        },
+        {
+          "label": "Torvmyrvegen (bustader)",
+          "pageNumber": 44
+        },
+        {
+          "label": "Fabrikkvegen (bustader)",
+          "pageNumber": 45
+        },
+        {
+          "label": "Jøriplassen",
+          "pageNumber": 47
+        }
+      ]
+    },
+    {
+      "name": "Kongshaugen",
+      "pageNumber": 49,
+      "parts": [
+        {
+          "label": "Kongsvoll",
+          "pageNumber": 52
+        },
+        {
+          "label": "Kvasnesvegen (bustader)",
+          "pageNumber": 52
+        }
+      ]
+    },
+    {
+      "name": "Veibust",
+      "pageNumber": 56,
+      "parts": [
+        {
+          "label": "Hansgarden",
+          "pageNumber": 57
+        },
+        {
+          "label": "Knutegarden",
+          "pageNumber": 61
+        },
+        {
+          "label": "Løkkebø",
+          "pageNumber": 64
+        },
+        {
+          "label": "Pettergarden",
+          "pageNumber": 65
+        },
+        {
+          "label": "Klokkarhaugen - Kildehaugen",
+          "pageNumber": 67
+        },
+        {
+          "label": "Kilda - Jakobsplassen",
+          "pageNumber": 68
+        },
+        {
+          "label": "Kvasnesvegen (bustader)",
+          "pageNumber": 69
+        },
+        {
+          "label": "Veibuststranda (bustader)",
+          "pageNumber": 71
+        },
+        {
+          "label": "Kildehaugen (bustader)",
+          "pageNumber": 74
+        },
+        {
+          "label": "Kongshaugstranda (bustader)",
+          "pageNumber": 75
+        },
+        {
+          "label": "Brutun",
+          "pageNumber": 75
+        },
+        {
+          "label": "Tuftene",
+          "pageNumber": 75
+        },
+        {
+          "label": "Klokkargarden",
+          "pageNumber": 76
+        },
+        {
+          "label": "Røysa",
+          "pageNumber": 76
+        }
+      ]
+    },
+    {
+      "name": "Reitehaugen",
+      "pageNumber": 79,
+      "parts": [
+        {
+          "label": "Bruk I til ca 1850",
+          "pageNumber": 81
+        },
+        {
+          "label": "Bruk II til 1838",
+          "pageNumber": 81
+        },
+        {
+          "label": "Andersgarden",
+          "pageNumber": 82
+        },
+        {
+          "label": "Eliasgarden",
+          "pageNumber": 84
+        },
+        {
+          "label": "Karlgarden",
+          "pageNumber": 85
+        },
+        {
+          "label": "Reitebøen",
+          "pageNumber": 87
+        },
+        {
+          "label": "Reitehaugen (bustader)",
+          "pageNumber": 89
+        }
+      ]
+    },
+    {
+      "name": "Solavågseidet",
+      "pageNumber": 118,
+      "parts": [
+        {
+          "label": "Bruk I til 1861",
+          "pageNumber": 118
+        },
+        {
+          "label": "Bruk II til 1904",
+          "pageNumber": 123
+        },
+        {
+          "label": "Krikane",
+          "pageNumber": 125
+        },
+        {
+          "label": "Karlsheim",
+          "pageNumber": 127
+        },
+        {
+          "label": "Steinane - Lunden",
+          "pageNumber": 127
+        },
+        {
+          "label": "Lundheim",
+          "pageNumber": 128
+        },
+        {
+          "label": "Røysa",
+          "pageNumber": 129
+        },
+        {
+          "label": "Eidsneset - Neset",
+          "pageNumber": 130
+        },
+        {
+          "label": "Øvste-Eidet",
+          "pageNumber": 133
+        },
+        {
+          "label": "Nedste-Eidet",
+          "pageNumber": 135
+        },
+        {
+          "label": "Stølane",
+          "pageNumber": 136
+        },
+        {
+          "label": "Solavågseidet (bustader)",
+          "pageNumber": 138
+        },
+        {
+          "label": "Grøthaugvegen (bustader)",
+          "pageNumber": 142
+        },
+        {
+          "label": "Smievegen (bustader)",
+          "pageNumber": 143
+        },
+        {
+          "label": "Eidsnesvegen (bustader)",
+          "pageNumber": 147
+        },
+        {
+          "label": "Sjøbakken (bustader)",
+          "pageNumber": 147
+        },
+        {
+          "label": "Eidsbakken (bustader)",
+          "pageNumber": 149
+        },
+        {
+          "label": "Sjukenesstranda (bustader)",
+          "pageNumber": 153
+        },
+        {
+          "label": "Støleskaret (bustader)",
+          "pageNumber": 153
+        },
+        {
+          "label": "Sølmondstufta",
+          "pageNumber": 154
+        },
+        {
+          "label": "Brattstøa",
+          "pageNumber": 154
+        }
+      ]
+    },
+    {
+      "name": "Leirvåg",
+      "pageNumber": 156,
+      "parts": [
+        {
+          "label": "Ytste-Leirvåg (hovudbruket)",
+          "pageNumber": 156
+        },
+        {
+          "label": "Flåte",
+          "pageNumber": 159
+        },
+        {
+          "label": "Soltun",
+          "pageNumber": 161
+        },
+        {
+          "label": "Einagarden - Nybø",
+          "pageNumber": 161
+        },
+        {
+          "label": "Indre-Leirvåg - Rabbane",
+          "pageNumber": 163
+        },
+        {
+          "label": "Lertun",
+          "pageNumber": 165
+        },
+        {
+          "label": "Eidsbakken (bustader)",
+          "pageNumber": 166
+        },
+        {
+          "label": "Leirvågdalen (bustader)",
+          "pageNumber": 166
+        },
+        {
+          "label": "Einahaugen (bustader)",
+          "pageNumber": 170
+        },
+        {
+          "label": "Einavegen (bustader)",
+          "pageNumber": 171
+        },
+        {
+          "label": "Rabbeneset (bustader)",
+          "pageNumber": 174
+        }
+      ]
+    },
+    {
+      "name": "Sunde",
+      "pageNumber": 177,
+      "parts": [
+        {
+          "label": "Bruk I til 1734",
+          "pageNumber": 179
+        },
+        {
+          "label": "Bruk II til 1710",
+          "pageNumber": 181
+        },
+        {
+          "label": "Slettereit",
+          "pageNumber": 182
+        },
+        {
+          "label": "Nystad",
+          "pageNumber": 182
+        },
+        {
+          "label": "Rystene - Rysteplassen",
+          "pageNumber": 183
+        },
+        {
+          "label": "Fredsberg",
+          "pageNumber": 184
+        },
+        {
+          "label": "Fjelltun",
+          "pageNumber": 185
+        },
+        {
+          "label": "Kristiangarden",
+          "pageNumber": 186
+        },
+        {
+          "label": "Hansgarden",
+          "pageNumber": 188
+        },
+        {
+          "label": "Smed-Larsgarden",
+          "pageNumber": 192
+        },
+        {
+          "label": "Olagarden",
+          "pageNumber": 195
+        },
+        {
+          "label": "Dåvane - Davidsplassen",
+          "pageNumber": 198
+        },
+        {
+          "label": "Legene - Legeplassen - Solstad",
+          "pageNumber": 199
+        },
+        {
+          "label": "Gjerdet - Solbakken",
+          "pageNumber": 202
+        },
+        {
+          "label": "Leirvågdalen (bustader)",
+          "pageNumber": 205
+        },
+        {
+          "label": "Rystene (bustader)",
+          "pageNumber": 208
+        },
+        {
+          "label": "Sundevegen (bustader)",
+          "pageNumber": 210
+        },
+        {
+          "label": "Sjøbuda",
+          "pageNumber": 210
+        },
+        {
+          "label": "Sundsmyrvegen (bustader)",
+          "pageNumber": 210
+        },
+        {
+          "label": "Kristiangarden (bustader)",
+          "pageNumber": 212
+        },
+        {
+          "label": "Brauta (bustader)",
+          "pageNumber": 215
+        },
+        {
+          "label": "Hansgarden (bustader)",
+          "pageNumber": 219
+        },
+        {
+          "label": "Fløtabakkane (bustader)",
+          "pageNumber": 219
+        },
+        {
+          "label": "Smelarsgarden (bustader)",
+          "pageNumber": 222
+        },
+        {
+          "label": "Olamyrvegen (bustader)",
+          "pageNumber": 223
+        },
+        {
+          "label": "Sjøvegen (bustader)",
+          "pageNumber": 224
+        },
+        {
+          "label": "Dåvane (bustader)",
+          "pageNumber": 225
+        },
+        {
+          "label": "Gjerdet (bustader)",
+          "pageNumber": 229
+        },
+        {
+          "label": "Kattarhaugen",
+          "pageNumber": 230
+        }
+      ]
+    },
+    {
+      "name": "Solavåg",
+      "pageNumber": 231,
+      "parts": [
+        {
+          "label": "Bruk I til ca 1660",
+          "pageNumber": 231
+        },
+        {
+          "label": "Bruk II til 1758",
+          "pageNumber": 231
+        },
+        {
+          "label": "Bruk III til ca 1640",
+          "pageNumber": 235
+        },
+        {
+          "label": "Vågen - Leitet",
+          "pageNumber": 235
+        },
+        {
+          "label": "Hansgarden - Solbø",
+          "pageNumber": 237
+        },
+        {
+          "label": "Jakobgarden",
+          "pageNumber": 238
+        },
+        {
+          "label": "Eliasgarden",
+          "pageNumber": 240
+        },
+        {
+          "label": "Rasmusgarden",
+          "pageNumber": 243
+        },
+        {
+          "label": "Jetmundgarden",
+          "pageNumber": 246
+        },
+        {
+          "label": "Ivagarden",
+          "pageNumber": 248
+        },
+        {
+          "label": "Andreasgarden - Solvang",
+          "pageNumber": 251
+        },
+        {
+          "label": "Johansgarden - Soltun",
+          "pageNumber": 251
+        },
+        {
+          "label": "Køvika",
+          "pageNumber": 254
+        },
+        {
+          "label": "Brubakk",
+          "pageNumber": 255
+        },
+        {
+          "label": "Høghaugen",
+          "pageNumber": 256
+        },
+        {
+          "label": "Pegarden",
+          "pageNumber": 257
+        },
+        {
+          "label": "Solavågsvegen (bustader)",
+          "pageNumber": 259
+        },
+        {
+          "label": "Pebakken (bustader)",
+          "pageNumber": 267
+        },
+        {
+          "label": "Saltrøyna",
+          "pageNumber": 268
+        }
+      ]
+    },
+    {
+      "name": "Bjørkavåg",
+      "otherNames": [
+        "Galtevåg"
+      ],
+      "pageNumber": 271,
+      "parts": [
+        {
+          "label": "Bruk I til 1880",
+          "pageNumber": 273
+        },
+        {
+          "label": "Myrane - Myreplassen",
+          "pageNumber": 276
+        },
+        {
+          "label": "Pettergarden - Kristiansplassen",
+          "pageNumber": 278
+        },
+        {
+          "label": "Solbakk",
+          "pageNumber": 280
+        },
+        {
+          "label": "Syvergarden",
+          "pageNumber": 281
+        },
+        {
+          "label": "Olagarden",
+          "pageNumber": 283
+        },
+        {
+          "label": "Bjørkebø",
+          "pageNumber": 285
+        },
+        {
+          "label": "Larsgarden",
+          "pageNumber": 285
+        },
+        {
+          "label": "Rosenlund",
+          "pageNumber": 288
+        },
+        {
+          "label": "Haugen - Bjørkehaugen",
+          "pageNumber": 289
+        },
+        {
+          "label": "Knutegarden - Vågen",
+          "pageNumber": 290
+        },
+        {
+          "label": "Haggardsplassen - Porsen",
+          "pageNumber": 292
+        },
+        {
+          "label": "Plassen - Nygard",
+          "pageNumber": 294
+        },
+        {
+          "label": "Nygjære",
+          "pageNumber": 296
+        },
+        {
+          "label": "Gjerdet",
+          "pageNumber": 297
+        },
+        {
+          "label": "Lyngstad",
+          "pageNumber": 299
+        },
+        {
+          "label": "Fredtun",
+          "pageNumber": 299
+        },
+        {
+          "label": "Furvik",
+          "pageNumber": 300
+        },
+        {
+          "label": "Solavågseidet (bustader)",
+          "pageNumber": 302
+        },
+        {
+          "label": "Krikane (bustader)",
+          "pageNumber": 302
+        },
+        {
+          "label": "Bjørkavågsvegen (bustader)",
+          "pageNumber": 303
+        },
+        {
+          "label": "Grøthaugvegen (bustader)",
+          "pageNumber": 308
+        },
+        {
+          "label": "Bjørkavågfeltet (bustader)",
+          "pageNumber": 311
+        },
+        {
+          "label": "Solavågsvegen (bustader)",
+          "pageNumber": 313
+        },
+        {
+          "label": "Plassen (bustader)",
+          "pageNumber": 314
+        },
+        {
+          "label": "Riksveg 61 (bustader)",
+          "pageNumber": 316
+        },
+        {
+          "label": "Nytun",
+          "pageNumber": 317
+        },
+        {
+          "label": "Lillebø",
+          "pageNumber": 318
+        },
+        {
+          "label": "Vikane (bustader)",
+          "pageNumber": 319
+        },
+        {
+          "label": "Stinabekken",
+          "pageNumber": 322
+        }
+      ]
+    }
+  ]
+}
