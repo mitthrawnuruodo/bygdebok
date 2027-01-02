@@ -1,0 +1,341 @@
+{
+  "id": "norddal-2",
+  "title": "Norddal bygdebøker 2: Hus og heim - gard og grend",
+  "nbUrl": "https://www.nb.no/items/URN:NBN:no-nb_digibok_2018030748126",
+  "area": "Norddal",
+  "author": "Leonhard Tafjord",
+  "about": "Gårdshistorie i rekkefølge etter gårdsnummer, fra Linge (gnr. 1) til Smogeli (gnr. 79). Tall i parentes etter navn viser til numrene i ætteboken, bind 1.",
+  "yearReleased": 1966,
+  "coverageFrom": 1600,
+  "coverageTo": 1966,
+  "coverageNote": "omtrentlig",
+  "indexPage": 11,
+  "pageOffset": 3,
+  "farms": [
+    {
+      "name": "Linge",
+      "pageNumber": 54
+    },
+    {
+      "name": "Lingås",
+      "pageNumber": 65
+    },
+    {
+      "name": "Muriås",
+      "pageNumber": 70
+    },
+    {
+      "name": "Muri",
+      "pageNumber": 75
+    },
+    {
+      "name": "Berdal",
+      "pageNumber": 82
+    },
+    {
+      "name": "Jamtegard",
+      "pageNumber": 88
+    },
+    {
+      "name": "Uri",
+      "pageNumber": 92
+    },
+    {
+      "name": "Valdal",
+      "otherNames": [
+        "Valldal"
+      ],
+      "pageNumber": 99
+    },
+    {
+      "name": "Myklebust",
+      "pageNumber": 112
+    },
+    {
+      "name": "Omenås",
+      "pageNumber": 121
+    },
+    {
+      "name": "Gjerde",
+      "pageNumber": 131
+    },
+    {
+      "name": "Berli",
+      "pageNumber": 140
+    },
+    {
+      "name": "Rem",
+      "pageNumber": 146
+    },
+    {
+      "name": "Alstad",
+      "pageNumber": 151
+    },
+    {
+      "name": "Langdal",
+      "pageNumber": 158
+    },
+    {
+      "name": "Høghjelle",
+      "pageNumber": 162
+    },
+    {
+      "name": "Grønningsæter",
+      "pageNumber": 166
+    },
+    {
+      "name": "Grønning",
+      "pageNumber": 173
+    },
+    {
+      "name": "Alstadsæter",
+      "pageNumber": 178
+    },
+    {
+      "name": "Myren",
+      "pageNumber": 181
+    },
+    {
+      "name": "Remset",
+      "pageNumber": 186
+    },
+    {
+      "name": "Hoel",
+      "pageNumber": 189
+    },
+    {
+      "name": "Heggen",
+      "pageNumber": 194
+    },
+    {
+      "name": "Hjelme",
+      "pageNumber": 197
+    },
+    {
+      "name": "Bjørstad",
+      "pageNumber": 201
+    },
+    {
+      "name": "Døving",
+      "pageNumber": 207
+    },
+    {
+      "name": "Sylte",
+      "pageNumber": 220
+    },
+    {
+      "name": "Viken",
+      "pageNumber": 229
+    },
+    {
+      "name": "Ytterli",
+      "pageNumber": 234
+    },
+    {
+      "name": "Ruset",
+      "pageNumber": 238
+    },
+    {
+      "name": "Selboskar",
+      "pageNumber": 240
+    },
+    {
+      "name": "Ytre-Hauge",
+      "pageNumber": 247
+    },
+    {
+      "name": "Hauge",
+      "pageNumber": 251
+    },
+    {
+      "name": "Sæter",
+      "pageNumber": 256
+    },
+    {
+      "name": "Nerhus",
+      "pageNumber": 260
+    },
+    {
+      "name": "Muldal",
+      "pageNumber": 265
+    },
+    {
+      "name": "Tafjord",
+      "pageNumber": 270
+    },
+    {
+      "name": "Heimste Rødal",
+      "pageNumber": 284
+    },
+    {
+      "name": "Øyen",
+      "pageNumber": 287
+    },
+    {
+      "name": "Nedre Rødal",
+      "pageNumber": 291
+    },
+    {
+      "name": "Fremste Rødal",
+      "pageNumber": 298
+    },
+    {
+      "name": "Kaldhussæter",
+      "pageNumber": 302
+    },
+    {
+      "name": "Storvik",
+      "pageNumber": 309
+    },
+    {
+      "name": "Kaldhusdal",
+      "pageNumber": 311
+    },
+    {
+      "name": "Korsnes",
+      "pageNumber": 316
+    },
+    {
+      "name": "Kaste",
+      "pageNumber": 320
+    },
+    {
+      "name": "Osvik",
+      "pageNumber": 324
+    },
+    {
+      "name": "Vinsnes",
+      "pageNumber": 329
+    },
+    {
+      "name": "Dale",
+      "pageNumber": 330
+    },
+    {
+      "name": "Herdalen",
+      "otherNames": [
+        "Herdal"
+      ],
+      "pageNumber": 348
+    },
+    {
+      "name": "Dalhus",
+      "pageNumber": 350
+    },
+    {
+      "name": "Engeset",
+      "pageNumber": 354
+    },
+    {
+      "name": "Relling",
+      "pageNumber": 363
+    },
+    {
+      "name": "Hallstad",
+      "pageNumber": 381
+    },
+    {
+      "name": "Lilleås",
+      "pageNumber": 387
+    },
+    {
+      "name": "Storås",
+      "pageNumber": 391
+    },
+    {
+      "name": "Hjelle H.",
+      "pageNumber": 396
+    },
+    {
+      "name": "Hjelle M.",
+      "pageNumber": 399
+    },
+    {
+      "name": "Hjelle Fr.",
+      "pageNumber": 402
+    },
+    {
+      "name": "Veiberg",
+      "pageNumber": 404
+    },
+    {
+      "name": "Kleiven",
+      "pageNumber": 410
+    },
+    {
+      "name": "Løvoll",
+      "pageNumber": 415
+    },
+    {
+      "name": "Årset",
+      "pageNumber": 419
+    },
+    {
+      "name": "Eide I.",
+      "pageNumber": 425
+    },
+    {
+      "name": "Eide H.",
+      "pageNumber": 432
+    },
+    {
+      "name": "Skuset",
+      "pageNumber": 440
+    },
+    {
+      "name": "Berge",
+      "pageNumber": 445
+    },
+    {
+      "name": "Øye",
+      "pageNumber": 450
+    },
+    {
+      "name": "Rønneberg",
+      "pageNumber": 454
+    },
+    {
+      "name": "Krikane",
+      "pageNumber": 463
+    },
+    {
+      "name": "Hesthaug",
+      "pageNumber": 466
+    },
+    {
+      "name": "Kilsti",
+      "pageNumber": 469
+    },
+    {
+      "name": "Ytterdal",
+      "pageNumber": 474
+    },
+    {
+      "name": "Oterskinn",
+      "pageNumber": 484
+    },
+    {
+      "name": "Verpesdal",
+      "pageNumber": 486
+    },
+    {
+      "name": "Skrenakk",
+      "pageNumber": 492
+    },
+    {
+      "name": "Robbervik",
+      "pageNumber": 495
+    },
+    {
+      "name": "Smoge",
+      "pageNumber": 497
+    },
+    {
+      "name": "Smogeli",
+      "otherNames": [
+        "Smogelid"
+      ],
+      "pageNumber": 500
+    }
+  ]
+}
